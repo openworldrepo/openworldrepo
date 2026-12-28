@@ -1,0 +1,47 @@
+{
+  "id": "owr-001064",
+  "slug": "galen-de-uteri-dissectione",
+  "title": {
+    "canonical": "De uteri dissectione",
+    "la": "De uteri dissectione"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg016.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg016/tlg0057.tlg016.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1821",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg016.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg016/tlg0057.tlg016.1st1K-grc1.xml",
+      "size_bytes": 47440,
+      "checksum_sha256": "c579ec7aac76008a7e83ea4adad9b2ee4671884a1f6ed726344e310aa6f7a7f1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 2. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1821."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000574",
+  "slug": "arius-didymus-liber-de-philosophorum-sectis-epitome-ap-stobaeum",
+  "title": {
+    "canonical": "Liber de philosophorum sectis (epitome ap. Stobaeum)",
+    "la": "Liber de philosophorum sectis (epitome ap. Stobaeum)"
+  },
+  "author": {
+    "canonical": "Arius Didymus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0529.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0529/tlg002/tlg0529.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Wilhelm August Mullach",
+      "publisher": "Firmin-Didot",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0529/tlg0529.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0529/tlg002/tlg0529.tlg002.1st1K-grc1.xml",
+      "size_bytes": 268339,
+      "checksum_sha256": "6b079f8c44ff3859dc013a29262f128389639fa7ccb9cf126dccec91d06d93ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arius Didymus. Fragmenta Philosophorum Graecorum, 2. Mullach, Friedrich Wilhelm August, editor. Paris: Firmin-Didot, 1881."
+    }
+  ]
+}

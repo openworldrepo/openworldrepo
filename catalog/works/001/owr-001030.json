@@ -1,0 +1,47 @@
+{
+  "id": "owr-001030",
+  "slug": "clement-of-alexandria-paedagogus",
+  "title": {
+    "canonical": "Paedagogus",
+    "la": "Paedagogus"
+  },
+  "author": {
+    "canonical": "Clement of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": "approximately 150-approximately 215",
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0555.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0555/tlg002/tlg0555.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Otto Stählin",
+      "publisher": "Hinrichs",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0555/tlg0555.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0555/tlg002/tlg0555.tlg002.1st1K-grc1.xml",
+      "size_bytes": 841247,
+      "checksum_sha256": "6b6f73b194c290f482c972f9425209b741e66884237a97f40308705c72113b9d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Clement of Alexandria. Clemens Alexandrinus, Volume 1: Protepticus und Paedagogus. Stählin, Otto, editor. Leipzig: Hinrichs, 1905."
+    }
+  ]
+}

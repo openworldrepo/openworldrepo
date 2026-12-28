@@ -1,0 +1,47 @@
+{
+  "id": "owr-001112",
+  "slug": "galen-de-diebus-decretoriis",
+  "title": {
+    "canonical": "De diebus decretoriis",
+    "la": "De diebus decretoriis"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg065.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg065/tlg0057.tlg065.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1825",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg065.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg065/tlg0057.tlg065.1st1K-grc1.xml",
+      "size_bytes": 368694,
+      "checksum_sha256": "ed2d30cabf6e8de9b22d1fda526ade4d93dd72377ac91dd82e8a6743b58f0a56",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 9. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1825."
+    }
+  ]
+}

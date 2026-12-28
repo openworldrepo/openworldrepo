@@ -1,0 +1,71 @@
+{
+  "id": "owr-000842",
+  "slug": "philo-judaeus-de-virtutibus",
+  "title": {
+    "canonical": "De Virtutibus",
+    "la": "De Virtutibus"
+  },
+  "author": {
+    "canonical": "Philo Judaeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0018.tlg025.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg025/tlg0018.tlg025.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leopold Cohn",
+      "publisher": "Reimer",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg025.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg025/tlg0018.tlg025.1st1K-grc1.xml",
+      "size_bytes": 377366,
+      "checksum_sha256": "e2c1001ca3bf457a27cc4caaf784c3dfd436c823a5ced847dd3633a2f389e434",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philo Judaeus. Opera quae supersunt, Volume 5. Cohn, Leonard, editor. Berlin: Reimer, 1906."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0018.tlg025.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg025/tlg0018.tlg025.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "Henry G. Bohn",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg025.1st1K-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg025/tlg0018.tlg025.1st1K-eng1.xml",
+      "size_bytes": 170801,
+      "checksum_sha256": "31eb2d27d38ac52728efca6204b7905adcb867270550494fb4d941742a2c81c4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The works of Philo Judaeus, the contemporary of Josephus, volume 3. Yonge, C. D., translator. London: Henry G. Bohn, 1855."
+    }
+  ]
+}

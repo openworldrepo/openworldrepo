@@ -1,0 +1,45 @@
+{
+  "id": "owr-002051",
+  "slug": "dudhadasa-ramasvamedha-bhasa",
+  "title": {
+    "canonical": "Rāmāśvamedha bhāṣā"
+  },
+  "author": {
+    "canonical": "Dūdhadāsa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "south-asia",
+  "original_language": "bra",
+  "languages": [
+    "bra"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "dudhadasa-ramasvamedhabhasa",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/dudhadasa-ramasvamedhabhasa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "bra",
+      "editor": "Dūdhadāsa",
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/sarit/dudhadasa-ramasvamedhabhasa.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/dudhadasa-ramasvamedhabhasa.xml",
+      "size_bytes": 316159,
+      "checksum_sha256": "059125a55ef3663ea85c17589d70880bb36f561f8471ac6e02fd38360a6f9ac0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

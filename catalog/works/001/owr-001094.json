@@ -1,0 +1,47 @@
+{
+  "id": "owr-001094",
+  "slug": "galen-de-totius-morbi-temporibus",
+  "title": {
+    "canonical": "De totius morbi temporibus",
+    "la": "De totius morbi temporibus"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg047.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg047/tlg0057.tlg047.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1824",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg047.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg047/tlg0057.tlg047.1st1K-grc1.xml",
+      "size_bytes": 52236,
+      "checksum_sha256": "09188758acffa5d15811312ab3e73204f3f3b8971825b9ad29b71a89ed3b5fa2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 7. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1824."
+    }
+  ]
+}

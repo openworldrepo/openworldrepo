@@ -1,0 +1,72 @@
+{
+  "id": "owr-001475",
+  "slug": "martyrium-perpetuae-et-felcitatis-the-passion-of-perpetua-and-felicitas",
+  "title": {
+    "canonical": "The Passion of Perpetua and Felicitas",
+    "la": "Passio Perpetuae et Felicitatis",
+    "en": "The Passion of Perpetua and Felicitas"
+  },
+  "author": {
+    "canonical": "Martyrium Perpetuae et Felcitatis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2016.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2016/tlg001/tlg2016.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "J. Armitage Robinson",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2016/tlg2016.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2016/tlg001/tlg2016.tlg001.1st1K-grc1.xml",
+      "size_bytes": 57025,
+      "checksum_sha256": "1effc48248810570986d8ed6fdf4af9a31e10b152339d8db668c5f05fa221e79",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Passion of S. Perpetua. Robins, J. Armitage, editor. Cambridge: Cambridge University Press, 1891."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2016.tlg001.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2016/tlg001/tlg2016.tlg001.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "J. Armitage Robinson",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2016/tlg2016.tlg001.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2016/tlg001/tlg2016.tlg001.1st1K-lat1.xml",
+      "size_bytes": 29960,
+      "checksum_sha256": "34b76011b5d9d03fa1da8a4551576f6b9116aceb5b003a9735e13871185193ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Passion of S. Perpetua. Robins, J. Armitage, editor. Cambridge: Cambridge University Press, 1891."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001789",
+  "slug": "libanius-characteres-epistolici-sp",
+  "title": {
+    "canonical": "Characteres Epistolici [Sp.]",
+    "la": "Characteres Epistolici [Sp.]"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg008.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg008/tlg2200.tlg008.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Eberhard Richtsteig",
+      "publisher": "Georg Olms Verlagsbuchhandlung",
+      "publication_year": "1963",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg008.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg008/tlg2200.tlg008.1st1K-grc1.xml",
+      "size_bytes": 81871,
+      "checksum_sha256": "2c99bfc2e0aa3dfb1252d7fc8029f542020e45ce16ce831ea646f9b40a46f12e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius. Libanii Opera, Volume 9: Libanii Qui Feruntur Characteres Epistolici Prologomena Ad Epistulas. Richtsteig, Eberhard, editor; Foerster, Richard, editor. Hildesheim, Leipzig: Georg Olms, 1963, Editio Sterotypa Teubner, 1927."
+    }
+  ]
+}

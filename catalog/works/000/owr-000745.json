@@ -1,0 +1,70 @@
+{
+  "id": "owr-000745",
+  "slug": "columella-lucius-junius-moderatus-res-rustica",
+  "title": {
+    "canonical": "Res Rustica",
+    "la": "Res Rustica"
+  },
+  "author": {
+    "canonical": "Columella, Lucius Junius Moderatus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0845.phi002.perseus-lat3",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0845/phi002/phi0845.phi002.perseus-lat3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Harrison Boyd Ash; E.S. Forster; Edward H. Heffner",
+      "publisher": "William Heinemann",
+      "publication_year": "1941-1955",
+      "volumes": null,
+      "path": "text/perseus/phi0845/phi0845.phi002.perseus-lat3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0845/phi002/phi0845.phi002.perseus-lat3.xml",
+      "size_bytes": 1166937,
+      "checksum_sha256": "73f4d1e0f41ba6b20a276699a444ae2d5a49d54f388f4af0727a5350d4ea3ff4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Columella. On agriculture, Volume 1-2. Ash, Harrison Boyd; Foster, Edward Seymour; Heffner, Edward H., editors. Cambridge, MA; London: Harvard University Press; William Heinemann, Ltd., 1941."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0845.phi002.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0845/phi002/phi0845.phi002.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harrison Boyd Ash; E.S. Forster; Edward H. Heffner",
+      "publisher": "William Heinemann",
+      "publication_year": "1941-1955",
+      "volumes": null,
+      "path": "text/perseus/phi0845/phi0845.phi002.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0845/phi002/phi0845.phi002.perseus-eng1.xml",
+      "size_bytes": 841821,
+      "checksum_sha256": "329f095b220cd97381d45eeb8f26d6e18394cca23075cea442a282d056a122db",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000929",
+  "slug": "ammonius-grammaticus-tlg0708-tlg001",
+  "title": {
+    "canonical": "περὶ ὁμοίων καὶ διαφόρων λέξεων",
+    "grc": "περὶ ὁμοίων καὶ διαφόρων λέξεων"
+  },
+  "author": {
+    "canonical": "Ammonius Grammaticus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0708.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0708/tlg001/tlg0708.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Klaus Nickau",
+      "publisher": "Teubner",
+      "publication_year": "1966",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0708/tlg001/tlg0708.tlg001.1st1K-grc1.xml",
+      "size_bytes": 266115,
+      "checksum_sha256": "c74311fd231370e58597eedcac3a4a258033864f57ef320bffe84137006ba311",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Ammonius Grammaticus. Ammonii Qui Dicitur Liber De Adfinium Vocabulorum Differentia. Nickau, Klaus, editor. Leipzig: Teubner, 1966."
+    }
+  ]
+}

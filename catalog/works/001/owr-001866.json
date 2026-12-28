@@ -1,0 +1,47 @@
+{
+  "id": "owr-001866",
+  "slug": "ammonius-in-aristotelis-categorias-commentarius",
+  "title": {
+    "canonical": "In Aristotelis Categorias Commentarius",
+    "la": "In Aristotelis Categorias Commentarius"
+  },
+  "author": {
+    "canonical": "Ammonius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4016.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4016/tlg002/tlg4016.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Adolf Busse",
+      "publisher": "Reimer",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4016/tlg4016.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4016/tlg002/tlg4016.tlg002.1st1K-grc1.xml",
+      "size_bytes": 996554,
+      "checksum_sha256": "c1a3fccf98ce616d47666723e5d8fa0bb12b5d49b6932a7aa3c356f92c4b0ff7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ammonius, In Aristotelis Categorias Commentarius, Commentaria in Aristotelem Graeca, Vol 4.4. Busse, Adolf, editor. Berlin: Reimer, 1895."
+    }
+  ]
+}

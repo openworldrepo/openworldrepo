@@ -1,0 +1,47 @@
+{
+  "id": "owr-001563",
+  "slug": "tertullian-apologeticum",
+  "title": {
+    "canonical": "Apologeticum",
+    "la": "Apologeticum"
+  },
+  "author": {
+    "canonical": "Tertullian"
+  },
+  "aliases": [],
+  "author_dates": "ca. 160-ca. 230",
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0275.stoa009.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0275/stoa009/stoa0275.stoa009.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "T. R. Glover",
+      "publisher": "William Heinemann Ltd",
+      "publication_year": "1931",
+      "volumes": null,
+      "path": "text/perseus/stoa0275/stoa0275.stoa009.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0275/stoa009/stoa0275.stoa009.perseus-lat2.xml",
+      "size_bytes": 180383,
+      "checksum_sha256": "75e4d5fc52e517893188b3450150edecce130f6c67d3e5ee5220b230e6220e65",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tertullian. Apology De Spectaculis. Minucius Felix. Glover, T. R. (Terrot Reaveley), editor. Cambridge, Massachusetts; London: Harvard University Press, William Heinemann, Ltd., 1931 (printing)."
+    }
+  ]
+}

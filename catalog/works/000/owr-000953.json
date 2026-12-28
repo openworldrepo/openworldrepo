@@ -1,0 +1,70 @@
+{
+  "id": "owr-000953",
+  "slug": "apuleius-metamorphoses",
+  "title": {
+    "canonical": "Metamorphoses",
+    "la": "Metamorphoses"
+  },
+  "author": {
+    "canonical": "Apuleius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1212.phi002.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi002/phi1212.phi002.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Stephen Gaselee",
+      "publisher": "London: William Heinemann; New York: G.P. Putnam's Sons",
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/perseus/phi1212/phi1212.phi002.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi002/phi1212.phi002.perseus-lat1.xml",
+      "size_bytes": 444060,
+      "checksum_sha256": "6f3831b22523578f3311aa4084a62426721931dbade881293813b593e6e41c39",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apuleius. The Golden Ass, being the Metamorphoses of Lucius Apuleius. Adlington, William, translator. Gaselee, Stephen, editor. London: William Heinemann; New York: G.P. Putnam's Sons, 1915."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1212.phi002.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi002/phi1212.phi002.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "William Adlington; Stephen Gaselee",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/perseus/phi1212/phi1212.phi002.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi002/phi1212.phi002.perseus-eng1.xml",
+      "size_bytes": 510735,
+      "checksum_sha256": "7b9b93f86546fdb9a16de28ea387fa05d4c17c53f92eb4624ec510343bf27cfc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

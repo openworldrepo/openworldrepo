@@ -1,0 +1,48 @@
+{
+  "id": "owr-002100",
+  "slug": "maximus-astrologus-carminum-de-actionum-auspiciis-reliquiae-epitome",
+  "title": {
+    "canonical": "Carminum de actionum auspiciis reliquiae (epitome)",
+    "grc": "Περὶ καταρχῶν (epitome)",
+    "la": "Carminum de actionum auspiciis reliquiae (epitome)"
+  },
+  "author": {
+    "canonical": "Maximus, Astrologus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "astronomy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1487.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1487/tlg002/tlg1487.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Arthur Ludwich",
+      "publisher": "Leipzig",
+      "publication_year": "1877",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1487/tlg1487.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1487/tlg002/tlg1487.tlg002.1st1K-grc1.xml",
+      "size_bytes": 47350,
+      "checksum_sha256": "6b1d4f9d45cbeb04d2c1ff417221c3872563f650ab5f7d3df9b363fc5acdb8c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Maximus Astrologus. Maximi et Ammonis carminum de actionum auspiciis reliquiae. Ludwich, Arthur, editor. Leipzig: Teubner, 1877."
+    }
+  ]
+}

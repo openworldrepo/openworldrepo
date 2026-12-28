@@ -1,0 +1,70 @@
+{
+  "id": "owr-001871",
+  "slug": "boethius-de-consolatione-philosophiae",
+  "title": {
+    "canonical": "De consolatione philosophiae",
+    "la": "De consolatione philosophiae"
+  },
+  "author": {
+    "canonical": "Boethius"
+  },
+  "aliases": [],
+  "author_dates": "d. 524",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0058.stoa001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa001/stoa0058.stoa001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "H. F. Stewart",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/stoa0058/stoa0058.stoa001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa001/stoa0058.stoa001.perseus-lat2.xml",
+      "size_bytes": 307476,
+      "checksum_sha256": "2e43b9833fbf0a467d0f8f1d7958830512c040d830f7fba549db3a551f91399b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Boethius. Theological Tractates. The Consolation of Philosophy. Stewart, Hugh Fraser and Rand, Edward Kennard, editors. Cambridge, MA, London: William Heinemann Ltd., Harvard University Press, 1918."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0058.stoa001.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa001/stoa0058.stoa001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "H. F. Stewart",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/stoa0058/stoa0058.stoa001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa001/stoa0058.stoa001.perseus-eng1.xml",
+      "size_bytes": 227486,
+      "checksum_sha256": "311d62f2bf0a631522a91681715ba64933bbd1ae9b1a72137f9bd1f974e7c497",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

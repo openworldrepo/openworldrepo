@@ -1,0 +1,45 @@
+{
+  "id": "owr-001936",
+  "slug": "prabhacandra-nyayakumudacandra",
+  "title": {
+    "canonical": "Nyāyakumudacandra"
+  },
+  "author": {
+    "canonical": "Prabhācandra"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "nyayakumudacandra",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/nyayakumudacandra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Mahendra Kumar Nyāyācarya",
+      "publisher": "Nathuram Premi Matri Granthamala",
+      "publication_year": "1938-1941",
+      "volumes": null,
+      "path": "text/sarit/nyayakumudacandra.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/nyayakumudacandra.xml",
+      "size_bytes": 7827863,
+      "checksum_sha256": "3c95bce2e6ff5dce58b74624586dc909c8396568007d4b8755d7e1563d2cb992",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

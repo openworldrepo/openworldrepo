@@ -1,0 +1,71 @@
+{
+  "id": "owr-000395",
+  "slug": "plato-euthyphro",
+  "title": {
+    "canonical": "Euthyphro",
+    "en": "Euthyphro"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg001.perseus-grc1",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg001/tlg0059.tlg001.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg001.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg001/tlg0059.tlg001.perseus-grc1.xml",
+      "size_bytes": 88824,
+      "checksum_sha256": "45ea0a0f2951ebdd4fb841dea02db341dc205da5001e4ff50bc20898a31955e1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera, Tomus I: Tetralogia I-II. Burnet, John, 1863-1928, editor. Oxford: Clarendon Press, 1905."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg001/tlg0059.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harold North Fowler",
+      "publisher": "Harvard University Press",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg001/tlg0059.tlg001.perseus-eng2.xml",
+      "size_bytes": 60918,
+      "checksum_sha256": "b7d19e69c54e857424e6be967b6f625a95a1e9e6c44d91eda79c17bd1e06cd85",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 1. Fowler, Harold North, translator. Lamb, W.R.M, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1914."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000881",
+  "slug": "statius-p-papinius-publius-papinius-thebais",
+  "title": {
+    "canonical": "Thebais",
+    "la": "Thebais"
+  },
+  "author": {
+    "canonical": "Statius, P. Papinius (Publius Papinius)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1020.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1020/phi001/phi1020.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "John Henry Mozley",
+      "publisher": "London: William Heinemann; New York: G.P. Putnam's Sons",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/perseus/phi1020/phi1020.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1020/phi001/phi1020.phi001.perseus-lat2.xml",
+      "size_bytes": 887719,
+      "checksum_sha256": "2a12f52a69932f176fa45a80f923f01ccf0e06a6dc881ffcf15d75edd5663794",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Statius, P. Papinius. Statius, Volumes 1-2. Mozley, John Henry, editor. London: William Heinemann; New York: G.P. Putnam's Sons, 1928."
+    }
+  ]
+}

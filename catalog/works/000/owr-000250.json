@@ -1,0 +1,71 @@
+{
+  "id": "owr-000250",
+  "slug": "dinarchus-against-philocles",
+  "title": {
+    "canonical": "Against Philocles",
+    "en": "Against Philocles"
+  },
+  "author": {
+    "canonical": "Dinarchus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0029.tlg006.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0029/tlg006/tlg0029.tlg006.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "J. O. Burtt",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/perseus/tlg0029/tlg0029.tlg006.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0029/tlg006/tlg0029.tlg006.perseus-grc2.xml",
+      "size_bytes": 33892,
+      "checksum_sha256": "4e322d25503cd031c20d270b08a7c09a8f785bfbe369d0bb70d775e620d0976d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dinarchus. Minor Attic Orators, Vol. 2. Burtt, J. O., editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1954 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0029.tlg006.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0029/tlg006/tlg0029.tlg006.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "J. O. Burtt",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/perseus/tlg0029/tlg0029.tlg006.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0029/tlg006/tlg0029.tlg006.perseus-eng2.xml",
+      "size_bytes": 19115,
+      "checksum_sha256": "eddf0cb80baea6ebd41b75487d77e3c9eb51058748fd420a713106c67eb8c57b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dinarchus. Minor Attic Orators, Vol. 2. Burtt, J. O., translator. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1954 (printing)."
+    }
+  ]
+}

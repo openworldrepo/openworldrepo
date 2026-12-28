@@ -1,0 +1,71 @@
+{
+  "id": "owr-000453",
+  "slug": "xenophon-hellenica",
+  "title": {
+    "canonical": "Hellenica",
+    "en": "Hellenica"
+  },
+  "author": {
+    "canonical": "Xenophon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0032.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg001/tlg0032.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Edgar Cardew Marchant",
+      "publisher": "Clarendon Press",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg001/tlg0032.tlg001.perseus-grc2.xml",
+      "size_bytes": 988022,
+      "checksum_sha256": "82c5e91c392f3ff407fb16645a8b57c9cfd23ff0ff24785a6b8b209add864f59",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon. Xenophontis Opera Omnia, Vol. 1. Marchant, Edgar Cardew, editor. Oxford: Clarendon Press, 1900."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0032.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg001/tlg0032.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Carleton L. Brownson",
+      "publisher": "Harvard University Press",
+      "publication_year": "1918-1921",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg001/tlg0032.tlg001.perseus-eng2.xml",
+      "size_bytes": 842069,
+      "checksum_sha256": "a8a2f6aedd574005911cdef457ae68c83058ccc787168e1344c65b9ca871a23c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon in Seven Volumes, Vol. 1-2. Brownson, Carleton L., editor, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1918-1921."
+    }
+  ]
+}

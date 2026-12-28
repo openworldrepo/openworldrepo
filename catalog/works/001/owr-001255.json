@@ -1,0 +1,71 @@
+{
+  "id": "owr-001255",
+  "slug": "pausanias-description-of-greece",
+  "title": {
+    "canonical": "Description of Greece",
+    "en": "Description of Greece"
+  },
+  "author": {
+    "canonical": "Pausanias"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0525.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0525/tlg001/tlg0525.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Spiro",
+      "publisher": "Teubner",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/perseus/tlg0525/tlg0525.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0525/tlg001/tlg0525.tlg001.perseus-grc2.xml",
+      "size_bytes": 2989171,
+      "checksum_sha256": "a79ca2aa8e7a22f3775961222c670372fb6f8b2da6a449d3b164f8ba9f981e45",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pausanias. Pausaniae Graeciae descriptio, Volumes 1-3. Spiro, Friedrich, editor. Leipzig: Teubner, 1903."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0525.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "W.H.S. Jones; Henry Arderne Ormerod",
+      "publisher": "Harvard University Press",
+      "publication_year": "1918-1935",
+      "volumes": null,
+      "path": "text/perseus/tlg0525/tlg0525.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml",
+      "size_bytes": 2079997,
+      "checksum_sha256": "e99b656cdce70652236d2d0a5243b04e9de8be147e3f1e719d1fe2604a7f5c77",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pausanias. Pausanias Description of Greece, Volumes 1-4. Jones, W.H.S. (William Henry Samuel), translator; Ormerod, Henry Arderne, translator. London, New York: W. Heinemann, G.P. Putnam's Sons, 1918-1935."
+    }
+  ]
+}

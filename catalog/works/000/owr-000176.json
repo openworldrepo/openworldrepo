@@ -1,0 +1,47 @@
+{
+  "id": "owr-000176",
+  "slug": "aristotle-de-ventorum-situ-et-nominibus",
+  "title": {
+    "canonical": "De ventorum situ et nominibus",
+    "la": "De ventorum situ et nominibus"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg046.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker",
+      "publisher": "Oxford University Press",
+      "publication_year": "1837",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg046.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg046/tlg0086.tlg046.1st1K-grc1.xml",
+      "size_bytes": 13909,
+      "checksum_sha256": "3b8276d609067b188e00402545d262d8c4474578f1f5d950a80a209e688c750e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Opera, Volume 6. Bekker, Immanuel, editor. Oxford: Oxford University Press, 1837."
+    }
+  ]
+}

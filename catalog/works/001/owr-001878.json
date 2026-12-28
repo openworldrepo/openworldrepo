@@ -1,0 +1,47 @@
+{
+  "id": "owr-001878",
+  "slug": "david-the-invincible-in-porphyrii-isagogen-commentarium",
+  "title": {
+    "canonical": "In Porphyrii Isagogen Commentarium",
+    "la": "In Porphyrii Isagogen Commentarium"
+  },
+  "author": {
+    "canonical": "David the Invincible"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4021.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4021/tlg002/tlg4021.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Adolf Busse",
+      "publisher": "Reimer",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4021/tlg4021.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4021/tlg002/tlg4021.tlg002.1st1K-grc1.xml",
+      "size_bytes": 727660,
+      "checksum_sha256": "d0e42f429e774db9f2ecbfbd3a7a224b89fbc42694c595ecd8f475ec83820fb2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "David the Invincible. Davidis Prolegomena et in Porphyrii Isagogen Commentarium (Commentaria in Aristotelem Graeca 18.2). Busse, Adolf, editor. Berlin: Reimer, 1904."
+    }
+  ]
+}

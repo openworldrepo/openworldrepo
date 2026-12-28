@@ -1,0 +1,47 @@
+{
+  "id": "owr-001998",
+  "slug": "aristocles-of-messene-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Aristocles of Messene"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1188.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1188/tlg002/tlg1188.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Wilhelm August Mullach",
+      "publisher": "Firmin-Didot",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1188/tlg1188.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1188/tlg002/tlg1188.tlg002.1st1K-grc1.xml",
+      "size_bytes": 74183,
+      "checksum_sha256": "436279996b34fa8eba5da97540806bc7b0fa30f415420689977895798545b108",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristocles of Messene. Fragmenta Philosophorum Graecorum, Vol. 3. Mullach, Friedrich Wilhelm August, editor. Paris: Firmin-Didot, 1881."
+    }
+  ]
+}

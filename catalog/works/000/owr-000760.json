@@ -1,0 +1,47 @@
+{
+  "id": "owr-000760",
+  "slug": "hero-of-alexandria-metrica",
+  "title": {
+    "canonical": "Metrica",
+    "la": "Metrica"
+  },
+  "author": {
+    "canonical": "Hero of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0559.tlg006.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0559/tlg006/tlg0559.tlg006.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Schöne",
+      "publisher": "Teubner",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0559/tlg0559.tlg006.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0559/tlg006/tlg0559.tlg006.1st1K-grc1.xml",
+      "size_bytes": 242931,
+      "checksum_sha256": "92ad5574a1072ef78633efa13b70770e05271a1b39a5976c759c98c3504a32a9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hero of Alexandria. Herons Von Alexandria Vermessungslehre und Dioptra (Heronis Alexandrini Opera Quae Superunt Omnia, Volume 3). Schöne, Hermann, editor. Leipzig: Teubner, 1903."
+    }
+  ]
+}

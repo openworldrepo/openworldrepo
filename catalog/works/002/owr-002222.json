@@ -1,0 +1,47 @@
+{
+  "id": "owr-002222",
+  "slug": "scholia-in-lucianum-scholia-in-lucianum",
+  "title": {
+    "canonical": "Scholia in Lucianum",
+    "la": "Scholia in Lucianum"
+  },
+  "author": {
+    "canonical": "Scholia in Lucianum"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg5029.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5029/tlg001/tlg5029.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugo Rabe",
+      "publisher": "Teubner",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg5029/tlg5029.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5029/tlg001/tlg5029.tlg001.1st1K-grc1.xml",
+      "size_bytes": 898028,
+      "checksum_sha256": "be68e7373416b69bb810b527f1547fa1238d4ed76df3732fd1214745db381ee0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scholia in Lucianum. Rabe, Hugo, editor. Leipzig: Teubner, 1906."
+    }
+  ]
+}

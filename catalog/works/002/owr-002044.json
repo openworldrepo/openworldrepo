@@ -1,0 +1,47 @@
+{
+  "id": "owr-002044",
+  "slug": "cratetis-epistulae-epistulae",
+  "title": {
+    "canonical": "Epistulae",
+    "la": "Epistulae"
+  },
+  "author": {
+    "canonical": "Cratetis Epistulae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0623.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0623/tlg001/tlg0623.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher",
+      "publisher": "A. F. Didot",
+      "publication_year": "1873",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0623/tlg0623.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0623/tlg001/tlg0623.tlg001.1st1K-grc1.xml",
+      "size_bytes": 57082,
+      "checksum_sha256": "4e7ea7c460dad4c729bb8a77877b1cfed55f1c79b624d3f051245329ec641819",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cratetis Epistulae. Epistolographi Graeci. Hercher, Rudolph, editor. Paris: A. F. Didot, 1873."
+    }
+  ]
+}

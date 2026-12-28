@@ -1,0 +1,71 @@
+{
+  "id": "owr-000598",
+  "slug": "cicero-marcus-tullius-cum-senatui-gratias-egit",
+  "title": {
+    "canonical": "Cum Senatui Gratias Egit",
+    "la": "Cum Senatui Gratias Egit"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi019.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi019/phi0474.phi019.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "William Peterson",
+      "publisher": "Clarendon",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi019.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi019/phi0474.phi019.perseus-lat2.xml",
+      "size_bytes": 58319,
+      "checksum_sha256": "ca0156bb68fdf08f5a73b7eb99a2c9250bb5bb03dd1cb3e80101414a74df92e6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tulli Ciceronis Orationes, Vol. 5. Peterson, William, editor. Oxford: Clarendon Press, 1909."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi019.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi019/phi0474.phi019.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "Henry G. Bohn",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi019.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi019/phi0474.phi019.perseus-eng2.xml",
+      "size_bytes": 67298,
+      "checksum_sha256": "221b775c8dab6a24b5551764b4e4c07ed2bae4ffda67767d358515e902b8a4bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Orations of Marcus Tullius Cicero, Volume 2. Yonge, Charles Duke, translator. London: Henry G. Bohn, 1856. London: George Bell and Sons, 1917."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000286",
+  "slug": "hippocrates-de-natura-muliebri",
+  "title": {
+    "canonical": "De natura muliebri",
+    "la": "De natura muliebri"
+  },
+  "author": {
+    "canonical": "Hippocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0627.tlg033.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg033/tlg0627.tlg033.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Émile Littré",
+      "publisher": "Baillière",
+      "publication_year": "1851",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0627/tlg0627.tlg033.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg033/tlg0627.tlg033.1st1K-grc1.xml",
+      "size_bytes": 202663,
+      "checksum_sha256": "b240cedcf48ee5ceb1ce1d486d28e74dfb957179fd481a2ee872744dd0f81628",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippocrates. Oeuvres complètes d'Hippocrate, Vol. 7. Littré, Émile, editor. Paris: Baillière, 1851"
+    }
+  ]
+}

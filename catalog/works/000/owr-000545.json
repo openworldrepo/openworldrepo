@@ -1,0 +1,47 @@
+{
+  "id": "owr-000545",
+  "slug": "nicander-of-colophon-alexipharmaca",
+  "title": {
+    "canonical": "Alexipharmaca",
+    "la": "Alexipharmaca"
+  },
+  "author": {
+    "canonical": "Nicander of Colophon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0022.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0022/tlg002/tlg0022.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Otto Schneider",
+      "publisher": "Teubner",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0022/tlg0022.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0022/tlg002/tlg0022.tlg002.1st1K-grc1.xml",
+      "size_bytes": 110937,
+      "checksum_sha256": "0de039be2ebd04173ab036ab052f351b88b4ca6c9e5ec801bb275fac24592f1d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Nicander of Colophon. Nicandrea. Theriaca et Alexipharmaca. Schneider, Otto, editor. Leipzig: Teubner, 1856."
+    }
+  ]
+}

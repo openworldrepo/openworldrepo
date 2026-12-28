@@ -1,0 +1,71 @@
+{
+  "id": "owr-000404",
+  "slug": "plato-philebus",
+  "title": {
+    "canonical": "Philebus",
+    "en": "Philebus"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg010.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg010/tlg0059.tlg010.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg010.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg010/tlg0059.tlg010.perseus-grc2.xml",
+      "size_bytes": 324158,
+      "checksum_sha256": "aa9914ccd1d3c013b0948fd150730a9beb902971ae27a95b47e19cdaf3009ea2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera, Tomus II: Tetralogia III-IV. Burnet, John, editor. Oxford: Clarendon Press, 1910."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg010.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg010/tlg0059.tlg010.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harold North Fowler",
+      "publisher": "Harvard University Press",
+      "publication_year": "1925",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg010.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg010/tlg0059.tlg010.perseus-eng2.xml",
+      "size_bytes": 218230,
+      "checksum_sha256": "8259c786aa30d82ab58ddeb4584537e64c92b34948176fbaab36935946fe1c34",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 8. Fowler, Harold North, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1925 (printing)."
+    }
+  ]
+}

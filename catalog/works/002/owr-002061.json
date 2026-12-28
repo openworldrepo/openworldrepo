@@ -1,0 +1,47 @@
+{
+  "id": "owr-002061",
+  "slug": "heliodorus-of-emesa-aethiopica",
+  "title": {
+    "canonical": "Aethiopica",
+    "la": "Aethiopica"
+  },
+  "author": {
+    "canonical": "Heliodorus of Emesa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0658.tlg001.perseus-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0658/tlg001/tlg0658.tlg001.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker",
+      "publisher": "Teubner",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0658/tlg0658.tlg001.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0658/tlg001/tlg0658.tlg001.perseus-grc1.xml",
+      "size_bytes": 1000113,
+      "checksum_sha256": "bce4fd5a611fa9192a4b4fd5dac9d3696a5fe845095c646294a5151ec30b4871",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heliodorus of Emesa. Heliodori Aethiopicorum libri decem. Bekker, Immanuel, editor. Leipzig: Teubner, 1855."
+    }
+  ]
+}

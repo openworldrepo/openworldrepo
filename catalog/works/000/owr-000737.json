@@ -1,0 +1,72 @@
+{
+  "id": "owr-000737",
+  "slug": "clemens-romanus-clement-of-rome-the-second-epistle-of-clement-to-the-corinthians",
+  "title": {
+    "canonical": "The Second Epistle of Clement to the Corinthians",
+    "en": "The Second Epistle of Clement to the Corinthians",
+    "la": "Epistula II ad Corinthios"
+  },
+  "author": {
+    "canonical": "Clemens Romanus (Clement of Rome)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1271.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Kirsopp Lake",
+      "publisher": "William Heinemann",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1271/tlg1271.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml",
+      "size_bytes": 72781,
+      "checksum_sha256": "21c0ed32cac22f6e3173baacdcfeb901404dd52883ffa5e4e2f39d929d131ff0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Clement of Rome. The Apostolic Fathers, Volume 1. Lake, Kirsopp, editor. London: William Heinemann Ltd.; New York: The Macmillan Company, 1912."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg1271.tlg002.perseus-eng1",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1271/tlg002/tlg1271.tlg002.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Kirsopp Lake",
+      "publisher": "William Heinemann",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/perseus/tlg1271/tlg1271.tlg002.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1271/tlg002/tlg1271.tlg002.perseus-eng1.xml",
+      "size_bytes": 39161,
+      "checksum_sha256": "3833502fb1e900139afa9cfd873a1237bce455bc8e20d4d8a4133f08585fc89e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Clement of Rome. The Apostolic Fathers, Volume 1. Lake, Kirsopp, editor. London: William Heinemann Ltd.; New York: The Macmillan Company, 1912."
+    }
+  ]
+}

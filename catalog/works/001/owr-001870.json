@@ -1,0 +1,47 @@
+{
+  "id": "owr-001870",
+  "slug": "asclepius-in-aristotelis-metaphysicorum-libros-a-z-commentaria",
+  "title": {
+    "canonical": "In Aristotelis Metaphysicorum Libros A-Z Commentaria",
+    "la": "In Aristotelis Metaphysicorum Libros A-Z Commentaria"
+  },
+  "author": {
+    "canonical": "Asclepius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4018.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4018/tlg001/tlg4018.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Michael Hayduck",
+      "publisher": "Reimer",
+      "publication_year": "1888",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4018/tlg4018.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4018/tlg001/tlg4018.tlg001.1st1K-grc1.xml",
+      "size_bytes": 2431634,
+      "checksum_sha256": "be6166d30926a71d58c8b61593f99eeb1f34ada70f760b27acb9298e86634487",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Asclepius. In Aristotelis Metaphysicorum Libros A-Z Commentaria (Commentaria in Aristotelem Graeca 6.2). Hayduck, Michael, editor. Berlin: Reimer, 1888."
+    }
+  ]
+}

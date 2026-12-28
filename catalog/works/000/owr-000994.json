@@ -1,0 +1,47 @@
+{
+  "id": "owr-000994",
+  "slug": "aristides-aelius-orationes-40",
+  "title": {
+    "canonical": "Orationes 40",
+    "la": "Orationes 40"
+  },
+  "author": {
+    "canonical": "Aristides, Aelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0284.tlg040.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg040/tlg0284.tlg040.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Dindorf",
+      "publisher": "Reimer",
+      "publication_year": "1829",
+      "volumes": null,
+      "path": "text/perseus/tlg0284/tlg0284.tlg040.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg040/tlg0284.tlg040.perseus-grc2.xml",
+      "size_bytes": 31022,
+      "checksum_sha256": "4b5269d7ba747a7cbf86a468b9b9677419b4dad5af4fe8c9ee67ec39aae813b1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristides. Vol. 1. Dindorf, Wilhelm, editor. Leipzig: Reimer, 1829."
+    }
+  ]
+}

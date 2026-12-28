@@ -1,0 +1,71 @@
+{
+  "id": "owr-000307",
+  "slug": "hyperides-against-philippides",
+  "title": {
+    "canonical": "Against Philippides",
+    "en": "Against Philippides"
+  },
+  "author": {
+    "canonical": "Hyperides"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0030.tlg002.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0030/tlg002/tlg0030.tlg002.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "J. O. Burtt",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/perseus/tlg0030/tlg0030.tlg002.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0030/tlg002/tlg0030.tlg002.perseus-grc2.xml",
+      "size_bytes": 29365,
+      "checksum_sha256": "31556b57bf3221acbb2abb8f12a1b85bd919256eb9f323d4e2031da314e8d05e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hyperides. Minor Attic Orators, Vol. 2. Burtt, J. O., editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1954 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0030.tlg002.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0030/tlg002/tlg0030.tlg002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "J. O. Burtt",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/perseus/tlg0030/tlg0030.tlg002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0030/tlg002/tlg0030.tlg002.perseus-eng2.xml",
+      "size_bytes": 20778,
+      "checksum_sha256": "66c30c5f4596df450d59800d40ce712e92544392f7561f0324d7fccb6f5394ed",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hyperides. Minor Attic Orators, Vol. 2. Burtt, J. O., translator. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1954 (printing)."
+    }
+  ]
+}

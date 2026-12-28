@@ -1,0 +1,47 @@
+{
+  "id": "owr-002226",
+  "slug": "scholia-in-pindarum-scholia-in-pindarum-pythian-odes",
+  "title": {
+    "canonical": "Scholia in Pindarum Pythian Odes",
+    "la": "Scholia in Pindarum Pythian Odes"
+  },
+  "author": {
+    "canonical": "Scholia in Pindarum"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg5034.tlg001b.perseus-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5034/tlg001b/tlg5034.tlg001b.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "A. B. Drachmann",
+      "publisher": "Teubner",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg5034/tlg5034.tlg001b.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5034/tlg001b/tlg5034.tlg001b.perseus-grc1.xml",
+      "size_bytes": 722118,
+      "checksum_sha256": "60e0fa12ef74552f478c57bdc3c015f1aba3943657d2049ef3b7adcac61dcbbd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scholia in Pindarum. Scholia Vetera in Pindari Carmina, Volume 2. Drachmann, A.B., editor. Leipzig: Teubner, 1910."
+    }
+  ]
+}

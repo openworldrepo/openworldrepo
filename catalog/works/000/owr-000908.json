@@ -1,0 +1,47 @@
+{
+  "id": "owr-000908",
+  "slug": "aelius-herodianus-tlg0087-tlg017",
+  "title": {
+    "canonical": "Περὶ συζυγιῶν",
+    "grc": "Περὶ συζυγιῶν"
+  },
+  "author": {
+    "canonical": "Aelius Herodianus"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century",
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0087.tlg017.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0087/tlg017/tlg0087.tlg017.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "August Lentz",
+      "publisher": "Teubner",
+      "publication_year": "1868",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0087/tlg0087.tlg017.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0087/tlg017/tlg0087.tlg017.1st1K-grc1.xml",
+      "size_bytes": 3841,
+      "checksum_sha256": "9a3d630d013468e5420d9982b91120a37be9add63bcd530dab2ef364e461f73a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aelius Herodianus, Περὶ συζυγιῶν, Grammatici Graeci 3.2, Lentz, Teubner, 1868"
+    }
+  ]
+}

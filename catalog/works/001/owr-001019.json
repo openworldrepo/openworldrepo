@@ -1,0 +1,47 @@
+{
+  "id": "owr-001019",
+  "slug": "aspasius-in-ethica-nichomachea-commentaria",
+  "title": {
+    "canonical": "In Ethica Nichomachea Commentaria",
+    "la": "In Ethica Nichomachea Commentaria"
+  },
+  "author": {
+    "canonical": "Aspasius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0615.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0615/tlg001/tlg0615.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Gustav Heylbut",
+      "publisher": "Reimer",
+      "publication_year": "1889",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0615/tlg0615.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0615/tlg001/tlg0615.tlg001.1st1K-grc1.xml",
+      "size_bytes": 1198831,
+      "checksum_sha256": "5cc8d62faf4821a98a2a494e65c203796c8290f86aa173d0b4d7e8380c6a5086",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aspasius. In Ethica Nichomachea Commentaria. (Commentaria in Aristotelem graeca, Volume 19.1). Heylbut, Gustav, editor. Berlin: Reimer, 1889."
+    }
+  ]
+}

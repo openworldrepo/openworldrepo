@@ -1,0 +1,47 @@
+{
+  "id": "owr-001752",
+  "slug": "libanius-declamatio-15",
+  "title": {
+    "canonical": "Declamatio 15",
+    "la": "Declamatio 15"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg00515.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00515/tlg2200.tlg00515.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg00515.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00515/tlg2200.tlg00515.opp-grc1.xml",
+      "size_bytes": 103140,
+      "checksum_sha256": "18944278cf1f473717e7b0b702afb7a6b697ccf63daeb95ade2d940459f5d03f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius, Declamatio 15, Libanii Opera, Vol 6, Declamationes XIII-XXX, Teubner, Foerster, 1911"
+    }
+  ]
+}

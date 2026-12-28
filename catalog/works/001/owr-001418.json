@@ -1,0 +1,47 @@
+{
+  "id": "owr-001418",
+  "slug": "soranus-de-fasciis",
+  "title": {
+    "canonical": "De Fasciis",
+    "la": "De Fasciis"
+  },
+  "author": {
+    "canonical": "Soranus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0565.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0565/tlg003/tlg0565.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johannes Ilberg",
+      "publisher": "Teubner",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0565/tlg0565.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0565/tlg003/tlg0565.tlg003.1st1K-grc1.xml",
+      "size_bytes": 59544,
+      "checksum_sha256": "a49da52725d66dbea92720f7927a545b1d5c83481bdb6df2049dcb69b3bf98c5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Soranus. Sorani Gynaeciorum Libri IV: De Signis Fracturarum De Fasciis Vita Hippocratis Secundum Soranum. Ilberg, Johannes, editor. Leipzig and Berlin: Teubner, 1927."
+    }
+  ]
+}

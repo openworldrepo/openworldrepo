@@ -1,0 +1,71 @@
+{
+  "id": "owr-000409",
+  "slug": "plato-hipparchus",
+  "title": {
+    "canonical": "Hipparchus",
+    "en": "Hipparchus"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg015.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg015/tlg0059.tlg015.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg015.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg015/tlg0059.tlg015.perseus-grc2.xml",
+      "size_bytes": 43498,
+      "checksum_sha256": "2d7587680dfa83a16b6f9474a2731700406638120701c003eb81c414fa420838",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera, Tomus II: Tetralogia III-IV. Burnet, John, editor. Oxford: Clarendon Press, 1910."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg015.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg015/tlg0059.tlg015.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Walter Rangeley Maitland Lamb",
+      "publisher": "Harvard University Press",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg015.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg015/tlg0059.tlg015.perseus-eng2.xml",
+      "size_bytes": 33253,
+      "checksum_sha256": "fc839dea235deb7e90e37e7660fde001b08cc86cacd834000eb5da2f9b15a42f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 12 translated by W.R.M. Lamb. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1927 (printing)."
+    }
+  ]
+}

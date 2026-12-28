@@ -1,0 +1,71 @@
+{
+  "id": "owr-001436",
+  "slug": "tacitus-cornelius-annales",
+  "title": {
+    "canonical": "Annales",
+    "la": "Annales"
+  },
+  "author": {
+    "canonical": "Tacitus, Cornelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1351.phi005.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi005/phi1351.phi005.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Charles Dennis Fisher",
+      "publisher": "Clarendon Press",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/perseus/phi1351/phi1351.phi005.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi005/phi1351.phi005.perseus-lat2.xml",
+      "size_bytes": 778483,
+      "checksum_sha256": "667f319b16fb24f3ce529679917d865b68f1763db82e54b2675c6d7187fdc0af",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tacitus. Cornelii Taciti Annalium Ab Excessu Divi Augusti Libri. Fisher, Charles Dennis, editor. Oxford: Clarendon Press, 1906."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1351.phi005.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi005/phi1351.phi005.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Alfred John Church; William Jackson Brodribb",
+      "publisher": "MacMillan and Co.",
+      "publication_year": "1869",
+      "volumes": null,
+      "path": "text/perseus/phi1351/phi1351.phi005.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi005/phi1351.phi005.perseus-eng2.xml",
+      "size_bytes": 1225093,
+      "checksum_sha256": "3fd377088c7cdf573658becd2b97e7707400cf4849bcbdfbe8f9c4bd71fdf981",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Annals of Tacitus. Tacitus, Cornelius; Church, Alfred John and Brodribb, William Jackson, translators. London: MacMillan and Co., 1869. (Modern Library 1942 reprint)."
+    }
+  ]
+}

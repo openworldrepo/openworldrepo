@@ -1,0 +1,47 @@
+{
+  "id": "owr-001539",
+  "slug": "philostratus-sophista-imagines",
+  "title": {
+    "canonical": "Imagines",
+    "la": "Imagines"
+  },
+  "author": {
+    "canonical": "Philostratus Sophista"
+  },
+  "aliases": [],
+  "author_dates": "3rd cent",
+  "author_century": 3,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg1600.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1600/tlg001/tlg1600.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Carl Ludwig Kayser",
+      "publisher": "Teubner",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/perseus/tlg1600/tlg1600.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1600/tlg001/tlg1600.tlg001.perseus-grc2.xml",
+      "size_bytes": 295450,
+      "checksum_sha256": "471634b527fa0426571cf58ac78d6c22612edcbce874db919c68c3013d534ed2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philostratus Sophista. Flavii Philostrati Opera, Vol 2. Kayser, Carl Ludwig, editor. Lepizig: Teubner, 1871."
+    }
+  ]
+}

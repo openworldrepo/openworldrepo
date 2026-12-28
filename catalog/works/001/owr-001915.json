@@ -1,0 +1,45 @@
+{
+  "id": "owr-001915",
+  "slug": "santaraksita-vadanyayatika-vipancitartha",
+  "title": {
+    "canonical": "Vādanyāyaṭīkā Vipañcitārthā"
+  },
+  "author": {
+    "canonical": "Śāntarakṣita"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "vadanyayatika",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/vadanyayatika.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Rāhula Sāṅkṛtyāyana",
+      "publisher": "Bihar and Orissa Research Society",
+      "publication_year": "1935-1936",
+      "volumes": null,
+      "path": "text/sarit/vadanyayatika.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/vadanyayatika.xml",
+      "size_bytes": 826970,
+      "checksum_sha256": "ee5385c51382681e0cc3b43f512411eee0f50606d829893d304817ce669a44b2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

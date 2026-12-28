@@ -1,0 +1,71 @@
+{
+  "id": "owr-000393",
+  "slug": "palaiphatos-de-incredibilibus",
+  "title": {
+    "canonical": "De Incredibilibus",
+    "la": "De Incredibilibus"
+  },
+  "author": {
+    "canonical": "Palaiphatos"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1553.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1553/tlg001/tlg1553.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Nicola Festa",
+      "publisher": "Teubner",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1553/tlg1553.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1553/tlg001/tlg1553.tlg001.1st1K-grc1.xml",
+      "size_bytes": 104383,
+      "checksum_sha256": "fb46f5b6f075b65b943ae7b793ce28f1814f5c2cfeec9ce30f772d3167c36fda",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Palaiphatos. Mythographi Graeci. Vol. 3, fasc. 2. Festa, Nicola, editor. Leipzig: Teubner, 1902."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg1553.tlg001.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1553/tlg001/tlg1553.tlg001.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Hugo Branley; Billie Hall; Greta Hawes; Tate Jenetsky",
+      "publisher": "Center for Hellenic Studies",
+      "publication_year": "05/28/2021",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1553/tlg001/tlg1553.tlg001.1st1K-eng1.xml",
+      "size_bytes": 69839,
+      "checksum_sha256": "98a4c0b55b65a24752d849c83cdc0f6e3394182a4c187d17db9053ecfad68798",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Palaiphatos. On Unbelievable Stories. Hawes, Greta, et al., translators. Washington, DC: Center for Hellenic Studies, 2021. (digital publication)"
+    }
+  ]
+}

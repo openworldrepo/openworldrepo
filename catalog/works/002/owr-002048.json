@@ -1,0 +1,70 @@
+{
+  "id": "owr-002048",
+  "slug": "didymus-alexandrinus-mensurae-marmorum-ac-lignorum",
+  "title": {
+    "canonical": "Mensurae marmorum ac lignorum",
+    "la": "Mensurae marmorum ac lignorum"
+  },
+  "author": {
+    "canonical": "Didymus Alexandrinus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0357.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0357/tlg001/tlg0357.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Frederick Hultsch",
+      "publisher": "Weidmann",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0357/tlg0357.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0357/tlg001/tlg0357.tlg001.1st1K-grc1.xml",
+      "size_bytes": 26933,
+      "checksum_sha256": "1c7fca5f142f4233cc9cbf07130d53ea473f40e5736af1997d683904e56df272",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Didymus Alexandrinus, Mensurae marmorum ac lignorum, Hultsch, Weidmann, 1864"
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0357.tlg001.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0357/tlg001/tlg0357.tlg001.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Frederick Hultsch",
+      "publisher": "Teubner",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0357/tlg0357.tlg001.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0357/tlg001/tlg0357.tlg001.1st1K-grc2.xml",
+      "size_bytes": 4443,
+      "checksum_sha256": "163d42ece4826e43e5f1f4bec1fb370fba1e2bb405e92f17d37e8f05894f2e96",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Didymus Alexandrinus, Mensuris marmorum, Teubner, Leipzig, 1864"
+    }
+  ]
+}

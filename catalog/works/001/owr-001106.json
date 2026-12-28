@@ -1,0 +1,47 @@
+{
+  "id": "owr-001106",
+  "slug": "galen-de-differentiis-pulsuum",
+  "title": {
+    "canonical": "De differentiis pulsuum",
+    "la": "De differentiis pulsuum"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg059.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg059/tlg0057.tlg059.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1824",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg059.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg059/tlg0057.tlg059.1st1K-grc1.xml",
+      "size_bytes": 724470,
+      "checksum_sha256": "da85548435bef4192e77d5f37ddd3359be24f7f04e62df34b9d493c5e80289a2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 8. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1824."
+    }
+  ]
+}

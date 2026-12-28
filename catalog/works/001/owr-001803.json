@@ -1,0 +1,47 @@
+{
+  "id": "owr-001803",
+  "slug": "sallustius-de-deis-et-mundo",
+  "title": {
+    "canonical": "De Deis et Mundo",
+    "la": "De Deis et Mundo"
+  },
+  "author": {
+    "canonical": "Sallustius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2049.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2049/tlg001/tlg2049.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Wilhelm August Mullach",
+      "publisher": "Firmin-Didot",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2049/tlg2049.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2049/tlg001/tlg2049.tlg001.1st1K-grc1.xml",
+      "size_bytes": 69178,
+      "checksum_sha256": "12d7142dcfb4f594aa7041a4bd409597dd1c496fca38d73dfc094e3291e74141",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sallustius. Fragmenta Philosophorum Graecorum, Vol. 3. Mullach, Friedrich Wilhelm August, editor. Paris: Firmin-Didot, 1881."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000445",
+  "slug": "theophrastus-de-signis-tempestatum-2",
+  "title": {
+    "canonical": "De Signis Tempestatum",
+    "la": "De Signis Tempestatum"
+  },
+  "author": {
+    "canonical": "Theophrastus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0093.tlg010x03.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0093/tlg010x03/tlg0093.tlg010x03.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Wimmer",
+      "publisher": "A.F. Didot",
+      "publication_year": "1866",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0093/tlg0093.tlg010x03.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0093/tlg010x03/tlg0093.tlg010x03.1st1K-grc1.xml",
+      "size_bytes": 53632,
+      "checksum_sha256": "e9b46688c8d575076c71758d3c535fcf210f9f78d01d6359df76a1d0aac792b5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theophrastus. Theophrasti Eresii Opera, Quae Supersunt, Omnia. Wimmer, Friedrich, editor. Paris: A.F. Didot, 1866."
+    }
+  ]
+}

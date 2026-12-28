@@ -1,0 +1,47 @@
+{
+  "id": "owr-001791",
+  "slug": "pappus-alexandrinus-synagoge",
+  "title": {
+    "canonical": "Synagoge",
+    "la": "Synagoge"
+  },
+  "author": {
+    "canonical": "Pappus Alexandrinus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "mathematics",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2032.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2032/tlg001/tlg2032.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Hultsch",
+      "publisher": "Weidmann",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2032/tlg2032.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2032/tlg001/tlg2032.tlg001.1st1K-grc1.xml",
+      "size_bytes": 935599,
+      "checksum_sha256": "a2b61d339e43ed0ac9780f8dbee1ea187dda8e8df4cc770157b3cd7619d6c00a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pappus Alexandrinus. Pappi Alexandrini collectionis quae supersunt, Volume 1. Hultsch, Friedrich, editor. Leipzig: Weidmann, 1876."
+    }
+  ]
+}

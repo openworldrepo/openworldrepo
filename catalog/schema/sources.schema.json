@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openworldrepo.com/schema/sources.schema.json",
+  "title": "Source registry",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name",
+      "url",
+      "content_type",
+      "license_status",
+      "status"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "pattern": "^https?://"
+      },
+      "repository": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^https?://"
+      },
+      "version": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "content_type": {
+        "enum": [
+          "text",
+          "media",
+          "mixed"
+        ]
+      },
+      "license": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "license_status": {
+        "enum": [
+          "verified",
+          "unverified",
+          "per_item"
+        ]
+      },
+      "status": {
+        "enum": [
+          "active",
+          "planned"
+        ]
+      },
+      "notes": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  }
+}

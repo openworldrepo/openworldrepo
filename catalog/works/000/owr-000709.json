@@ -1,0 +1,71 @@
+{
+  "id": "owr-000709",
+  "slug": "tibullus-sulpicia-elegiae",
+  "title": {
+    "canonical": "Sulpicia Elegiae",
+    "la": "Sulpicia Elegiae"
+  },
+  "author": {
+    "canonical": "Tibullus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0660.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0660/phi003/phi0660.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Anne Mahoney",
+      "publisher": "Text created electronically",
+      "publication_year": "2000",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0660/phi003/phi0660.phi003.perseus-lat2.xml",
+      "size_bytes": 8688,
+      "checksum_sha256": "4c1df9751df0ec5d322057f929c857159485b4e03c56d9ba968d78d12b235537",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Sulpicia (attributed author). Carmina Omnia. Mahoney, Anne, editor."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0660.phi003.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0660/phi003/phi0660.phi003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Anne Mahoney",
+      "publisher": "Text created electronically",
+      "publication_year": "2000",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0660/phi003/phi0660.phi003.perseus-eng2.xml",
+      "size_bytes": 7057,
+      "checksum_sha256": "6981dfb8e7cb93278a149a76241698a938cda944351bda9ed61d84147926b569",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Sulpicia (attributed author). Six Poems. Mahoney, Anne, translator."
+    }
+  ]
+}

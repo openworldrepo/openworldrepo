@@ -1,0 +1,47 @@
+{
+  "id": "owr-000691",
+  "slug": "nepos-cornelius-atticus",
+  "title": {
+    "canonical": "Atticus",
+    "la": "Atticus"
+  },
+  "author": {
+    "canonical": "Nepos, Cornelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0588.abo025.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0588/abo025/phi0588.abo025.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Albert Fleckeisen; Karl Halm",
+      "publisher": "Teubner",
+      "publication_year": "1886",
+      "volumes": null,
+      "path": "text/perseus/phi0588/phi0588.abo025.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0588/abo025/phi0588.abo025.perseus-lat2.xml",
+      "size_bytes": 38313,
+      "checksum_sha256": "d09a38abf39ac4c370346baf2c97b5e83e88835a73f96dcf1b2e8544e9c99fb5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cornelius Nepos. Cornelii Nepotis Vitae. Fleckeisen, Alfred; Halm, Karl, editors. Leipzig: Teubner, 1886."
+    }
+  ]
+}

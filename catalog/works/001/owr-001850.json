@@ -1,0 +1,47 @@
+{
+  "id": "owr-001850",
+  "slug": "nonnus-of-panopolis-dionysiaca",
+  "title": {
+    "canonical": "Dionysiaca",
+    "la": "Dionysiaca"
+  },
+  "author": {
+    "canonical": "Nonnus of Panopolis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg2045.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg2045/tlg001/tlg2045.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "W.H.D. Rouse",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1940-1942",
+      "volumes": null,
+      "path": "text/perseus/tlg2045/tlg2045.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg2045/tlg001/tlg2045.tlg001.perseus-grc2.xml",
+      "size_bytes": 3606163,
+      "checksum_sha256": "18a5deb436d2e3742643915ce0f7bffb28d0939f09a9e730084e129c6c26fab3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Nonnus of Panopolis. Dionysiaca, Vol. 1-3. Rouse, W.H.D., editor. London: W. Heinemann Ltd.; Cambridge, MA, 1940-1942."
+    }
+  ]
+}

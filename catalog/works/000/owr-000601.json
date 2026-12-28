@@ -1,0 +1,71 @@
+{
+  "id": "owr-000601",
+  "slug": "cicero-marcus-tullius-pro-p-sestio",
+  "title": {
+    "canonical": "Pro P. Sestio",
+    "la": "Pro P. Sestio"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi022.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi022/phi0474.phi022.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "William Peterson",
+      "publisher": "Clarendon Press",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi022.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi022/phi0474.phi022.perseus-lat2.xml",
+      "size_bytes": 226176,
+      "checksum_sha256": "5784f5205301aed049921967537839c32967c58a5a8fc5cc74a026c6f35248ff",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tulli Ciceronis Orationes, Vol. 5. Peterson, William, editor. Oxford: Clarendon Press, 1909."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi022.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi022/phi0474.phi022.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1875",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi022.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi022/phi0474.phi022.perseus-eng2.xml",
+      "size_bytes": 217393,
+      "checksum_sha256": "e85a9d9f80e7bffa4c45ff9f34b643e1ecfa757f0f5723bf26718fb3e2e74133",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Orations of Marcus Tullius Cicero, Volume 3. Yonge, Charles Duke, translator. London: George Bell and Sons, 1875, 1886."
+    }
+  ]
+}

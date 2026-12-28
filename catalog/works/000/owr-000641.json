@@ -1,0 +1,47 @@
+{
+  "id": "owr-000641",
+  "slug": "dionysius-of-halicarnassus-antiquitates-romanae",
+  "title": {
+    "canonical": "Antiquitates Romanae",
+    "la": "Antiquitates Romanae"
+  },
+  "author": {
+    "canonical": "Dionysius of Halicarnassus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0081.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg001/tlg0081.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Jacoby",
+      "publisher": "Teubner",
+      "publication_year": "1885-1905",
+      "volumes": null,
+      "path": "text/perseus/tlg0081/tlg0081.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg001/tlg0081.tlg001.perseus-grc2.xml",
+      "size_bytes": 4425286,
+      "checksum_sha256": "65222a02eb3be63f34a914d3fb953ff29d99f23756161ad5d0cb598241813a9d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dionysius of Halicarnassus. Dionysii Halicarnasei Antiquitatum Romanarum, Vols. 1-4. Jacoby, Karl, editor. Leipzig: Teubner, 1885-1905."
+    }
+  ]
+}

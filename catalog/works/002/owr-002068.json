@@ -1,0 +1,47 @@
+{
+  "id": "owr-002068",
+  "slug": "hermetica-tlg1286-tlg006",
+  "title": {
+    "canonical": "Ὅτι ἐν μόνῳ τῷ θεῷ τὸ ἀγαθόν ἐστιν, ἀλλαχόθι δὲ οὐδαμοῦ",
+    "grc": "Ὅτι ἐν μόνῳ τῷ θεῷ τὸ ἀγαθόν ἐστιν, ἀλλαχόθι δὲ οὐδαμοῦ"
+  },
+  "author": {
+    "canonical": "Hermetica"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1286.tlg006.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1286/tlg006/tlg1286.tlg006.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Walter Scott",
+      "publisher": "Oxford University Press",
+      "publication_year": "1924",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1286/tlg1286.tlg006.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1286/tlg006/tlg1286.tlg006.1st1K-grc1.xml",
+      "size_bytes": 13421,
+      "checksum_sha256": "d4dfbc507274da5b69b7d99abb0c191bf4ee20cbfdf0cfdf9850fa414cbad8d9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermetica. The Ancient Greek and Latin Writings which Contain Religious or Philosophic Teachings Ascribed to Hermes Trismegistus, Vol. I. Scott, Walter, editor. Oxford: Oxford University Press, 1924 (printing)."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000086",
+  "slug": "euripides-andromache",
+  "title": {
+    "canonical": "Andromache",
+    "en": "Andromache"
+  },
+  "author": {
+    "canonical": "Euripides"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0006.tlg006.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0006/tlg006/tlg0006.tlg006.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Gilbert Murray",
+      "publisher": "Clarendon Press",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/perseus/tlg0006/tlg0006.tlg006.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0006/tlg006/tlg0006.tlg006.perseus-grc2.xml",
+      "size_bytes": 208485,
+      "checksum_sha256": "093211da5a04cf24e1cb42edbec2e3bb655b3113a61b044c754df37d88508f95",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Euripides. Euripidis Fabulae, Vol. I. Murray, Gilbert, editor. Oxford: Clarendon Press, 1902."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0006.tlg006.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0006/tlg006/tlg0006.tlg006.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Edward P. Coleridge",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/perseus/tlg0006/tlg0006.tlg006.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0006/tlg006/tlg0006.tlg006.perseus-eng2.xml",
+      "size_bytes": 138323,
+      "checksum_sha256": "8897260f344e5e5d04451a76e9d0c6eb4bc759eb62bf493a29c2d2eb7d507f4c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Euripides. The Plays of Euripides, Vol. II. Coleridge, Edward P., translator. London: George Bell and Sons, 1891."
+    }
+  ]
+}

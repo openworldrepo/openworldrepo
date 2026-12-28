@@ -1,0 +1,71 @@
+{
+  "id": "owr-000009",
+  "slug": "homeric-hymns-hymn-3-to-delian-and-pythian-apollo",
+  "title": {
+    "canonical": "Hymn 3 to Delian and Pythian Apollo",
+    "en": "Hymn 3 to Delian and Pythian Apollo"
+  },
+  "author": {
+    "canonical": "Homeric Hymns"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -7,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0013.tlg003.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg003/tlg0013.tlg003.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0013/tlg0013.tlg003.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg003/tlg0013.tlg003.perseus-grc2.xml",
+      "size_bytes": 70905,
+      "checksum_sha256": "21e70ba200ddc1314cb3b5a04eafd03cc1d613890a559f286a7efe690eeb7fe6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymous. Hesiod, The Homeric Hymns and Homerica. Evelyn-White, Hugh G., editor. London: William Heinmann; New York: The Macmillan Co., 1914."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0013.tlg003.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg003/tlg0013.tlg003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0013/tlg0013.tlg003.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg003/tlg0013.tlg003.perseus-eng2.xml",
+      "size_bytes": 47973,
+      "checksum_sha256": "597ffebb73cdf85825e9979cd7f4796730728df5203716a079a66e3fac2edc8e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymous. Hesiod, The Homeric Hymns and Homerica. Evelyn-White, Hugh G., translator. London: William Heinmann; New York: The Macmillan Co., 1914."
+    }
+  ]
+}

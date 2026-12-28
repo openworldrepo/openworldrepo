@@ -1,0 +1,47 @@
+{
+  "id": "owr-001900",
+  "slug": "simplicius-in-aristotelis-categorias-commentarium",
+  "title": {
+    "canonical": "In Aristotelis Categorias Commentarium",
+    "la": "In Aristotelis Categorias Commentarium"
+  },
+  "author": {
+    "canonical": "Simplicius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4013.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4013/tlg003/tlg4013.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Kalblfleisch",
+      "publisher": "Reimer",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4013/tlg4013.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4013/tlg003/tlg4013.tlg003.1st1K-grc1.xml",
+      "size_bytes": 2523833,
+      "checksum_sha256": "759822d85945621ad7556f3f9c17f9aa97980376077f62fb9f7493e18fa260bf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Simplicius. In Aristotelis Categorias Commentarium (Commentaria in Aristotelem Graeca, Vol 8). Kalbfleisch, Karl, editor. Leipzig: Reimer, 1907."
+    }
+  ]
+}

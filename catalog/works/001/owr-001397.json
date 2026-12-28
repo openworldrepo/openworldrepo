@@ -1,0 +1,71 @@
+{
+  "id": "owr-001397",
+  "slug": "plutarch-de-stoicorum-repugnantiis",
+  "title": {
+    "canonical": "De Stoicorum repugnantiis",
+    "la": "De Stoicorum repugnantiis"
+  },
+  "author": {
+    "canonical": "Plutarch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0007.tlg136.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg136/tlg0007.tlg136.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Grēgorios N. Vernardakēs",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg136.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg136/tlg0007.tlg136.perseus-grc2.xml",
+      "size_bytes": 182980,
+      "checksum_sha256": "819e0cc43e0066dc544ed26007a9b189849ed40e51310825b378ef4668222820",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarchi Chaeronensis Moralia, Vol. VI. Vernardakēs, Grēgorios N., editor. Leipzig: Teubner, 1895."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0007.tlg136.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg136/tlg0007.tlg136.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "William W. Goodwin; E. Smith",
+      "publisher": "Little, Brown, and Company",
+      "publication_year": "1878",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg136.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg136/tlg0007.tlg136.perseus-eng2.xml",
+      "size_bytes": 108849,
+      "checksum_sha256": "a89a8a03db571c98d5ddf1654acf66b7ad043c4507c17f2fe442219a5eed6651",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Morals, Vol. IV. Goodwin, William W., translator. Boston: Little, Brown, and Company; Cambridge, MA: Press of John Wilson and Son, 1874."
+    }
+  ]
+}

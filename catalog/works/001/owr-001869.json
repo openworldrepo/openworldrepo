@@ -1,0 +1,47 @@
+{
+  "id": "owr-001869",
+  "slug": "ammonius-in-aristotelis-analytica-priora-sp",
+  "title": {
+    "canonical": "In Aristotelis analytica priora [Sp.]",
+    "la": "In Aristotelis analytica priora [Sp.]"
+  },
+  "author": {
+    "canonical": "Ammonius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4016.tlg005.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4016/tlg005/tlg4016.tlg005.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Maximilian Wallies",
+      "publisher": "Reimer",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4016/tlg4016.tlg005.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4016/tlg005/tlg4016.tlg005.1st1K-grc1.xml",
+      "size_bytes": 263380,
+      "checksum_sha256": "17553a1c80cea8d7d05697a1cb64a235d2346068c479288dca6873ef50e0fbc7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ammonius. Ammonii in Aristotelis Analyticorum Priorum Librum I Commentarium, Commentaria in Aristotelem Graeca, Vol 4.6. Wallies, Maximilian, editor. Berlin: Reimer, 1899."
+    }
+  ]
+}

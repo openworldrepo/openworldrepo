@@ -1,0 +1,47 @@
+{
+  "id": "owr-001480",
+  "slug": "methodius-de-resurrectione",
+  "title": {
+    "canonical": "De Resurrectione",
+    "la": "De Resurrectione"
+  },
+  "author": {
+    "canonical": "Methodius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2959.tlg003.opp-ger1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg003/tlg2959.tlg003.opp-ger1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": "D.G. Nathanael Bonwetsch",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2959/tlg2959.tlg003.opp-ger1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg003/tlg2959.tlg003.opp-ger1.xml",
+      "size_bytes": 844707,
+      "checksum_sha256": "45ad8ea3015debca8c153d1e755dea7a033b3abdb5ee0bc63272f1c98b7db9ab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Methodius, De Resurrectione, Bonwetsch, Hinrichs, 1917"
+    }
+  ]
+}

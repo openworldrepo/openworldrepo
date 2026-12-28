@@ -1,0 +1,45 @@
+{
+  "id": "owr-002270",
+  "slug": "vyasa-traditional-skandapurana",
+  "title": {
+    "canonical": "Skandapurāṇa"
+  },
+  "author": {
+    "canonical": "Vyāsa (traditional)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "skandapurana",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/skandapurana.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Adriaensen, R., H.T. Bakker and H. Isaacson; Bakker, Hans T., and Harunaga Isaacson; Bakker, Hans T., Peter C. Bisschop and Yuko Yokochi; Yokochi, Yuko",
+      "publisher": "Egbert Forsten",
+      "publication_year": "1998",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/skandapurana.xml",
+      "size_bytes": 1287827,
+      "checksum_sha256": "28ad61d4867a7515d55c2628bab744ddc78e53afc452ba71ed9abda1fdaad821",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

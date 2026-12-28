@@ -1,0 +1,47 @@
+{
+  "id": "owr-001412",
+  "slug": "seniores-apud-irenaeum-reliquiae-plurium-anonymorum",
+  "title": {
+    "canonical": "Reliquiae plurium anonymorum",
+    "la": "Reliquiae plurium anonymorum"
+  },
+  "author": {
+    "canonical": "Seniores Apud Irenaeum"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1665.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1665/tlg001/tlg1665.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Martin Joseph Routh",
+      "publisher": "Oxford University Press",
+      "publication_year": "1846",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1665/tlg1665.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1665/tlg001/tlg1665.tlg001.1st1K-grc1.xml",
+      "size_bytes": 17405,
+      "checksum_sha256": "d3b28402743de72e02ad17a00500a1868d8d8d063fc29a6bf72b1220ce02c99b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Seniores Apud Irenaeum. Reliquiae plurium anonymorum, Volume 1. Routh, Martin Joseph, editor. Oxford: Oxford University Press, 1846."
+    }
+  ]
+}

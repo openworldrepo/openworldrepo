@@ -1,0 +1,47 @@
+{
+  "id": "owr-001540",
+  "slug": "philostratus-the-athenian-life-of-apollonius-of-tyana",
+  "title": {
+    "canonical": "Life of Apollonius of Tyana",
+    "en": "Life of Apollonius of Tyana"
+  },
+  "author": {
+    "canonical": "Philostratus the Athenian"
+  },
+  "aliases": [],
+  "author_dates": "2nd/3rd cent",
+  "author_century": 3,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0638.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0638/tlg001/tlg0638.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Carl Ludwig Kayser",
+      "publisher": "Teubner",
+      "publication_year": "1870",
+      "volumes": null,
+      "path": "text/perseus/tlg0638/tlg0638.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0638/tlg001/tlg0638.tlg001.perseus-grc2.xml",
+      "size_bytes": 1068985,
+      "checksum_sha256": "bad11ae6d96fe465f3fe80be5fed89486a000fadc27738442c8e33a1a3c40fbf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philostratus the Athenian. Flavii Philostrati Opera, Vol 1. Kayser, Carl Ludwig, editor. Lepizig: Teubner, 1870."
+    }
+  ]
+}

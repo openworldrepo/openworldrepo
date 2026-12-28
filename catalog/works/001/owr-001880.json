@@ -1,0 +1,47 @@
+{
+  "id": "owr-001880",
+  "slug": "elias-neoplatonicus-eliae-olim-davidis-in-aristotelis-categorias-commentarium",
+  "title": {
+    "canonical": "Eliae (Olim Davidis) In Aristotelis Categorias Commentarium",
+    "la": "Eliae (Olim Davidis) In Aristotelis Categorias Commentarium"
+  },
+  "author": {
+    "canonical": "Elias Neoplatonicus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4020.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4020/tlg002/tlg4020.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Adolf Busse",
+      "publisher": "Reimer",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4020/tlg4020.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4020/tlg002/tlg4020.tlg002.1st1K-grc1.xml",
+      "size_bytes": 823957,
+      "checksum_sha256": "27e18107735daba3c982a30913c07ff2d3f84176a17e98bb12dd51b6669a6435",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Elias Neoplatonicus. Eliae in Porphyrii isagogen et Aristotelis categorias commentaria (Commentaria in Aristotelem Graeca 18.1). Busse, Adolf, editor. Berlin: Reimer, 1900."
+    }
+  ]
+}

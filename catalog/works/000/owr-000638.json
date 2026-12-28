@@ -1,0 +1,47 @@
+{
+  "id": "owr-000638",
+  "slug": "cicero-marcus-tullius-timaeus",
+  "title": {
+    "canonical": "Timaeus",
+    "la": "Timaeus"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi072.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi072/phi0474.phi072.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Carl Friedrich Wilhelm Mueller",
+      "publisher": "Teubner",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi072.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi072/phi0474.phi072.perseus-lat2.xml",
+      "size_bytes": 42387,
+      "checksum_sha256": "99832db739810f0f590379468b645197316b9e17e8f48b53996a8cabd8e54d1f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tullii Ciceronis. Scripta quae manserunt omnia, Partis IV, Vol III. Mueller, C. F. W., editor. Leipzig: Teubner, 1898."
+    }
+  ]
+}

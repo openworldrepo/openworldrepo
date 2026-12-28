@@ -1,0 +1,47 @@
+{
+  "id": "owr-000952",
+  "slug": "apuleius-apologia",
+  "title": {
+    "canonical": "Apologia",
+    "la": "Apologia"
+  },
+  "author": {
+    "canonical": "Apuleius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1212.phi001.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi001/phi1212.phi001.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Rudolf Helm",
+      "publisher": "Teubner",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/perseus/phi1212/phi1212.phi001.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi001/phi1212.phi001.perseus-lat1.xml",
+      "size_bytes": 177313,
+      "checksum_sha256": "14cc704428e258edd92f6ab74c793a21b6584599e5b20e1e5a70f9cfb72abd32",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apuleius. Apulei Opera Quae Supersunt, Vol. II, Fasc. I. Helm, Rudolf, editor. Leipzig: Teubner, 1912."
+    }
+  ]
+}

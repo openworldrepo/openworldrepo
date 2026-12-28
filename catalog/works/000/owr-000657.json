@@ -1,0 +1,47 @@
+{
+  "id": "owr-000657",
+  "slug": "geminus-elementa-astronomia",
+  "title": {
+    "canonical": "Elementa astronomia",
+    "la": "Elementa astronomia"
+  },
+  "author": {
+    "canonical": "Geminus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "astronomy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1383.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1383/tlg001/tlg1383.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Charles Manitius",
+      "publisher": "B.G. Teubneri",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1383/tlg1383.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1383/tlg001/tlg1383.tlg001.1st1K-grc1.xml",
+      "size_bytes": 332077,
+      "checksum_sha256": "706b273c76b5712f72d0bbf40295df151fac73802b0ac08eb16cbaf47b1b542a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Geminus. Γέμινου εισαγωγὴ ἐις τὰ φαινόμενα. Gemini Elementa astronomiae. Manitius, Charles, editor. Leipzig: Teubner, 1898."
+    }
+  ]
+}

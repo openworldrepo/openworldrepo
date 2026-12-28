@@ -1,0 +1,68 @@
+{
+  "id": "owr-000815",
+  "slug": "petronius-fragments",
+  "title": {
+    "canonical": "Fragments"
+  },
+  "author": {
+    "canonical": "Petronius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0972.phi001f.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001f/phi0972.phi001f.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Michael Heseltine",
+      "publisher": "William Heinemann",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0972/phi0972.phi001f.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001f/phi0972.phi001f.perseus-lat1.xml",
+      "size_bytes": 13378,
+      "checksum_sha256": "91204954f8ad90ab2c8196c32880203f2978c7c29c1803566549d53b5f96fa60",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0972.phi001f.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001f/phi0972.phi001f.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Michael Heseltine",
+      "publisher": "William Heinemann",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0972/phi0972.phi001f.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001f/phi0972.phi001f.perseus-eng1.xml",
+      "size_bytes": 19832,
+      "checksum_sha256": "344f83158db8608eb2e5b175484d4f2be9c3237078236707f1f9967b4cc79069",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

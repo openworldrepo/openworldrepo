@@ -1,0 +1,45 @@
+{
+  "id": "owr-001942",
+  "slug": "hemacandra-pramanamimamsa-with-vrtti",
+  "title": {
+    "canonical": "Pramāṇamīmāṃsā with Vṛtti"
+  },
+  "author": {
+    "canonical": "Hemacandra"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "pramanamimamsa-and-vrtti",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanamimamsa-and-vrtti.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Sukhlalji Saṅghavi",
+      "publisher": "The Sañcālaka-Siṅghī Jaina Granthamālā",
+      "publication_year": "1938",
+      "volumes": null,
+      "path": "text/sarit/pramanamimamsa-and-vrtti.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanamimamsa-and-vrtti.xml",
+      "size_bytes": 586304,
+      "checksum_sha256": "0f913500146c0b0bd5f84a03c980beedd714e06c395e014db52118272e30d99f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

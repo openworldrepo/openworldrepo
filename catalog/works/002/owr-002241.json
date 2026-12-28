@@ -1,0 +1,47 @@
+{
+  "id": "owr-002241",
+  "slug": "tiberius-rhetor-de-figuris-demosthenicis",
+  "title": {
+    "canonical": "De figuris Demosthenicis",
+    "la": "De figuris Demosthenicis"
+  },
+  "author": {
+    "canonical": "Tiberius Rhetor"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2601.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2601/tlg001/tlg2601.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leonhard von Spengel",
+      "publisher": "Teubner",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2601/tlg2601.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2601/tlg001/tlg2601.tlg001.1st1K-grc1.xml",
+      "size_bytes": 71905,
+      "checksum_sha256": "306ebc8ed21c7291082b86b388dbc08df6bec4a02cbeca5361dc6c058ea6b311",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tiberius Rhetor. Rhetores Graeci, Vol. 3. Spengel, Leonhard von, editor. Leipzig: Teubner, 1856."
+    }
+  ]
+}

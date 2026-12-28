@@ -1,0 +1,47 @@
+{
+  "id": "owr-000498",
+  "slug": "chrysippus-fragmenta-quae-ad-explicationem-carminum-homericorum-pertinent",
+  "title": {
+    "canonical": "Fragmenta quae ad explicationem carminum Homericorum pertinent",
+    "la": "Fragmenta quae ad explicationem carminum Homericorum pertinent"
+  },
+  "author": {
+    "canonical": "Chrysippus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 280-207 or 6 B.C",
+  "author_century": -3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1264.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1264/tlg003/tlg1264.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hans Friedrich August von Arnim",
+      "publisher": "Teubner",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1264/tlg1264.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1264/tlg003/tlg1264.tlg003.1st1K-grc1.xml",
+      "size_bytes": 9428,
+      "checksum_sha256": "b57338960512f5d1320937f5ca49c2569fb4ce8992c5100d9da38345d5b8044a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Chrysippus. Fragmenta Chrysippi, quae ad explicationem carminum Homericorum pertinent. Stoicorum veterum fragmenta, Vol. 3. von Arnim, Hans Friedrich August, editor. Leipzig: Teubner, 1903 (1964 printing)."
+    }
+  ]
+}

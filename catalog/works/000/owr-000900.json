@@ -1,0 +1,47 @@
+{
+  "id": "owr-000900",
+  "slug": "aelius-herodianus-tlg0087-tlg009a",
+  "title": {
+    "canonical": "Ἐκ τῶν Ἡρωδιανοῦ ὑπομνημάτων τῶν περὶ παθῶν Διδύμου",
+    "grc": "Ἐκ τῶν Ἡρωδιανοῦ ὑπομνημάτων τῶν περὶ παθῶν Διδύμου"
+  },
+  "author": {
+    "canonical": "Aelius Herodianus"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century",
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0087.tlg009a.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0087/tlg009a/tlg0087.tlg009a.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "August Lentz",
+      "publisher": "Teubner",
+      "publication_year": "1868",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0087/tlg0087.tlg009a.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0087/tlg009a/tlg0087.tlg009a.1st1K-grc1.xml",
+      "size_bytes": 8333,
+      "checksum_sha256": "081d9b8db271154703b8b7694bebc1d17e55534521fb1b46f5874dfc2138abb2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aelius Herodianus, Ἐκ τῶν Ἡρωδιανοῦ ὑπομνημάτων τῶν περὶ παθῶν Διδύμου, Grammatici Graeci 3.2, Lentz, Teubner, 1868"
+    }
+  ]
+}

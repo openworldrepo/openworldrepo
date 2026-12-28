@@ -1,0 +1,71 @@
+{
+  "id": "owr-000790",
+  "slug": "new-testament-2-timothy",
+  "title": {
+    "canonical": "2 Timothy",
+    "en": "2 Timothy"
+  },
+  "author": {
+    "canonical": "New Testament"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0031.tlg016.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0031/tlg016/tlg0031.tlg016.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Brooke Foss Westcott; Fenton John Anthony Hort",
+      "publisher": "Harper and Brothers",
+      "publication_year": "1882-1892",
+      "volumes": null,
+      "path": "text/perseus/tlg0031/tlg0031.tlg016.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0031/tlg016/tlg0031.tlg016.perseus-grc2.xml",
+      "size_bytes": 32048,
+      "checksum_sha256": "a5b68393aa1da0175ce90d418372f3cd8eedf231f4482d74979f032562b5ee95",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The New Testament in the original Greek. Westcott, Brooke Foss; Hort, Fenton John Anthony, editors. New York: Harper and Brothers, 1882-1892."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0031.tlg016.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0031/tlg016/tlg0031.tlg016.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Rainbow Missions, Inc.",
+      "publisher": "Rainbow Missions, Inc.",
+      "publication_year": "2000-2024",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0031/tlg016/tlg0031.tlg016.perseus-eng2.xml",
+      "size_bytes": 24074,
+      "checksum_sha256": "2631f8cb3f0d8b701a857ba63a786c499cfa6e5f6f6f91990d6278a0b05eba33",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Rainbow Missions, Inc. World English Bible. Rainbow Missions, Inc.; revision of the American Standard Version of 1901. http://ebible.org/bible/web."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-002188",
+  "slug": "pseudo-lucian-amores",
+  "title": {
+    "canonical": "Amores",
+    "la": "Amores"
+  },
+  "author": {
+    "canonical": "Pseudo-Lucian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0061.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0061/tlg002/tlg0061.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Jacobitz",
+      "publisher": "Teubner",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0061/tlg0061.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0061/tlg002/tlg0061.tlg002.1st1K-grc1.xml",
+      "size_bytes": 116214,
+      "checksum_sha256": "7cc577d1790ab63c69b5ef7e4b33d788b0eb697ea87718b210d4ca7e9c43facf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lucian (Pseudo). Luciani Samosatensis Opera, Vol. 2. Jacobitz, Karl, editor. Leipzig: Teuber, 1913."
+    }
+  ]
+}

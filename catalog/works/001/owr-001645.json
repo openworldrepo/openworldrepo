@@ -1,0 +1,47 @@
+{
+  "id": "owr-001645",
+  "slug": "eusebius-myndius-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Eusebius Myndius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2640.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2640/tlg001/tlg2640.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Wilhelm August Mullach",
+      "publisher": "Firmin-Didot",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2640/tlg2640.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2640/tlg001/tlg2640.tlg001.1st1K-grc1.xml",
+      "size_bytes": 54137,
+      "checksum_sha256": "be74fd129dd2782bf9c1211b659dad782ba52743802362e63e35325794704fc2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius Myndius.Fragmenta Philosophorum Graecorum, Vol. 3. Mullach, Friedrich Wilhelm August, editor. Paris: Firmin-Didot, 1881."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000103",
+  "slug": "hanno-periplus-hannonis",
+  "title": {
+    "canonical": "Periplus Hannonis",
+    "la": "Periplus Hannonis"
+  },
+  "author": {
+    "canonical": "Hanno"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0064.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0064/tlg001/tlg0064.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Carolus Müllerus",
+      "publisher": "Ambroise-Firmin Didot",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0064/tlg0064.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0064/tlg001/tlg0064.tlg001.1st1K-grc1.xml",
+      "size_bytes": 16807,
+      "checksum_sha256": "b6ea3f3dd49d4169a4f9f5d0c0a49ac5eddf377792bd4b285a033a02bad9b37d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hanno, Periplus; Geographi graeci minores Volumen Primum, ed. Karl Müller; Ambroise Firmin Didot, Paris, 1855"
+    }
+  ]
+}

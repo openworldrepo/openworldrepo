@@ -1,0 +1,47 @@
+{
+  "id": "owr-000435",
+  "slug": "theophrastus-de-signis-tempestatum",
+  "title": {
+    "canonical": "De signis tempestatum",
+    "la": "De signis tempestatum"
+  },
+  "author": {
+    "canonical": "Theophrastus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0093.ogl002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0093/ogl002/tlg0093.ogl002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Arthur Hort",
+      "publisher": "Harvard University Press",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0093/tlg0093.ogl002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0093/ogl002/tlg0093.ogl002.1st1K-grc1.xml",
+      "size_bytes": 59279,
+      "checksum_sha256": "fe17b5bfa77e45f1ed240b75673bf19d5f09ea6efb9c4f9afdfdc0848f97c570",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theophrastus, Concerning Weather Signs, Hort, Harvard, 1927"
+    }
+  ]
+}

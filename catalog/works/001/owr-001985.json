@@ -1,0 +1,45 @@
+{
+  "id": "owr-001985",
+  "slug": "anonymous-bandimocana",
+  "title": {
+    "canonical": "Bandīmocana"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "south-asia",
+  "original_language": "awa",
+  "languages": [
+    "awa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "bandimocana",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/bandimocana.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "awa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/sarit/bandimocana.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/bandimocana.xml",
+      "size_bytes": 15837,
+      "checksum_sha256": "1c7a65bd50e4a664c945d15cf34925b8ed7d26296ecfeabae85dc239665a2b29",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000454",
+  "slug": "xenophon-memorabilia",
+  "title": {
+    "canonical": "Memorabilia",
+    "en": "Memorabilia"
+  },
+  "author": {
+    "canonical": "Xenophon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0032.tlg002.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg002/tlg0032.tlg002.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Edgar Carew Marchant",
+      "publisher": "Clarendon Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg002.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg002/tlg0032.tlg002.perseus-grc2.xml",
+      "size_bytes": 513608,
+      "checksum_sha256": "5d5a5e35f223b08bfc8e35b0ba6322422d73c04c30ee2072f6d12dad62dc2f96",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon. Opera omnia, Vol. 2. Marchant, Edgar Cardew, editor. Oxford: Clarendon Press, 1921."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0032.tlg002.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg002/tlg0032.tlg002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Edgar Carew Marchant",
+      "publisher": "Harvard University Press",
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg002/tlg0032.tlg002.perseus-eng2.xml",
+      "size_bytes": 634692,
+      "checksum_sha256": "00c9c03d4555939f6d2d50601261e4a8ef822f1dcb68937ee9edfd83e2748437",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon in Seven Volumes, Vol. 4. Marchant, Edgar Cardew, editor, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1923."
+    }
+  ]
+}

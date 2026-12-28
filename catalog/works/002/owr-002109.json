@@ -1,0 +1,45 @@
+{
+  "id": "owr-002109",
+  "slug": "nivaja-kavi-sakuntala-upakhyana",
+  "title": {
+    "canonical": "Śakuntalā upākhyāna"
+  },
+  "author": {
+    "canonical": "Nivāja Kavi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "south-asia",
+  "original_language": "bra",
+  "languages": [
+    "bra"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "nivajakavi-sakuntala-upakhyana",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/nivajakavi-sakuntala-upakhyana.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "bra",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/sarit/nivajakavi-sakuntala-upakhyana.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/nivajakavi-sakuntala-upakhyana.xml",
+      "size_bytes": 169652,
+      "checksum_sha256": "e394568e33d73b55250c02cdb6623397f7da6878fcd00c6c68ff7bcd13460cfe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000141",
+  "slug": "aristotle-eudemian-ethics",
+  "title": {
+    "canonical": "Eudemian Ethics",
+    "en": "Eudemian Ethics"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg009.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Franz Susemihl",
+      "publisher": "Teubner",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg009.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg009/tlg0086.tlg009.perseus-grc2.xml",
+      "size_bytes": 347867,
+      "checksum_sha256": "4fc07ad4775209f5381835e2636e587c83050d8513648b6d7bfaee9cbfbacae6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Ethica Eudemia. Eudemi Rhodii Ethica. Susemihl, Franz, editor. Leipzig: Teubner, 1884."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0086.tlg009.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg009/tlg0086.tlg009.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harris Rackham",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1935",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg009.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg009/tlg0086.tlg009.perseus-eng2.xml",
+      "size_bytes": 358777,
+      "checksum_sha256": "9e98b239c23def2aef8d3b398049356ea4577bb856818bef79a626b6dd5609cd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. The Athenian Constitution. The Eudemian Ethics. On Virtues and Vices. Rackham, Harris, editor. London: William Heinemann Ltd.; Cambridge, MA: Harvard University Press, 1935 (printing)."
+    }
+  ]
+}

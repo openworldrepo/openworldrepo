@@ -1,0 +1,45 @@
+{
+  "id": "owr-002004",
+  "slug": "bhela-bhelasamhita",
+  "title": {
+    "canonical": "Bhelasaṃhitā"
+  },
+  "author": {
+    "canonical": "Bhela"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "bhelasamhita",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/bhelasamhita.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "V.S.Venkatasubramania Sastri; C. Raja Rajeswara Sarma",
+      "publisher": "Central Council for Research in Indian Medicine and Homoeopathy",
+      "publication_year": "1977",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/bhelasamhita.xml",
+      "size_bytes": 630209,
+      "checksum_sha256": "182d1122aba2cb9fb33057e1f39e2692cccae5fe17c04c6d6ab8dd44e3bbbdc7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

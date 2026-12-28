@@ -1,0 +1,47 @@
+{
+  "id": "owr-002160",
+  "slug": "old-testament-susanna-translatio-graeca",
+  "title": {
+    "canonical": "Susanna (translatio Graeca)",
+    "la": "Susanna (translatio Graeca)"
+  },
+  "author": {
+    "canonical": "Old Testament"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0527.tlg054.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg054/tlg0527.tlg054.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Henry Barclay Swete D.D.",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0527/tlg0527.tlg054.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg054/tlg0527.tlg054.1st1K-grc1.xml",
+      "size_bytes": 19668,
+      "checksum_sha256": "931b8f51b78b936113711755b6ff1f3257fba511acfc70826dd9f300719a0ce6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Septuaginta. The Old Testament in Greek According to the Septuagint. Volume 3: Hosea-4 Maccabees, Psalms of Solomon, Enoch, The Odes. Swete, Henry Barclay, editor. Cambridge: Cambridge University Press, 1905"
+    }
+  ]
+}

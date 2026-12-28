@@ -1,0 +1,47 @@
+{
+  "id": "owr-000888",
+  "slug": "achilles-tatius-leucippe-and-clitophon",
+  "title": {
+    "canonical": "Leucippe and Clitophon",
+    "en": "Leucippe and Clitophon"
+  },
+  "author": {
+    "canonical": "Achilles Tatius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0532.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0532/tlg001/tlg0532.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher",
+      "publisher": "Teubner",
+      "publication_year": "1858",
+      "volumes": null,
+      "path": "text/perseus/tlg0532/tlg0532.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0532/tlg001/tlg0532.tlg001.perseus-grc2.xml",
+      "size_bytes": 663341,
+      "checksum_sha256": "588ff4a7dfaf17b13ffbfe017b67ba07a7ff1a70adcc26d7f9ae508979564c38",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Achilles Tatius. Erotikōn logōn syngrapheis = Erotici scriptores Graeci, Vol. 1. Hercher, Rudolf, editor. Leipzig: Teubner, 1858."
+    }
+  ]
+}

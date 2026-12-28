@@ -1,0 +1,70 @@
+{
+  "id": "owr-000158",
+  "slug": "aristotle-meteorologica",
+  "title": {
+    "canonical": "Meteorologica",
+    "la": "Meteorologica"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg026.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker",
+      "publisher": "Oxford University Press",
+      "publication_year": "1837",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg026.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc1.xml",
+      "size_bytes": 438664,
+      "checksum_sha256": "e7c07f6bef4aa653e0361d7da16192b9096f968428e43b9aa1e423a2366c9f9a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Opera, Volume 3. Bekker, Immanuel, editor. Oxford: Oxford University Press, 1837."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0086.tlg026.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Francis H. Fobes",
+      "publisher": "Harvard University Press",
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg026.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg026/tlg0086.tlg026.1st1K-grc2.xml",
+      "size_bytes": 865646,
+      "checksum_sha256": "d3dab9f42fb3b3894b218c14cb424062294955a2c0af4dea5eb2361c91b78bc2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Meteorologicorum Libri Quattuor. Fobes, Francis H., editor. Cambridge, MA: Harvard University Press, 1919"
+    }
+  ]
+}

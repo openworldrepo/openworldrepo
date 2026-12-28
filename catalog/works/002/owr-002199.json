@@ -1,0 +1,47 @@
+{
+  "id": "owr-002199",
+  "slug": "pseudo-polemon-physiognomonica",
+  "title": {
+    "canonical": "Physiognomonica",
+    "la": "Physiognomonica"
+  },
+  "author": {
+    "canonical": "Pseudo-Polemon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2233.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2233/tlg002/tlg2233.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "Teubner",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2233/tlg2233.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2233/tlg002/tlg2233.tlg002.1st1K-grc1.xml",
+      "size_bytes": 21094,
+      "checksum_sha256": "9956a85fd3481e1342ab25aece0030719f166ffe05b801cd25b2fd5b1ccf7ff4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pseudo-Polemon, Physiognomonica, Foerster, Teubner, 1893"
+    }
+  ]
+}

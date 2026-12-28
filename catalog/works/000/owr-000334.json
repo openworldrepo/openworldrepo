@@ -1,0 +1,71 @@
+{
+  "id": "owr-000334",
+  "slug": "isocrates-panegyricus",
+  "title": {
+    "canonical": "Panegyricus",
+    "en": "Panegyricus"
+  },
+  "author": {
+    "canonical": "Isocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0010.tlg011.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg011/tlg0010.tlg011.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "George Norlin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg011.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg011/tlg0010.tlg011.perseus-grc2.xml",
+      "size_bytes": 169778,
+      "checksum_sha256": "804c2cf76674c6466ffd2bd93a2cd16e03e1c3bd67e5c72882d06b980aaa95d2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 1. Norlin, George, editor. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1928 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0010.tlg011.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg011/tlg0010.tlg011.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "George Norlin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg011.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg011/tlg0010.tlg011.perseus-eng2.xml",
+      "size_bytes": 186186,
+      "checksum_sha256": "ab4c46c25cd8d348fb6f3ca7729ce3d36dfe95255a8165a01647a44bb61d1226",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 1. Norlin, George, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1928 (printing)."
+    }
+  ]
+}

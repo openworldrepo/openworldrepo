@@ -1,0 +1,47 @@
+{
+  "id": "owr-001860",
+  "slug": "theodoretus-historia-religiosa",
+  "title": {
+    "canonical": "Historia Religiosa",
+    "la": "Historia Religiosa"
+  },
+  "author": {
+    "canonical": "Theodoretus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4089.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4089/tlg004/tlg4089.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johann Ludwig Schulze",
+      "publisher": "J.P. Migne",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4089/tlg4089.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4089/tlg004/tlg4089.tlg004.1st1K-grc1.xml",
+      "size_bytes": 716687,
+      "checksum_sha256": "9c87d52f7e5e4f33162f28a3eb191aeb2c1473f2265868b9ecb679930949fe73",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theodoret, Bishop of Cyrus, Theodoretus Cyrensis Episcopus Opera Omnia, Volume 3. (Patrologiae Graecae Tomus 82). Schulze, Johann Ludwig, editor. Paris: Migne, 1864."
+    }
+  ]
+}

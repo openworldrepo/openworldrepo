@@ -1,0 +1,47 @@
+{
+  "id": "owr-001581",
+  "slug": "tertullian-de-spectaculis",
+  "title": {
+    "canonical": "De Spectaculis",
+    "la": "De Spectaculis"
+  },
+  "author": {
+    "canonical": "Tertullian"
+  },
+  "aliases": [],
+  "author_dates": "ca. 160-ca. 230",
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0275.stoa027.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0275/stoa027/stoa0275.stoa027.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "T.R. Glover",
+      "publisher": "William Heinemann Ltd.; Harvard University Press",
+      "publication_year": "1931",
+      "volumes": null,
+      "path": "text/perseus/stoa0275/stoa0275.stoa027.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0275/stoa027/stoa0275.stoa027.perseus-lat2.xml",
+      "size_bytes": 53222,
+      "checksum_sha256": "4a88e30e08c5dbd25fd43c7e61e327f63a2e3557a8fc9adc5c4c102d4dce7813",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tertullian, ca. 160-ca. 230, creator; Minucius Felix, Marcus, creator; Glover, T. R. (Terrot Reaveley), 1869-1943, editor; Glover, T. R. (Terrot Reaveley), 1869-1943, editor, translator; Rendall, Gerald Henry, 1851-, editor, translator; Kerr, Walter Charles Alan, 1853-1929, editor, translator"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-001607",
+  "slug": "ausonius-decimus-magnus-epistulae",
+  "title": {
+    "canonical": "Epistulae",
+    "la": "Epistulae"
+  },
+  "author": {
+    "canonical": "Ausonius, Decimus Magnus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0045.stoa011.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa011/stoa0045.stoa011.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.; Harvard University Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/stoa0045/stoa0045.stoa011.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa011/stoa0045.stoa011.perseus-lat2.xml",
+      "size_bytes": 149732,
+      "checksum_sha256": "4f9142a420673a437123d6e37bfa91f5a5d5cfe2cb94af548e460c59330a43e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ausonius, Decimus Magnus. Ausonius, Volume 2. Evelyn-White, Hugh G. (Hugh Gerard), editor. London, Cambridge, MA: William Heinemann, Ltd.; Harvard University Press, 1921."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0045.stoa011.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa011/stoa0045.stoa011.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.; Harvard University Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/stoa0045/stoa0045.stoa011.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa011/stoa0045.stoa011.perseus-eng1.xml",
+      "size_bytes": 113552,
+      "checksum_sha256": "e91f85cb9252ddb4c7cb5879cab65261c4a50849e3e3e5987774a67dd0e6a0e5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

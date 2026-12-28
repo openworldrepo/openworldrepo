@@ -1,0 +1,47 @@
+{
+  "id": "owr-001726",
+  "slug": "libanius-oratio-53",
+  "title": {
+    "canonical": "Oratio 53",
+    "la": "Oratio 53"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg00453.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00453/tlg2200.tlg00453.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "Teubner",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg00453.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00453/tlg2200.tlg00453.opp-grc1.xml",
+      "size_bytes": 55445,
+      "checksum_sha256": "bd7f15cb0ba6ba6495d0ea7fb49a4775289e553a220da2a79506b4b899ca8b68",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius, Oratio 53, Libanii Opera, Vol IV, Orationes LI-LXIV, Teubner, Foerster, 1908"
+    }
+  ]
+}

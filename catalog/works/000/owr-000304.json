@@ -1,0 +1,47 @@
+{
+  "id": "owr-000304",
+  "slug": "hippocrates-de-diebus-criticis",
+  "title": {
+    "canonical": "De diebus criticis",
+    "la": "De diebus criticis"
+  },
+  "author": {
+    "canonical": "Hippocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0627.tlg053.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg053/tlg0627.tlg053.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Émile Littré",
+      "publisher": "Baillière",
+      "publication_year": "1861",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0627/tlg0627.tlg053.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg053/tlg0627.tlg053.1st1K-grc1.xml",
+      "size_bytes": 20692,
+      "checksum_sha256": "590d1a1f84d8f1d86c1dc50be1aef214f80c38d24013f83130d31d5526eb7db5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippocrates. Oeuvres complètes d'Hippocrate, Vol. 9. Littré, Émile, editor. Paris: Baillière, 1861"
+    }
+  ]
+}

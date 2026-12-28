@@ -1,0 +1,71 @@
+{
+  "id": "owr-001654",
+  "slug": "eusebius-of-caesarea-onomasticon",
+  "title": {
+    "canonical": "Onomasticon",
+    "la": "Onomasticon"
+  },
+  "author": {
+    "canonical": "Eusebius of Caesarea"
+  },
+  "aliases": [],
+  "author_dates": "ca. 260-ca. 340",
+  "author_century": 4,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2018.tlg011.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg011/tlg2018.tlg011.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg011.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg011/tlg2018.tlg011.1st1K-grc1.xml",
+      "size_bytes": 313287,
+      "checksum_sha256": "a99b1d21fa16de0d24d184f59e73a4da3fa3d5e154d7c2ae028ee0b87402f4ff",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius. Eusebius Werke, Volume 3, Part 1. Klostermann, Erich, editor. Leipzig: Hinrichs, 1904."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2018.tlg011.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg011/tlg2018.tlg011.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg011.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg011/tlg2018.tlg011.1st1K-lat1.xml",
+      "size_bytes": 180672,
+      "checksum_sha256": "ec6c7bad0466ff1f3b7e20e7fa466a92950a200c644b7b173421c977ecd7599d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius. Eusebius Werke, Volume 3, Part 1. Klostermann, Erich, translator. Leipzig: Hinrichs, 1904."
+    }
+  ]
+}

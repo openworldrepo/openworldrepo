@@ -1,0 +1,47 @@
+{
+  "id": "owr-000127",
+  "slug": "aeschines-epistolae",
+  "title": {
+    "canonical": "Epistolae",
+    "la": "Epistolae"
+  },
+  "author": {
+    "canonical": "Aeschines"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0026.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0026/tlg004/tlg0026.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Blass",
+      "publisher": "Teubner",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0026/tlg0026.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0026/tlg004/tlg0026.tlg004.1st1K-grc1.xml",
+      "size_bytes": 68343,
+      "checksum_sha256": "c44c03b7affdca5bfdfe2e32c4685ac9956b06c31bf4f8dfff1d80098e181a18",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aeschines. Aeschinis. Orationes. Blass, Friedrich, editor. Leipzig: Teubner, 1896."
+    }
+  ]
+}

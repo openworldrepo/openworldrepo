@@ -1,0 +1,47 @@
+{
+  "id": "owr-001806",
+  "slug": "scriptores-historiae-augustae-antoninus-pius",
+  "title": {
+    "canonical": "Antoninus Pius",
+    "la": "Antoninus Pius"
+  },
+  "author": {
+    "canonical": "Scriptores Historiae Augustae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi2331.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi003/phi2331.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "David Magie; Susan Helen Ballou",
+      "publisher": "William Heinemann",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/phi2331/phi2331.phi003.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi003/phi2331.phi003.perseus-lat2.xml",
+      "size_bytes": 29502,
+      "checksum_sha256": "99718cf2f2cc68f5b4133dc9bbb0800618d6c5db64486e6e7bb04767597d0847",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scriptores Historiae Augustae, Volume 1. Magie, David, editor; Ballou, Susan Helen, editor. London, New York: William Heinemann, G. P. Putnam's Sons, 1922."
+    }
+  ]
+}

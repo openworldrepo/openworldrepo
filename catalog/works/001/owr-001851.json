@@ -1,0 +1,47 @@
+{
+  "id": "owr-001851",
+  "slug": "philostorgius-historia-ecclesiastica-fragmenta-ap-photium",
+  "title": {
+    "canonical": "Historia ecclesiastica (fragmenta ap. Photium)",
+    "la": "Historia ecclesiastica (fragmenta ap. Photium)"
+  },
+  "author": {
+    "canonical": "Philostorgius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2058.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2058/tlg001/tlg2058.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Joseph Bidez",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2058/tlg2058.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2058/tlg001/tlg2058.tlg001.1st1K-grc1.xml",
+      "size_bytes": 633915,
+      "checksum_sha256": "5751e1839b810a849103fa3e1ab28ad2f2cd735ff0dc202f4c15b8c2a6f0f56e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philostorgius. Kirchengeschichte. Bidez, Josef, editor. Leipzig: Hinrich, 1913."
+    }
+  ]
+}

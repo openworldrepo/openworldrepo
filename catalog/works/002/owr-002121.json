@@ -1,0 +1,72 @@
+{
+  "id": "owr-002121",
+  "slug": "old-testament-ii-kings",
+  "title": {
+    "canonical": "II Kings",
+    "en": "II Kings",
+    "la": "Regnorum IV (Regum II In Textu Masoretico)"
+  },
+  "author": {
+    "canonical": "Old Testament"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0527.tlg014.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg014/tlg0527.tlg014.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Henry Barclay Swete",
+      "publisher": "University Press",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0527/tlg0527.tlg014.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg014/tlg0527.tlg014.1st1K-grc1.xml",
+      "size_bytes": 341407,
+      "checksum_sha256": "3eec1a02a061f9a6d9ec4311d355ef40866b5d710caf2d10152267babd53a3d5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Septuaginta. The Old Testament in Greek According to the Septuagint. Volume 1: Genesis-IV Kings. Swete, Henry Barclay, editor. Cambridge: Cambridge University Press, 1901."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0527.tlg014.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0527/tlg014/tlg0527.tlg014.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Rainbow Missions, Inc.",
+      "publisher": "Rainbow Missions, Inc.",
+      "publication_year": "2000-2024",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0527/tlg014/tlg0527.tlg014.perseus-eng2.xml",
+      "size_bytes": 209573,
+      "checksum_sha256": "9161752552bee666f26c1eb96f15dcc8a66826851e97265396aac62df12ea5a3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "World English Bible. Revision of the American Standard Version of 1901. Rainbow Missions, Inc., 2000-2024."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-000436",
+  "slug": "theophrastus-enquiry-into-plants",
+  "title": {
+    "canonical": "Enquiry into Plants",
+    "en": "Enquiry into Plants",
+    "la": "Historia plantarum"
+  },
+  "author": {
+    "canonical": "Theophrastus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0093.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0093/tlg001/tlg0093.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Arthur Hort",
+      "publisher": "William Heinemann",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0093/tlg0093.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0093/tlg001/tlg0093.tlg001.1st1K-grc1.xml",
+      "size_bytes": 1035234,
+      "checksum_sha256": "3970b0e3f7b91310e898532f909c8a804f4cd42e693d211188543f28007e6c05",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theophrastus, Enquiry into Plants, Hort, Heinemann, 1916"
+    }
+  ]
+}

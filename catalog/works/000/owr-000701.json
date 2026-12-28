@@ -1,0 +1,71 @@
+{
+  "id": "owr-000701",
+  "slug": "pseudo-caesar-de-bello-alexandrino",
+  "title": {
+    "canonical": "De Bello Alexandrino",
+    "la": "De Bello Alexandrino"
+  },
+  "author": {
+    "canonical": "Pseudo-Caesar"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0428.phi001.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0428/phi001/phi0428.phi001.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "A. G. Way",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1955",
+      "volumes": null,
+      "path": "text/perseus/phi0428/phi0428.phi001.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0428/phi001/phi0428.phi001.perseus-lat1.xml",
+      "size_bytes": 93126,
+      "checksum_sha256": "30a9336b2ce921950a70a2935381f89db0d02c3522c9b40160ee2311f2d374d6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "[Pseudo-]Caesar: Alexandrian, African and Spanish Wars. Way, A. G., editor. William Heinemann Ltd.: London; Harvard University Press: Cambridge, MA, 1955 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0428.phi001.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0428/phi001/phi0428.phi001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "A. G. Way",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1955",
+      "volumes": null,
+      "path": "text/perseus/phi0428/phi0428.phi001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0428/phi001/phi0428.phi001.perseus-eng1.xml",
+      "size_bytes": 120139,
+      "checksum_sha256": "158c26425ebd3d309ab7f43e5a2557d2ce30bf3220fdeb18755560eb98af4c47",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "[Pseudo-]Caesar: Alexandrian, African and Spanish Wars. Way, A. G., translator. William Heinemann Ltd.: London; Harvard University Press: Cambridge, MA, 1955 (printing)."
+    }
+  ]
+}

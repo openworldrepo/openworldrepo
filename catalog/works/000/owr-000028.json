@@ -1,0 +1,71 @@
+{
+  "id": "owr-000028",
+  "slug": "homeric-hymns-hymn-22-to-poseidon",
+  "title": {
+    "canonical": "Hymn 22 To Poseidon",
+    "en": "Hymn 22 To Poseidon"
+  },
+  "author": {
+    "canonical": "Homeric Hymns"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -7,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0013.tlg022.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg022/tlg0013.tlg022.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0013/tlg0013.tlg022.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg022/tlg0013.tlg022.perseus-grc2.xml",
+      "size_bytes": 5805,
+      "checksum_sha256": "0006b1d123733b9a0e6bd9f88a8f78eff19520f8ab804c5e782121221326902b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymous. Hesiod, The Homeric Hymns and Homerica. Evelyn-White, Hugh G., editor. London: William Heinmann; New York: The Macmillan Co., 1914."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0013.tlg022.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg022/tlg0013.tlg022.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0013/tlg0013.tlg022.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0013/tlg022/tlg0013.tlg022.perseus-eng2.xml",
+      "size_bytes": 5657,
+      "checksum_sha256": "e52f99bf9e49cfcc9b218fb15ff7dccda0c35709c4a95a215ac07dda7a5a623e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymous. Hesiod, The Homeric Hymns and Homerica. Evelyn-White, Hugh G., translator. London: William Heinmann; New York: The Macmillan Co., 1914."
+    }
+  ]
+}

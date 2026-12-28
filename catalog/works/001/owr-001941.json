@@ -1,0 +1,47 @@
+{
+  "id": "owr-001941",
+  "slug": "eustratius-in-aristotelis-ethica-nicomachea-i-commentaria",
+  "title": {
+    "canonical": "In Aristotelis Ethica Nicomachea I Commentaria",
+    "la": "In Aristotelis Ethica Nicomachea I Commentaria"
+  },
+  "author": {
+    "canonical": "Eustratius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4031.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4031/tlg002/tlg4031.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Gustav Heylbut",
+      "publisher": "Reimer",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4031/tlg4031.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4031/tlg002/tlg4031.tlg002.1st1K-grc1.xml",
+      "size_bytes": 3433050,
+      "checksum_sha256": "35b90aa0d4818614a9c99efd8522cc352583f84140cb4895800d02faf15ca799",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eustratius. Eustratii et Michaelis et anonyma in ethica Nicomachea commentaria (Commentaria in Aristotelem Graeca, Volume 20). Heylbut, Gustav, editor. Berlin: Reimer, 1892."
+    }
+  ]
+}

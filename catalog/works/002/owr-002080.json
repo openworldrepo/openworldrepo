@@ -1,0 +1,47 @@
+{
+  "id": "owr-002080",
+  "slug": "hermetica-asclepius-verba-graeca-solum",
+  "title": {
+    "canonical": "Asclepius (verba Graeca solum)",
+    "la": "Asclepius (verba Graeca solum)"
+  },
+  "author": {
+    "canonical": "Hermetica"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1286.tlg019.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1286/tlg019/tlg1286.tlg019.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Walter Scott",
+      "publisher": "Oxford University Press",
+      "publication_year": "1924",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1286/tlg1286.tlg019.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1286/tlg019/tlg1286.tlg019.1st1K-lat1.xml",
+      "size_bytes": 94645,
+      "checksum_sha256": "ae3613631a6750794f36fdd592a9a3627c1f6c8155441860c9e923c8e2a36810",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermetica. The Ancient Greek and Latin Writings which Contain Religious or Philosophic Teachings Ascribed to Hermes Trismegistus, Vol. I. Scott, Walter, editor. Oxford: Oxford University Press, 1924 (printing)."
+    }
+  ]
+}

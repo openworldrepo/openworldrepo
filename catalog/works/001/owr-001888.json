@@ -1,0 +1,47 @@
+{
+  "id": "owr-001888",
+  "slug": "john-philoponus-in-aristotelis-meteorologicorum-librum-primum-commentarium",
+  "title": {
+    "canonical": "In Aristotelis Meteorologicorum Librum Primum Commentarium",
+    "la": "In Aristotelis Meteorologicorum Librum Primum Commentarium"
+  },
+  "author": {
+    "canonical": "John Philoponus"
+  },
+  "aliases": [],
+  "author_dates": "6th cent",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4015.tlg005.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg005/tlg4015.tlg005.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Michael Hayduck",
+      "publisher": "Reimer",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4015/tlg4015.tlg005.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg005/tlg4015.tlg005.1st1K-grc1.xml",
+      "size_bytes": 912051,
+      "checksum_sha256": "cb63e73fb02a5bbd24cdc606967d63d4dae7376422e20506d5956dab82947745",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "John Philoponus. In Aristotelis meteorologicorum librum primum commentarium (Commentaria in Aristotelem Graeca 14.1). Hayduck, Michael, editor. Berlin: Reimer, 1901."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000633",
+  "slug": "cicero-marcus-tullius-de-officiis",
+  "title": {
+    "canonical": "De Officiis",
+    "la": "De Officiis"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi055.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi055/phi0474.phi055.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Walter Miller",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi055.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi055/phi0474.phi055.perseus-lat2.xml",
+      "size_bytes": 309442,
+      "checksum_sha256": "1703c80c8e7c777cc13bf76c98e8eea9916bd786580834a3c09e3df5e2b2b1f6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. De Officiis. Miller, Walter, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1913."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi055.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi055/phi0474.phi055.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Walter Miller",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi055.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi055/phi0474.phi055.perseus-eng2.xml",
+      "size_bytes": 438205,
+      "checksum_sha256": "437b02abffac39e0922c25e0d9c973c9b44726b88d4f540b197be3d61f79cdc7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. De Officiis. Miller, Walter, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1913."
+    }
+  ]
+}

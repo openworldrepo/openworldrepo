@@ -1,0 +1,71 @@
+{
+  "id": "owr-000608",
+  "slug": "cicero-marcus-tullius-pro-m-scauro",
+  "title": {
+    "canonical": "Pro M. Scauro",
+    "la": "Pro M. Scauro"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi029.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi029/phi0474.phi029.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Albert Curtis Clark",
+      "publisher": "Clarendon Press",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi029.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi029/phi0474.phi029.perseus-lat2.xml",
+      "size_bytes": 49925,
+      "checksum_sha256": "0a23653e94747db9f0b3d098aeba350d4676e4646291279ccf24344a2c52ffb0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tulli Ciceronis Orationes, Vol. 6. Clark, Albert Curtis, editor. Oxford: Clarendon Press, 1911."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi029.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi029/phi0474.phi029.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "Henry G. Bohn",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi029.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi029/phi0474.phi029.perseus-eng2.xml",
+      "size_bytes": 68026,
+      "checksum_sha256": "ce78a9844cd274e57b64da7af1a3dac48ba387750a5edfc06aeecfcc617d2479",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Orations of Marcus Tullius Cicero, Volume 2. Yonge, Charles Duke, translator. London: Henry G. Bohn, 1856. London: George Bell and Sons, 1917."
+    }
+  ]
+}

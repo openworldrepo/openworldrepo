@@ -1,0 +1,71 @@
+{
+  "id": "owr-001433",
+  "slug": "tacitus-cornelius-germania",
+  "title": {
+    "canonical": "Germania",
+    "la": "Germania"
+  },
+  "author": {
+    "canonical": "Tacitus, Cornelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1351.phi002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi002/phi1351.phi002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Henry Furneaux",
+      "publisher": "Clarendon Press",
+      "publication_year": "1899-1900",
+      "volumes": null,
+      "path": "text/perseus/phi1351/phi1351.phi002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi002/phi1351.phi002.perseus-lat2.xml",
+      "size_bytes": 72808,
+      "checksum_sha256": "ecc70d87e3f8d6ef00ed30e8bf41ecd85841fcc8852b8e1884cb979b7f9f74a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tacitus. Opera Minora. Tacitus, Cornelius. Furneaux, Henry, editor. Oxford: Clarendon Press, 1899-1900."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1351.phi002.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi002/phi1351.phi002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Alfred John Church; William Jackson Brodribb",
+      "publisher": "MacMillan and Co.",
+      "publication_year": "1877",
+      "volumes": null,
+      "path": "text/perseus/phi1351/phi1351.phi002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi002/phi1351.phi002.perseus-eng2.xml",
+      "size_bytes": 65841,
+      "checksum_sha256": "c417d45d26f075c13e2072d5523bdd3fa12a8c46b5decb0cc825f4532c2e3d31",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Agricola and Germania of Tacitus, and the Dialogue on Oratory. Tacitus, Cornelius. Church, Alfred John and Brodribb, William Jackson, translators. London: MacMillan and Co. 1877. (Modern Library reprint 1942)."
+    }
+  ]
+}

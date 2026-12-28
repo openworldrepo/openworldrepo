@@ -1,0 +1,47 @@
+{
+  "id": "owr-001609",
+  "slug": "ausonius-decimus-magnus-genethliacon-ad-ausonium-nepotem",
+  "title": {
+    "canonical": "Genethliacon ad Ausonium Nepotem",
+    "la": "Genethliacon ad Ausonium Nepotem"
+  },
+  "author": {
+    "canonical": "Ausonius, Decimus Magnus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0045.stoa013.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa013/stoa0045.stoa013.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.; Harvard University Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/stoa0045/stoa0045.stoa013.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa013/stoa0045.stoa013.perseus-lat2.xml",
+      "size_bytes": 5928,
+      "checksum_sha256": "bd019a4e235d5922f9928c359b89fd8fbf861376224800b106f9fc73d2c0ada3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ausonius, Decimus Magnus. Ausonius, Volume 2. Evelyn-White, Hugh G. (Hugh Gerard), editor. London, Cambridge, MA: William Heinemann, Ltd.; Harvard University Press, 1921."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000537",
+  "slug": "diogenes-babylonius-testimonia-et-fragmenta",
+  "title": {
+    "canonical": "Testimonia et Fragmenta",
+    "la": "Testimonia et Fragmenta"
+  },
+  "author": {
+    "canonical": "Diogenes Babylonius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1320.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1320/tlg001/tlg1320.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hans Friedrich August von Arnim",
+      "publisher": "Teubner",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1320/tlg1320.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1320/tlg001/tlg1320.tlg001.1st1K-grc1.xml",
+      "size_bytes": 164385,
+      "checksum_sha256": "43355d6ac2aaad34b2540bddc2efb22bad4bcd3080ee6fc8698f1ce6c5e80d26",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diogenes Babylonius. Stoicorum veterum fragmenta, Vol. 3. von Arnim, Hans Friedrich August, editor. Leipzig: Teubner, 1903."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000889",
+  "slug": "acta-joannis-acta-joannis",
+  "title": {
+    "canonical": "Acta Joannis",
+    "la": "Acta Joannis"
+  },
+  "author": {
+    "canonical": "Acta Joannis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0317.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0317/tlg001/tlg0317.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Maximilian Bonnet",
+      "publisher": "Mendelssohn",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0317/tlg0317.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0317/tlg001/tlg0317.tlg001.1st1K-grc1.xml",
+      "size_bytes": 275165,
+      "checksum_sha256": "1e9a07c0edc91e809fc6ce220eb57dbe8225f6b03c6bdcfd78cfa51f998c0aad",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Acta Joannis. Acta Apostolorum Apocrypha, Part 2, Vol. 1. Bonnet, Maximilian, editor. Leipzig: H. Mendelssohn, 1898."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0317.tlg001.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0317/tlg001/tlg0317.tlg001.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Clarendon Press",
+      "publication_year": "1924",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0317/tlg0317.tlg001.1st1K-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0317/tlg001/tlg0317.tlg001.1st1K-eng1.xml",
+      "size_bytes": 134623,
+      "checksum_sha256": "ba52308cc9cdf786cbd8e8318c3995c4a64d3496711793fd525be8f525742bcf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Acts of John. The Apocryphal New Testament, being the Apocryphal Gospels, Acts, Epistles, and Apocalypses. James, Montague Rhodes, translator. Oxford: Clarendon Press, 1924."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000244",
+  "slug": "demosthenes-the-funeral-speech",
+  "title": {
+    "canonical": "The Funeral Speech",
+    "en": "The Funeral Speech"
+  },
+  "author": {
+    "canonical": "Demosthenes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0014.tlg060.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg060/tlg0014.tlg060.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Rennie",
+      "publisher": "Clarendon Press",
+      "publication_year": "1931",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg060.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg060/tlg0014.tlg060.perseus-grc2.xml",
+      "size_bytes": 38163,
+      "checksum_sha256": "1b0cdf75a2feaa1b7452cd7808b21c9017b6b81ce1ab1d8f5b2993a5321d68b1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes. Orationes, Vol. III. Rennie, W., editor. Oxford: Clarendon Press, 1931."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0014.tlg060.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg060/tlg0014.tlg060.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Norman W. DeWitt; Norman J. DeWitt",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1949",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg060.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg060/tlg0014.tlg060.perseus-eng2.xml",
+      "size_bytes": 42962,
+      "checksum_sha256": "e8148acd32715868c32d6a7a1429bf449b8e8c46d717c13b8ade71e53770c6bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes, Vol. VII: Funeral Speech, Erotic Essay, LX, LXI, Exordia and Letters. DeWitt, Norman W. and Norman J., translators. Cambridge, MA: Harvard University Press, 1949 (printing)."
+    }
+  ]
+}

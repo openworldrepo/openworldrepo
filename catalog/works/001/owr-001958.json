@@ -1,0 +1,45 @@
+{
+  "id": "owr-001958",
+  "slug": "madhava-sarvadarsanasamgraha",
+  "title": {
+    "canonical": "Sarvadarśanasaṃgraha"
+  },
+  "author": {
+    "canonical": "Mādhava"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "sarvadarsanasangraha",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/sarvadarsanasangraha.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "as edited by Vasudev Shastri Abhyankar, 1924",
+      "publisher": "Bhandarkar Oriental Research Institute",
+      "publication_year": "1924",
+      "volumes": null,
+      "path": "text/sarit/sarvadarsanasangraha.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/sarvadarsanasangraha.xml",
+      "size_bytes": 468798,
+      "checksum_sha256": "409af386c50dd98673154a8c85d5b07622e739085a4856847db77cb16a0cbe97",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

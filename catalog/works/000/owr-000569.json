@@ -1,0 +1,71 @@
+{
+  "id": "owr-000569",
+  "slug": "terence-heautontimorumenos",
+  "title": {
+    "canonical": "Heautontimorumenos",
+    "la": "Heautontimorumenos"
+  },
+  "author": {
+    "canonical": "Terence"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0134.phi002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0134/phi002/phi0134.phi002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Edward St. John Parry",
+      "publisher": "Whitaker and Co.",
+      "publication_year": "1857",
+      "volumes": null,
+      "path": "text/perseus/phi0134/phi0134.phi002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0134/phi002/phi0134.phi002.perseus-lat2.xml",
+      "size_bytes": 228464,
+      "checksum_sha256": "f606ae6e891594514effeb9f2bb8d3514bddcc3579483760a73b9e6ca17d202d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Terence. Publii Terentii Comoediae Sex. Parry, Edward St. John, editor. London: Whittaker and Co.; George Bell, 1857."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0134.phi002.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0134/phi002/phi0134.phi002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Henry Thomas Riley",
+      "publisher": "Harper and Brothers",
+      "publication_year": "1874",
+      "volumes": null,
+      "path": "text/perseus/phi0134/phi0134.phi002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0134/phi002/phi0134.phi002.perseus-eng2.xml",
+      "size_bytes": 270637,
+      "checksum_sha256": "8f73d54ad90d24ddc711341c1fefe1d0421ebc175ab1e931829064bbc2642482",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Terence. The Comedies of Terence. Riley, Henry Thomas; Colman, George, translators. New York: Harper and Brothers, 1872."
+    }
+  ]
+}

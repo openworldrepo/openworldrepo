@@ -1,0 +1,47 @@
+{
+  "id": "owr-001818",
+  "slug": "scriptores-historiae-augustae-opilius-macrinus",
+  "title": {
+    "canonical": "Opilius Macrinus",
+    "la": "Opilius Macrinus"
+  },
+  "author": {
+    "canonical": "Scriptores Historiae Augustae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi2331.phi015.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi015/phi2331.phi015.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "David Magie",
+      "publisher": "William Heinemann",
+      "publication_year": "1924",
+      "volumes": null,
+      "path": "text/perseus/phi2331/phi2331.phi015.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi015/phi2331.phi015.perseus-lat2.xml",
+      "size_bytes": 29827,
+      "checksum_sha256": "1d1433dae8ebd0ca81388b4086f9cdcb6c4901790fea28e5508c5049642343b1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scriptores Historiae Augustae, Volume 2. Magie, David, editor. London, New York: William Heinemann, G. P. Putnam's Sons, 1924."
+    }
+  ]
+}

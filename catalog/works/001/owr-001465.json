@@ -1,0 +1,47 @@
+{
+  "id": "owr-001465",
+  "slug": "cassius-iatrosophista-quaestiones-medicae-et-problemata-physica",
+  "title": {
+    "canonical": "Quaestiones medicae et problemata physica",
+    "la": "Quaestiones medicae et problemata physica"
+  },
+  "author": {
+    "canonical": "Cassius Iatrosophista"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0733.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0733/tlg001/tlg0733.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Julius Ludwig Ideler",
+      "publisher": "Reimer",
+      "publication_year": "1841",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0733/tlg0733.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0733/tlg001/tlg0733.tlg001.1st1K-grc1.xml",
+      "size_bytes": 100788,
+      "checksum_sha256": "e532ea00e9fcca5fa4fd532249e1f5ca7ca9bda150cf8ecdcac8a687801003dc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cassius Iatrosophista. Physici et medici Graeci minores. Vol. 1. Ideler, Julius Ludwig, editor. Berlin: Reimer, 1841."
+    }
+  ]
+}

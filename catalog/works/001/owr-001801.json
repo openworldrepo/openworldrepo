@@ -1,0 +1,47 @@
+{
+  "id": "owr-001801",
+  "slug": "prudentius-epilogus",
+  "title": {
+    "canonical": "Epilogus",
+    "la": "Epilogus"
+  },
+  "author": {
+    "canonical": "Prudentius"
+  },
+  "aliases": [],
+  "author_dates": "b. 348",
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0238.stoa009.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0238/stoa009/stoa0238.stoa009.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "H.J. Thomson",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1953",
+      "volumes": null,
+      "path": "text/perseus/stoa0238/stoa0238.stoa009.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0238/stoa009/stoa0238.stoa009.perseus-lat2.xml",
+      "size_bytes": 5146,
+      "checksum_sha256": "97d12ab828b71afd6fc5f6ca672b87c9acdde61589bfc42ecd65947e8bc60b0a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Prudentius, Volume 2. Thomson, H. J, editor. London; Cambridge, Mass.: William Heinemann Ltd., Harvard University Press, 1953 (printing)."
+    }
+  ]
+}

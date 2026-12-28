@@ -1,0 +1,93 @@
+{
+  "id": "owr-001590",
+  "slug": "ammianus-marcellinus-res-gestae",
+  "title": {
+    "canonical": "Res Gestae",
+    "la": "Res Gestae"
+  },
+  "author": {
+    "canonical": "Ammianus Marcellinus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0023.stoa001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0023/stoa001/stoa0023.stoa001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "John C. Rolfe",
+      "publisher": "Harvard University Press",
+      "publication_year": "1935-1940",
+      "volumes": null,
+      "path": "text/perseus/stoa0023/stoa0023.stoa001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0023/stoa001/stoa0023.stoa001.perseus-lat2.xml",
+      "size_bytes": 1663329,
+      "checksum_sha256": "a8e27d31987bc7ce945aa3cb21a495405e1abfae1b7920f6150c54ec4997d634",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ammianus Marcellinus. Ammianus Marcellinus, with an English translation, Vols. I-III. Rolfe, John C., editor. Cambridge, MA; London: Harvard University Press; W. Heinemann, 1935-1940 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0023.stoa001.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0023/stoa001/stoa0023.stoa001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "John C. Rolfe",
+      "publisher": "Harvard University Press",
+      "publication_year": "1935-1940",
+      "volumes": null,
+      "path": "text/perseus/stoa0023/stoa0023.stoa001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0023/stoa001/stoa0023.stoa001.perseus-eng2.xml",
+      "size_bytes": 1835886,
+      "checksum_sha256": "091c3ddf4501d6241a2b4ed49405eea77961128a1eda6f5006c26ea69d371695",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ammianus Marcellinus. Ammianus Marcellinus, with an English translation, Vols. I-III. Rolfe, John C., translator. Cambridge, MA; London: Harvard University Press; W. Heinemann, 1935-1940 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0023.stoa001.perseus-eng3",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0023/stoa001/stoa0023.stoa001.perseus-eng3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/perseus/stoa0023/stoa0023.stoa001.perseus-eng3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0023/stoa001/stoa0023.stoa001.perseus-eng3.xml",
+      "size_bytes": 1576691,
+      "checksum_sha256": "622c0b9798fbd691c65dd31ac3d6c7af67e8807af0ebf9e785b6e2fd2551d2cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

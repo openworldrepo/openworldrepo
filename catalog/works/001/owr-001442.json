@@ -1,0 +1,47 @@
+{
+  "id": "owr-001442",
+  "slug": "zenobius-sophista-epitome-collectionum-lucilli-tarrhaei-et-didymi",
+  "title": {
+    "canonical": "Epitome collectionum Lucilli Tarrhaei et Didymi",
+    "la": "Epitome collectionum Lucilli Tarrhaei et Didymi"
+  },
+  "author": {
+    "canonical": "Zenobius Sophista"
+  },
+  "aliases": [],
+  "author_dates": "2nd cent",
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0098.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0098/tlg001/tlg0098.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ernst von Leutsch; Friedrich Wilhelm Schneidewin",
+      "publisher": "Vandenhoeck and Ruprecht",
+      "publication_year": "1839",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0098/tlg0098.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0098/tlg001/tlg0098.tlg001.1st1K-grc1.xml",
+      "size_bytes": 354537,
+      "checksum_sha256": "70ee70a04b4473fcbbb5d439858e44cc371b7a78a49ed6bb34687bf22fc0cb35",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Zenobius Sophista. Corpus paroemiographorum Graecorum, Vol. 1. Leutsch, Ernst von; Schneidewin, Friedrich Wilhelm, editors. Göttingen: Vandenhoeck and Ruprecht, 1839."
+    }
+  ]
+}

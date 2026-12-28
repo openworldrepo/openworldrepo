@@ -1,0 +1,70 @@
+{
+  "id": "owr-001874",
+  "slug": "boethius-liber-de-persona-et-duabus-naturis-contra-eutychen-et-nestorium",
+  "title": {
+    "canonical": "Liber De Persona et Duabus Naturis Contra Eutychen Et Nestorium",
+    "la": "Liber De Persona et Duabus Naturis Contra Eutychen Et Nestorium"
+  },
+  "author": {
+    "canonical": "Boethius"
+  },
+  "aliases": [],
+  "author_dates": "d. 524",
+  "author_century": 6,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0058.stoa023.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa023/stoa0058.stoa023.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "H. F. Stewart",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/stoa0058/stoa0058.stoa023.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa023/stoa0058.stoa023.perseus-lat1.xml",
+      "size_bytes": 65902,
+      "checksum_sha256": "d574cdb7f075cbfbe0ce945eb95eed1ebe484aa841a30876b5b1f86bd2297b93",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Boethius. Theological Tractates. The Consolation of Philosophy. Stewart, Hugh Fraser and Rand, Edward Kennard, editors. Cambridge, MA, London: William Heinemann Ltd., Harvard University Press, 1918."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0058.stoa023.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa023/stoa0058.stoa023.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "H. F. Stewart; E. K. Rand",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/stoa0058/stoa0058.stoa023.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa023/stoa0058.stoa023.perseus-eng1.xml",
+      "size_bytes": 51194,
+      "checksum_sha256": "8ececd97e8142447b1e75c69f32fd48a76bc430b3dc39307887d516d84c18cb0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

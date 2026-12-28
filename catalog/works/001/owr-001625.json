@@ -1,0 +1,47 @@
+{
+  "id": "owr-001625",
+  "slug": "callistratus-descriptiones",
+  "title": {
+    "canonical": "Descriptiones",
+    "la": "Descriptiones"
+  },
+  "author": {
+    "canonical": "Callistratus"
+  },
+  "aliases": [],
+  "author_dates": "3rd or 4th cent",
+  "author_century": 4,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg4091.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg4091/tlg001/tlg4091.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Carl Ludwig Kayser",
+      "publisher": "Teubner",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/perseus/tlg4091/tlg4091.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg4091/tlg001/tlg4091.tlg001.perseus-grc2.xml",
+      "size_bytes": 56738,
+      "checksum_sha256": "666e3ad2de7f39876fc726c504bacdf05b50f9fb0ffe97cf4f2669762a8faf78",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Callistratus. Flavii Philostrati Opera, Vol 2. Kayser, Carl Ludwig, editor. Lepizig: Teubner, 1871."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000115",
+  "slug": "sophocles-antigone",
+  "title": {
+    "canonical": "Antigone",
+    "en": "Antigone"
+  },
+  "author": {
+    "canonical": "Sophocles"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0011.tlg002.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg002/tlg0011.tlg002.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Francis Storr",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/perseus/tlg0011/tlg0011.tlg002.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg002/tlg0011.tlg002.perseus-grc2.xml",
+      "size_bytes": 185314,
+      "checksum_sha256": "4178a17aac2e0aa4445819c055ae6499456edd2eabde207a27cdb5af47930c44",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sophocles, Volume 1. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1912."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0011.tlg002.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Richard Jebb",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/perseus/tlg0011/tlg0011.tlg002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+      "size_bytes": 161713,
+      "checksum_sha256": "6b641addf62750563ebd6b087ae859739cdab21e590a47da392c5b546ab09e5d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sophocles the plays and fragments, Part 3: The Antigone. Jebb, Richard Claverhouse, Sir, translator. Cambridge: Cambridge University Press, 1891. (Modernized by Perseus.)"
+    }
+  ]
+}

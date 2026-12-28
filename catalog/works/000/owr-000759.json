@@ -1,0 +1,47 @@
+{
+  "id": "owr-000759",
+  "slug": "hero-of-alexandria-catoptrica",
+  "title": {
+    "canonical": "Catoptrica",
+    "la": "Catoptrica"
+  },
+  "author": {
+    "canonical": "Hero of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0559.tlg005.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0559/tlg005/tlg0559.tlg005.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Schmidt; Ludwig Nix",
+      "publisher": "Teubner",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0559/tlg0559.tlg005.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0559/tlg005/tlg0559.tlg005.1st1K-grc1.xml",
+      "size_bytes": 10027,
+      "checksum_sha256": "f402f412437b77bb3d6ed919249a474a62e1bd990aaf546bb1557094fb4aeb35",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hero of Alexandria. Herons Von Alexandria Mechanik Und Katoptrik (Heronis Alexandrini Opera Quae Superunt Omnia, Volume 2.1) Schmidt, Wilhelm; Nix, Ludwig, editors. Leipzig: Teubner, 1900."
+    }
+  ]
+}

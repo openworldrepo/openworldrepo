@@ -1,0 +1,47 @@
+{
+  "id": "owr-001551",
+  "slug": "porphyrius-in-aristotelis-categorias-expositio-per-interrogationem-et",
+  "title": {
+    "canonical": "In Aristotelis Categorias Expositio Per Interrogationem Et Responsionem",
+    "la": "In Aristotelis Categorias Expositio Per Interrogationem Et Responsionem"
+  },
+  "author": {
+    "canonical": "Porphyrius"
+  },
+  "aliases": [],
+  "author_dates": "ca. 234-ca. 305",
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2034.tlg007.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2034/tlg007/tlg2034.tlg007.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Adolf Busse",
+      "publisher": "Reimer",
+      "publication_year": "1887",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2034/tlg2034.tlg007.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2034/tlg007/tlg2034.tlg007.opp-grc1.xml",
+      "size_bytes": 459048,
+      "checksum_sha256": "e5ff2b74423590fc072fae02dce1e0714980de1849c6d79a72f36397c0dbac94",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Porphyrius. Porphyrii isagoge et in Aristotelis categorias commentarium. Commentaria in Aristotelem graeca 4.1. Busse, Adolf, editor. Berlin: Reimer, 1887."
+    }
+  ]
+}

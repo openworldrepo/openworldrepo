@@ -1,0 +1,47 @@
+{
+  "id": "owr-001169",
+  "slug": "juvenal-saturae",
+  "title": {
+    "canonical": "Saturae",
+    "la": "Saturae"
+  },
+  "author": {
+    "canonical": "Juvenal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1276.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1276/phi001/phi1276.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "G. G. Ramsay",
+      "publisher": "William Heinemann",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/phi1276/phi1276.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1276/phi001/phi1276.phi001.perseus-lat2.xml",
+      "size_bytes": 366144,
+      "checksum_sha256": "6967e9520f12d0b30863c7216f1e0a4e4b524715cce85cb8949f34bb4cb49eb4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Juvenal. Juvenal and Persius. Ramsay, G. G., editor. London, New York: William Heinemann, G. P. Putnam's Sons, 1918."
+    }
+  ]
+}

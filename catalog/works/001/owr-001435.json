@@ -1,0 +1,71 @@
+{
+  "id": "owr-001435",
+  "slug": "tacitus-cornelius-historiae",
+  "title": {
+    "canonical": "Historiae",
+    "la": "Historiae"
+  },
+  "author": {
+    "canonical": "Tacitus, Cornelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1351.phi004.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi004/phi1351.phi004.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Charles Dennis Fisher",
+      "publisher": "Clarendon Press",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/perseus/phi1351/phi1351.phi004.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi004/phi1351.phi004.perseus-lat2.xml",
+      "size_bytes": 453247,
+      "checksum_sha256": "a1aaf3ad531abe5c517b6de03aefc1348cd142a0580fd17899f8313b609c6ceb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tacitus. Cornelii Taciti Historiarum Libri. Fisher, Charles Dennis, editor. Oxford: Clarendon Press, 1911."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1351.phi004.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi004/phi1351.phi004.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Alfred John Church; William Jackson Brodribb",
+      "publisher": "MacMillan and Co.",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/perseus/phi1351/phi1351.phi004.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1351/phi004/phi1351.phi004.perseus-eng2.xml",
+      "size_bytes": 684701,
+      "checksum_sha256": "c8599cd9db804198bb020ffae2b0fc89030f3df5c33751cb778d674d4e2c90e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The History of Tacitus. Tacitus, Cornelius; Church, Alfred John and Brodribb, William Jackson, translators. London, MacMillan and Co., 1864. (Modern Library 1942 reprint)."
+    }
+  ]
+}

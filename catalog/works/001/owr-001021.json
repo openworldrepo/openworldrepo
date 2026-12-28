@@ -1,0 +1,70 @@
+{
+  "id": "owr-001021",
+  "slug": "athenagoras-legatio-sive-supplicatio-pro-christianis",
+  "title": {
+    "canonical": "Legatio sive Supplicatio pro Christianis",
+    "la": "Legatio sive Supplicatio pro Christianis"
+  },
+  "author": {
+    "canonical": "Athenagoras"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century",
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1205.tlg001.perseus-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1205/tlg001/tlg1205.tlg001.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johann Karl Theodor von Otto",
+      "publisher": "Mauke",
+      "publication_year": "1857",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1205/tlg1205.tlg001.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1205/tlg001/tlg1205.tlg001.perseus-grc1.xml",
+      "size_bytes": 154062,
+      "checksum_sha256": "c184b5ff088c84aae3d289af97e892426490c5feff95d61a9e412101c98feb18",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenagoras. Athenagorae Philosophi Atheniensis Opera (Corpus apologetarum christianorum saeculi secundi, Volume 7). Otto, Johann Karl Theodor von, editor. Jena: Mauke, 1857."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg1205.tlg001.perseus-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1205/tlg001/tlg1205.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Francis Andrew March; William Baxter Owen",
+      "publisher": "Harper and Brothers",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1205/tlg1205.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1205/tlg001/tlg1205.tlg001.perseus-grc2.xml",
+      "size_bytes": 156433,
+      "checksum_sha256": "9f1807401cf50849dd5fad2cfc40939cc85d59c9894d3c7bf8851846cb73fe27",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenagoras. Athenagoras. March, Francis Andrew; Owen, William Baxter; editors. New York: Harper and Brothers, 1876."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-002031",
+  "slug": "catenae-novum-testamentum-catena-in-epistulam-jacobi-catena-andreae",
+  "title": {
+    "canonical": "Catena In Epistulam Jacobi (Catena Andreae)",
+    "la": "Catena In Epistulam Jacobi (Catena Andreae)"
+  },
+  "author": {
+    "canonical": "Catenae (Novum Testamentum)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4102.tlg040.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4102/tlg040/tlg4102.tlg040.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "J. A. Cramer",
+      "publisher": "Oxford University Press",
+      "publication_year": "1840",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4102/tlg4102.tlg040.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4102/tlg040/tlg4102.tlg040.1st1K-grc1.xml",
+      "size_bytes": 150804,
+      "checksum_sha256": "cc0e7eeea917f9d5e6a2f420c22caffa47dc0a8685c767321dbc06d3acda590c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Catenae (Novum Testamentum). Catenae Graecorum Patrum in Novum Testamentum, Vol 8. Cramer, John Anthony, editor. Oxford: Oxford University Pres, 1840."
+    }
+  ]
+}

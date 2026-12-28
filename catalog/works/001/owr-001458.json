@@ -1,0 +1,70 @@
+{
+  "id": "owr-001458",
+  "slug": "alexander-of-aphrodisias-quaestiones",
+  "title": {
+    "canonical": "Quaestiones",
+    "la": "Quaestiones"
+  },
+  "author": {
+    "canonical": "Alexander of Aphrodisias"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0732.tlg012.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0732/tlg012/tlg0732.tlg012.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ivo Bruns",
+      "publisher": "Reimer",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0732/tlg0732.tlg012.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0732/tlg012/tlg0732.tlg012.1st1K-grc1.xml",
+      "size_bytes": 823075,
+      "checksum_sha256": "b624c725c33a4445e499d05d00746ba33c422bce1949053a26304a3d3408deb4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Alexander of Aphrodisias. Alexandri Aphrodisiensis Praeter Commentaria Scripta Minora, Pars 2. (Supplementum Aristotelicum, Volume 2. 2). Bruns, Ivo, editor. Berlin: Reimer, 1892."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0732.tlg012.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0732/tlg012/tlg0732.tlg012.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ivo Bruns",
+      "publisher": "Reimer",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0732/tlg0732.tlg012.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0732/tlg012/tlg0732.tlg012.1st1K-grc2.xml",
+      "size_bytes": 51423,
+      "checksum_sha256": "1c7236470628eb0be4323bd31e434f28607fc3e7d605ff382f3c36584b0647b3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Alexander of Aphrodisias. Alexandri Aphrodisiensis Praeter Commentaria Scripta Minora, Pars 2. (Supplementum Aristotelicum, Volume 2. 2). Bruns, Ivo, editor. Berlin: Reimer, 1892. Digitized by Digital Corpus for Graeco-Arabic Studies Project."
+    }
+  ]
+}

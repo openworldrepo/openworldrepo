@@ -1,0 +1,359 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openworldrepo.com/schema/item.schema.json",
+  "title": "Work record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "author",
+    "category",
+    "region",
+    "original_language",
+    "languages",
+    "relations",
+    "sources"
+  ],
+  "$defs": {
+    "lang": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}$"
+    },
+    "names": {
+      "type": "object",
+      "required": [
+        "canonical"
+      ],
+      "properties": {
+        "canonical": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "patternProperties": {
+        "^[a-z]{2,3}$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "type",
+        "format",
+        "language",
+        "license",
+        "commercial_use",
+        "redistribution"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "enum": [
+            "primary",
+            "secondary"
+          ]
+        },
+        "upstream_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "upstream_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "upstream_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://"
+        },
+        "type": {
+          "enum": [
+            "text",
+            "media"
+          ]
+        },
+        "format": {
+          "enum": [
+            "TEI",
+            "txt",
+            "md",
+            "json",
+            "jsonl",
+            "xml",
+            "csv",
+            "pdf",
+            "jpg",
+            "png",
+            "iiif",
+            "mp3",
+            "mp4"
+          ]
+        },
+        "language": {
+          "$ref": "#/$defs/lang"
+        },
+        "editor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication_year": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "volumes": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(text|media)/"
+        },
+        "external_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[^/]+$"
+          }
+        },
+        "size_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "checksum_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "fetched_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "edition_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uncorrected_ocr": {
+          "type": "boolean"
+        },
+        "commercial_use": {
+          "enum": [
+            true,
+            false,
+            "unknown"
+          ]
+        },
+        "redistribution": {
+          "enum": [
+            true,
+            false,
+            "unknown"
+          ]
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "path"
+          ],
+          "properties": {
+            "path": {
+              "type": "string"
+            }
+          }
+        },
+        {
+          "required": [
+            "external_url"
+          ],
+          "properties": {
+            "external_url": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^owr-\\d{6}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": {
+      "$ref": "#/$defs/names"
+    },
+    "author": {
+      "$ref": "#/$defs/names"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "author_dates": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "author_century": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": -40,
+      "maximum": 21,
+      "not": {
+        "const": 0
+      }
+    },
+    "category": {
+      "enum": [
+        "scripture",
+        "religion",
+        "philosophy",
+        "history",
+        "biography",
+        "geography",
+        "law",
+        "politics",
+        "military",
+        "poetry",
+        "drama",
+        "narrative",
+        "oratory",
+        "letters",
+        "language",
+        "mathematics",
+        "astronomy",
+        "medicine",
+        "science",
+        "music",
+        "other"
+      ]
+    },
+    "region": {
+      "enum": [
+        "mediterranean",
+        "near-east",
+        "africa",
+        "europe",
+        "central-asia",
+        "south-asia",
+        "east-asia",
+        "southeast-asia",
+        "north-america",
+        "central-america",
+        "south-america",
+        "oceania"
+      ]
+    },
+    "original_language": {
+      "$ref": "#/$defs/lang"
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/lang"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "target"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "commentary_on",
+              "abridgement_of",
+              "translation_of",
+              "selection_from",
+              "based_on"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^owr-\\d{6}$"
+          }
+        }
+      }
+    },
+    "generated": {
+      "type": "boolean"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    }
+  }
+}

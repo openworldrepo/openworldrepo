@@ -1,0 +1,93 @@
+{
+  "id": "owr-000391",
+  "slug": "menander-sententiae-corresponds-to-version-men-ar-i-greek",
+  "title": {
+    "canonical": "Sententiae (corresponds to version Men Ar I) (Greek)",
+    "en": "Sententiae (corresponds to version Men Ar I) (Greek)"
+  },
+  "author": {
+    "canonical": "Menander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0541.tlg042.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0541/tlg042/tlg0541.tlg042.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Manfred Ullmann",
+      "publisher": "Kommissionsverlag Franz Steiner",
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0541/tlg0541.tlg042.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0541/tlg042/tlg0541.tlg042.1st1K-grc1.xml",
+      "size_bytes": 82331,
+      "checksum_sha256": "174aa93b5f46fc85d920143993b1376e3896c5cc396ca022da389b0ae839006e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "pseudo-Menander. Die arabische Überlieferung der sogenannten Menandersentenzen. Ullmann, Manfred, editor. Wiesbaden: Kommissionsverlag Franz Steiner, 1961."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0541.tlg042.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0541/tlg042/tlg0541.tlg042.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Manfred Ullmann",
+      "publisher": "Kommissionsverlag Franz Steiner",
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0541/tlg0541.tlg042.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0541/tlg042/tlg0541.tlg042.1st1K-grc2.xml",
+      "size_bytes": 21485,
+      "checksum_sha256": "871e2f12e7207c613ca25558df561f43ed52279633a53d453cb0d132ff806402",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "pseudo-Menander. Die arabische Überlieferung der sogenannten Menandersentenzen. Ullmann, Manfred, editor. Wiesbaden: Kommissionsverlag Franz Steiner, 1961."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0541.tlg042.1st1K-grc3",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0541/tlg042/tlg0541.tlg042.1st1K-grc3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Manfred Ullmann",
+      "publisher": "Kommissionsverlag Franz Steiner",
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0541/tlg0541.tlg042.1st1K-grc3.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0541/tlg042/tlg0541.tlg042.1st1K-grc3.xml",
+      "size_bytes": 9248,
+      "checksum_sha256": "c94eb9aa11da243e49dda767217b93d8784e431f19abe0f0c1e97c53ddf03c40",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "pseudo-Menander. Die arabische Überlieferung der sogenannten Menandersentenzen. Ullmann, Manfred, editor. Wiesbaden: Kommissionsverlag Franz Steiner, 1961."
+    }
+  ]
+}

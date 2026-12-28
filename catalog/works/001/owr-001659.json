@@ -1,0 +1,47 @@
+{
+  "id": "owr-001659",
+  "slug": "eutropius-breviarium-historiae-romanae",
+  "title": {
+    "canonical": "Breviarium historiae romanae",
+    "la": "Breviarium historiae romanae"
+  },
+  "author": {
+    "canonical": "Eutropius"
+  },
+  "aliases": [],
+  "author_dates": "4th cent",
+  "author_century": 4,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "stoa0121.stoa001.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/stoa0121/stoa001/stoa0121.stoa001.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hans Droysen",
+      "publisher": "Weidmann",
+      "publication_year": "1879",
+      "volumes": null,
+      "path": "text/first1kgreek/stoa0121/stoa0121.stoa001.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/stoa0121/stoa001/stoa0121.stoa001.opp-grc1.xml",
+      "size_bytes": 365208,
+      "checksum_sha256": "401545b39ae62bc7f9a1b0818b89589e090441b3e46141a29f840fcc3a7b8057",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eutropius. Breviarium historiae romanae. Droysen, Hans, editor. Berlin: Weidmann, 1879."
+    }
+  ]
+}

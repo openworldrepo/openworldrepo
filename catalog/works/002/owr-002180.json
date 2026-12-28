@@ -1,0 +1,47 @@
+{
+  "id": "owr-002180",
+  "slug": "pseudo-galen-introductio-seu-medicus",
+  "title": {
+    "canonical": "Introductio seu medicus",
+    "la": "Introductio seu medicus"
+  },
+  "author": {
+    "canonical": "Pseudo-Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0530.tlg012.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0530/tlg012/tlg0530.tlg012.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Cnobloch",
+      "publication_year": "1827",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0530/tlg0530.tlg012.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0530/tlg012/tlg0530.tlg012.1st1K-grc1.xml",
+      "size_bytes": 295883,
+      "checksum_sha256": "a69c6845ec052e8f60f36b6e3f96b57f0f5600abf54d281730919a68e1e8688d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pseudo-Galen. Claudii Galeni Opera Omnia, Volume 14. Kühn, Karl Gottlob, editor. Leipzig: Cnobloch, 1827."
+    }
+  ]
+}

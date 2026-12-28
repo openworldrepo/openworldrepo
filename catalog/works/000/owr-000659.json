@@ -1,0 +1,47 @@
+{
+  "id": "owr-000659",
+  "slug": "horace-carmen-saeculare",
+  "title": {
+    "canonical": "Carmen Saeculare",
+    "la": "Carmen Saeculare"
+  },
+  "author": {
+    "canonical": "Horace"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0893.phi002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0893/phi002/phi0893.phi002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Paul Shorey",
+      "publisher": "Benj. H. Sanborn and Co.",
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/perseus/phi0893/phi0893.phi002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0893/phi002/phi0893.phi002.perseus-lat2.xml",
+      "size_bytes": 7857,
+      "checksum_sha256": "70f8e13e5ef8d51a49b2a3f087e6a8c85eb961e6d78e8cd4b5e42001214c832f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Horace, Odes and Epodes. Shorey, Paul,editor; Laing, Gordon Jennings, joint editor. Chicago: B.H. Sanborn and Company, 1919."
+    }
+  ]
+}

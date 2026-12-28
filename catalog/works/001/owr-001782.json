@@ -1,0 +1,47 @@
+{
+  "id": "owr-001782",
+  "slug": "libanius-declamatio-45",
+  "title": {
+    "canonical": "Declamatio 45",
+    "la": "Declamatio 45"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg00545.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00545/tlg2200.tlg00545.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg00545.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00545/tlg2200.tlg00545.opp-grc1.xml",
+      "size_bytes": 62955,
+      "checksum_sha256": "18de20a22a41319baf62251cfb71046a6257a551d8e4d885ee00e6797bf422c6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius, Declamatio 45, Libanii Opera, Vol 7, Declamationes XXXI-LI, Foerster, Teubner, 1913"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-001856",
+  "slug": "socrates-scholasticus-ecclesiastical-history",
+  "title": {
+    "canonical": "Ecclesiastical history",
+    "en": "Ecclesiastical history",
+    "la": "Historica Ecclesiastica"
+  },
+  "author": {
+    "canonical": "Socrates Scholasticus"
+  },
+  "aliases": [],
+  "author_dates": "approximately 379-approximately 440",
+  "author_century": 5,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2057.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2057/tlg002/tlg2057.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Robert Hussey; William Bright",
+      "publisher": "Oxford at the Clarendon Press",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2057/tlg2057.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2057/tlg002/tlg2057.tlg002.1st1K-grc1.xml",
+      "size_bytes": 1690680,
+      "checksum_sha256": "97048fbc2fff88b0c0b84eb0fe356be64a2f8394268d320c4e7d9d4f4f1da851",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Socrates Scholasticus. Socrates' Ecclesiastical history. Hussey, Robert, editor; Bright, William, editor. Oxford: Clarendon, 1893."
+    }
+  ]
+}

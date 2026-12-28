@@ -1,0 +1,47 @@
+{
+  "id": "owr-001501",
+  "slug": "origen-fragmenta-in-librum-primum-regnorum-in-catenis-de-samuelis-et-regnorum",
+  "title": {
+    "canonical": "Fragmenta in Librum Primum Regnorum (In Catenis de Samuelis et Regnorum)",
+    "la": "Fragmenta in Librum Primum Regnorum (In Catenis de Samuelis et Regnorum)"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg014.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg014/tlg2042.tlg014.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg014.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg014/tlg2042.tlg014.opp-grc1.xml",
+      "size_bytes": 48885,
+      "checksum_sha256": "abd71fc32413a1590633867dbd4d0a00a62080658a7e0dfc7268896735280c82",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenes Werke, Volume 3. Klostermann, Erich, editor. Leipzig: Hinrichs, 1901."
+    }
+  ]
+}

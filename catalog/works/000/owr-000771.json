@@ -1,0 +1,47 @@
+{
+  "id": "owr-000771",
+  "slug": "martial-epigrammata",
+  "title": {
+    "canonical": "Epigrammata",
+    "la": "Epigrammata"
+  },
+  "author": {
+    "canonical": "Martial"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1294.phi002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1294/phi002/phi1294.phi002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Wilhelm Heraeus",
+      "publisher": "Teubner",
+      "publication_year": "1925",
+      "volumes": null,
+      "path": "text/perseus/phi1294/phi1294.phi002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1294/phi002/phi1294.phi002.perseus-lat2.xml",
+      "size_bytes": 960064,
+      "checksum_sha256": "ed25741b55fb4d7ded9fd6b1429b355db28396d963abf6e342d4e8d948268b71",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Martial. M. Valerii Martialis Epigrammata. Heraeus, Wilhelm, editor; Borovskij, Jacobus, editor. Stuttgart: Teubner, 1925. Reprinted with corrections in 1976."
+    }
+  ]
+}

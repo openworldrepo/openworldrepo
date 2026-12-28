@@ -1,0 +1,71 @@
+{
+  "id": "owr-000770",
+  "slug": "lucan-civil-war",
+  "title": {
+    "canonical": "Civil War",
+    "en": "Civil War"
+  },
+  "author": {
+    "canonical": "Lucan"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0917.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0917/phi001/phi0917.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Karl Hermann Weise",
+      "publisher": "G. Bassus",
+      "publication_year": "1835",
+      "volumes": null,
+      "path": "text/perseus/phi0917/phi0917.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0917/phi001/phi0917.phi001.perseus-lat2.xml",
+      "size_bytes": 648640,
+      "checksum_sha256": "19cc0df789097cff3293f32d47c4b31a2ecee214f416b092248a5a86a89e34c3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lucan. M.Annaei Lucani Pharsaliae Libri X. Weisse, Karl Hermann, editor. Leipzig: G. Bassus, 1835."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0917.phi001.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0917/phi001/phi0917.phi001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Sir Edward Ridley",
+      "publisher": "Longmans, Green, and Co.",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/perseus/phi0917/phi0917.phi001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0917/phi001/phi0917.phi001.perseus-eng2.xml",
+      "size_bytes": 857263,
+      "checksum_sha256": "82380a922d2d34837f56c93c35825d978b8300b3dd45427a049c2ca148a39242",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lucan. The Pharsalia of Lucan. Ridley, Edward, Sir, translator. New York: Longman, Green, and Company, 1905."
+    }
+  ]
+}

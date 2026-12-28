@@ -1,0 +1,47 @@
+{
+  "id": "owr-001167",
+  "slug": "justin-martyr-apologia-secunda",
+  "title": {
+    "canonical": "Apologia secunda",
+    "la": "Apologia secunda"
+  },
+  "author": {
+    "canonical": "Justin Martyr"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0645.tlg002.perseus-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0645/tlg002/tlg0645.tlg002.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Gerhard Rauschen",
+      "publisher": "P. Hanstein",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0645/tlg0645.tlg002.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0645/tlg002/tlg0645.tlg002.perseus-grc2.xml",
+      "size_bytes": 55593,
+      "checksum_sha256": "843be61b3935568075213e446d6a44be8e5a80b0cffc282ff91249fad5547425",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Justin Martyr. S. Iustini Apologiae Duae. Rauschen, Gerhard, editor. Bonn: Petri Hanstein, 1911."
+    }
+  ]
+}

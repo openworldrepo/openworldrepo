@@ -1,0 +1,45 @@
+{
+  "id": "owr-002106",
+  "slug": "narada-traditional-naradasmrti",
+  "title": {
+    "canonical": "Nāradasmṛti"
+  },
+  "author": {
+    "canonical": "Nārada (traditional)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "law",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "naradasmrti",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/naradasmrti.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Richard W. Lariviere",
+      "publisher": "Department of South Asia Regional Studies, University of Pennsylvania",
+      "publication_year": "1989",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/naradasmrti.xml",
+      "size_bytes": 374518,
+      "checksum_sha256": "965dc6e3e68c183d700b4afb83de76b4f2b44ffed1a7335f2fd6581230ed9f87",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

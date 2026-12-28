@@ -1,0 +1,47 @@
+{
+  "id": "owr-000809",
+  "slug": "ovid-fasti",
+  "title": {
+    "canonical": "Fasti",
+    "la": "Fasti"
+  },
+  "author": {
+    "canonical": "Ovid"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0959.phi007.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi007/phi0959.phi007.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Sir James George Frazer",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1931",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi007.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi007/phi0959.phi007.perseus-lat2.xml",
+      "size_bytes": 383373,
+      "checksum_sha256": "5e1de37b36682fde85fc99cd1005029611d083d61d3d62264a73e5791f0db567",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid. Ovid's Fasti. Frazer, James George, Sir, editor. Cambridge, MA; London, UK: Harvard University Press, William Heinemann, Ltd., 1931."
+    }
+  ]
+}

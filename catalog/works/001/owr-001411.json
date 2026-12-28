@@ -1,0 +1,47 @@
+{
+  "id": "owr-001411",
+  "slug": "seniores-alexandrini-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Seniores Alexandrini"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1664.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1664/tlg001/tlg1664.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Jean Baptiste Pitra",
+      "publisher": "A. Jouby et Roger",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1664/tlg1664.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1664/tlg001/tlg1664.tlg001.1st1K-grc1.xml",
+      "size_bytes": 29729,
+      "checksum_sha256": "1fcbd490add763b466f755713a2c7df4b39a221a4955f37f624833b0c00c3050",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Seniores Alexandrini. Analecta sacra spicilegio solesmensi parata, Vol. 2. Pitra, Jean Baptiste, editor. Paris: A. Jouby et Roger, 1884."
+    }
+  ]
+}

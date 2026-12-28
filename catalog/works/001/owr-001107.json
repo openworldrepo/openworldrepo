@@ -1,0 +1,47 @@
+{
+  "id": "owr-001107",
+  "slug": "galen-de-dignoscendis-pulsibus",
+  "title": {
+    "canonical": "De dignoscendis pulsibus",
+    "la": "De dignoscendis pulsibus"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg060.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg060/tlg0057.tlg060.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1824",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg060.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg060/tlg0057.tlg060.1st1K-grc1.xml",
+      "size_bytes": 507878,
+      "checksum_sha256": "0e8d535610797c0877f941bc64c9d8d0ddf64bbf24e744517e0cfab64f6712ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 8. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1824."
+    }
+  ]
+}

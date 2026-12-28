@@ -1,0 +1,71 @@
+{
+  "id": "owr-000507",
+  "slug": "euclid-elementa",
+  "title": {
+    "canonical": "Elementa",
+    "la": "Elementa"
+  },
+  "author": {
+    "canonical": "Euclid"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "mathematics",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg1799.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1799/tlg001/tlg1799.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johan Ludvig Heiberg",
+      "publisher": "Teubner",
+      "publication_year": "1883-1888",
+      "volumes": null,
+      "path": "text/perseus/tlg1799/tlg1799.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1799/tlg001/tlg1799.tlg001.perseus-grc2.xml",
+      "size_bytes": 1958663,
+      "checksum_sha256": "88f8afa683dc953e7b07240c587348bc14d58426e1c6b775201056c3f5193ad6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Euclid. Euclidis Opera omnia, Vols. 1-5. Heiberg, Johan Ludvig, editor. Leipzig: Teubner, 1883-88."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg1799.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1799/tlg001/tlg1799.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Thomas Little Heath",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/perseus/tlg1799/tlg1799.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1799/tlg001/tlg1799.tlg001.perseus-eng2.xml",
+      "size_bytes": 1848714,
+      "checksum_sha256": "78e9fabcb038807c66e744e9abf12e4d74485289cdaa6dcfc12152ad32136029",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Euclid. The Thirteen Books of Euclid's Elements, Vols. 1-3. Heath, Thomas Little, editor. Cambridge, UK: Cambridge University Press, 1908."
+    }
+  ]
+}

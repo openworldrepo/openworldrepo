@@ -1,0 +1,71 @@
+{
+  "id": "owr-001632",
+  "slug": "claudian-fescinnina-de-nuptiis-honorii-augusti",
+  "title": {
+    "canonical": "Fescinnina de nuptiis Honorii Augusti",
+    "la": "Fescinnina de nuptiis Honorii Augusti"
+  },
+  "author": {
+    "canonical": "Claudian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0089.stoa007.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa007/stoa0089.stoa007.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Maurice Platnauer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/stoa0089/stoa0089.stoa007.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa007/stoa0089.stoa007.perseus-lat2.xml",
+      "size_bytes": 12527,
+      "checksum_sha256": "c8a2abb6babc95e65954745380570ff40ec569f276949bad4f79eec13b12a050",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudian, Volume 1. Platnauer, Maurice, editor. Harvard University Press: Cambridge, MA; London, England, 1922."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0089.stoa007.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa007/stoa0089.stoa007.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Maurice Platnauer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/stoa0089/stoa0089.stoa007.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa007/stoa0089.stoa007.perseus-eng1.xml",
+      "size_bytes": 9264,
+      "checksum_sha256": "bb6cb4342574c2e3557a724e36c99cdb9c3b273b3420af904b99d8fdc9cf0081",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudian, Volume 1. Platnauer, Maurice, translator. Harvard University Press: Cambridge, MA; London, England, 1922."
+    }
+  ]
+}

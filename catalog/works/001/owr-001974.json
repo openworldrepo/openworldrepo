@@ -1,0 +1,47 @@
+{
+  "id": "owr-001974",
+  "slug": "anonymi-in-aristotelis-artem-rhetoricam-fragmentum-commentarii-in-aristotelis-rhetorica",
+  "title": {
+    "canonical": "Fragmentum commentarii in Aristotelis rhetorica",
+    "la": "Fragmentum commentarii in Aristotelis rhetorica"
+  },
+  "author": {
+    "canonical": "Anonymi in Aristotelis Artem Rhetoricam"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4026.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4026/tlg002/tlg4026.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugo Rabe",
+      "publisher": "Typ. et impensis G. Reimeri",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4026/tlg4026.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4026/tlg002/tlg4026.tlg002.1st1K-grc1.xml",
+      "size_bytes": 33093,
+      "checksum_sha256": "e8a6d103ab462ca862aa178ba7c478beb33b35e0c97a02519c6c6c872e8f6c7c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymi in Aristotelis Artem Rhetoricam. Anonymi et Stephani in Artem Rhetoricam Commentaria. Commentaria in Aristotelem graeca, Vol. 21, part 2. Rabe, Hugo, editor. Berlin: Typ. et impensis G. Reimeri, 1896."
+    }
+  ]
+}

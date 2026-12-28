@@ -1,0 +1,47 @@
+{
+  "id": "owr-000934",
+  "slug": "apollonius-dyscolus-de-adverbiis",
+  "title": {
+    "canonical": "De adverbiis",
+    "la": "De adverbiis"
+  },
+  "author": {
+    "canonical": "Apollonius Dyscolus"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century",
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0082.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0082/tlg002/tlg0082.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Schneider",
+      "publisher": "Leipzig",
+      "publication_year": "1878",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0082/tlg0082.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0082/tlg002/tlg0082.tlg002.1st1K-grc1.xml",
+      "size_bytes": 469251,
+      "checksum_sha256": "8984f43f6e774619da19e0ff4a547e78d05dec5e3498694f6c1d273cc02ba198",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apollonius Dyscolus. Apollonii Dyscoli Quae supersunt. Vol. 1.1. (Grammatici Graeci, Volume 2.1). Schneider, Richard; Uhlig, Gustav, editors. Leipzig: Teubner, 1878."
+    }
+  ]
+}

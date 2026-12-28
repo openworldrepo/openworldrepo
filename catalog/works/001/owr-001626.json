@@ -1,0 +1,71 @@
+{
+  "id": "owr-001626",
+  "slug": "claudian-carminum-minorum-corpusculum",
+  "title": {
+    "canonical": "Carminum minorum corpusculum",
+    "la": "Carminum minorum corpusculum"
+  },
+  "author": {
+    "canonical": "Claudian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0089.stoa001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa001/stoa0089.stoa001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Maurice Platnauer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/stoa0089/stoa0089.stoa001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa001/stoa0089.stoa001.perseus-lat2.xml",
+      "size_bytes": 118708,
+      "checksum_sha256": "96a06e2f76339d8e7d0bc0dac5570f72c0320f1f731a95acd8379ba2bde73905",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudian, Volume 2. Platnauer, Maurice, editor. Harvard University Press: Cambridge, MA; London, England, 1922."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0089.stoa001.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa001/stoa0089.stoa001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Maurice Platnauer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/stoa0089/stoa0089.stoa001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa001/stoa0089.stoa001.perseus-eng1.xml",
+      "size_bytes": 92724,
+      "checksum_sha256": "5d626a7037dc703628ad194e9aea6c6850578a2e137dbd79fd4c40a9924616a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudian, Volume 2. Platnauer, Maurice, translator. Harvard University Press: Cambridge, MA; London, England, 1922."
+    }
+  ]
+}

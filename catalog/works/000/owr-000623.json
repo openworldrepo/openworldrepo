@@ -1,0 +1,47 @@
+{
+  "id": "owr-000623",
+  "slug": "cicero-marcus-tullius-academica",
+  "title": {
+    "canonical": "Academica",
+    "la": "Academica"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi045.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi045/phi0474.phi045.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Otto Plasberg",
+      "publisher": "Teubner",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi045.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi045/phi0474.phi045.perseus-lat2.xml",
+      "size_bytes": 91763,
+      "checksum_sha256": "9becfc13afb68712f0eafd2f8b5f967ad82a4bfd18c7f3f35b6aa2ab6e845ec8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tulli Ciceronis. Academicorum reliquiae cum Lucullo. Plasberg, Otto, editor. Leipzig: Teubner, 1922."
+    }
+  ]
+}

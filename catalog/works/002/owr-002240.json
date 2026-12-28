@@ -1,0 +1,46 @@
+{
+  "id": "owr-002240",
+  "slug": "theophylactus-quae-theopylacti-pro-d-cyrilli-commentariis-dedit-cod-b-hic-dedimus",
+  "title": {
+    "canonical": "Quae Theopylacti, Pro D. Cyrilli Commentariis Dedit Cod. B, Hic Dedimus"
+  },
+  "author": {
+    "canonical": "Theophylactus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg3129.ogl001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg3129/ogl001/tlg3129.ogl001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Philip Edward Pusey",
+      "publisher": "Clarendon",
+      "publication_year": "1868",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg3129/tlg3129.ogl001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg3129/ogl001/tlg3129.ogl001.1st1K-grc1.xml",
+      "size_bytes": 18917,
+      "checksum_sha256": "dc190859a6ae3179e59307ea98d6b033478bbecc9197dff60e8974a65ef2e77e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theophylatcus. Cyrilli Archiepiscopi Alexandrini In XII Prophetas, Vol 2. Pusey, Philip Edward, editor. Oxford: Clarendon Press, 1868."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-001373",
+  "slug": "plutarch-consolatio-ad-uxorem",
+  "title": {
+    "canonical": "Consolatio Ad Uxorem",
+    "la": "Consolatio Ad Uxorem"
+  },
+  "author": {
+    "canonical": "Plutarch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0007.tlg111.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg111/tlg0007.tlg111.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Grēgorios N. Vernardakēs",
+      "publisher": "Teubner",
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg111.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg111/tlg0007.tlg111.perseus-grc2.xml",
+      "size_bytes": 43648,
+      "checksum_sha256": "97652072157a053aa839246be40fd82225d5aa66781c1193d74ae9db96fa62a7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarchi Chaeronensis Moralia, Vol. IΙI. Vernardakēs, Grēgorios N., editor. Leipzig: Teubner, 1891."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0007.tlg111.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg111/tlg0007.tlg111.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "William W. Goodwin; Thomas Creech",
+      "publisher": "Little, Brown, and Company",
+      "publication_year": "1874",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg111.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg111/tlg0007.tlg111.perseus-eng2.xml",
+      "size_bytes": 22631,
+      "checksum_sha256": "ef7ba127e5519285ae82ac3ced104acd6882b0ddea7fe140e6080768e45ca27b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Morals, Vol. V. Goodwin, William W., editor; Creech, Thomas, translator. Boston: Little, Brown, and Company; Cambridge: Press of John Wilson and Son, 1874."
+    }
+  ]
+}

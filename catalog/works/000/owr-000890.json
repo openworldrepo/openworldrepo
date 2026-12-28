@@ -1,0 +1,47 @@
+{
+  "id": "owr-000890",
+  "slug": "acta-joannis-acta-joannis-recensio",
+  "title": {
+    "canonical": "Acta Joannis (recensio)",
+    "la": "Acta Joannis (recensio)"
+  },
+  "author": {
+    "canonical": "Acta Joannis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0317.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0317/tlg002/tlg0317.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Maximilian Bonnet",
+      "publisher": "Mendelssohn",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0317/tlg0317.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0317/tlg002/tlg0317.tlg002.1st1K-grc1.xml",
+      "size_bytes": 37669,
+      "checksum_sha256": "44b577edc39a98b9921ba106ebd6ec37840d1b0b019918451c1fe33ff881ff16",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Acta Joannis (recensio), Bonnet, Mendelssohn, 1898"
+    }
+  ]
+}

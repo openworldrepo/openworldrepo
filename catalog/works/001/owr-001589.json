@@ -1,0 +1,47 @@
+{
+  "id": "owr-001589",
+  "slug": "adamantius-judaeus-physiognomonica-epitome-matritensis",
+  "title": {
+    "canonical": "Physiognomonica (epitome Matritensis)",
+    "la": "Physiognomonica (epitome Matritensis)"
+  },
+  "author": {
+    "canonical": "Adamantius Judaeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0731.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0731/tlg003/tlg0731.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "Teubner",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0731/tlg0731.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0731/tlg003/tlg0731.tlg003.1st1K-grc1.xml",
+      "size_bytes": 77598,
+      "checksum_sha256": "e854ba15e0f82481b5d18205b2d5a127a349dea23e9814599038b670097c3cfc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Adamantius, Scriptores physiognomonici Graeci et Latini, Volume 1 Foerster, Teubner, 1893"
+    }
+  ]
+}

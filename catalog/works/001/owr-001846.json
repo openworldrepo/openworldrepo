@@ -1,0 +1,47 @@
+{
+  "id": "owr-001846",
+  "slug": "jerome-saint-epistolae",
+  "title": {
+    "canonical": "Epistolae",
+    "la": "Epistolae"
+  },
+  "author": {
+    "canonical": "Jerome, Saint"
+  },
+  "aliases": [],
+  "author_dates": "d. 419 or 20",
+  "author_century": 5,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0162.stoa004.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0162/stoa004/stoa0162.stoa004.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "F.A. Wright",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1933",
+      "volumes": null,
+      "path": "text/perseus/stoa0162/stoa0162.stoa004.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0162/stoa004/stoa0162.stoa004.perseus-lat2.xml",
+      "size_bytes": 349281,
+      "checksum_sha256": "35c4aa28c44cc2d2a4cd1efa9f7c7fd5361b58e6cfbf6a5cf8b55cd9183f4f05",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Jerome, Saint. Select Letters of St. Jerome. Wright, F. A. (Frederick Adam), editor. Cambridge, MA; London: Harvard University Press, William Heinemann Ltd, 1933 (printing)."
+    }
+  ]
+}

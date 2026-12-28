@@ -1,0 +1,47 @@
+{
+  "id": "owr-001847",
+  "slug": "marcus-diaconus-vita-porphyrii-episcopi-gazensis",
+  "title": {
+    "canonical": "Vita Porphyrii episcopi Gazensis",
+    "la": "Vita Porphyrii episcopi Gazensis"
+  },
+  "author": {
+    "canonical": "Marcus Diaconus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2806.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2806/tlg001/tlg2806.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Societatis philologae bonnensis sodales",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2806/tlg2806.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2806/tlg001/tlg2806.tlg001.1st1K-grc1.xml",
+      "size_bytes": 337565,
+      "checksum_sha256": "73792b5f563df090d9dfa38df0b1fb56cba0af520e72e669b30093f97b3e5ae9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Marcus Diaconus. Vita Porphyrii episcopi Gazensis. Societatis philologae bonnensis sodales, editor. Leipzig: Teubner, 1895."
+    }
+  ]
+}

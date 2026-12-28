@@ -1,0 +1,47 @@
+{
+  "id": "owr-002047",
+  "slug": "demetrius-of-phaleron-libro-de-elocutione",
+  "title": {
+    "canonical": "Libro de Elocutione",
+    "la": "Libro de Elocutione"
+  },
+  "author": {
+    "canonical": "Demetrius of Phaleron"
+  },
+  "aliases": [],
+  "author_dates": "b. 350 B.C",
+  "author_century": null,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0613.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0613/tlg001/tlg0613.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Rhys Roberts",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/perseus/tlg0613/tlg0613.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0613/tlg001/tlg0613.tlg001.perseus-grc2.xml",
+      "size_bytes": 240608,
+      "checksum_sha256": "acc17342f93f23d9d6e2f84edb103fcc524162a31ad93e300fae388839b8f458",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demetrius of Phaleron (attributed). Demetrius On Style. Robert, William Rhys Roberts, editor. Cambridge, UK: Cambridge University Press, 1902"
+    }
+  ]
+}

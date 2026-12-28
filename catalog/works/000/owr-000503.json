@@ -1,0 +1,47 @@
+{
+  "id": "owr-000503",
+  "slug": "epicurus-epistula-ad-pythoclem",
+  "title": {
+    "canonical": "Epistula ad Pythoclem",
+    "la": "Epistula ad Pythoclem"
+  },
+  "author": {
+    "canonical": "Epicurus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0537.tlg011.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0537/tlg011/tlg0537.tlg011.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Peter von der Mühll",
+      "publisher": "Teubner",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0537/tlg0537.tlg011.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0537/tlg011/tlg0537.tlg011.1st1K-grc1.xml",
+      "size_bytes": 48570,
+      "checksum_sha256": "7f7343138ee37101b4fb703df7ba0d94f77aeed10b25f2108c463b41fb370848",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Epicurus. Epicuri epistulae tres et ratae sententiae a Laertio Diogene Servatae. von der Mühll, Peter, editor. Leipzig: Teubner, 1922."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001170",
+  "slug": "lesbonax-rhetorician-protrepticus-a",
+  "title": {
+    "canonical": "Protrepticus A",
+    "la": "Protrepticus A"
+  },
+  "author": {
+    "canonical": "Lesbonax (Rhetorician)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0649.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0649/tlg002/tlg0649.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Kiehr",
+      "publisher": "Dumont-Schauberg",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0649/tlg0649.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0649/tlg002/tlg0649.tlg002.1st1K-grc1.xml",
+      "size_bytes": 22941,
+      "checksum_sha256": "8eb9ec1f8060b90e5c39fa519cac6881c672e6ebba3ccbfc4ff5af2d086d1f0b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lesbonax. Lesbonactis sophistae quae supersunt. Kiehr, Friedrich, editor. Strasbourg: Dumont-Schauberg, 1906."
+    }
+  ]
+}

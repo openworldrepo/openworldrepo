@@ -1,0 +1,71 @@
+{
+  "id": "owr-001863",
+  "slug": "agathias-scholasticus-historiae",
+  "title": {
+    "canonical": "Historiae",
+    "la": "Historiae"
+  },
+  "author": {
+    "canonical": "Agathias Scholasticus"
+  },
+  "aliases": [],
+  "author_dates": "d. 582",
+  "author_century": 6,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4024.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4024/tlg001/tlg4024.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "B.G. Niebuhr",
+      "publisher": "Weber",
+      "publication_year": "1828",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4024/tlg4024.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4024/tlg001/tlg4024.tlg001.1st1K-grc1.xml",
+      "size_bytes": 985964,
+      "checksum_sha256": "f0da33f5ba19058eb8ac14d21808537a3e7a975bedd0ff0c93f0c9466994c10b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Agathias Scholasticus. Agathiae Myrinaei historiarum libri quinque Corpus Scriptorum Historiae Byzantinae, Volume 1. Niebuhr, Barthold Georg, editor. Bonn: Weber, 1828."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg4024.tlg001.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4024/tlg001/tlg4024.tlg001.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "B.G. Niebuhr",
+      "publisher": "Weber",
+      "publication_year": "1828",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4024/tlg4024.tlg001.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4024/tlg001/tlg4024.tlg001.1st1K-lat1.xml",
+      "size_bytes": 427234,
+      "checksum_sha256": "856d2adba12e794d007e816e48c7f2ddf096b3b2cbc2978d25de5c1f5e8ccee0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Agathias Scholasticus. Agathiae Myrinaei historiarum libri quinque Corpus Scriptorum Historiae Byzantinae, Volume 1. Niebuhr, Barthold Georg, editor. Bonn: Weber, 1828."
+    }
+  ]
+}

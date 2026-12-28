@@ -1,0 +1,70 @@
+{
+  "id": "owr-001474",
+  "slug": "hippolytus-refutatio-omnium-haeresium-philosophumena",
+  "title": {
+    "canonical": "Refutatio Omnium Haeresium (= Philosophumena)",
+    "la": "Refutatio Omnium Haeresium (= Philosophumena)"
+  },
+  "author": {
+    "canonical": "Hippolytus"
+  },
+  "aliases": [],
+  "author_dates": "approximately 170-235 or 236",
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2115.tlg060.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2115/tlg060/tlg2115.tlg060.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Paul Wendland",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2115/tlg2115.tlg060.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2115/tlg060/tlg2115.tlg060.opp-grc1.xml",
+      "size_bytes": 1435354,
+      "checksum_sha256": "b776bd7c959d29622bec41550929590a400d05b7cdc9ef7e6d08798421686255",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippolytus. Hippolytus Werke, Volume 3. Wendland, Paul, editor. Leipizg: Hinrichs, 1916."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2115.tlg060.perseus-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2115/tlg060/tlg2115.tlg060.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ludwig Duncker; F.G. Schneidewin",
+      "publisher": "Dieterich",
+      "publication_year": "1859",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2115/tlg2115.tlg060.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2115/tlg060/tlg2115.tlg060.perseus-grc1.xml",
+      "size_bytes": 954059,
+      "checksum_sha256": "52086a791b1b64bea7943316995c035fd3f477f60c8158ec2b39e69e42e16cd5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippolytus. Refutationis omnium haeresium librorum decem quae supersunt. Duncker, Ludwig, editor; Schneidewin, F.G., editor. Göttingen: Dieterich, 1859."
+    }
+  ]
+}

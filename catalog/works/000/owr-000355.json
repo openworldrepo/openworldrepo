@@ -1,0 +1,71 @@
+{
+  "id": "owr-000355",
+  "slug": "lysias-on-the-murder-of-eratosthenes",
+  "title": {
+    "canonical": "On the Murder of Eratosthenes",
+    "en": "On the Murder of Eratosthenes"
+  },
+  "author": {
+    "canonical": "Lysias"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0540.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg001/tlg0540.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "W.R.M. Lamb",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1930",
+      "volumes": null,
+      "path": "text/perseus/tlg0540/tlg0540.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg001/tlg0540.tlg001.perseus-grc2.xml",
+      "size_bytes": 47969,
+      "checksum_sha256": "d730eca2f85401bf962ccb38ac60bf1b1471e5452d4f115ec7abc61e6b565eb2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lysias. Lamb, W.R.M., editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1930."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0540.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg001/tlg0540.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "W.R.M. Lamb",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1930",
+      "volumes": null,
+      "path": "text/perseus/tlg0540/tlg0540.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg001/tlg0540.tlg001.perseus-eng2.xml",
+      "size_bytes": 26795,
+      "checksum_sha256": "78058321df84008d3e1775d012be08186256f2209bf6876dcb766f3e6dbfd22b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lysias. Lamb, W.R.M., translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1930."
+    }
+  ]
+}

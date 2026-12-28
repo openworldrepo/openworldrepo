@@ -1,0 +1,71 @@
+{
+  "id": "owr-001275",
+  "slug": "plutarch-caius-marcius-coriolanus",
+  "title": {
+    "canonical": "Caius Marcius Coriolanus",
+    "en": "Caius Marcius Coriolanus"
+  },
+  "author": {
+    "canonical": "Plutarch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0007.tlg016.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg016/tlg0007.tlg016.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg016.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg016/tlg0007.tlg016.perseus-grc2.xml",
+      "size_bytes": 152340,
+      "checksum_sha256": "690ba99cb21655d9492b2d20dfe095051cab93b1ba61450b848b37dc85e07689",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. IV. Perrin, Bernadotte, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1916."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0007.tlg016.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg016/tlg0007.tlg016.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg016.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg016/tlg0007.tlg016.perseus-eng2.xml",
+      "size_bytes": 120774,
+      "checksum_sha256": "6a71940b6505349bccfe96d54abd1d6e43fa52000a6e245e1dd48a7fde7005a2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. IV. Perrin, Bernadotte, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1916."
+    }
+  ]
+}

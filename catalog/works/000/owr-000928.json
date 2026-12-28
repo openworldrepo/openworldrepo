@@ -1,0 +1,47 @@
+{
+  "id": "owr-000928",
+  "slug": "alexander-numenius-de-figuris",
+  "title": {
+    "canonical": "De Figuris",
+    "la": "De Figuris"
+  },
+  "author": {
+    "canonical": "Alexander Numenius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0594.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0594/tlg002/tlg0594.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leonhard von Spengel",
+      "publisher": "Teubner",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0594/tlg0594.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0594/tlg002/tlg0594.tlg002.1st1K-grc1.xml",
+      "size_bytes": 96687,
+      "checksum_sha256": "f8c024527e240d66fba764bc36143c6d6de8a76060ff81bb438b530fc20a7116",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Alexander Numenius. Rhetores Graeci, Vol. 3. Spengel, Leonhard von, editor. Leipzig: Teubner, 1856."
+    }
+  ]
+}

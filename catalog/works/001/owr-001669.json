@@ -1,0 +1,47 @@
+{
+  "id": "owr-001669",
+  "slug": "iamblichus-protrepticus",
+  "title": {
+    "canonical": "Protrepticus",
+    "la": "Protrepticus"
+  },
+  "author": {
+    "canonical": "Iamblichus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 250-ca. 330",
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2023.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2023/tlg002/tlg2023.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ermenegildo Pistelli",
+      "publisher": "Teubner",
+      "publication_year": "1888",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2023/tlg2023.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2023/tlg002/tlg2023.tlg002.1st1K-grc1.xml",
+      "size_bytes": 464595,
+      "checksum_sha256": "d00fbfaa2f418d584cbafaf89d02366bbf7b0563977e43cc83cd2f690bfc1da5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Iamblichus. Protrepticus. Pistelli, Ermenegildo, editor. Leipzig: Teubner, 1888."
+    }
+  ]
+}

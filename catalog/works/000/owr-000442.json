@@ -1,0 +1,47 @@
+{
+  "id": "owr-000442",
+  "slug": "theophrastus-characters",
+  "title": {
+    "canonical": "Characters",
+    "en": "Characters"
+  },
+  "author": {
+    "canonical": "Theophrastus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0093.tlg009.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0093/tlg009/tlg0093.tlg009.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Diels",
+      "publisher": "Clarendon Press",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/perseus/tlg0093/tlg0093.tlg009.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0093/tlg009/tlg0093.tlg009.perseus-grc2.xml",
+      "size_bytes": 139011,
+      "checksum_sha256": "98578987a268b695969a8ef52f8502a17437371edf83f0d0567ad0fb3736c82a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theophrastus. Characteres. Diels, Hermann, editor. Oxford: Clarendon Press, 1909."
+    }
+  ]
+}

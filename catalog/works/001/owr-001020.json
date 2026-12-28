@@ -1,0 +1,45 @@
+{
+  "id": "owr-001020",
+  "slug": "asvaghosa-buddhacarita",
+  "title": {
+    "canonical": "Buddhacarita"
+  },
+  "author": {
+    "canonical": "Aśvaghoṣa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "poetry",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "asvaghosa-buddhacarita",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/asvaghosa-buddhacarita.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "E. H. Johnston",
+      "publisher": "Baptist Mission Press",
+      "publication_year": "1935",
+      "volumes": null,
+      "path": "text/sarit/asvaghosa-buddhacarita.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/asvaghosa-buddhacarita.xml",
+      "size_bytes": 287924,
+      "checksum_sha256": "60da18bf9628804ff28014df67fc61d6cf69a7fbe96ad8835fab95a6e2fe7e4b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

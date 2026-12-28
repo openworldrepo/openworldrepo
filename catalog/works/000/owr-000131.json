@@ -1,0 +1,47 @@
+{
+  "id": "owr-000131",
+  "slug": "antisthenes-odysseus",
+  "title": {
+    "canonical": "Odysseus",
+    "en": "Odysseus"
+  },
+  "author": {
+    "canonical": "Antisthenes"
+  },
+  "aliases": [],
+  "author_dates": "ca. 445-ca. 360 B.C",
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0591.1st1K002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0591/1st1K002/tlg0591.1st1K002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Blass",
+      "publisher": "Teubner",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0591/tlg0591.1st1K002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0591/1st1K002/tlg0591.1st1K002.1st1K-grc1.xml",
+      "size_bytes": 15193,
+      "checksum_sha256": "abcf2036b2b0c625fbc326f4e62ac128fdada97759d0d260804ba7bc7ea83989",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Antisthenes. Antiphontis orationes et fragmenta adiunctis Gorgiae, Antisthenis, Alcidamantis declamationibus. Blass, Friedrich, editor. Leipzig: Teubner, 1908."
+    }
+  ]
+}

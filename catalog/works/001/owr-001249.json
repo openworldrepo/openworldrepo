@@ -1,0 +1,47 @@
+{
+  "id": "owr-001249",
+  "slug": "nicomachus-of-gerasa-harmonicum-enchiridion",
+  "title": {
+    "canonical": "Harmonicum enchiridion",
+    "la": "Harmonicum enchiridion"
+  },
+  "author": {
+    "canonical": "Nicomachus of Gerasa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "music",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0358.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0358/tlg002/tlg0358.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl von Jan",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0358/tlg0358.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0358/tlg002/tlg0358.tlg002.1st1K-grc1.xml",
+      "size_bytes": 87713,
+      "checksum_sha256": "2f648bb6caa3d4f8695253fdbef3d09b38cae8a809e475d968755f211ea173cf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Nicomachus of Gerasa. Musici Scriptores Graeci. Jan, Karl von, editor. Leipzig: Teubner, 1895."
+    }
+  ]
+}

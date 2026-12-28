@@ -1,0 +1,71 @@
+{
+  "id": "owr-000121",
+  "slug": "sophocles-ichneutae",
+  "title": {
+    "canonical": "Ichneutae",
+    "la": "Ichneutae"
+  },
+  "author": {
+    "canonical": "Sophocles"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0011.tlg008.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg008/tlg0011.tlg008.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Arthur S. Hunt",
+      "publisher": "Egypt Exploration Fund",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/perseus/tlg0011/tlg0011.tlg008.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg008/tlg0011.tlg008.perseus-grc2.xml",
+      "size_bytes": 56294,
+      "checksum_sha256": "1ec79f09dd375b2507de08b868aca76263a5c1c5aba3984768d45de819fd6c82",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sophocles. Oxyrhynchus Papyri, Part 9. Grenfell, Bernard P. (Bernard Pyne); Hunt, Arthur S. (Arthur Surridge), editors. London: Egypt Exploration Fund, 1912."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0011.tlg008.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Anne Mahoney",
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/perseus/tlg0011/tlg0011.tlg008.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+      "size_bytes": 43043,
+      "checksum_sha256": "e9152ee08b1807a137b29c14da9ca1139739c0c3c7b67202a42f1f4045086f25",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sophocles. Tracking Satyrs. Mahoney, Anne (Anne Elizabeth), translator."
+    }
+  ]
+}

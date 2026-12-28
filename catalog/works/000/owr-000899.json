@@ -1,0 +1,47 @@
+{
+  "id": "owr-000899",
+  "slug": "aelius-herodianus-tlg0087-tlg009",
+  "title": {
+    "canonical": "Περὶ παθῶν",
+    "grc": "Περὶ παθῶν"
+  },
+  "author": {
+    "canonical": "Aelius Herodianus"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century",
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0087.tlg009.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0087/tlg009/tlg0087.tlg009.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "August Lentz",
+      "publisher": "Teubner",
+      "publication_year": "1868",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0087/tlg0087.tlg009.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0087/tlg009/tlg0087.tlg009.1st1K-grc1.xml",
+      "size_bytes": 1070069,
+      "checksum_sha256": "03010ba155fe554d4e480bb8ebdef50f4a885adae6a680941b6972942bb3bb74",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aelius Herodianus, Περὶ παθῶν, Grammatici Graeci 3.2, Lentz, Teubner, 1868"
+    }
+  ]
+}

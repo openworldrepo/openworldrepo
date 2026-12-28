@@ -1,0 +1,47 @@
+{
+  "id": "owr-001904",
+  "slug": "chronicon-paschale-chronicon-paschale",
+  "title": {
+    "canonical": "Chronicon Paschale",
+    "la": "Chronicon Paschale"
+  },
+  "author": {
+    "canonical": "Chronicon Paschale"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 7,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2371.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2371/tlg001/tlg2371.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ludwig Dindorf",
+      "publisher": "Weber",
+      "publication_year": "1832",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2371/tlg2371.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2371/tlg001/tlg2371.tlg001.1st1K-grc1.xml",
+      "size_bytes": 2732932,
+      "checksum_sha256": "1a026cb5607be6e6b1dec3ef87f450d9c75e9bc1dec4e480c4ff2f31ddadefcb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Chronicon Paschale. Chronicon Paschale, Volume 1 (Corpus scriptorum historiae Byzantinae Volume 16). Dindorf, Ludwig, editor. Bonn: Weber, 1832."
+    }
+  ]
+}

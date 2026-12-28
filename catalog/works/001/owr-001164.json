@@ -1,0 +1,47 @@
+{
+  "id": "owr-001164",
+  "slug": "irenaeus-saint-bishop-of-lyon-fragmenta-synodicae-epistulae",
+  "title": {
+    "canonical": "Fragmenta Synodicae Epistulae.",
+    "la": "Fragmenta Synodicae Epistulae."
+  },
+  "author": {
+    "canonical": "Irenaeus, Saint, Bishop of Lyon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1447.tlg009.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1447/tlg009/tlg1447.tlg009.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Martin Joseph Routh",
+      "publisher": "Oxford University Press",
+      "publication_year": "1846",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1447/tlg1447.tlg009.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1447/tlg009/tlg1447.tlg009.1st1K-grc1.xml",
+      "size_bytes": 11299,
+      "checksum_sha256": "e4f70716bf4b2f5b8adb105c16a7bd83520cb7b1af61664fc3265f1689fb9087",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Irenaeus. Reliquiae Sacrae, Vol. 2. Routh, Martin Joseph, editor. Oxford: Oxford University Press, 1846."
+    }
+  ]
+}

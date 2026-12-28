@@ -1,0 +1,47 @@
+{
+  "id": "owr-000166",
+  "slug": "aristotle-problemata",
+  "title": {
+    "canonical": "Problemata",
+    "la": "Problemata"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg036.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Charles Ruelle",
+      "publisher": "Teubner",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg036.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg036/tlg0086.tlg036.1st1K-grc1.xml",
+      "size_bytes": 1002997,
+      "checksum_sha256": "fb56e3dc84e35bac7ef01ca049074ecf1e2fab2f538a8563b335a07e8d197c4e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Quae Feruntur Problemata Physica. Ruelle, Charles, editor. Leipzig: Teubner, 1922."
+    }
+  ]
+}

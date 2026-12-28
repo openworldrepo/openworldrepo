@@ -1,0 +1,47 @@
+{
+  "id": "owr-001685",
+  "slug": "julian-emperor-of-rome-epistolae",
+  "title": {
+    "canonical": "Epistolae",
+    "la": "Epistolae"
+  },
+  "author": {
+    "canonical": "Julian, Emperor of Rome"
+  },
+  "aliases": [],
+  "author_dates": "331-363",
+  "author_century": 4,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg2003.tlg013.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg2003/tlg013/tlg2003.tlg013.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilmer Cave Wright",
+      "publisher": "William Heinemann",
+      "publication_year": "1913-1923",
+      "volumes": null,
+      "path": "text/perseus/tlg2003/tlg2003.tlg013.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg2003/tlg013/tlg2003.tlg013.perseus-grc2.xml",
+      "size_bytes": 400408,
+      "checksum_sha256": "4dc57655b3d31083c00147d114c23373341b75604e6cb8d8689d917e0787306a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Julian. The Works of the Emperor Julian, Vol. 2-3. Wright, Wilmer Cave, editor. London: William Heinemann; New York: The Macmillan Co., 1913-1923."
+    }
+  ]
+}

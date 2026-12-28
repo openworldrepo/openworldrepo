@@ -1,0 +1,45 @@
+{
+  "id": "owr-001792",
+  "slug": "patanjali-patanjalayogasastra-yogasutra-with-bhasya",
+  "title": {
+    "canonical": "Pātañjalayogaśāstra (Yogasūtra with Bhāṣya)"
+  },
+  "author": {
+    "canonical": "Patañjali"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "patanjalayogasastra",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/patanjalayogasastra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Kāśinātha Śāstrī Āgāśe",
+      "publisher": "Ānandāśramamudraṇālaye",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/sarit/patanjalayogasastra.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/patanjalayogasastra.xml",
+      "size_bytes": 207531,
+      "checksum_sha256": "50805a578d250dccbb9a26112d26bdd04115cc895d01509da59d9b8bf7c2e9a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-001120",
+  "slug": "galen-quos-quibus-catharticis-medicamentis-et-quando-purgare-oporteat",
+  "title": {
+    "canonical": "Quos quibus catharticis medicamentis et quando purgare oporteat",
+    "la": "Quos quibus catharticis medicamentis et quando purgare oporteat"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg073.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg073/tlg0057.tlg073.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1826",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg073.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg073/tlg0057.tlg073.1st1K-grc1.xml",
+      "size_bytes": 31724,
+      "checksum_sha256": "f8697f66bb1b0387c016c9875b62c60f1126e42dcf48ad88a8000abc9c2f738f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 11. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1826."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0057.tlg073.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg073/tlg0057.tlg073.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ioannes Raeder",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg073.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg073/tlg0057.tlg073.1st1K-grc2.xml",
+      "size_bytes": 52921,
+      "checksum_sha256": "540d77416c97f7fae8c10d4effdb9342c9da7d982f7642bbfafb7542b515e5de",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Oribasii collectionum medicarum reliquiae, Volume 1.1 (Corpus medicorum Graecorum, Volume 6). Raeder, Hans, editor. Leipzig: Teubner, 1928."
+    }
+  ]
+}

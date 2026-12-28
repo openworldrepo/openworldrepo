@@ -1,0 +1,71 @@
+{
+  "id": "owr-001421",
+  "slug": "suetonius-divus-augustus",
+  "title": {
+    "canonical": "Divus Augustus",
+    "la": "Divus Augustus"
+  },
+  "author": {
+    "canonical": "Suetonius"
+  },
+  "aliases": [],
+  "author_dates": "ca. 69-ca. 122",
+  "author_century": 2,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1348.abo012.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1348/abo012/phi1348.abo012.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Maximilian Ihm",
+      "publisher": "Teubner",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/perseus/phi1348/phi1348.abo012.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1348/abo012/phi1348.abo012.perseus-lat2.xml",
+      "size_bytes": 168829,
+      "checksum_sha256": "dbd67fd55a819a76f3830059c96153d012ccb3609ec940d7ab8134711790af2f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Suetonius. De Vita Caesarum Libri VIII. Ihm, Max, editor; Leipzig: Teubner, 1908."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1348.abo012.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1348/abo012/phi1348.abo012.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Alexander Thomson",
+      "publisher": "Gebbie and Co.",
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/perseus/phi1348/phi1348.abo012.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1348/abo012/phi1348.abo012.perseus-eng2.xml",
+      "size_bytes": 240039,
+      "checksum_sha256": "0250d80605518de36005ed137af4d859c0b918eb4a312e452305287f9edc33e2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Suetonius. The Lives of the Twelve Caesars. Thomson, Alexander, M.D, translator; Reed, J.E., editor. Philadelphia: Gebbie, 1883."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001049",
+  "slug": "gaius-romanus-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Gaius Romanus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0572.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0572/tlg001/tlg0572.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Martin Joseph Routh",
+      "publisher": "Oxford University Press",
+      "publication_year": "1846",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0572/tlg0572.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0572/tlg001/tlg0572.tlg001.1st1K-grc1.xml",
+      "size_bytes": 21893,
+      "checksum_sha256": "990aec856e2a9008f49ea0cd80e4d2b808fac26f2076f7a444dc233864c40051",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gaius Romanus. Reliquiae Sacrae, Volume 2. Routh, Martin Joseph, editor. Oxford: Oxford University Press, 1846."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-000849",
+  "slug": "pliny-the-elder-naturalis-historia",
+  "title": {
+    "canonical": "Naturalis Historia",
+    "la": "Naturalis Historia"
+  },
+  "author": {
+    "canonical": "Pliny, the Elder"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0978.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Karl Friedrich Theodor Mayhoff",
+      "publisher": "Teubner",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/perseus/phi0978/phi0978.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+      "size_bytes": 13243638,
+      "checksum_sha256": "113b3df1fa7efe9fbb337fac01aec07cee474ca533386c1b6f3332fd34251c37",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pliny, the Elder, creator; Mayhoff, Karl Friedrich Theodor, 1841-1914, editor"
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0978.phi001.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0978/phi001/phi0978.phi001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "John Bostock, M.D., F.R.S.; H.T. Riley, Esq., B.A.",
+      "publisher": "Taylor and Francis, Red Lion Court, Fleet Street",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/perseus/phi0978/phi0978.phi001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0978/phi001/phi0978.phi001.perseus-eng1.xml",
+      "size_bytes": 8689047,
+      "checksum_sha256": "26854c69168ec38bae0c0e2b54a9529dfc58438142f3ebd37d161cf7a9586dbe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

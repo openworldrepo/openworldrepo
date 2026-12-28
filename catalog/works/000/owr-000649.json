@@ -1,0 +1,47 @@
+{
+  "id": "owr-000649",
+  "slug": "dionysius-of-halicarnassus-de-dinarcho",
+  "title": {
+    "canonical": "De Dinarcho",
+    "la": "De Dinarcho"
+  },
+  "author": {
+    "canonical": "Dionysius of Halicarnassus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0081.tlg009.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg009/tlg0081.tlg009.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Usener; Ludwig Radermacher",
+      "publisher": "Teubner",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/perseus/tlg0081/tlg0081.tlg009.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg009/tlg0081.tlg009.perseus-grc2.xml",
+      "size_bytes": 63279,
+      "checksum_sha256": "742b37fa7a9f0b15a05d300f2784e95beb70dbd2afbbeba2b0a085d53f0b7ae5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dionysius of Halicarnassus. Dionysii Halicarnasei Opuscula, Vol 1. Usener, Hermann; Radermacher, Ludwig, editors. Leipzig: Teubner, 1899."
+    }
+  ]
+}

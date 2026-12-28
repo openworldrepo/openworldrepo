@@ -1,0 +1,71 @@
+{
+  "id": "owr-000354",
+  "slug": "lycurgus-against-leocrates",
+  "title": {
+    "canonical": "Against Leocrates",
+    "en": "Against Leocrates"
+  },
+  "author": {
+    "canonical": "Lycurgus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 390-ca. 324 B.C",
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0034.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0034/tlg001/tlg0034.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "J. O. Burtt",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/perseus/tlg0034/tlg0034.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0034/tlg001/tlg0034.tlg001.perseus-grc2.xml",
+      "size_bytes": 227137,
+      "checksum_sha256": "dab2d5115d43f03dc88eba2e81af399af3da53c89f2779bea63f10a53500549b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lycurgus. Minor Attic Orators, Vol. 2. Burtt, J. O., editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1954 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0034.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0034/tlg001/tlg0034.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "J. O. Burtt",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/perseus/tlg0034/tlg0034.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0034/tlg001/tlg0034.tlg001.perseus-eng2.xml",
+      "size_bytes": 145090,
+      "checksum_sha256": "2d751e0a8ee468955edb2303306e1a697c09e338e86bd291a1621e36076b4af3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lycurgus. Minor Attic Orators, Vol. 2. Burtt, J. O., translator. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1954 (printing)."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-001627",
+  "slug": "claudian-de-bello-gildonico",
+  "title": {
+    "canonical": "de bello Gildonico",
+    "la": "de bello Gildonico"
+  },
+  "author": {
+    "canonical": "Claudian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0089.stoa002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa002/stoa0089.stoa002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Maurice Platnauer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/stoa0089/stoa0089.stoa002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa002/stoa0089.stoa002.perseus-lat2.xml",
+      "size_bytes": 43182,
+      "checksum_sha256": "f4e553d0eb67a7463158067e2494a07a3c9319e562990730c368f806f105f1a2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudian, Volume 1. Platnauer, Maurice, editor. Harvard University Press: Cambridge, MA; London, England, 1922."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0089.stoa002.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa002/stoa0089.stoa002.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Maurice Platnauer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/stoa0089/stoa0089.stoa002.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0089/stoa002/stoa0089.stoa002.perseus-eng1.xml",
+      "size_bytes": 36720,
+      "checksum_sha256": "281ef2975a1cec4354eb0b6bebde5e1940a5d9244144a75b2b22898aa9589905",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudian, Volume 1. Platnauer, Maurice, translator. Harvard University Press: Cambridge, MA; London, England. 1922."
+    }
+  ]
+}

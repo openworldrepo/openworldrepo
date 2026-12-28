@@ -1,0 +1,71 @@
+{
+  "id": "owr-000326",
+  "slug": "isocrates-against-lochites",
+  "title": {
+    "canonical": "Against Lochites",
+    "en": "Against Lochites"
+  },
+  "author": {
+    "canonical": "Isocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0010.tlg003.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg003/tlg0010.tlg003.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Larue Van Hook",
+      "publisher": "Harvard University Press",
+      "publication_year": "1945",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg003.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg003/tlg0010.tlg003.perseus-grc2.xml",
+      "size_bytes": 23443,
+      "checksum_sha256": "0e6ab09ebaa346b4f3b85dceaf3eb0dd3b5b45f3cf0d7b6cf2fe52470ffb71ff",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 3. Van Hook, Larue, editor. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1945 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0010.tlg003.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg003/tlg0010.tlg003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Larue Van Hook",
+      "publisher": "Harvard University Press",
+      "publication_year": "1945",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg003.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg003/tlg0010.tlg003.perseus-eng2.xml",
+      "size_bytes": 21075,
+      "checksum_sha256": "f98654dff5d9dc77765d084fc11ea6eaf3980c4164babf161d4ee97790418224",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 3. Van Hook, Larue, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1945 (printing)."
+    }
+  ]
+}

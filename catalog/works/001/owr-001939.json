@@ -1,0 +1,47 @@
+{
+  "id": "owr-001939",
+  "slug": "syntipas-narrationes-de-syntipa",
+  "title": {
+    "canonical": "Narrationes de Syntipa",
+    "la": "Narrationes de Syntipa"
+  },
+  "author": {
+    "canonical": "Syntipas"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 11,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg3118.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg3118/tlg002/tlg3118.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Michael Andreopulus; Alfred Eberhard",
+      "publisher": "Teubner",
+      "publication_year": "1872",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg3118/tlg3118.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg3118/tlg002/tlg3118.tlg002.1st1K-grc1.xml",
+      "size_bytes": 191107,
+      "checksum_sha256": "ed6a64cc41a04bc002bdc9ab767214f23fd8537f20aabda6507737d1502523c0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Syntipas. Fabulae romanenses Graece conscriptae, Volume 1. Eberhard, Alfred, editor. Leipzig: Teubner, 1872."
+    }
+  ]
+}

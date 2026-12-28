@@ -1,0 +1,47 @@
+{
+  "id": "owr-001972",
+  "slug": "anonymi-geographiae-expositio-compendiaria-geographiae-expositio-compendiaria",
+  "title": {
+    "canonical": "Geographiae expositio compendiaria",
+    "la": "Geographiae expositio compendiaria"
+  },
+  "author": {
+    "canonical": "Anonymi Geographiae Expositio Compendiaria"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0092.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0092/tlg001/tlg0092.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Müller",
+      "publisher": "Didot",
+      "publication_year": "1861",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0092/tlg0092.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0092/tlg001/tlg0092.tlg001.1st1K-grc1.xml",
+      "size_bytes": 65337,
+      "checksum_sha256": "fdb860941f50d50cf69c4687ad78693f6489db697eb92fc43d6a224e438c9dc0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymous, author; Geographi graeci minores Volumen Secundum, ed. Karl Müller; Ambroise Firmin Didot, Paris, 1861"
+    }
+  ]
+}

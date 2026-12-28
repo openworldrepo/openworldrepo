@@ -1,0 +1,47 @@
+{
+  "id": "owr-001591",
+  "slug": "athanasius-de-incarnatione-verbi",
+  "title": {
+    "canonical": "De Incarnatione Verbi",
+    "la": "De Incarnatione Verbi"
+  },
+  "author": {
+    "canonical": "Athanasius"
+  },
+  "aliases": [],
+  "author_dates": "d. 373",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2035.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg002/tlg2035.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Archibald Robertson",
+      "publisher": "David Nutt",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2035/tlg2035.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg002/tlg2035.tlg002.1st1K-grc1.xml",
+      "size_bytes": 291314,
+      "checksum_sha256": "61b8a31f75a8b503ea70f960c1ef7f0f16218c11832d262f60e4a886c32978e1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenasius of Alexandria. St. Athanasius On The Incarnation. Robertson, Archibald, editor. London: David Nutt, 1893."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000162",
+  "slug": "aristotle-physica",
+  "title": {
+    "canonical": "Physica",
+    "la": "Physica"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg031.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "W. D. Ross",
+      "publisher": "Clarendon",
+      "publication_year": "1960",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg031.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg031/tlg0086.tlg031.1st1K-grc1.xml",
+      "size_bytes": 790231,
+      "checksum_sha256": "5178b25921a9f373e4672bbb354a6b387b125f5638b0835a55b437ae34d61751",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Physica. Ross, W.D., editor. Oxford: Clarendon, 1960."
+    }
+  ]
+}

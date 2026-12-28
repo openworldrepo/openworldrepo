@@ -1,0 +1,47 @@
+{
+  "id": "owr-000769",
+  "slug": "longinus-on-the-sublime",
+  "title": {
+    "canonical": "On the Sublime",
+    "en": "On the Sublime"
+  },
+  "author": {
+    "canonical": "Longinus"
+  },
+  "aliases": [],
+  "author_dates": "1st cent",
+  "author_century": 1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0560.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0560/tlg001/tlg0560.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Rhys Roberts",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/perseus/tlg0560/tlg0560.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0560/tlg001/tlg0560.tlg001.perseus-grc2.xml",
+      "size_bytes": 205635,
+      "checksum_sha256": "af53ae2808928d4b078755987985a0d39f8311c7e9649ee894672c9ec36f6876",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Longinus. On the Sublime. Roberts, William Rhys, editor. Cambridge: Cambridge University Press, 1907."
+    }
+  ]
+}

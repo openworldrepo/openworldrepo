@@ -1,0 +1,47 @@
+{
+  "id": "owr-002093",
+  "slug": "manetho-astrologus-apotelesmatica",
+  "title": {
+    "canonical": "Apotelesmatica",
+    "la": "Apotelesmatica"
+  },
+  "author": {
+    "canonical": "Manetho Astrologus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "astronomy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2583.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2583/tlg001/tlg2583.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Koechly",
+      "publisher": "Leipzig",
+      "publication_year": "1858",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2583/tlg2583.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2583/tlg001/tlg2583.tlg001.1st1K-grc1.xml",
+      "size_bytes": 324967,
+      "checksum_sha256": "fbc0a28c1534e061b2c0a0021b4385c4f53af88463bc86d5710f23e54a90d53e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Manetho. Apotelesmaticorum qui feruntur libri VI. Koechly, Hermann, editor. Leipzig: Teubner, 1858."
+    }
+  ]
+}

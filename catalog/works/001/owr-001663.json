@@ -1,0 +1,47 @@
+{
+  "id": "owr-001663",
+  "slug": "gregory-of-nazianzus-de-filio-orat-29",
+  "title": {
+    "canonical": "De Filio (Orat. 29)",
+    "la": "De Filio (Orat. 29)"
+  },
+  "author": {
+    "canonical": "Gregory of Nazianzus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2022.tlg009.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2022/tlg009/tlg2022.tlg009.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Arthur James Mason",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2022/tlg2022.tlg009.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2022/tlg009/tlg2022.tlg009.1st1K-grc1.xml",
+      "size_bytes": 140458,
+      "checksum_sha256": "ab0299d51f23d2a2941643e956102663367609a98019d5451a0de8a19946ccf3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gregory of Nazianzus. The Five Theological Orations. Mason, Arthur James, translator. Cambridge: Cambridge University Press, 1899."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000179",
+  "slug": "aristotle-de-anima-codicis-e-fragmenta-recensionis-a-vulgata-diversae",
+  "title": {
+    "canonical": "De anima (codicis E fragmenta recensionis a vulgata diversae)",
+    "la": "De anima (codicis E fragmenta recensionis a vulgata diversae)"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg052.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "W. D. Ross",
+      "publisher": "Oxford",
+      "publication_year": "1956",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg052.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg052/tlg0086.tlg052.1st1K-grc1.xml",
+      "size_bytes": 38419,
+      "checksum_sha256": "24d7a312d2d486f5dd2e5143ea13dd862d666d16151399ab333b9eb99aee8491",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristoteles De anima. Ross, W.D., editor. Oxford: Clarendon, 1956."
+    }
+  ]
+}

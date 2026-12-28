@@ -1,0 +1,47 @@
+{
+  "id": "owr-001742",
+  "slug": "libanius-declamatio-5",
+  "title": {
+    "canonical": "Declamatio 5",
+    "la": "Declamatio 5"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg00505.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00505/tlg2200.tlg00505.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg00505.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00505/tlg2200.tlg00505.opp-grc1.xml",
+      "size_bytes": 194090,
+      "checksum_sha256": "7baa989b10fcff0b1007bc9f921b959af5385439c63dfa95d4f1b9c76ccc5181",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius, Declamatio 5, Libanii Opera, Vol V, Declamationes I-XII, Teubner, Foerster, 1909"
+    }
+  ]
+}

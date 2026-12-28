@@ -1,0 +1,47 @@
+{
+  "id": "owr-000802",
+  "slug": "onasander-strategicus",
+  "title": {
+    "canonical": "Strategicus",
+    "la": "Strategicus"
+  },
+  "author": {
+    "canonical": "Onasander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "military",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0648.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0648/tlg001/tlg0648.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Abbott Oldfather",
+      "publisher": "William Heinemann",
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/perseus/tlg0648/tlg0648.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0648/tlg001/tlg0648.tlg001.perseus-grc2.xml",
+      "size_bytes": 196129,
+      "checksum_sha256": "9d6b7ea511558719d36cf24e6f3185b6f9cf173ed3586aef1d3ea186f7c50ada",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Onasander. Aeneas Tacticus, Asclepiodotus, Onasander. Oldfather, William Abbott, editor. London: William Heinemann Ltd.; New York: G. P. Putnam's Sons, 1923 (printing)."
+    }
+  ]
+}

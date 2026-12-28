@@ -1,0 +1,45 @@
+{
+  "id": "owr-000874",
+  "slug": "seneca-lucius-annaeus-de-tranquillitate-animi",
+  "title": {
+    "canonical": "De Tranquillitate Animi"
+  },
+  "author": {
+    "canonical": "Seneca, Lucius Annaeus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 4 B.C.-65 A.D",
+  "author_century": 1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0255.stoa013.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0255/stoa013/stoa0255.stoa013.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "John William Basore",
+      "publisher": "G. P. Putnam's Sons",
+      "publication_year": "1932",
+      "volumes": null,
+      "path": "text/perseus/stoa0255/stoa0255.stoa013.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0255/stoa013/stoa0255.stoa013.perseus-lat2.xml",
+      "size_bytes": 78763,
+      "checksum_sha256": "d3485fc0651115f48fc541b459743bc7875406f3766e96861b07b416509667e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

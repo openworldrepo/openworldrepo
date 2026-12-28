@@ -1,0 +1,45 @@
+{
+  "id": "owr-001913",
+  "slug": "prajnakaragupta-pramanavarttikalankara",
+  "title": {
+    "canonical": "Pramāṇavārttikālaṅkāra"
+  },
+  "author": {
+    "canonical": "Prajñākaragupta"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "pramanavarttikalankarabhasya",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikalankarabhasya.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Rāhula Sāṅkṛtyāyana",
+      "publisher": "Kashi Prasad Jayaswal Research Institute",
+      "publication_year": "1953",
+      "volumes": null,
+      "path": "text/sarit/pramanavarttikalankarabhasya.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikalankarabhasya.xml",
+      "size_bytes": 4776954,
+      "checksum_sha256": "c58c0999d66d9ee26fffc16e0c6da3d6e94c93497362ce47d27613882d2c7a1c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

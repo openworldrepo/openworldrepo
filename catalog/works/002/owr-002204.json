@@ -1,0 +1,47 @@
+{
+  "id": "owr-002204",
+  "slug": "scholia-in-dionysium-periegetam-scholia-in-dionysii-periegetae-orbis-descriptionem-scholia-vetera",
+  "title": {
+    "canonical": "Scholia in Dionysii Periegetae orbis descriptionem (scholia vetera)",
+    "la": "Scholia in Dionysii Periegetae orbis descriptionem (scholia vetera)"
+  },
+  "author": {
+    "canonical": "Scholia in Dionysium Periegetam"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg5019.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5019/tlg002/tlg5019.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Arthur Ludwich",
+      "publisher": "Teubner",
+      "publication_year": "1885",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg5019/tlg5019.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5019/tlg002/tlg5019.tlg002.1st1K-grc1.xml",
+      "size_bytes": 35955,
+      "checksum_sha256": "9d293df44069d231137fc0d12869d6aa54af0c6f292869406479d859f0dff275",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristarchs Homerische Textkritik nach den Fragmenten des Didymos, Volume 2. Ludwich, Arthur, editor. Leipzig: Teubner, 1885."
+    }
+  ]
+}

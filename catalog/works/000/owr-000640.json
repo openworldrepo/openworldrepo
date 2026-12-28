@@ -1,0 +1,93 @@
+{
+  "id": "owr-000640",
+  "slug": "diodorus-siculus-historical-library",
+  "title": {
+    "canonical": "Historical Library",
+    "en": "Historical Library"
+  },
+  "author": {
+    "canonical": "Diodorus Siculus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0060.tlg001.perseus-grc4",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc4.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "C. H. Oldfather; Charles L. Sherman; C. Bradford Welles",
+      "publisher": "Harvard University Press",
+      "publication_year": "1946-1963",
+      "volumes": null,
+      "path": "text/perseus/tlg0060/tlg0060.tlg001.perseus-grc4.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc4.xml",
+      "size_bytes": 3067672,
+      "checksum_sha256": "05032090d71fe4c0a148da5412faa2e262adc133d92f4349f63d07476eb7cc41",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diodorus of Sicily. Vols. 4-8 (partial). C. H. Oldfather, C. H.; Sherman, Charles L.; Welles, C. Bradford; editors. Cambridge, MA: Harvard University Press; London: William Heinemann, Ltd., 1946-1963 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0060.tlg001.perseus-grc5",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker; Ludwig Dindorf; Friedrich Vogel",
+      "publisher": "Teubner",
+      "publication_year": "1888-1890",
+      "volumes": null,
+      "path": "text/perseus/tlg0060/tlg0060.tlg001.perseus-grc5.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml",
+      "size_bytes": 1953015,
+      "checksum_sha256": "a07d445104852af52a7082afd5b7c32bd1976a480b09968ccf85f511c8a6cc81",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diodorus Siculus. Diodori Bibliotheca Historica. Vols. 1-2 (partial). Bekker, Immanuel; Dindorf, Ludwig; Vogel, Friedrich; editors. Leipzig: Teubner, 1888-1890."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0060.tlg001.perseus-grc6",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc6.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker; Ludwig Dindorf; Curt Theodor Fischer",
+      "publisher": "Teubner",
+      "publication_year": "1903-1906",
+      "volumes": null,
+      "path": "text/perseus/tlg0060/tlg0060.tlg001.perseus-grc6.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc6.xml",
+      "size_bytes": 1331661,
+      "checksum_sha256": "b12d5d83093bb56b3ca8734dd1ae1f672c6d65481c9ea2c81daf259123d603e1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diodorus Siculus. Diodori Bibliotheca Historica. Vols. 4-5 (partial). Bekker, Immanuel; Dindorf, Ludwig; Fischer, Curt Theodor; editors. Leipzig: Teubner, 1903-1906."
+    }
+  ]
+}

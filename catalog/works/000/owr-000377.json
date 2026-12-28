@@ -1,0 +1,71 @@
+{
+  "id": "owr-000377",
+  "slug": "lysias-against-pancleon",
+  "title": {
+    "canonical": "Against Pancleon",
+    "en": "Against Pancleon"
+  },
+  "author": {
+    "canonical": "Lysias"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0540.tlg023.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg023/tlg0540.tlg023.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "W.R.M. Lamb",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1930",
+      "volumes": null,
+      "path": "text/perseus/tlg0540/tlg0540.tlg023.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg023/tlg0540.tlg023.perseus-grc2.xml",
+      "size_bytes": 19263,
+      "checksum_sha256": "22f75ca778034f50d906356364b76c206af846e88b6a55b63f6ef3d3160f7575",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lysias. Lamb, W.R.M., editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1930."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0540.tlg023.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg023/tlg0540.tlg023.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "W.R.M. Lamb",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1930",
+      "volumes": null,
+      "path": "text/perseus/tlg0540/tlg0540.tlg023.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0540/tlg023/tlg0540.tlg023.perseus-eng2.xml",
+      "size_bytes": 12726,
+      "checksum_sha256": "63715a8367c7ad263c45069ce075ad63c94b726f37d4ac6674b9bdabd22fa98d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lysias. Lamb, W.R.M., translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1930."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-002251",
+  "slug": "vitae-homeri-vita-proculea-e-chrestomathia",
+  "title": {
+    "canonical": "Vita Proculea (e Chrestomathia)",
+    "la": "Vita Proculea (e Chrestomathia)"
+  },
+  "author": {
+    "canonical": "Vitae Homeri"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1805.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1805/tlg003/tlg1805.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Thomas W. Allen",
+      "publisher": "Clarendon Press",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1805/tlg1805.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1805/tlg003/tlg1805.tlg003.1st1K-grc1.xml",
+      "size_bytes": 12118,
+      "checksum_sha256": "db249db0ef3030a3f2380136942d861b2d702b73c2c88ad92517624d43d09199",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Homeri Opera. Allen, Thomas W., editor. Oxford: Clarendon Press, 1912."
+    }
+  ]
+}

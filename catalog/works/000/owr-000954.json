@@ -1,0 +1,47 @@
+{
+  "id": "owr-000954",
+  "slug": "apuleius-florida",
+  "title": {
+    "canonical": "Florida",
+    "la": "Florida"
+  },
+  "author": {
+    "canonical": "Apuleius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1212.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi003/phi1212.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Rudolf Helm",
+      "publisher": "Teubner",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/phi1212/phi1212.phi003.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1212/phi003/phi1212.phi003.perseus-lat2.xml",
+      "size_bytes": 64678,
+      "checksum_sha256": "6aada1f16e611faad773ea16cad225dc72c78ea9db72baa1bf6209877b905984",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apuleius. Apulei Platonici Madaurensis Florida. Helm, Rudolf, editor. Leipzig: Teubner, 1921."
+    }
+  ]
+}

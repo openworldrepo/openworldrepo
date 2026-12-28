@@ -1,0 +1,71 @@
+{
+  "id": "owr-001271",
+  "slug": "plutarch-pericles",
+  "title": {
+    "canonical": "Pericles",
+    "en": "Pericles"
+  },
+  "author": {
+    "canonical": "Plutarch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0007.tlg012.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg012/tlg0007.tlg012.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg012.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg012/tlg0007.tlg012.perseus-grc2.xml",
+      "size_bytes": 174902,
+      "checksum_sha256": "498504f7a0349cd910526497ee40b99365d1f33fbf45d527cb37be1ab5f3ba9f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. III. Perrin, Bernadotte, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1916."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0007.tlg012.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg012/tlg0007.tlg012.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg012.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg012/tlg0007.tlg012.perseus-eng2.xml",
+      "size_bytes": 131580,
+      "checksum_sha256": "f14c47b29bc610da228608c887917d6243d0a11da085862646c4e982d070878d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. III. Perrin, Bernadotte, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1916."
+    }
+  ]
+}

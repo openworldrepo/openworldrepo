@@ -1,0 +1,47 @@
+{
+  "id": "owr-001651",
+  "slug": "eusebius-of-caesarea-epistula-ad-flacillum",
+  "title": {
+    "canonical": "Epistula ad Flacillum",
+    "la": "Epistula ad Flacillum"
+  },
+  "author": {
+    "canonical": "Eusebius of Caesarea"
+  },
+  "aliases": [],
+  "author_dates": "ca. 260-ca. 340",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2018.tlg008.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg008/tlg2018.tlg008.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg008.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg008/tlg2018.tlg008.1st1K-grc1.xml",
+      "size_bytes": 7843,
+      "checksum_sha256": "7534d82e93ed2d011ea5e1a44da8313e822f396af239af2ff3a44eb5acf24a63",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius Werke, Volume 4. Klostermann, Erich, editor. Leipzig: J. C. Hinrichs, 1906."
+    }
+  ]
+}

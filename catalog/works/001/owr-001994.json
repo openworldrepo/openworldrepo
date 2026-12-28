@@ -1,0 +1,71 @@
+{
+  "id": "owr-001994",
+  "slug": "aretaeus-of-cappadocia-de-causis-et-signis-acutorum-morborum-libri-duo",
+  "title": {
+    "canonical": "De causis et signis acutorum morborum libri duo",
+    "la": "De causis et signis acutorum morborum libri duo"
+  },
+  "author": {
+    "canonical": "Aretaeus of Cappadocia"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0719.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0719/tlg001/tlg0719.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Francis Adams",
+      "publisher": "Syndenham Society",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/perseus/tlg0719/tlg0719.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0719/tlg001/tlg0719.tlg001.perseus-grc2.xml",
+      "size_bytes": 147049,
+      "checksum_sha256": "4463ecd830a674d78a9c8d665bfa5add2bea01f0ce938f980f3b95dc0e278310",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aretaeus. The Extant Works of Aretaeus, The Cappadocian. Adams, Francis, editor. Boston, MA: Milford House, Inc., 1972 (reprint); London: Sydenham Society, 1856."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0719.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0719/tlg001/tlg0719.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Francis Adams",
+      "publisher": "Syndenham Society",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/perseus/tlg0719/tlg0719.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0719/tlg001/tlg0719.tlg001.perseus-eng2.xml",
+      "size_bytes": 91996,
+      "checksum_sha256": "072289e93eecc7bd28bb4e83beba849a23ab7e7cc3f0fb1cb216022fcbbf0c8c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aretaeus. The Extant Works of Aretaeus, The Cappadocian. Adams, Francis, translator. Boston, MA: Milford House, Inc., 1972 (reprint); London: Sydenham Society, 1856."
+    }
+  ]
+}

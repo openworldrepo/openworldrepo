@@ -1,0 +1,47 @@
+{
+  "id": "owr-000757",
+  "slug": "hero-of-alexandria-de-automatis",
+  "title": {
+    "canonical": "De automatis",
+    "la": "De automatis"
+  },
+  "author": {
+    "canonical": "Hero of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0559.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0559/tlg002/tlg0559.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Schmidt",
+      "publisher": "Teubner",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0559/tlg0559.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0559/tlg002/tlg0559.tlg002.1st1K-grc1.xml",
+      "size_bytes": 163812,
+      "checksum_sha256": "c4577e409bc1e89146f21fad921051067ca76f347806916195be1ad4493ade00",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hero of Alexandria. Herons Von Alexandria Druckwerke Und Automatentheater (Heronis Alexandrini Opera Quae Superunt Omnia, Volume 1). Schmidt, Wilhelm, editor. Leipzig: Teubner, 1899."
+    }
+  ]
+}

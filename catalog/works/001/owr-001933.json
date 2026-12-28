@@ -1,0 +1,45 @@
+{
+  "id": "owr-001933",
+  "slug": "cakrapanidatta-cakradatta",
+  "title": {
+    "canonical": "Cakradatta"
+  },
+  "author": {
+    "canonical": "Cakrapāṇidatta"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 11,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "cakradatta",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/cakradatta.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Hariprasāda Śarmā",
+      "publisher": "Nirṇayasāgara Press",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/sarit/cakradatta.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/cakradatta.xml",
+      "size_bytes": 1443462,
+      "checksum_sha256": "12ca74ed30eeaa86fc1c1b88e997961d36d2eca8aa85190e26a373bd2a62b7bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

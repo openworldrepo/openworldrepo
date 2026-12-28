@@ -1,0 +1,71 @@
+{
+  "id": "owr-001443",
+  "slug": "acta-thomae-acta-thomae",
+  "title": {
+    "canonical": "Acta Thomae",
+    "la": "Acta Thomae"
+  },
+  "author": {
+    "canonical": "Acta Thomae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2038.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2038/tlg001/tlg2038.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Maximilian Bonnet",
+      "publisher": "Hermannus Mendelssohn",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2038/tlg2038.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2038/tlg001/tlg2038.tlg001.1st1K-grc1.xml",
+      "size_bytes": 389804,
+      "checksum_sha256": "dcf3b0d340e212d9f6de1b2bda7f4d2a27ac4e02b645fe75d6b3410576be112e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Acta Philippi et Acta Thomae accedunt Acta Barnabae. Bonnet, Maximilian, editor. Leipzig: Hermannus Mendelssohn, 1903."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2038.tlg001.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2038/tlg001/tlg2038.tlg001.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Clarendon Press",
+      "publication_year": "1924",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2038/tlg2038.tlg001.1st1K-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2038/tlg001/tlg2038.tlg001.1st1K-eng1.xml",
+      "size_bytes": 237664,
+      "checksum_sha256": "abfa70912a4b9124c3e9911b3a7427bb734d3d0173a88afb5be4f47bb67af6d7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Acts of Thomas. The Apocryphal New Testament, being the Apocryphal Gospels, Acts, Epistles, and Apocalypses. James, Montague Rhodes, translator. Oxford: Clarendon Press, 1924."
+    }
+  ]
+}

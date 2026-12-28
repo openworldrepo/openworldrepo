@@ -1,0 +1,47 @@
+{
+  "id": "owr-001457",
+  "slug": "alexander-of-aphrodisias-de-anima-libri-mantissa",
+  "title": {
+    "canonical": "De anima libri mantissa",
+    "la": "De anima libri mantissa"
+  },
+  "author": {
+    "canonical": "Alexander of Aphrodisias"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0732.tlg011.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0732/tlg011/tlg0732.tlg011.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ivo Bruns",
+      "publisher": "Reimer",
+      "publication_year": "1887",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0732/tlg0732.tlg011.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0732/tlg011/tlg0732.tlg011.1st1K-grc1.xml",
+      "size_bytes": 820020,
+      "checksum_sha256": "53ff5a7128ad3fc1454d9eff3746a3e3151c50e9f1fc191669ce8278a46f7684",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Alexander of Aphrodisias. Alexandri Aphrodisiensis Praeter Commentaria Scripta Minora, Pars 1. (Supplementum Aristotelicum, Volume 2. 1). Bruns, Ivo, editor. Berlin: Reimer, 1887."
+    }
+  ]
+}

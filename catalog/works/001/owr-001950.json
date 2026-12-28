@@ -1,0 +1,47 @@
+{
+  "id": "owr-001950",
+  "slug": "michael-of-ephesus-in-librum-quintum-ethicorum-nicomacheorum-commentarium",
+  "title": {
+    "canonical": "In Librum Quintum Ethicorum Nicomacheorum Commentarium",
+    "la": "In Librum Quintum Ethicorum Nicomacheorum Commentarium"
+  },
+  "author": {
+    "canonical": "Michael of Ephesus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4034.tlg006.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4034/tlg006/tlg4034.tlg006.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Michael Hayduck",
+      "publisher": "Reimer",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4034/tlg4034.tlg006.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4034/tlg006/tlg4034.tlg006.1st1K-grc1.xml",
+      "size_bytes": 410909,
+      "checksum_sha256": "89ed867f3d0cb6887087e3b42ef8be7580ec104f0303081f3ae4a44d60d53ab7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Michael of Ephesus. In Librum Quintum Ethicorum Nicomacheorum Commentarium (Commentaria in Aristotelem Graeca 22.3). Hayduck, Michael, editor. Berlin: Reimer, 1901."
+    }
+  ]
+}

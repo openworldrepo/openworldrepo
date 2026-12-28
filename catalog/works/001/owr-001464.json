@@ -1,0 +1,47 @@
+{
+  "id": "owr-001464",
+  "slug": "cassius-dio-cocceianus-historia-romana",
+  "title": {
+    "canonical": "Historia Romana",
+    "la": "Historia Romana"
+  },
+  "author": {
+    "canonical": "Cassius Dio Cocceianus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0385.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0385/tlg001/tlg0385.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Earnest Cary",
+      "publisher": "William Heinemann",
+      "publication_year": "1914-1917",
+      "volumes": null,
+      "path": "text/perseus/tlg0385/tlg0385.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0385/tlg001/tlg0385.tlg001.perseus-grc2.xml",
+      "size_bytes": 3178583,
+      "checksum_sha256": "7a9e007cf019304fdd13473095763192df4487c8be060226fa44b505bfb3f383",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cassius Dio. Dio's Roman History, Vols. 3-6. Cary, Earnest, editor. London: William Heinemann; New York, NY: G. P. Putnam's Sons, 1914-1917."
+    }
+  ]
+}

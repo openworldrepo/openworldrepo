@@ -1,0 +1,47 @@
+{
+  "id": "owr-001733",
+  "slug": "libanius-oratio-60",
+  "title": {
+    "canonical": "Oratio 60",
+    "la": "Oratio 60"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg00460.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00460/tlg2200.tlg00460.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "Teubner",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg00460.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00460/tlg2200.tlg00460.opp-grc1.xml",
+      "size_bytes": 39073,
+      "checksum_sha256": "c3b48ba8ce1787c0553b2f17273cc0679b7dd2f1f2e702bf234617fb752863f5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius, Oratio 60, Libanii Opera, Vol IV, Orationes LI-LXIV, Teubner, Foerster, 1908"
+    }
+  ]
+}

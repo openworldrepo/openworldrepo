@@ -1,0 +1,71 @@
+{
+  "id": "owr-000582",
+  "slug": "cicero-marcus-tullius-pro-q-roscio-comoedo",
+  "title": {
+    "canonical": "Pro Q. Roscio Comoedo",
+    "la": "Pro Q. Roscio Comoedo"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi003/phi0474.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Albert Curtis Clark",
+      "publisher": "Clarendon Press",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi003.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi003/phi0474.phi003.perseus-lat2.xml",
+      "size_bytes": 51023,
+      "checksum_sha256": "3f6cee16dda96adb25d8f5ec1abea271963df814d797df1a27e03b3d64720650",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tulli Ciceronis Orationes, Volume 4. Clark, Albert Curtis, editor. Oxford: Clarendon Press, 1909."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi003.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi003/phi0474.phi003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "Henry G. Bohn",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi003.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi003/phi0474.phi003.perseus-eng2.xml",
+      "size_bytes": 65208,
+      "checksum_sha256": "6bff2f131dbcc29b31e951be5487f5e061a628fb97b44e6bab1e02b69adb3745",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Orations of Marcus Tullius Cicero, Volume 1. Yonge, Charles Duke, translator. London: Henry G. Bohn, 1856. London: George Bell and Sons, 1903."
+    }
+  ]
+}

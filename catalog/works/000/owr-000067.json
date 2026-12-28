@@ -1,0 +1,47 @@
+{
+  "id": "owr-000067",
+  "slug": "aristophanes-peace",
+  "title": {
+    "canonical": "Peace",
+    "en": "Peace"
+  },
+  "author": {
+    "canonical": "Aristophanes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0019.tlg005.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0019/tlg005/tlg0019.tlg005.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "F. W. Hall; W. M. Geldart",
+      "publisher": "Clarendon Press",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/perseus/tlg0019/tlg0019.tlg005.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0019/tlg005/tlg0019.tlg005.perseus-grc2.xml",
+      "size_bytes": 252899,
+      "checksum_sha256": "fa202ab499bb9168c5c99b8bdc821806944f04180a00befedc125c609521e1f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristophanes. Aristophanis Comoediae, Vol. 1. Hall, F. W. and Geldart, William M., editors. Oxford: Clarendon Press, 1906."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001463",
+  "slug": "callinicus-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Callinicus"
+  },
+  "aliases": [],
+  "author_dates": "3rd cent",
+  "author_century": 3,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2189.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2189/tlg003/tlg2189.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugo Hinck",
+      "publisher": "Teubner",
+      "publication_year": "1873",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2189/tlg2189.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2189/tlg003/tlg2189.tlg003.1st1K-grc1.xml",
+      "size_bytes": 5902,
+      "checksum_sha256": "f6a2876207d7307795f6f7a71e99ffb4e2dbec5eb0f2f4e0ed62e6e7037c5601",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Callinicus. Polemonis Declamationes quae exstant duae. Hinck, Hugo, editor. Leipzig: Teubner, 1873."
+    }
+  ]
+}

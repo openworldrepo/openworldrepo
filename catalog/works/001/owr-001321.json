@@ -1,0 +1,71 @@
+{
+  "id": "owr-001321",
+  "slug": "plutarch-comparison-of-dion-and-brutus",
+  "title": {
+    "canonical": "Comparison of Dion and Brutus",
+    "en": "Comparison of Dion and Brutus"
+  },
+  "author": {
+    "canonical": "Plutarch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0007.tlg062.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg062/tlg0007.tlg062.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg062.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg062/tlg0007.tlg062.perseus-grc2.xml",
+      "size_bytes": 21388,
+      "checksum_sha256": "d7bf689f6b6ee8bd7594e5e6dafaa34320cb87c00c3edf99192b828fad44e0c7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. VI. Perrin, Bernadotte, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1918."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0007.tlg062.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg062/tlg0007.tlg062.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg062.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg062/tlg0007.tlg062.perseus-eng2.xml",
+      "size_bytes": 18285,
+      "checksum_sha256": "883ab16e3b034383501a5f2a678f5397b6b681017464da12ae0c47538cc7b101",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. VI. Perrin, Bernadotte, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1918."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-001147",
+  "slug": "gellius-aulus-noctes-atticae",
+  "title": {
+    "canonical": "Noctes Atticae",
+    "la": "Noctes Atticae"
+  },
+  "author": {
+    "canonical": "Gellius, Aulus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1254.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1254/phi001/phi1254.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "John C. Rolfe",
+      "publisher": "Harvard University Press",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/perseus/phi1254/phi1254.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1254/phi001/phi1254.phi001.perseus-lat2.xml",
+      "size_bytes": 1469717,
+      "checksum_sha256": "8df349d986f1ca01b1b67d7fbf8e9fc5e626015829d5dcf55c34422dba73b531",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gellius, Aulus. The Attic Nights of Aulus Gellius. Rolfe, John C., editor. Cambridge, Mass.; London: Harvard University Press; William Heinemann, 1927 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1254.phi001.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1254/phi001/phi1254.phi001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "John C. Rolfe",
+      "publisher": "Harvard University Press",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/perseus/phi1254/phi1254.phi001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1254/phi001/phi1254.phi001.perseus-eng1.xml",
+      "size_bytes": 1533850,
+      "checksum_sha256": "e7948ae6268bafd172671eb9a364fef0ee90b651e64c17418296b0c8a4f4e044",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gellius, Aulus. The Attic Nights of Aulus Gellius. Rolfe, John C., translator. Cambridge, Mass.; London: Harvard University Press; William Heinemann, 1927 (printing)."
+    }
+  ]
+}

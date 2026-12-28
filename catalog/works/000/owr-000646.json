@@ -1,0 +1,70 @@
+{
+  "id": "owr-000646",
+  "slug": "dionysius-of-halicarnassus-de-demosthene",
+  "title": {
+    "canonical": "De Demosthene",
+    "la": "De Demosthene"
+  },
+  "author": {
+    "canonical": "Dionysius of Halicarnassus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0081.tlg006.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg006/tlg0081.tlg006.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Usener; Ludwig Radermacher",
+      "publisher": "Teubner",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/perseus/tlg0081/tlg0081.tlg006.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg006/tlg0081.tlg006.perseus-grc2.xml",
+      "size_bytes": 297197,
+      "checksum_sha256": "4d3eb267097e9292aa71cd1825b0aa0bd98b10000138c75eca68c3e604cedd98",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dionysius of Halicarnassus. Dionysii Halicarnasei Opuscula, Vol 1. Usener, Hermann; Radermacher, Ludwig, editors. Leipzig: Teubner, 1899."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0081.tlg006.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0081/tlg006/tlg0081.tlg006.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Usener; Ludwig Radermacher",
+      "publisher": "Teubner",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0081/tlg0081.tlg006.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0081/tlg006/tlg0081.tlg006.1st1K-grc1.xml",
+      "size_bytes": 409117,
+      "checksum_sha256": "7a66e4d469fad53d1a5ef923d12bf09a21df214cf272202ccc4e7c51677a9a90",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dionysius of Halicarnassus. Dionysii Halicarnasei quae exstant, Volume 5.1: Opuscula, Volume 1. Usener, Hermann; Radermacher, Ludwig; editors. Leipzig: Teubner, 1899."
+    }
+  ]
+}

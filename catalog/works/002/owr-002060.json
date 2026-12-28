@@ -1,0 +1,47 @@
+{
+  "id": "owr-002060",
+  "slug": "hebrew-bible-isaias",
+  "title": {
+    "canonical": "Isaias",
+    "la": "Isaias"
+  },
+  "author": {
+    "canonical": "Hebrew Bible"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "heb0001.heb010.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/heb0001/heb010/heb0001.heb010.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Richard Rusden Ottley",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/heb0001/heb0001.heb010.1st1K-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/heb0001/heb010/heb0001.heb010.1st1K-eng1.xml",
+      "size_bytes": 346880,
+      "checksum_sha256": "b793e42f9931c09e209866e309f2decd5c4ebec23dcdce559be1c751d72f5493",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Book of Isaiah According to the Septuagint (Codex Alexandrinus). Ottley, Richard, Rusden, editor. Cambridge: C.J. Clay and Sons, 1904."
+    }
+  ]
+}

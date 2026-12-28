@@ -1,0 +1,71 @@
+{
+  "id": "owr-000851",
+  "slug": "quintilian-institutio-oratoria",
+  "title": {
+    "canonical": "Institutio Oratoria",
+    "la": "Institutio Oratoria"
+  },
+  "author": {
+    "canonical": "Quintilian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1002.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1002/phi001/phi1002.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Harold Edgeworth Butler",
+      "publisher": "Harvard University Press",
+      "publication_year": "1920-1922",
+      "volumes": null,
+      "path": "text/perseus/phi1002/phi1002.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1002/phi001/phi1002.phi001.perseus-lat2.xml",
+      "size_bytes": 2683106,
+      "checksum_sha256": "f96368bef6e62f1fed65c08945d057d29bd674f6a05968b0cfa605b1f74afaea",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Quintilian. Institutio Oratoria, Volume 1-4. Butler, Harold Edgeworth, editor. Cambridge, Mass; London: Harvard University Press, William Heinemann Ltd., 1920-1922."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1002.phi001.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1002/phi001/phi1002.phi001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harold Edgeworth Butler",
+      "publisher": "Harvard University Press",
+      "publication_year": "1920-1922",
+      "volumes": null,
+      "path": "text/perseus/phi1002/phi1002.phi001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1002/phi001/phi1002.phi001.perseus-eng2.xml",
+      "size_bytes": 3568708,
+      "checksum_sha256": "db36c65d179110cb65194a3b3529f9e25d37c28346402cd50149e0826369b05a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Quintilian. Institutio Oratoria, Volume 1-4. Butler, Harold Edgeworth, translator. Cambridge, Mass; London: Harvard University Press, William Heinemann Ltd., 1920-1922."
+    }
+  ]
+}

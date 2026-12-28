@@ -1,0 +1,47 @@
+{
+  "id": "owr-002223",
+  "slug": "scholia-in-nicandrum-scholia-et-glossae-in-nicandri-theriaca-scholia-vetera-et-recentiora",
+  "title": {
+    "canonical": "Scholia et glossae in Nicandri theriaca (scholia vetera et recentiora)",
+    "la": "Scholia et glossae in Nicandri theriaca (scholia vetera et recentiora)"
+  },
+  "author": {
+    "canonical": "Scholia in Nicandrum"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg5031.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5031/tlg001/tlg5031.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Otto Schneider",
+      "publisher": "Teubner",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg5031/tlg5031.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5031/tlg001/tlg5031.tlg001.1st1K-grc1.xml",
+      "size_bytes": 350175,
+      "checksum_sha256": "8ca2db139673e2022cb649e09c00652ccef5d6c4b0e2e02192512ac0850e1b9e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scholia in Nicandrum. Nicandrea. Theriaca et Alexipharmaca. Schneider, Otto, editor. Leipzig: Teubner, 1856."
+    }
+  ]
+}

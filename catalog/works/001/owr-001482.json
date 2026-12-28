@@ -1,0 +1,47 @@
+{
+  "id": "owr-001482",
+  "slug": "methodius-de-creatis-fragmenta-ap-photium-bibl-cod-235",
+  "title": {
+    "canonical": "De Creatis (Fragmenta Ap. Photium, Bibl. Cod. 235)",
+    "la": "De Creatis (Fragmenta Ap. Photium, Bibl. Cod. 235)"
+  },
+  "author": {
+    "canonical": "Methodius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2959.tlg005.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg005/tlg2959.tlg005.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "D.G. Nathanael Bonwetsch",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2959/tlg2959.tlg005.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg005/tlg2959.tlg005.opp-grc1.xml",
+      "size_bytes": 34724,
+      "checksum_sha256": "9c6dcb38f7ad70e889955893e2bc53d72fa6f2f1136ec54921b5d920d237dc1c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Methodius, De Creatis (Fragmenta Ap. Photium, Bibl. Cod. 235), Bonwetsch, Hinrichs, 1917"
+    }
+  ]
+}

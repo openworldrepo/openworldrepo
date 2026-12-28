@@ -1,0 +1,47 @@
+{
+  "id": "owr-000467",
+  "slug": "apollonius-of-perga-conica",
+  "title": {
+    "canonical": "Conica",
+    "la": "Conica"
+  },
+  "author": {
+    "canonical": "Apollonius of Perga"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "mathematics",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0550.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0550/tlg001/tlg0550.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "J. L. Heiberg",
+      "publisher": "Teubner",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0550/tlg0550.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0550/tlg001/tlg0550.tlg001.1st1K-grc1.xml",
+      "size_bytes": 109219,
+      "checksum_sha256": "47ffb9bab6b9e1217df352aa9d6c957f295824cac8229d9dfc871562d4c47d2a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apollonii Pergaei Quae Graece Exstant, Volume 2. Heiberg, J. L., editor. Leipzig: Teubner, 1893."
+    }
+  ]
+}

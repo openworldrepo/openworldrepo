@@ -1,0 +1,70 @@
+{
+  "id": "owr-000134",
+  "slug": "aristotle-de-anima",
+  "title": {
+    "canonical": "De anima",
+    "la": "De anima"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker",
+      "publisher": "Oxford University Press",
+      "publication_year": "1837",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc1.xml",
+      "size_bytes": 265416,
+      "checksum_sha256": "d512bf8895aa4a2d4588489322c916ce0431610df7c3241f5caadc069ac3054e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Opera, Volume 3. Bekker, Immanuel, editor. Oxford: Oxford University Press, 1837."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0086.tlg002.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "W. D. Ross",
+      "publisher": "Oxonii",
+      "publication_year": "1956",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg002.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg002/tlg0086.tlg002.1st1K-grc2.xml",
+      "size_bytes": 301061,
+      "checksum_sha256": "5dfcc16b598b7d0fdc0ad2cbb3cccec2bf0f391d030e3084815e69950a39f20f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristoteles De anima. Ross, W.D., editor. Oxford: E Typographeo Clarendoniano, 1956."
+    }
+  ]
+}

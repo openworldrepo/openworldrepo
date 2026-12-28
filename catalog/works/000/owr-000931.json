@@ -1,0 +1,71 @@
+{
+  "id": "owr-000931",
+  "slug": "apollodorus-library",
+  "title": {
+    "canonical": "Library",
+    "en": "Library"
+  },
+  "author": {
+    "canonical": "Apollodorus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0548.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0548/tlg001/tlg0548.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Sir James George Frazer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/tlg0548/tlg0548.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0548/tlg001/tlg0548.tlg001.perseus-grc2.xml",
+      "size_bytes": 439671,
+      "checksum_sha256": "c2fe0f80e7ce074ba2211569a9529820244e0dbf09ca38c20d8f7e04c9fdc8f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apollodorus. The Library, Vol 1-2. Frazer, James George, Sir, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1921."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0548.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Sir James George Frazer",
+      "publisher": "Harvard University Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/tlg0548/tlg0548.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+      "size_bytes": 914992,
+      "checksum_sha256": "62fd5b53e8d80c97b33ae01150195c1ec81cf97695d071bab19ed62e975409c4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apollodorus. The Library, Vol 1-2. Frazer, James George, Sir, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1921."
+    }
+  ]
+}

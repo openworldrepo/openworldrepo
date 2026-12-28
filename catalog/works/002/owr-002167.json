@@ -1,0 +1,47 @@
+{
+  "id": "owr-002167",
+  "slug": "oracula-sibyllina-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Oracula Sibyllina"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1551.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1551/tlg002/tlg1551.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johannes Geffcken",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1551/tlg1551.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1551/tlg002/tlg1551.tlg002.1st1K-grc1.xml",
+      "size_bytes": 31112,
+      "checksum_sha256": "80995dbc8a1dad2eaab3d9a67f1e2a9a6145302e41e6777665c322c7a9f45a1d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Die Oracula Sibyllina. Geffcken, Johannes, editor. Leipzig: Hinrichs, 1902."
+    }
+  ]
+}

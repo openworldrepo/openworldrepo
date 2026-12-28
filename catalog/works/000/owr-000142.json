@@ -1,0 +1,71 @@
+{
+  "id": "owr-000142",
+  "slug": "aristotle-nicomachean-ethics",
+  "title": {
+    "canonical": "Nicomachean Ethics",
+    "en": "Nicomachean Ethics"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg010.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ingram Bywater",
+      "publisher": "Clarendon Press",
+      "publication_year": "1894",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg010.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml",
+      "size_bytes": 748670,
+      "checksum_sha256": "4c86c8f734876d2a19b0b58fa2aea08f002ce145c7c547d428b7662098a7bba8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Ethica Nicomachea. Bywater, Ingram, editor. Oxford: Clarendon Press, 1894."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0086.tlg010.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg010/tlg0086.tlg010.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harris Rackham",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1926",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg010.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg010/tlg0086.tlg010.perseus-eng2.xml",
+      "size_bytes": 856737,
+      "checksum_sha256": "ffbd530e99b34ebab4332f98aa456aa930a671e6125db26e18d4d7c68bc3948f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. The Nicomachean Ethics. Rackham, Harris, translator. London: William Heinemann; New York: G. P. Putnam's Sons, 1926 (printing)."
+    }
+  ]
+}

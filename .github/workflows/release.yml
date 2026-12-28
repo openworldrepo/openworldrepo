@@ -1,0 +1,41 @@
+name: Release
+run-name: "${{ github.ref_name }}: catalog release"
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # The texts are large, so only the catalog and the scripts are checked out.
+      - uses: actions/checkout@v6
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            catalog
+            .github
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Check that the tag matches VERSION
+        run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
+      - run: pip install jsonschema==4.26.0
+      - name: Build and validate the release files
+        run: python .github/scripts/catalog.py build
+      - name: Copy new texts from their archives into the repository
+        run: python .github/scripts/catalog.py store
+      - name: Publish the release
+        run: >
+          gh release create "$GITHUB_REF_NAME" dist/*
+          --title "$GITHUB_REF_NAME: Open World Repo catalog"
+          --generate-notes --verify-tag

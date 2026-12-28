@@ -1,0 +1,47 @@
+{
+  "id": "owr-001790",
+  "slug": "marcellus-of-ankara-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Marcellus of Ankara"
+  },
+  "aliases": [],
+  "author_dates": "approximately 280-approximately 374",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2041.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2041/tlg001/tlg2041.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2041/tlg2041.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2041/tlg001/tlg2041.tlg001.1st1K-grc1.xml",
+      "size_bytes": 183715,
+      "checksum_sha256": "eb67371f3a881399adb8988822a09d0025ab2aa5946e1f3bc6cc6c28f414ed5a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius Werke, Volume 4. Klostermann, Erich, editor. Leipzig: J. C. Hinrichs, 1906."
+    }
+  ]
+}

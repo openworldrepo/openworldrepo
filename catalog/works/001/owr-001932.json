@@ -1,0 +1,45 @@
+{
+  "id": "owr-001932",
+  "slug": "bhoja-sarasvatikanthabharana",
+  "title": {
+    "canonical": "Sarasvatīkaṇṭhābharaṇa"
+  },
+  "author": {
+    "canonical": "Bhoja"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 11,
+  "category": "oratory",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "sarasvatikanthabharana-dn",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/sarasvatikanthabharana-dn.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "पण्डितकेदारनाथशर्मणा; वासुदेवशर्मणा",
+      "publisher": "पाण्डुरङ्ग जावजी",
+      "publication_year": "ख्रिस्ताब्दाः १९३४",
+      "volumes": null,
+      "path": "text/sarit/sarasvatikanthabharana-dn.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/sarasvatikanthabharana-dn.xml",
+      "size_bytes": 3205515,
+      "checksum_sha256": "e27156499e42c95ecf1745e83713a4f698a93361f5a5cbde2d5ba969aa69629b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-001276",
+  "slug": "plutarch-comparison-of-alcibiades-and-coriolanus",
+  "title": {
+    "canonical": "Comparison of Alcibiades and Coriolanus",
+    "en": "Comparison of Alcibiades and Coriolanus"
+  },
+  "author": {
+    "canonical": "Plutarch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0007.tlg017.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg017/tlg0007.tlg017.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg017.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg017/tlg0007.tlg017.perseus-grc2.xml",
+      "size_bytes": 22359,
+      "checksum_sha256": "1d2e20ed82d3aa7cee5641e1e0d8f097de3f2f6d02d108fc10486e00d740bad3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Perrin, Bernadotte, editor. Plutarch's Lives, Vol. IV. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1916."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0007.tlg017.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg017/tlg0007.tlg017.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg017.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg017/tlg0007.tlg017.perseus-eng2.xml",
+      "size_bytes": 18834,
+      "checksum_sha256": "97d7de02a5394ce3efcf1436e502f6cdcd777294e37050ec29adf058ce893ac0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. IV. Perrin, Bernadotte, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1916."
+    }
+  ]
+}

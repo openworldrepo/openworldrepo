@@ -1,0 +1,47 @@
+{
+  "id": "owr-000883",
+  "slug": "statius-p-papinius-publius-papinius-achilleis",
+  "title": {
+    "canonical": "Achilleis",
+    "la": "Achilleis"
+  },
+  "author": {
+    "canonical": "Statius, P. Papinius (Publius Papinius)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1020.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1020/phi003/phi1020.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "John Henry Mozley",
+      "publisher": "London: William Heinemann; New York: G.P. Putnam's Sons",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/perseus/phi1020/phi1020.phi003.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1020/phi003/phi1020.phi003.perseus-lat2.xml",
+      "size_bytes": 102075,
+      "checksum_sha256": "598f4df62e0ce509d0e5819893f2bfd549ffdc8be5b37a26aaa3d66391296b0f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Statius, P. Papinius. Statius, Volumes 1-2. Mozley, John Henry, editor. London: William Heinemann; New York: G.P. Putnam's Sons, 1928."
+    }
+  ]
+}

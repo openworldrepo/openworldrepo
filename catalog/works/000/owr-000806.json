@@ -1,0 +1,71 @@
+{
+  "id": "owr-000806",
+  "slug": "ovid-ars-amatoria",
+  "title": {
+    "canonical": "Ars Amatoria",
+    "la": "Ars Amatoria"
+  },
+  "author": {
+    "canonical": "Ovid"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0959.phi004.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi004/phi0959.phi004.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Rudolf Ehwald",
+      "publisher": "B. G. Teubner",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi004.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi004/phi0959.phi004.perseus-lat2.xml",
+      "size_bytes": 192768,
+      "checksum_sha256": "5df7213234bc78b78020614e47b956b5da57f9a493378e16e2a9c5b2f64149f3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid. P. Ovidius Naso, Volume 1: Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia amoris. Ehwald, Rudolf; Merkel, Rudolph; editors. Leipzig: B. G. Teubner, 1907."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0959.phi004.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi004/phi0959.phi004.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Calvin Blanchard",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi004.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi004/phi0959.phi004.perseus-eng2.xml",
+      "size_bytes": 227283,
+      "checksum_sha256": "df1ad1f573e7aa44750395cc5f8f0134fb16793df1760780d6891597514390c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid. Ovid's Art of Love (in three Books), the Remedy of Love, the Art of Beauty, the Court of Love, the History of Love, and Amours. Dryden, John; Congreve, William; translators. New York: Calvin Blanchard, 1855."
+    }
+  ]
+}

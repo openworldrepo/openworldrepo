@@ -1,0 +1,47 @@
+{
+  "id": "owr-002239",
+  "slug": "themistocles-epistulae",
+  "title": {
+    "canonical": "Epistulae",
+    "la": "Epistulae"
+  },
+  "author": {
+    "canonical": "Themistocles"
+  },
+  "aliases": [],
+  "author_dates": "approximately 524 B.C.-approximately 459 B.C",
+  "author_century": null,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0055.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0055/tlg001/tlg0055.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher",
+      "publisher": "A. F. Didot",
+      "publication_year": "1873",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0055/tlg0055.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0055/tlg001/tlg0055.tlg001.1st1K-grc1.xml",
+      "size_bytes": 118423,
+      "checksum_sha256": "1cccd6e60e7a2f20f0e3253988a478523e808b863bd7c91ec5da08001247b3d3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Themistocles Epistulae. Epistolographi Graeci. Hercher, Rudolph, editor. Paris: A. F. Didot, 1873."
+    }
+  ]
+}

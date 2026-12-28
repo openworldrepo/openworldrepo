@@ -1,0 +1,47 @@
+{
+  "id": "owr-001076",
+  "slug": "galen-de-animi-cuiuslibet-peccatorum-dignotione-et-curatione",
+  "title": {
+    "canonical": "De animi cuiuslibet peccatorum dignotione et curatione",
+    "la": "De animi cuiuslibet peccatorum dignotione et curatione"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg029.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg029/tlg0057.tlg029.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1823",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg029.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg029/tlg0057.tlg029.1st1K-grc1.xml",
+      "size_bytes": 109228,
+      "checksum_sha256": "61f4656e349e9be6c1812cbb808beade04606b6a27fdcdf87ca5393bda91a507",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 5. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1823."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "owr-001908",
+  "slug": "vagbhata-astangahrdayasamhita",
+  "title": {
+    "canonical": "Aṣṭāṅgahṛdayasaṃhitā"
+  },
+  "author": {
+    "canonical": "Vāgbhaṭa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 7,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "astangahrdayasamhita",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/astangahrdayasamhita.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "R. P. Das; R. E. Emmerick",
+      "publisher": "INDOLOGY: Resources for Indological Scholarship",
+      "publication_year": "1997",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/astangahrdayasamhita.xml",
+      "size_bytes": 2995470,
+      "checksum_sha256": "21e5bff852108170f8cb6111edf2ebd2dfa3ddba2f85d97fcf88a5ae0cbda939",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

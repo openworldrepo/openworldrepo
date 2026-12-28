@@ -1,0 +1,45 @@
+{
+  "id": "owr-000873",
+  "slug": "seneca-lucius-annaeus-de-providentia",
+  "title": {
+    "canonical": "De Providentia"
+  },
+  "author": {
+    "canonical": "Seneca, Lucius Annaeus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 4 B.C.-65 A.D",
+  "author_century": 1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0255.stoa012.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0255/stoa012/stoa0255.stoa012.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "John William Basore",
+      "publisher": "G. P. Putnam's Sons",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/perseus/stoa0255/stoa0255.stoa012.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0255/stoa012/stoa0255.stoa012.perseus-lat2.xml",
+      "size_bytes": 42623,
+      "checksum_sha256": "e4012ff14423d78888c25212fff9d0168813f49ff3516bb731325fd12f2e2091",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

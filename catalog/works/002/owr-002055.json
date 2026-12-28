@@ -1,0 +1,47 @@
+{
+  "id": "owr-002055",
+  "slug": "gaudentius-harmonica-introductio",
+  "title": {
+    "canonical": "Harmonica introductio",
+    "la": "Harmonica introductio"
+  },
+  "author": {
+    "canonical": "Gaudentius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "music",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2137.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2137/tlg001/tlg2137.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl von Jan",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2137/tlg2137.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2137/tlg001/tlg2137.tlg001.1st1K-grc1.xml",
+      "size_bytes": 83221,
+      "checksum_sha256": "f6dfdbfc8805b25614b24b5d76f8914184504946ed374332ccd4092550e40c04",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gaudentius. Musici Scriptores Graeci. Jan, Karl von, editor. Leipzig: Teubner, 1895."
+    }
+  ]
+}

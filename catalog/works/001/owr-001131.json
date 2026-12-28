@@ -1,0 +1,47 @@
+{
+  "id": "owr-001131",
+  "slug": "galen-in-hippocratis-de-natura-hominis",
+  "title": {
+    "canonical": "In Hippocratis De natura hominis",
+    "la": "In Hippocratis De natura hominis"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg085.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg085/tlg0057.tlg085.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1828",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg085.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg085/tlg0057.tlg085.1st1K-grc1.xml",
+      "size_bytes": 395260,
+      "checksum_sha256": "fb30a10f16eab522b495db8640e0745d196a8b369db86f33f233128a6e8f870b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 15. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1828."
+    }
+  ]
+}

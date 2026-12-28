@@ -1,0 +1,47 @@
+{
+  "id": "owr-001712",
+  "slug": "libanius-oratio-39",
+  "title": {
+    "canonical": "Oratio 39",
+    "la": "Oratio 39"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg00439.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00439/tlg2200.tlg00439.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg00439.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00439/tlg2200.tlg00439.opp-grc1.xml",
+      "size_bytes": 36328,
+      "checksum_sha256": "33192421a8c143d33c57728ebafb8e8eb300eec637554db0782404aec7c80153",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius, Oratio 39, Libanii Opera Vol 3, Orationes XXVI-L, Teubner, Foerster, 1906"
+    }
+  ]
+}

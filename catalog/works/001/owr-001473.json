@@ -1,0 +1,47 @@
+{
+  "id": "owr-001473",
+  "slug": "herodian-ab-excessu-divi-marci",
+  "title": {
+    "canonical": "Ab excessu divi Marci",
+    "la": "Ab excessu divi Marci"
+  },
+  "author": {
+    "canonical": "Herodian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0015.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0015/tlg001/tlg0015.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker",
+      "publisher": "Teubner",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0015/tlg0015.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0015/tlg001/tlg0015.tlg001.1st1K-grc1.xml",
+      "size_bytes": 684847,
+      "checksum_sha256": "c5278f7c5f42f763846ff5b2896e61e0d129dac7605127e99d9f4b7a634115ba",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Herodian. Ab excessu divi Marci. Bekker, Immanuel, editor. Leipzig: Teubner, 1855."
+    }
+  ]
+}

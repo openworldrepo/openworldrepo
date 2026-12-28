@@ -1,0 +1,47 @@
+{
+  "id": "owr-001786",
+  "slug": "libanius-declamatio-49",
+  "title": {
+    "canonical": "Declamatio 49",
+    "la": "Declamatio 49"
+  },
+  "author": {
+    "canonical": "Libanius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2200.tlg00549.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00549/tlg2200.tlg00549.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Foerster",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2200/tlg2200.tlg00549.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2200/tlg00549/tlg2200.tlg00549.opp-grc1.xml",
+      "size_bytes": 183910,
+      "checksum_sha256": "07c4cbaf5657d71eee1675180b659fd217c41044ed376cc8a059e0bd54540ab4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Libanius, Declamatio 49, Libanii Opera, Vol 7, Declamationes XXXI-LI, Foerster, Teubner, 1913"
+    }
+  ]
+}

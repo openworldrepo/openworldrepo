@@ -1,0 +1,47 @@
+{
+  "id": "owr-000489",
+  "slug": "callimachus-hecala",
+  "title": {
+    "canonical": "Hecala",
+    "la": "Hecala"
+  },
+  "author": {
+    "canonical": "Callimachus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0533.tlg009.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0533/tlg009/tlg0533.tlg009.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "A. W. Mair; G. R. Mair",
+      "publisher": "William Heinemann",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0533/tlg0533.tlg009.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0533/tlg009/tlg0533.tlg009.1st1K-grc1.xml",
+      "size_bytes": 40537,
+      "checksum_sha256": "482bb08277561c0d3ba97526f309c96d5fe70ce995f187b3bd865a03510b7e41",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Callimachus. Callimachus and Lycophron. Mair, A. W., Mair, G. R., editors. London: William Heinemann, 1921."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-001023",
+  "slug": "babrius-fabulae-aesopeae",
+  "title": {
+    "canonical": "Fabulae Aesopeae",
+    "la": "Fabulae Aesopeae"
+  },
+  "author": {
+    "canonical": "Babrius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0614.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0614/tlg001/tlg0614.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Friedrich Schneidewin",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1865",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0614/tlg0614.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0614/tlg001/tlg0614.tlg001.1st1K-grc1.xml",
+      "size_bytes": 156033,
+      "checksum_sha256": "338a4d2f63c8065fea5c48d28f77faf0a7fb437eb140874aacf7c4eeee848679",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Babrius. Babrii Fabulae Aesopeae. Schneidewin, Friedrich Wilhelm, editor. Leipzig: Teubner, 1865."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0614.tlg001.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0614/tlg001/tlg0614.tlg001.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Otto Crusius",
+      "publisher": "Teubner",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0614/tlg0614.tlg001.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0614/tlg001/tlg0614.tlg001.1st1K-grc2.xml",
+      "size_bytes": 786734,
+      "checksum_sha256": "47f6d9f046335e265e256c46d9b7ac0b4328715c440050f7ed466cd51c23b288",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Babrius. Babrii Fabulae Aesopeae. Crusius, Otto, editor. Leipzig: Teubner, 1897."
+    }
+  ]
+}

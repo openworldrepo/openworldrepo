@@ -1,0 +1,71 @@
+{
+  "id": "owr-000403",
+  "slug": "plato-parmenides",
+  "title": {
+    "canonical": "Parmenides",
+    "en": "Parmenides"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg009.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg009.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg009/tlg0059.tlg009.perseus-grc2.xml",
+      "size_bytes": 203250,
+      "checksum_sha256": "e0c75d9e5856bbb92ba51b205c078b7692127492b331d89c73e857fb7babe00e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera, Tomus II: Tetralogia III-IV. Burnet, John, editor. Oxford: Clarendon Press, 1910."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg009.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harold North Fowler",
+      "publisher": "Harvard University Press",
+      "publication_year": "1926",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg009.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg009/tlg0059.tlg009.perseus-eng2.xml",
+      "size_bytes": 152655,
+      "checksum_sha256": "859bd2b4927f8bf4eeb58aca98f4cae47a5d66f482aac45d51b9433557ada3ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 4. Fowler, Harold North, translator. Lamb, W.R.M, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1926 (printing)."
+    }
+  ]
+}

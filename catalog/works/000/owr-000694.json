@@ -1,0 +1,71 @@
+{
+  "id": "owr-000694",
+  "slug": "p-vergilius-maro-virgil-aeneid",
+  "title": {
+    "canonical": "Aeneid",
+    "en": "Aeneid"
+  },
+  "author": {
+    "canonical": "P. Vergilius Maro (Virgil)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0690.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "J. B. Greenough",
+      "publisher": "Ginn and Company",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/perseus/phi0690/phi0690.phi003.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml",
+      "size_bytes": 695040,
+      "checksum_sha256": "f6881e98fe05901993605ca3ed169199c1a5ad290a6616f14bd4c0e49050643d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Vergil. The Bucolics, Aeneid, and Georgics Of Virgil. Greenough, J.B., editor. Boston: Ginn and Company, 1881."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0690.phi003.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi003/phi0690.phi003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Theodore C. Williams",
+      "publisher": "Houghton Mifflin Co.",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/perseus/phi0690/phi0690.phi003.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi003/phi0690.phi003.perseus-eng2.xml",
+      "size_bytes": 1043275,
+      "checksum_sha256": "d90941028d778852a947c492648636de0696c930a8eae8c5305c81a79664d1d3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Vergil. The Aeneid of Virgil. Williams, Theodore, C, translator. Boston: Houghton Mifflin, 1910."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001139",
+  "slug": "galen-de-humero-iis-modis-prolapso-quos-hippocrates-non-vidit",
+  "title": {
+    "canonical": "De Humero iis Modis Prolapso quos Hippocrates non Vidit",
+    "la": "De Humero iis Modis Prolapso quos Hippocrates non Vidit"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg096.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg096/tlg0057.tlg096.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1829",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg096.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg096/tlg0057.tlg096.1st1K-grc1.xml",
+      "size_bytes": 148610,
+      "checksum_sha256": "7346815d29b1f44e793ac7e5dad44e4574994753af6c11455af0e4c725dcbccd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 18.1. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1829."
+    }
+  ]
+}

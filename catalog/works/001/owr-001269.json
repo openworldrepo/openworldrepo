@@ -1,0 +1,71 @@
+{
+  "id": "owr-001269",
+  "slug": "plutarch-themistocles",
+  "title": {
+    "canonical": "Themistocles",
+    "en": "Themistocles"
+  },
+  "author": {
+    "canonical": "Plutarch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0007.tlg010.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg010/tlg0007.tlg010.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg010.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg010/tlg0007.tlg010.perseus-grc2.xml",
+      "size_bytes": 134861,
+      "checksum_sha256": "eff6069d4bbad5109231fce1c7206cf8ebc468c791e83ce9b5d42cdee3aeb860",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. II. Perrin, Bernadotte, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1914."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0007.tlg010.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg010/tlg0007.tlg010.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Bernadotte Perrin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0007/tlg0007.tlg010.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0007/tlg010/tlg0007.tlg010.perseus-eng2.xml",
+      "size_bytes": 100272,
+      "checksum_sha256": "b910970cf31f60ece1cb5f129493911598ce84e12d1eb227381021c1d5dabdf6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plutarch. Plutarch's Lives, Vol. II. Perrin, Bernadotte, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1914."
+    }
+  ]
+}

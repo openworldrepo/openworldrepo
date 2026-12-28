@@ -1,0 +1,45 @@
+{
+  "id": "owr-002002",
+  "slug": "bandidina-diksita-jivanacaritra",
+  "title": {
+    "canonical": "Jīvanacaritra"
+  },
+  "author": {
+    "canonical": "Bandīdīna Dīkṣita"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "south-asia",
+  "original_language": "awa",
+  "languages": [
+    "awa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "diksita-jivanacaritra",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/diksita-jivanacaritra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "awa",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/sarit/diksita-jivanacaritra.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/diksita-jivanacaritra.xml",
+      "size_bytes": 64274,
+      "checksum_sha256": "a3fe0beccd930af020be23eb4b2808a67fb303d61d7f9cb432caa5347a853348",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000831",
+  "slug": "philo-judaeus-de-migratione-abrahami",
+  "title": {
+    "canonical": "De Migratione Abrahami",
+    "la": "De Migratione Abrahami"
+  },
+  "author": {
+    "canonical": "Philo Judaeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0018.tlg014.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg014/tlg0018.tlg014.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Paul Wendland",
+      "publisher": "Reimer",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg014.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg014/tlg0018.tlg014.1st1K-grc1.xml",
+      "size_bytes": 245944,
+      "checksum_sha256": "7040c8de9cb269e6f75056c78d45fc4a6aa639b8fa1b1b3e87df13ffff02785c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philo Judaeus. Opera quae supersunt, Volume 2. Wendland, Paul, editor. Berlin: Reimer, 1897."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0018.tlg014.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg014/tlg0018.tlg014.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "Henry G. Bohn",
+      "publication_year": "1854",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg014.1st1K-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg014/tlg0018.tlg014.1st1K-eng1.xml",
+      "size_bytes": 163613,
+      "checksum_sha256": "6a4f94f989af1ac34bdaf7e7903b72bb63e1eca94bdfebc15b75e41182d41d65",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The works of Philo Judaeus, the contemporary of Josephus, volume 2. Yonge, C. D., translator. London: Henry G. Bohn, 1854."
+    }
+  ]
+}

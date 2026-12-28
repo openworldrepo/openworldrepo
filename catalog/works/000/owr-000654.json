@@ -1,0 +1,47 @@
+{
+  "id": "owr-000654",
+  "slug": "dionysius-of-halicarnassus-de-imitatione-fragmenta",
+  "title": {
+    "canonical": "De imitatione (fragmenta)",
+    "la": "De imitatione (fragmenta)"
+  },
+  "author": {
+    "canonical": "Dionysius of Halicarnassus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0081.tlg014.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0081/tlg014/tlg0081.tlg014.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Usener; Ludwig Radermacher",
+      "publisher": "Teubner",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0081/tlg0081.tlg014.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0081/tlg014/tlg0081.tlg014.1st1K-grc1.xml",
+      "size_bytes": 44714,
+      "checksum_sha256": "ad5d2b3b2361657429fd0a3c8327e61c3357529566056d43a97b2da0c15a4009",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dionysius of Halicarnassus. Dionysii Halicarnasei quae exstant, Volume 5.2: Opuscula, Volume 2. Usener, Hermann; Radermacher, Ludwig; editors. Leipzig: Teubner, 1904."
+    }
+  ]
+}

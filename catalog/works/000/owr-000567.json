@@ -1,0 +1,47 @@
+{
+  "id": "owr-000567",
+  "slug": "pseudo-scymnus-ad-nicomedem-regem-vv-1-980",
+  "title": {
+    "canonical": "Ad Nicomedem regem, vv. 1-980",
+    "la": "Ad Nicomedem regem, vv. 1-980"
+  },
+  "author": {
+    "canonical": "Pseudo-Scymnus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0068.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0068/tlg001/tlg0068.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Carolus Müllerus",
+      "publisher": "Ambroise-Firmin Didot",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0068/tlg0068.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0068/tlg001/tlg0068.tlg001.1st1K-grc1.xml",
+      "size_bytes": 99955,
+      "checksum_sha256": "7b7c6257059a44872ceaa288702079543316396204b3b27be63f86b596bed2ce",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pseudo-Scymnus, creator; Geographi graeci minores Volumen Primum, ed. Karl Müller; Ambroise Firmin Didot, Paris, 1855"
+    }
+  ]
+}

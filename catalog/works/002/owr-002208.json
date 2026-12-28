@@ -1,0 +1,47 @@
+{
+  "id": "owr-002208",
+  "slug": "scholia-in-euclidem-scholia-in-euclidis-catoptrica-scholia-vetera",
+  "title": {
+    "canonical": "Scholia in Euclidis catoptrica (scholia vetera)",
+    "la": "Scholia in Euclidis catoptrica (scholia vetera)"
+  },
+  "author": {
+    "canonical": "Scholia in Euclidem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg5022.tlg005.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5022/tlg005/tlg5022.tlg005.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johan Ludvig Heiberg; H. Menge",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg5022/tlg5022.tlg005.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5022/tlg005/tlg5022.tlg005.1st1K-grc1.xml",
+      "size_bytes": 55499,
+      "checksum_sha256": "936d421a77565859a263baa852ced648254c07e410d5d774882c8034a00db06b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scholia in Euclidem, Scholia in Euclidis catoptrica, Heiberg, Teubner, 1895"
+    }
+  ]
+}

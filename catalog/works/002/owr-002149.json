@@ -1,0 +1,72 @@
+{
+  "id": "owr-002149",
+  "slug": "old-testament-habakkuk",
+  "title": {
+    "canonical": "Habakkuk",
+    "en": "Habakkuk",
+    "la": "Habacuc"
+  },
+  "author": {
+    "canonical": "Old Testament"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0527.tlg043.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg043/tlg0527.tlg043.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Henry Barclay Swete D.D.",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0527/tlg0527.tlg043.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg043/tlg0527.tlg043.1st1K-grc1.xml",
+      "size_bytes": 29720,
+      "checksum_sha256": "41d53a9ba5343d4b6a1659f0b30574690343d7d88b2893355f931c57c53aa3de",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Septuaginta. The Old Testament in Greek According to the Septuagint. Volume 3: Hosea-4 Maccabees, Psalms of Solomon, Enoch, The Odes. Swete, Henry Barclay, editor. Cambridge: Cambridge University Press, 1905"
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0527.tlg043.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0527/tlg043/tlg0527.tlg043.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Rainbow Missions, Inc.",
+      "publisher": "Rainbow Missions, Inc.",
+      "publication_year": "2000-2024",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0527/tlg043/tlg0527.tlg043.perseus-eng2.xml",
+      "size_bytes": 20067,
+      "checksum_sha256": "57715b2588e4506e566c6f2e59995a3d2813a48b72cbafaa337676798e25f1fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "World English Bible. Revision of the American Standard Version of 1901. Rainbow Missions, Inc., 2000-2024."
+    }
+  ]
+}

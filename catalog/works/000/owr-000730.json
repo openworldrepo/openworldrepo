@@ -1,0 +1,47 @@
+{
+  "id": "owr-000730",
+  "slug": "appendix-vergiliana-de-institutione-viri-boni",
+  "title": {
+    "canonical": "De Institutione Viri Boni",
+    "la": "De Institutione Viri Boni"
+  },
+  "author": {
+    "canonical": "Appendix Vergiliana"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0692.phi012.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0692/phi012/phi0692.phi012.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Robinson Ellis",
+      "publisher": "e Typographeo Clarendoniano",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/perseus/phi0692/phi0692.phi012.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0692/phi012/phi0692.phi012.perseus-lat1.xml",
+      "size_bytes": 6727,
+      "checksum_sha256": "71ca46dbadafad5dfa7fa6da2bb09f0804d216aa8de9a68851d86af48f60371f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Appendix Vergiliana sive carmina minora Vergilio adtributa. Ellis, Robinson, editor. Oxford: Clarendon Press, 1907."
+    }
+  ]
+}

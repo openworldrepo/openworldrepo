@@ -1,0 +1,47 @@
+{
+  "id": "owr-001812",
+  "slug": "scriptores-historiae-augustae-didius-julianus",
+  "title": {
+    "canonical": "Didius Julianus",
+    "la": "Didius Julianus"
+  },
+  "author": {
+    "canonical": "Scriptores Historiae Augustae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi2331.phi009.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi009/phi2331.phi009.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "David Magie",
+      "publisher": "William Heinemann",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/phi2331/phi2331.phi009.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi009/phi2331.phi009.perseus-lat2.xml",
+      "size_bytes": 20844,
+      "checksum_sha256": "40e9af26dd118a586cfa0ce77d027330ebc1001243a232bab375340570c6b6ce",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scriptores Historiae Augustae, Volume 1. Magie, David, editor. London, New York: William Heinemann, G. P. Putnam's Sons, 1922."
+    }
+  ]
+}

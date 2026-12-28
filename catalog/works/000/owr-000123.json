@@ -1,0 +1,47 @@
+{
+  "id": "owr-000123",
+  "slug": "aeneas-tacticus-poliorcetica",
+  "title": {
+    "canonical": "Poliorcetica",
+    "la": "Poliorcetica"
+  },
+  "author": {
+    "canonical": "Aeneas Tacticus"
+  },
+  "aliases": [],
+  "author_dates": "4th cent. B.C",
+  "author_century": -4,
+  "category": "military",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0058.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0058/tlg001/tlg0058.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Abbott Oldfather",
+      "publisher": "William Heinemann; G. P. Putnam's Sons",
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/perseus/tlg0058/tlg0058.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0058/tlg001/tlg0058.tlg001.perseus-grc2.xml",
+      "size_bytes": 211458,
+      "checksum_sha256": "609ebf21991d0ca52a01c29a5a21117e537b89e29c50d96c67fed2fbc020807f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aeneas Tacticus. Aeneas Tacticus, Asclepiodotus, Onasander. William Abbott Oldfather, editor. New York: G. P. Putnam's Sons. London: William Heinemann Ltd. 1923 (printing)."
+    }
+  ]
+}

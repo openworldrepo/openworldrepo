@@ -1,0 +1,45 @@
+{
+  "id": "owr-002243",
+  "slug": "vagbhata-alchemist-rasaratnasamuccaya-with-commentaries",
+  "title": {
+    "canonical": "Rasaratnasamuccaya with commentaries"
+  },
+  "author": {
+    "canonical": "Vāgbhaṭa (alchemist)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "science",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "vagbhata-rasaratnasamuccaya-comms",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/vagbhata-rasaratnasamuccaya-comms.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Aśubodhavidyābhūṣaṇa; Nityabodhavidyāratna",
+      "publisher": "Aśubodhavidyābhūṣaṇa and Nityabodhavidyāratna",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/sarit/vagbhata-rasaratnasamuccaya-comms.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/vagbhata-rasaratnasamuccaya-comms.xml",
+      "size_bytes": 1064027,
+      "checksum_sha256": "cb34354054ab454fb7049da197a811c11517d3a98fb82e53d1fc9a7a735932ea",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

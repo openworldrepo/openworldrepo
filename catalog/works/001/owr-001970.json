@@ -1,0 +1,47 @@
+{
+  "id": "owr-001970",
+  "slug": "anonymi-de-terrae-motibus-anonymi-dissertatio-de-terrae-motibus",
+  "title": {
+    "canonical": "Anonymi Dissertatio De Terrae Motibus",
+    "la": "Anonymi Dissertatio De Terrae Motibus"
+  },
+  "author": {
+    "canonical": "Anonymi de Terrae Motibus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2972.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2972/tlg001/tlg2972.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": "Teubner",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2972/tlg2972.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2972/tlg001/tlg2972.tlg001.1st1K-grc1.xml",
+      "size_bytes": 20066,
+      "checksum_sha256": "928a508c2f77e5e1cd964501fe50c4f642c5c2b29ced2b07e07943a24f50ab78",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ioannis Lavrentii Lydi Liber de Ostentis et Calendaria Graeca Omnia. Wachsmuth, Kurt, editor. Leipzig: Teubner, 1897."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "owr-001914",
+  "slug": "santaraksita-tattvasangraha-with-panjika",
+  "title": {
+    "canonical": "Tattvasaṅgraha with Pañjikā"
+  },
+  "author": {
+    "canonical": "Śāntarakṣita"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "tattvasangrahapanjika",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/tattvasangrahapanjika.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Embar Krishnamacharya",
+      "publisher": "Central Library",
+      "publication_year": "1926",
+      "volumes": null,
+      "path": "text/sarit/tattvasangrahapanjika.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/tattvasangrahapanjika.xml",
+      "size_bytes": 5561192,
+      "checksum_sha256": "a6a445e31c6477379f235bff879fbb7d3ee9e4406c582f1af749f8337be5f21f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

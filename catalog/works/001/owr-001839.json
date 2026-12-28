@@ -1,0 +1,47 @@
+{
+  "id": "owr-001839",
+  "slug": "themistius-in-libros-aristotelis-de-caelo-paraphrasis",
+  "title": {
+    "canonical": "In Libros Aristotelis De Caelo Paraphrasis",
+    "la": "In Libros Aristotelis De Caelo Paraphrasis"
+  },
+  "author": {
+    "canonical": "Themistius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2001.tlg043.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2001/tlg043/tlg2001.tlg043.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Samuel Landauer",
+      "publisher": "Reimer",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2001/tlg2001.tlg043.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2001/tlg043/tlg2001.tlg043.1st1K-lat1.xml",
+      "size_bytes": 747358,
+      "checksum_sha256": "6a43cc7b1917aa3e01c585844e428b2c2d1e638d3ae1247131d2e22b9e215ac8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Themistius. Themistii In Libros Aristotelis De Caelo Paraphrasis (Commentaria In Aristotelem Graeca, Volume 5.4). Landauer, Samuel, editor. Berlin: Reimer, 1902."
+    }
+  ]
+}

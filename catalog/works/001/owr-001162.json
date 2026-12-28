@@ -1,0 +1,47 @@
+{
+  "id": "owr-001162",
+  "slug": "ignatius-of-antioch-epistulae-interpolatae-et-epistulae-suppositiciae-recensio-longior-sp",
+  "title": {
+    "canonical": "Epistulae interpolatae et epistulae suppositiciae (recensio longior) [Sp.]",
+    "la": "Epistulae interpolatae et epistulae suppositiciae (recensio longior) [Sp.]"
+  },
+  "author": {
+    "canonical": "Ignatius of Antioch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1443.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1443/tlg002/tlg1443.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Francis Xavier Funk; Francis Diekamp",
+      "publisher": "H. Laupp",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1443/tlg1443.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1443/tlg002/tlg1443.tlg002.1st1K-grc1.xml",
+      "size_bytes": 343357,
+      "checksum_sha256": "53e9ae76151e0e2c30728eebfacbc21fcb9faac4412d4f189b3a49a32ff707da",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ignatius of Antioch. Patres Apostolici, Vol. 2. Funk, Francis Xavier and Diekamp, Francis, editors. Tübingen: Henry Laupp, 1913."
+    }
+  ]
+}

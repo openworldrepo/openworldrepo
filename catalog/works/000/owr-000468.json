@@ -1,0 +1,47 @@
+{
+  "id": "owr-000468",
+  "slug": "apollonius-rhodius-argonautica",
+  "title": {
+    "canonical": "Argonautica",
+    "en": "Argonautica"
+  },
+  "author": {
+    "canonical": "Apollonius Rhodius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0001.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0001/tlg001/tlg0001.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "George W. Mooney",
+      "publisher": "Longmans, Green",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/perseus/tlg0001/tlg0001.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0001/tlg001/tlg0001.tlg001.perseus-grc2.xml",
+      "size_bytes": 1069419,
+      "checksum_sha256": "b38618d041ad8c20754d9d7f72fd119a2be3e01716e50520d2afbf6ac01cbfee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Argonautica of Apollonius Rhodius, Apollonius, Rhodius, creator; Mooney, George W, editor, translator. London: Longmans, Green, and Co., 1912."
+    }
+  ]
+}

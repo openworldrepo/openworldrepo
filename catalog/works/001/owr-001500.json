@@ -1,0 +1,47 @@
+{
+  "id": "owr-001500",
+  "slug": "origen-de-engastrimytho-homilia-in-i-reg-i-sam-28-3-25",
+  "title": {
+    "canonical": "De Engastrimytho (Homilia In I Reg. [I Sam.] 28.3-25)",
+    "la": "De Engastrimytho (Homilia In I Reg. [I Sam.] 28.3-25)"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg013.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg013/tlg2042.tlg013.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg013.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg013/tlg2042.tlg013.opp-grc1.xml",
+      "size_bytes": 66357,
+      "checksum_sha256": "25426a46621869f61739ef4db830ee9a1adfe8c560518f77cddd58e99c984770",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenes Werke, Vol 3. Klostermann, Erich, editor. Leipzig: Hinrichs, 1901."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001648",
+  "slug": "eusebius-of-caesarea-de-martyribus-palaestinae-recensio-brevior",
+  "title": {
+    "canonical": "De Martyribus Palaestinae (Recensio Brevior)",
+    "la": "De Martyribus Palaestinae (Recensio Brevior)"
+  },
+  "author": {
+    "canonical": "Eusebius of Caesarea"
+  },
+  "aliases": [],
+  "author_dates": "ca. 260-ca. 340",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2018.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg003/tlg2018.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Dindorf",
+      "publisher": "Teubner",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg003/tlg2018.tlg003.1st1K-grc1.xml",
+      "size_bytes": 122054,
+      "checksum_sha256": "1d903912881f948470df2e6644d39681bfb83a3378d47ed086629db646aab8ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius. Eusebii Caesariensis Opera, Volume 4. Dindorf, Wilhelm, editor. Leipzig: Teubner, 1871."
+    }
+  ]
+}

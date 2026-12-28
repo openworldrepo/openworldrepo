@@ -1,0 +1,47 @@
+{
+  "id": "owr-001129",
+  "slug": "galen-de-praenotione-ad-epigenem",
+  "title": {
+    "canonical": "De praenotione ad Epigenem",
+    "la": "De praenotione ad Epigenem"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg083.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg083/tlg0057.tlg083.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1827",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg083.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg083/tlg0057.tlg083.1st1K-grc1.xml",
+      "size_bytes": 159823,
+      "checksum_sha256": "0c25fab6f4954a455110d7cece31ccd69680bf713018d6ac17fd2a6beae129f7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 14. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1827."
+    }
+  ]
+}

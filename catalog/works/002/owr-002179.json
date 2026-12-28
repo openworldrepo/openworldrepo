@@ -1,0 +1,47 @@
+{
+  "id": "owr-002179",
+  "slug": "pseudo-galen-ad-gaurum-quomodo-animetur-fetus",
+  "title": {
+    "canonical": "Ad Gaurum quomodo animetur fetus",
+    "la": "Ad Gaurum quomodo animetur fetus"
+  },
+  "author": {
+    "canonical": "Pseudo-Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0530.tlg006.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0530/tlg006/tlg0530.tlg006.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Kalbfleisch",
+      "publisher": null,
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0530/tlg0530.tlg006.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0530/tlg006/tlg0530.tlg006.1st1K-grc1.xml",
+      "size_bytes": 159271,
+      "checksum_sha256": "ff6252c1884e58f23d41e87edd4c1ada6dbcda4204f047aacde993f93ce05412",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pseudo-Galen. Die neuplatonische, fälschlich dem Galen zugeschriebene Schrift Πρὸς Γαῦρον περὶ τοῦ πῶς ἐμψυχοῦνται τὰ ἔμβρυα. Kalbfleisch, Karl, editor. Leipzig: Reimer, 1895."
+    }
+  ]
+}

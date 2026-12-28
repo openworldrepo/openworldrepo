@@ -1,0 +1,71 @@
+{
+  "id": "owr-000805",
+  "slug": "ovid-medicamina-faciei-femineae",
+  "title": {
+    "canonical": "Medicamina faciei femineae",
+    "la": "Medicamina faciei femineae"
+  },
+  "author": {
+    "canonical": "Ovid"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0959.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi003/phi0959.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Rudolf Ehwald",
+      "publisher": "B. G. Teubner",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi003.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi003/phi0959.phi003.perseus-lat2.xml",
+      "size_bytes": 11710,
+      "checksum_sha256": "ddad62be79937444bdb5046c3c2b657d03b6145afa0a7013e93049fc76aa26b9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid. P. Ovidius Naso, Volume 1: Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia amoris. Ehwald, Rudolf; Merkel, Rudolph; editors. Leipzig: B. G. Teubner, 1907."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0959.phi003.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi003/phi0959.phi003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Anonymous",
+      "publisher": "Calvin Blanchard",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi003.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi003/phi0959.phi003.perseus-eng2.xml",
+      "size_bytes": 8846,
+      "checksum_sha256": "a6e75219955c5cbdc58f6b481987e8a19b7ab77efb65473d4a3d206a8e96e974",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid. Ovid's Art of Love (in three Books), the Remedy of Love, the Art of Beauty, the Court of Love, the History of Love, and Amours. Anonymous, translator. New York: Calvin Blanchard, 1855."
+    }
+  ]
+}

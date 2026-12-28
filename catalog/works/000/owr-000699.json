@@ -1,0 +1,47 @@
+{
+  "id": "owr-000699",
+  "slug": "propertius-sextus-elegiae",
+  "title": {
+    "canonical": "Elegiae",
+    "la": "Elegiae"
+  },
+  "author": {
+    "canonical": "Propertius, Sextus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0620.phi001.perseus-lat3",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0620/phi001/phi0620.phi001.perseus-lat3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Lucian Mueller",
+      "publisher": "Teubner",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/perseus/phi0620/phi0620.phi001.perseus-lat3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0620/phi001/phi0620.phi001.perseus-lat3.xml",
+      "size_bytes": 230573,
+      "checksum_sha256": "f145f252107989e26b28b26d3299fe4e26872cc0aa78ec7d5392f60550e45e27",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Propertius. Sex. Propertii Elegiae. Müller, Lucian, 1836-1898, editor. Leipzig: Teubner, 1898."
+    }
+  ]
+}

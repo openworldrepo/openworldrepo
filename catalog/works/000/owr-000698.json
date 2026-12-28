@@ -1,0 +1,47 @@
+{
+  "id": "owr-000698",
+  "slug": "philoxenus-of-alexandria-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Philoxenus of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": "active 1st century B.C",
+  "author_century": -1,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1602.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1602/tlg001/tlg1602.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Gino Funaioli",
+      "publisher": "Teubner",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1602/tlg1602.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1602/tlg001/tlg1602.tlg001.1st1K-grc1.xml",
+      "size_bytes": 11420,
+      "checksum_sha256": "ab7a39abc7f73e7fa33fd34a020f0b05e4227dbdacfb68509fea7f5809f2a4a2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philoxenus of Alexandria. Grammaticae Romanae Fragmenta, Vol. 1. Funaioli, Gino, editor. Leipzig: Teubner, 1907."
+    }
+  ]
+}

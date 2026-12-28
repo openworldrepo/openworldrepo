@@ -1,0 +1,70 @@
+{
+  "id": "owr-001057",
+  "slug": "galen-de-temperamentis",
+  "title": {
+    "canonical": "De temperamentis",
+    "la": "De temperamentis"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg009.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg009/tlg0057.tlg009.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1821",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg009.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg009/tlg0057.tlg009.1st1K-grc1.xml",
+      "size_bytes": 364619,
+      "checksum_sha256": "701c14ac4c01216795094bf72e4f1c51ca621d801e880144d36c699fb60ff0eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 1. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1821."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0057.tlg009.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg009/tlg0057.tlg009.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Georg Helmreich",
+      "publisher": "B. G. Teubner",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg009.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg009/tlg0057.tlg009.1st1K-grc2.xml",
+      "size_bytes": 477648,
+      "checksum_sha256": "df69f252cd4215e8f67996489229e5a0ed897ecb47df66e43c8d28f086ccb5cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Galeni De temperamentis libri III. Helmreich, Georg, editor. Leipzig: Teubner, 1904."
+    }
+  ]
+}

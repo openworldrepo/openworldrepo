@@ -1,0 +1,47 @@
+{
+  "id": "owr-001531",
+  "slug": "origen-expositio-in-proverbia-fragmenta-e-catenis",
+  "title": {
+    "canonical": "Expositio in Proverbia (fragmenta e catenis)",
+    "la": "Expositio in Proverbia (fragmenta e catenis)"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg075.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg075/tlg2042.tlg075.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Charles de La Rue; Charles Vincent de La Rue",
+      "publisher": "J. P. Migne",
+      "publication_year": "1857",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg075.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg075/tlg2042.tlg075.1st1K-grc1.xml",
+      "size_bytes": 246226,
+      "checksum_sha256": "6d202dec3baaaa151873231b52e7cfeccaa47391d48e2bf4c713a866f29f9cbb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenis Opera Omnia, Volume 7 (Patrologia Graeca, Tomus 17). La Rue, Charles de, editor; La Rue, Charles Vincent de, editor. Paris: J. P. Migne, 1857."
+    }
+  ]
+}

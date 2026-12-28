@@ -1,0 +1,71 @@
+{
+  "id": "owr-000712",
+  "slug": "vitruvius-pollio-on-architecture",
+  "title": {
+    "canonical": "On Architecture",
+    "la": "On Architecture"
+  },
+  "author": {
+    "canonical": "Vitruvius Pollio"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1056.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1056/phi001/phi1056.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Fritz Krohn",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/perseus/phi1056/phi1056.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1056/phi001/phi1056.phi001.perseus-lat2.xml",
+      "size_bytes": 552982,
+      "checksum_sha256": "05dcb1b88a1be9ed81806babf96301cae06a601d855f52adfbf2e55a16bd1786",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Vitruvius Pollio. Vitruvii De Architectura. Krohn, Fritz, editor. Leipzig: B.G. Teubner, 1912."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1056.phi001.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1056/phi001/phi1056.phi001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Morris Hicky Morgan",
+      "publisher": "Harvard University Press",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/phi1056/phi1056.phi001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1056/phi001/phi1056.phi001.perseus-eng2.xml",
+      "size_bytes": 655484,
+      "checksum_sha256": "dd30c0bf623863e9f2e2be70f10d6223052b64ca1cdd549b2a5e5271cff9010a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Vitruvius Pollio. The Ten Books on Architecture. Morgan, M. H., translator. Cambridge: Harvard University Press; London: Humphrey Milford; Oxford University Press, 1914."
+    }
+  ]
+}

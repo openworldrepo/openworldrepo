@@ -1,0 +1,71 @@
+{
+  "id": "owr-000197",
+  "slug": "demosthenes-on-organization",
+  "title": {
+    "canonical": "On Organization",
+    "en": "On Organization"
+  },
+  "author": {
+    "canonical": "Demosthenes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0014.tlg013.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg013/tlg0014.tlg013.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Samuel Henry Butcher",
+      "publisher": "Clarendon Press",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg013.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg013/tlg0014.tlg013.perseus-grc2.xml",
+      "size_bytes": 35616,
+      "checksum_sha256": "5d44047b80b9b3e918a4d9f5ac508702bc18c854a16b02943680d489dcca344b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes. Orationes, Vol. I. Butcher, S. H., editor. Oxford: Clarendon Press, 1903."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0014.tlg013.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg013/tlg0014.tlg013.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "James Herbert Vince",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1930",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg013.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg013/tlg0014.tlg013.perseus-eng2.xml",
+      "size_bytes": 27561,
+      "checksum_sha256": "f665e51399059adee34ce75b1e1c77d2b7d3f10ba992f87a3f42c2c73b83eebf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes, Vol. I: Olynthiacs, Philippics, Minor Public Speeches, Speech Against Leptines, I-XVII, XX. Vince, J. H., translator. Cambridge, MA: Harvard University Press, 1930 (printing)."
+    }
+  ]
+}

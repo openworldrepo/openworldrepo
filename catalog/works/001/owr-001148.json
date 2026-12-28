@@ -1,0 +1,47 @@
+{
+  "id": "owr-001148",
+  "slug": "harpocration-lexicon-in-decem-oratores-atticos",
+  "title": {
+    "canonical": "Lexicon in decem oratores Atticos",
+    "la": "Lexicon in decem oratores Atticos"
+  },
+  "author": {
+    "canonical": "Harpocration"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg1389.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1389/tlg001/tlg1389.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Dindorf",
+      "publisher": "E Typographeo Academico",
+      "publication_year": "1853",
+      "volumes": null,
+      "path": "text/perseus/tlg1389/tlg1389.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1389/tlg001/tlg1389.tlg001.perseus-grc2.xml",
+      "size_bytes": 942072,
+      "checksum_sha256": "5a939fff8317ca58b41a0365f9fbe30361aba6f834538f5c0c210a5e7c3eba0c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Harpocration, Valerius. Harpocrationis Lexicon in decem oratores Atticos. Dindorf, Wilhelm, editor. Oxford: E Typographeo Academico, 1853."
+    }
+  ]
+}

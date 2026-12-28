@@ -1,0 +1,70 @@
+{
+  "id": "owr-001855",
+  "slug": "sidonius-apollinaris-epistulae",
+  "title": {
+    "canonical": "Epistulae",
+    "la": "Epistulae"
+  },
+  "author": {
+    "canonical": "Sidonius Apollinaris"
+  },
+  "aliases": [],
+  "author_dates": "431 or 2-ca. 487",
+  "author_century": 5,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0261.stoa002.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0261/stoa002/stoa0261.stoa002.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "W.B. Anderson",
+      "publisher": "William Heinemann Ltd.; Harvard University Press",
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/perseus/stoa0261/stoa0261.stoa002.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0261/stoa002/stoa0261.stoa002.perseus-lat1.xml",
+      "size_bytes": 417728,
+      "checksum_sha256": "79dca1b1a4dda3eabd24482c47c46d244f251202561ce8763936c3ff55953642",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sidonius Apollinaris. Poems and Letters, Vol 1-2. Anderson, W.B. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1936 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0261.stoa002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0261/stoa002/stoa0261.stoa002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Christinaus Luetjohann",
+      "publisher": "Weidmann",
+      "publication_year": "1887",
+      "volumes": null,
+      "path": "text/perseus/stoa0261/stoa0261.stoa002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0261/stoa002/stoa0261.stoa002.perseus-lat2.xml",
+      "size_bytes": 113615,
+      "checksum_sha256": "073e0c46595fe02a60dbdcdc0bb9439906edc309970bfd1a1937e2ff9a8f9710",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sidonius Apollinaris. Gai Sollii Apollinaris Sidonii Epistulae et carmina. Luetjohann, Christiannus, editor. Berlin: Weidmann, 1887."
+    }
+  ]
+}

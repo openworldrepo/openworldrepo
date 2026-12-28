@@ -1,0 +1,71 @@
+{
+  "id": "owr-001653",
+  "slug": "eusebius-of-caesarea-de-theophania-fragmenta",
+  "title": {
+    "canonical": "De Theophania (Fragmenta)",
+    "la": "De Theophania (Fragmenta)"
+  },
+  "author": {
+    "canonical": "Eusebius of Caesarea"
+  },
+  "aliases": [],
+  "author_dates": "ca. 260-ca. 340",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "de",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2018.tlg010.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg010/tlg2018.tlg010.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugo Gressmann",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg010.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg010/tlg2018.tlg010.1st1K-grc1.xml",
+      "size_bytes": 154601,
+      "checksum_sha256": "4e381b7ab9e43d7c064c7dcababf63ed5a003aa6125b86a2e44f710c346ad5ee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius. Eusebius Werke, Volume 3, Part 2. Gressmann, Hugo, editor. Leipzig: Hinrichs, 1904"
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2018.tlg010.1st1K-ger1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg010/tlg2018.tlg010.1st1K-ger1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": "Hugo Gressmann",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg010.1st1K-ger1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg010/tlg2018.tlg010.1st1K-ger1.xml",
+      "size_bytes": 754865,
+      "checksum_sha256": "1727bbc9d2ee5c15523694b049bd041c2d8d959910aaf75b5d7d67a6ff811ba4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius. Eusebius Werke, Volume 3, Part 2. Gressmann, Hugo, translator. Leipzig: Hinrichs, 1904."
+    }
+  ]
+}

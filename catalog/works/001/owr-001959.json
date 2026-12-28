@@ -1,0 +1,45 @@
+{
+  "id": "owr-001959",
+  "slug": "tulasidasa-ramayana-with-commentary",
+  "title": {
+    "canonical": "Rāmāyaṇa with commentary"
+  },
+  "author": {
+    "canonical": "Tulasīdāsa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "poetry",
+  "region": "south-asia",
+  "original_language": "bra",
+  "languages": [
+    "bra"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "tulasidasa-ramayanasatika",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/tulasidasa-ramayanasatika.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "bra",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/sarit/tulasidasa-ramayanasatika.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/tulasidasa-ramayanasatika.xml",
+      "size_bytes": 251153,
+      "checksum_sha256": "84a72878fd2ad06bb24168503fd03d92859f85660f3edff4f75f23dc210a4483",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-001439",
+  "slug": "theophilus-ad-autolycum",
+  "title": {
+    "canonical": "Ad Autolycum",
+    "la": "Ad Autolycum"
+  },
+  "author": {
+    "canonical": "Theophilus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1725.tlg001.perseus-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1725/tlg001/tlg1725.tlg001.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Gilson Humphry",
+      "publisher": "Parker",
+      "publication_year": "1852",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1725/tlg1725.tlg001.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1725/tlg001/tlg1725.tlg001.perseus-grc1.xml",
+      "size_bytes": 279660,
+      "checksum_sha256": "4c42d46ae47fd790684837f717fdc52e1b778c9068a134604134e070d4f57304",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theophilus. Libri Tres ad Autolycum. Humphry, William Gilson, editor. Cambridge: Parker, 1852."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg1725.tlg001.perseus-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1725/tlg001/tlg1725.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johann Carl Theodor Otto",
+      "publisher": "Mauke",
+      "publication_year": "1861",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1725/tlg1725.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1725/tlg001/tlg1725.tlg001.perseus-grc2.xml",
+      "size_bytes": 294686,
+      "checksum_sha256": "e2e93352ababa45ca1f79604b75a0f44adc293cfd862ef38d01c89eb220a1622",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theophilus. Ad Autolycum libri tres (Corpus apologetarum christianorum saeculi secundi, Volume 8). Otto, Johann Carl Theodor, editor. Jena: Mauke, 1861."
+    }
+  ]
+}

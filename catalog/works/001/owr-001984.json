@@ -1,0 +1,45 @@
+{
+  "id": "owr-001984",
+  "slug": "anonymous-ayurvedasutra",
+  "title": {
+    "canonical": "Āyurvedasūtra"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "ayurvedasutram",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/ayurvedasutram.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Rudrapatnam Shamasastry (1868–1944)",
+      "publisher": "University of Mysore",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/sarit/ayurvedasutram.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/ayurvedasutram.xml",
+      "size_bytes": 77508,
+      "checksum_sha256": "b0241b324049b40c415757d2dbd943feb2a61bfbb1a78d3e63b25e9ba3cc7bfc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

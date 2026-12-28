@@ -1,0 +1,71 @@
+{
+  "id": "owr-000464",
+  "slug": "xenophon-on-the-cavalry-commander",
+  "title": {
+    "canonical": "On the Cavalry Commander",
+    "en": "On the Cavalry Commander"
+  },
+  "author": {
+    "canonical": "Xenophon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "military",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0032.tlg012.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg012/tlg0032.tlg012.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Edgar Carew Marchant",
+      "publisher": "Clarendon Press",
+      "publication_year": "1920",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg012.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg012/tlg0032.tlg012.perseus-grc2.xml",
+      "size_bytes": 90095,
+      "checksum_sha256": "85eb10fde61519574247c01024f343a90f06ff54395a4ce26dcfb10fdf7bb8a8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon. Opera omnia, Vol. 5. Marchant, Edgar Cardew, editor. Oxford: Clarendon Press, 1920."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0032.tlg012.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg012/tlg0032.tlg012.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Edgar Carew Marchant",
+      "publisher": "Harvard University Press",
+      "publication_year": "1925",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg012.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg012/tlg0032.tlg012.perseus-eng2.xml",
+      "size_bytes": 71513,
+      "checksum_sha256": "d5e14d7a8da1f87f69d188e2d7caf6b0d9605c2ec6661dd10c0fb0f09ffc7b85",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon in Seven Volumes, Vol. 7. Marchant, Edgar Cardew, editor, translator; Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1925."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-001943",
+  "slug": "joannes-zonaras-epitome-historiarum-vol-1",
+  "title": {
+    "canonical": "Epitome historiarum (Vol. 1)",
+    "la": "Epitome historiarum (Vol. 1)"
+  },
+  "author": {
+    "canonical": "Joannes Zonaras"
+  },
+  "aliases": [],
+  "author_dates": "12th cent",
+  "author_century": 12,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg3135.tlg001.opp-grc3",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg3135/tlg001/tlg3135.tlg001.opp-grc3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ludwig August Dindorf",
+      "publisher": "Teubner",
+      "publication_year": "1868",
+      "volumes": null,
+      "path": "text/perseus/tlg3135/tlg3135.tlg001.opp-grc3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg3135/tlg001/tlg3135.tlg001.opp-grc3.xml",
+      "size_bytes": 1373219,
+      "checksum_sha256": "5abaa082199ffe8ecfd9c1121ae84da18d5e57c9ca31c356ec8ba7a8cd51414e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Joannes Zonaras. Epitome Historiarum. 3 Vols. Dindorf, Ludwig August, editor. Leipzig: Teubner, 1868-70."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg3135.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg3135/tlg001/tlg3135.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ludwig Dindorf",
+      "publisher": "Teubner",
+      "publication_year": "1868-1871",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg3135/tlg3135.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg3135/tlg001/tlg3135.tlg001.1st1K-grc1.xml",
+      "size_bytes": 4936798,
+      "checksum_sha256": "55606ff8b8d73bb2c0d5ac18acb268c4fa376c788eb402f630bb0174f3cce1fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Joannes Zonaras. Ioannis Zonarae Epitome Historiarum, Volumes 1-4. Dindorf, Ludwig, editor. Leipzig: Teubner, 1868-1871."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000052",
+  "slug": "andocides-on-his-return",
+  "title": {
+    "canonical": "On His Return",
+    "en": "On His Return"
+  },
+  "author": {
+    "canonical": "Andocides"
+  },
+  "aliases": [],
+  "author_dates": "ca. 440-ca. 390 B.C",
+  "author_century": -5,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0027.tlg002.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0027/tlg002/tlg0027.tlg002.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Kenneth John Maidment",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1941",
+      "volumes": null,
+      "path": "text/perseus/tlg0027/tlg0027.tlg002.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0027/tlg002/tlg0027.tlg002.perseus-grc2.xml",
+      "size_bytes": 37610,
+      "checksum_sha256": "26348f554f61dffd57c492bcdf5c40a6922cc3ff6d633636731ce1ba47d7d2eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Andocides. Minor Attic Orators, Vol. 1. Maidment, Kenneth John, editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1941 (1960 printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0027.tlg002.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0027/tlg002/tlg0027.tlg002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Kenneth John Maidment",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1941",
+      "volumes": null,
+      "path": "text/perseus/tlg0027/tlg0027.tlg002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0027/tlg002/tlg0027.tlg002.perseus-eng2.xml",
+      "size_bytes": 25987,
+      "checksum_sha256": "e9b254e1eeeb55795651200db0ce81054f65f313aaa19a92f91da532951e71f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Andocides. Minor Attic Orators, Vol. 1. Maidment, Kenneth John, translator. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1941 (1960 printing)."
+    }
+  ]
+}

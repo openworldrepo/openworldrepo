@@ -1,0 +1,47 @@
+{
+  "id": "owr-001666",
+  "slug": "gregory-of-nazianzus-carmina-moralia",
+  "title": {
+    "canonical": "Carmina moralia",
+    "la": "Carmina moralia"
+  },
+  "author": {
+    "canonical": "Gregory of Nazianzus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2022.tlg060.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2022/tlg060/tlg2022.tlg060.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Manfred Ullmann",
+      "publisher": "Kommissionsverlag Franz Steiner",
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2022/tlg2022.tlg060.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2022/tlg060/tlg2022.tlg060.1st1K-grc1.xml",
+      "size_bytes": 6887,
+      "checksum_sha256": "ede7d33acf6eed96e16e2284679be9c2b43462b157213297c4001f7b1d257319",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "pseudo-Menander, Gregory Nazianzus, Sententiae= (Carmen morale XXX), Ullmann, Wiesbaden, 1961"
+    }
+  ]
+}

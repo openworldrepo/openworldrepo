@@ -1,0 +1,71 @@
+{
+  "id": "owr-000693",
+  "slug": "p-vergilius-maro-virgil-georgics",
+  "title": {
+    "canonical": "Georgics",
+    "en": "Georgics"
+  },
+  "author": {
+    "canonical": "P. Vergilius Maro (Virgil)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0690.phi002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi002/phi0690.phi002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "J. B. Greenough",
+      "publisher": "Ginn and Company",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/perseus/phi0690/phi0690.phi002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi002/phi0690.phi002.perseus-lat2.xml",
+      "size_bytes": 176105,
+      "checksum_sha256": "dfc41a5863b4979d78901bddc526b37452167eda949699f0d1c9ec1564f4729b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Vergil. The Bucolics, Aeneid, and Georgics Of Virgil. Greenough, J.B., editor. Boston: Ginn and Company, 1881."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0690.phi002.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi002/phi0690.phi002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "James Rhoades",
+      "publisher": "Oxford University Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/phi0690/phi0690.phi002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi002/phi0690.phi002.perseus-eng2.xml",
+      "size_bytes": 220665,
+      "checksum_sha256": "664bfe22534e7fb71e1222e942e5e2889eaf1cd30feb48aadfe2e17b7accd879",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Vergil. The Poems of Vergil. Rhoades, James, translator. London: Oxford University Press, 1921."
+    }
+  ]
+}

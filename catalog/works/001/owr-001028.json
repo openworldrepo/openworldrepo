@@ -1,0 +1,47 @@
+{
+  "id": "owr-001028",
+  "slug": "claudius-ptolemaeus-musica",
+  "title": {
+    "canonical": "Musica",
+    "la": "Musica"
+  },
+  "author": {
+    "canonical": "Claudius Ptolemaeus"
+  },
+  "aliases": [],
+  "author_dates": "2nd cent",
+  "author_century": 2,
+  "category": "astronomy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0363.tlg011.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0363/tlg011/tlg0363.tlg011.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl von Jan",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0363/tlg0363.tlg011.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0363/tlg011/tlg0363.tlg011.1st1K-grc1.xml",
+      "size_bytes": 40100,
+      "checksum_sha256": "bc9afb7c8b0a15993c32a2f4ef39db19eb5fca43add0de023feac1b46b285c1b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudius Ptolemaeus. Musici Scriptores Graeci. Jan, Karl von, editor. Leipzig: Teubner, 1895."
+    }
+  ]
+}

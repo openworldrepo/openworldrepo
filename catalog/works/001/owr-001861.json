@@ -1,0 +1,45 @@
+{
+  "id": "owr-001861",
+  "slug": "vatsyayana-nyayabhasya",
+  "title": {
+    "canonical": "Nyāyabhāṣya"
+  },
+  "author": {
+    "canonical": "Vātsyāyana"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "vatsyayana-nyayabhasya",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/vatsyayana-nyayabhasya.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Taranatha Nyaya-Tarkatirtha and Amarendramohan Tarkatirtha",
+      "publisher": "Metropolitan Print. and Pub. House",
+      "publication_year": "1936-1944",
+      "volumes": null,
+      "path": "text/sarit/vatsyayana-nyayabhasya.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/vatsyayana-nyayabhasya.xml",
+      "size_bytes": 579227,
+      "checksum_sha256": "f46b12b0b9cf00b8004498a9d6a1433f64b9f3dc1447aa58646398c5739bb3ba",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

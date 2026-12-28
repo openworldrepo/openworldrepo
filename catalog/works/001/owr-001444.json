@@ -1,0 +1,47 @@
+{
+  "id": "owr-001444",
+  "slug": "aelian-de-natura-animalium",
+  "title": {
+    "canonical": "De Natura Animalium",
+    "la": "De Natura Animalium"
+  },
+  "author": {
+    "canonical": "Aelian"
+  },
+  "aliases": [],
+  "author_dates": "3rd cent",
+  "author_century": 3,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0545.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0545/tlg001/tlg0545.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher; Ulrich von Wilamowitz-Moellendorff",
+      "publisher": "Teubner",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/perseus/tlg0545/tlg0545.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0545/tlg001/tlg0545.tlg001.perseus-grc2.xml",
+      "size_bytes": 1369265,
+      "checksum_sha256": "4a9073588fe79c49f80bc30a0dd8a413969eae3bf2eeeaf46aec52633d06dc5a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aelian. Claudii Aeliani De Natura Animalium Libri xvii, Vol. 1. Hercher, Rudolf, editor. Leipzig: Teuber, 1864."
+    }
+  ]
+}

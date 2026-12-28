@@ -1,0 +1,47 @@
+{
+  "id": "owr-001497",
+  "slug": "origen-fragmenta-in-jeremiam-in-catenis",
+  "title": {
+    "canonical": "Fragmenta In Jeremiam (In Catenis)",
+    "la": "Fragmenta In Jeremiam (In Catenis)"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg010.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg010/tlg2042.tlg010.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg010.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg010/tlg2042.tlg010.opp-grc1.xml",
+      "size_bytes": 167631,
+      "checksum_sha256": "fa567bdf09eeaea47cbd16e940bac27a612c2653849e9b79b8d3a1caa3ec42dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenes Werke, Vol 3. Klostermann, Erich, editor. Leipzig: Hinrichs, 1901."
+    }
+  ]
+}

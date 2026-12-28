@@ -1,0 +1,90 @@
+{
+  "id": "owr-000814",
+  "slug": "petronius-satyricon",
+  "title": {
+    "canonical": "Satyricon"
+  },
+  "author": {
+    "canonical": "Petronius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0972.phi001.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001/phi0972.phi001.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Michael Heseltine",
+      "publisher": "William Heinemann",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0972/phi0972.phi001.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001/phi0972.phi001.perseus-lat1.xml",
+      "size_bytes": 272583,
+      "checksum_sha256": "247a42ee9f1c3cff0bc69161f0faa36f65fec6d666fca29cdab5f175f71280e9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0972.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001/phi0972.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Michael Heseltine",
+      "publisher": "William Heinemann",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0972/phi0972.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001/phi0972.phi001.perseus-lat2.xml",
+      "size_bytes": 388678,
+      "checksum_sha256": "75a9665504bc43f9ddb0a761bf6eaf19f1692a320e651b30b07544e19631be22",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0972.phi001.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001/phi0972.phi001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Michael Heseltine",
+      "publisher": "William Heinemann",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0972/phi0972.phi001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0972/phi001/phi0972.phi001.perseus-eng1.xml",
+      "size_bytes": 357961,
+      "checksum_sha256": "71817d9df377f2dfe58cf20300739951944b28aa97d11ed41970386488ed5638",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

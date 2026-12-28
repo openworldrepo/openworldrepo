@@ -1,0 +1,47 @@
+{
+  "id": "owr-000880",
+  "slug": "silius-italicus-tiberius-catius-punica",
+  "title": {
+    "canonical": "Punica",
+    "la": "Punica"
+  },
+  "author": {
+    "canonical": "Silius Italicus, Tiberius Catius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1345.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1345/phi001/phi1345.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Walter Coventry Summers",
+      "publisher": "Sumptibus G. Bell et Filiorum",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/perseus/phi1345/phi1345.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1345/phi001/phi1345.phi001.perseus-lat2.xml",
+      "size_bytes": 925615,
+      "checksum_sha256": "18f4c9c01231a83cceaa57dd6fb7e61b652cb6d0ac779dd16f18139c52460fad",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Silius Italicus. Corpus Poetarum Latinorum, Vol 2. Summers, Walter Coventry, editor. Postgate, John Percival, editor. London: G. Bell et Filiorum, 1905."
+    }
+  ]
+}

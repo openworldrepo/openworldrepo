@@ -1,0 +1,47 @@
+{
+  "id": "owr-000523",
+  "slug": "teles-megarenesis-tlg1699-tlg003",
+  "title": {
+    "canonical": "Περὶ φυγῆς",
+    "grc": "Περὶ φυγῆς"
+  },
+  "author": {
+    "canonical": "Teles Megarenesis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1699.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1699/tlg003/tlg1699.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Otto Hense",
+      "publisher": "Mohr",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1699/tlg1699.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1699/tlg003/tlg1699.tlg003.1st1K-grc1.xml",
+      "size_bytes": 19830,
+      "checksum_sha256": "3419896bbb1b5b76064bd03c8252e2af246bd0dd86645b9c16ae9543af6ce240",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Teles Megarenesis. Teletis Reliquiae. Hense, Otto, editor. Tübingen: Mohr, 1909."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001883",
+  "slug": "eutocius-commentarius-in-libros-de-planorum-aequilibriis",
+  "title": {
+    "canonical": "Commentarius in libros de planorum aequilibriis",
+    "la": "Commentarius in libros de planorum aequilibriis"
+  },
+  "author": {
+    "canonical": "Eutocius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "mathematics",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4072.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4072/tlg003/tlg4072.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Charles Mugler",
+      "publisher": "Les Belles Lettres",
+      "publication_year": "1972",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4072/tlg003/tlg4072.tlg003.1st1K-grc1.xml",
+      "size_bytes": 79424,
+      "checksum_sha256": "b8ae3edaf0750c507b306c86059f0f00f86f59cd55c3a37d858160e2fadb321c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Eutocius. Archimède, Volume 4. Mugler, Charles, editor. Paris: Les Belles Lettres, 1972."
+    }
+  ]
+}

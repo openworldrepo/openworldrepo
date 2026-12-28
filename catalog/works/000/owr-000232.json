@@ -1,0 +1,71 @@
+{
+  "id": "owr-000232",
+  "slug": "demosthenes-against-olympiodorus",
+  "title": {
+    "canonical": "Against Olympiodorus",
+    "en": "Against Olympiodorus"
+  },
+  "author": {
+    "canonical": "Demosthenes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0014.tlg048.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg048/tlg0014.tlg048.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Rennie",
+      "publisher": "Clarendon Press",
+      "publication_year": "1931",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg048.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg048/tlg0014.tlg048.perseus-grc2.xml",
+      "size_bytes": 52330,
+      "checksum_sha256": "95a5d1c2b6c5377e4206743858cb1aa42cd7b841b014d3bc1580e122d0006ff3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes. Orationes, Vol. III. Rennie, W., editor. Oxford: Clarendon Press, 1931."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0014.tlg048.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg048/tlg0014.tlg048.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Augustus Taber Murray",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1939",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg048.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg048/tlg0014.tlg048.perseus-eng2.xml",
+      "size_bytes": 37087,
+      "checksum_sha256": "a0c2eabfe225b545e23f2c0e95ea97ab2e36f1e54feddb681fb9914c23ec5178",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes, Vol. IV: Private Orations, Vol 2. Murray, A. T., translator. Cambridge, MA: Harvard University Press, 1939 (printing)."
+    }
+  ]
+}

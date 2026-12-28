@@ -1,0 +1,47 @@
+{
+  "id": "owr-001507",
+  "slug": "origen-commentariorum-series-in-evangelium-matthaei-mt-22-34-27-63",
+  "title": {
+    "canonical": "Commentariorum Series In Evangelium Matthaei (Mt. 22.34-27.63)",
+    "la": "Commentariorum Series In Evangelium Matthaei (Mt. 22.34-27.63)"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg028.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg028/tlg2042.tlg028.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1933",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg028.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg028/tlg2042.tlg028.1st1K-lat1.xml",
+      "size_bytes": 815468,
+      "checksum_sha256": "bacd0e60a87ba2879289b62c8eda699586d416b26c1d54987751a25fe8acc106",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenes Werke Vol 11. Klostermann, Erich, translator. Leipzig: Hinrichs, 1933."
+    }
+  ]
+}

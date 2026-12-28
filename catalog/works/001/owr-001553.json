@@ -1,0 +1,47 @@
+{
+  "id": "owr-001553",
+  "slug": "porphyrius-zetemata-codicis-vaticani",
+  "title": {
+    "canonical": "Zetemata codicis Vaticani",
+    "la": "Zetemata codicis Vaticani"
+  },
+  "author": {
+    "canonical": "Porphyrius"
+  },
+  "aliases": [],
+  "author_dates": "ca. 234-ca. 305",
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2034.tlg015.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2034/tlg015/tlg2034.tlg015.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermannus Schrader",
+      "publisher": "In Aedibus B.G. Teubneri",
+      "publication_year": "1882",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2034/tlg2034.tlg015.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2034/tlg015/tlg2034.tlg015.1st1K-grc1.xml",
+      "size_bytes": 339379,
+      "checksum_sha256": "7cc1b291fa745bed9fb31360d5d2b19d38915968d174b245e5e8ea0fcbd8f588",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Porphyrius. Porphyrii Quaestionum Homericanum ad Iliadem pertinentium reliquiae, Fasc I-II. Schrader, Hermann, editor. Leipzig: Teubner, 1880-1882"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000862",
+  "slug": "seneca-lucius-annaeus-apocolocyntosis",
+  "title": {
+    "canonical": "Apocolocyntosis",
+    "la": "Apocolocyntosis"
+  },
+  "author": {
+    "canonical": "Seneca, Lucius Annaeus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 4 B.C.-65 A.D",
+  "author_century": 1,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1017.phi011.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1017/phi011/phi1017.phi011.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "William Henry Denham Rouse",
+      "publisher": "William Heinemann",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi1017/phi1017.phi011.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1017/phi011/phi1017.phi011.perseus-lat2.xml",
+      "size_bytes": 35690,
+      "checksum_sha256": "e59fbd60f92e52de3484874c64545d0425b31082204fe905615523f23e881221",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Seneca, Lucius Annaeus. Petronius. Seneca Apocolocyntosis. Heseltine, Michael, editor. Rouse, William Henry Denham, editor. London: William Heinemann; New York: G.P. Putnam's Sons, 1913."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi1017.phi011.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1017/phi011/phi1017.phi011.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "William Henry Denham Rouse",
+      "publisher": "William Heinemann",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi1017/phi1017.phi011.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1017/phi011/phi1017.phi011.perseus-eng2.xml",
+      "size_bytes": 44288,
+      "checksum_sha256": "1b5cf000dbc35d520802c71f4017f9c95c5e85fc37093e3bcabcc500b36c8e59",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Seneca, Lucius Annaeus. Petronius. Seneca Apocolocyntosis. Heseltine, Michael, editor. Rouse, William Henry Denham, translator. London: William Heinemann; New York: G.P. Putnam's Sons, 1913."
+    }
+  ]
+}

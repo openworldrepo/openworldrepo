@@ -1,0 +1,47 @@
+{
+  "id": "owr-001026",
+  "slug": "claudius-ptolemaeus-syntaxis-mathematica",
+  "title": {
+    "canonical": "Syntaxis mathematica",
+    "la": "Syntaxis mathematica"
+  },
+  "author": {
+    "canonical": "Claudius Ptolemaeus"
+  },
+  "aliases": [],
+  "author_dates": "2nd cent",
+  "author_century": 2,
+  "category": "astronomy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0363.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0363/tlg001/tlg0363.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "J. L. Heiberg",
+      "publisher": "Leipzig",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0363/tlg0363.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0363/tlg001/tlg0363.tlg001.1st1K-grc1.xml",
+      "size_bytes": 2884943,
+      "checksum_sha256": "27c0e7e85b64e741d934b4024b2cafc939e3df61ac47bdd50ca13b07179672cf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudius Ptolemaeus. Claudii Ptolemaei Opera quae exstant omnia, Volume 1, Part 1-2. Heiberg, J.L., editor. Leipzig: Teubner, 1898-1903."
+    }
+  ]
+}

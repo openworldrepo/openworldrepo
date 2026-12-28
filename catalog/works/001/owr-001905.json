@@ -1,0 +1,45 @@
+{
+  "id": "owr-001905",
+  "slug": "dandin-kavyadarsa-with-ratnasri",
+  "title": {
+    "canonical": "Kāvyādarśa with Ratnaśrī"
+  },
+  "author": {
+    "canonical": "Daṇḍin"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 7,
+  "category": "oratory",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "ratnasritika-dn",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/ratnasritika-dn.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Prof. Anantalal Thakur; Prof. Upendra Jha",
+      "publisher": "Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning",
+      "publication_year": "1957",
+      "volumes": null,
+      "path": "text/sarit/ratnasritika-dn.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/ratnasritika-dn.xml",
+      "size_bytes": 1270021,
+      "checksum_sha256": "3d763e8137031c0d638f4f20d50f6bda848c2130577fe7b026c337b57c8de627",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

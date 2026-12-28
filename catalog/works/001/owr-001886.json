@@ -1,0 +1,47 @@
+{
+  "id": "owr-001886",
+  "slug": "john-philoponus-in-aristotelis-analytica-priora-commentaria",
+  "title": {
+    "canonical": "In Aristotelis Analytica Priora Commentaria",
+    "la": "In Aristotelis Analytica Priora Commentaria"
+  },
+  "author": {
+    "canonical": "John Philoponus"
+  },
+  "aliases": [],
+  "author_dates": "6th cent",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4015.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg002/tlg4015.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Maxmillian Wallies",
+      "publisher": "Reimer",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4015/tlg4015.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg002/tlg4015.tlg002.1st1K-grc1.xml",
+      "size_bytes": 2496420,
+      "checksum_sha256": "eadf4b1c38a488bb3cecbb4c433a47b996486ec416911c141800dc70f5f44f5c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "John Philoponus, Ioannis Philoponi in Aristotelis analytica priora commentaria (Commentaria in Aristotelem Graeca, Vol 13.2). Wallies, Maximilian, editor. Berlin: Reimer, 1905"
+    }
+  ]
+}

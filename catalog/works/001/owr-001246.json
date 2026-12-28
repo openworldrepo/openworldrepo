@@ -1,0 +1,72 @@
+{
+  "id": "owr-001246",
+  "slug": "martyrium-polycarpi-the-martyrdom-of-polycarp",
+  "title": {
+    "canonical": "The Martyrdom of Polycarp",
+    "en": "The Martyrdom of Polycarp",
+    "la": "Martyrium Polycarpi"
+  },
+  "author": {
+    "canonical": "Martyrium Polycarpi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1484.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1484/tlg001/tlg1484.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Kirsopp Lake",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1484/tlg1484.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1484/tlg001/tlg1484.tlg001.1st1K-grc1.xml",
+      "size_bytes": 59042,
+      "checksum_sha256": "d9addf2260cd9c6800babd1fc15c98b9369028a8f5272de20ee7c7fcfd85dfb7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Martyrium Polycarpi. The Apostolic Fathers, Vol. 2. Lake, Kirsopp, editor. London: William Heinemann Ltd.; New York: G.P. Putnam's Sons, 1917."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg1484.tlg001.perseus-eng1",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1484/tlg001/tlg1484.tlg001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Kirsopp Lake",
+      "publisher": "Cambridge, MA, Harvard University Press; London, William Heinemann Ltd.",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/tlg1484/tlg1484.tlg001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg1484/tlg001/tlg1484.tlg001.perseus-eng1.xml",
+      "size_bytes": 35856,
+      "checksum_sha256": "3ffa7b118ba0ff992bacd0a2814d7d28a3b1ef6123c093ef92cce21c15764a9f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Martydom of Polycarp. The Apostolic Fathers with an English translation by Kirsopp Lake. In Two Volumes. Vol. II. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1913"
+    }
+  ]
+}

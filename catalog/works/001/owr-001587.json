@@ -1,0 +1,47 @@
+{
+  "id": "owr-001587",
+  "slug": "valerius-apsines-tlg2027-tlg002",
+  "title": {
+    "canonical": "Περὶ τῶν ἐσχηματισμένων προβλημάτων",
+    "grc": "Περὶ τῶν ἐσχηματισμένων προβλημάτων"
+  },
+  "author": {
+    "canonical": "Valerius Apsines"
+  },
+  "aliases": [],
+  "author_dates": "active 3rd century",
+  "author_century": 3,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2027.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2027/tlg002/tlg2027.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leonhard von Spengel",
+      "publisher": "Teubner",
+      "publication_year": "1853",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2027/tlg2027.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2027/tlg002/tlg2027.tlg002.1st1K-grc1.xml",
+      "size_bytes": 33665,
+      "checksum_sha256": "60752174d8276da1e0e422a4481ef13a4b359aef3e3507d19f91696cb2833a66",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Valerius Apsines, Περὶ τῶν ἐσχηματισμένων προβλημάτων, Spengel, Teubner, 1853"
+    }
+  ]
+}

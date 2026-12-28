@@ -1,0 +1,47 @@
+{
+  "id": "owr-002205",
+  "slug": "scholia-in-euclidem-scholia-in-euclidis-data",
+  "title": {
+    "canonical": "Scholia in Euclidis Data",
+    "la": "Scholia in Euclidis Data"
+  },
+  "author": {
+    "canonical": "Scholia in Euclidem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg5022.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5022/tlg002/tlg5022.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Heinrich Menge",
+      "publisher": "Teubner",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg5022/tlg5022.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5022/tlg002/tlg5022.tlg002.1st1K-grc1.xml",
+      "size_bytes": 180749,
+      "checksum_sha256": "d543960799a14870ba7390b3faa86ef011e3aa61ed9a53d9d6bdce72114be374",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scholia in Euclidis Data, Menge, Teubner, 1896"
+    }
+  ]
+}

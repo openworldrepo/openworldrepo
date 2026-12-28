@@ -1,0 +1,71 @@
+{
+  "id": "owr-000845",
+  "slug": "philo-judaeus-de-vita-contemplativa",
+  "title": {
+    "canonical": "De Vita Contemplativa",
+    "la": "De Vita Contemplativa"
+  },
+  "author": {
+    "canonical": "Philo Judaeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0018.tlg028.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg028/tlg0018.tlg028.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leopold Cohn; Siegfried Reiter",
+      "publisher": "Reimer",
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg028.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg028/tlg0018.tlg028.1st1K-grc1.xml",
+      "size_bytes": 138561,
+      "checksum_sha256": "7b2c44539b64dd9283477478f58473c4553bc2392d08d046f870d942795a8cd5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philo Judaeus. Opera quae supersunt, Volume 6. Cohn, Leonard; Reiter, Siegfried, editors. Berlin: Reimer, 1915."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0018.tlg028.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg028/tlg0018.tlg028.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "Henry G. Bohn",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg028.1st1K-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg028/tlg0018.tlg028.1st1K-eng1.xml",
+      "size_bytes": 63568,
+      "checksum_sha256": "58718498427509af12206922c1e8d38419a7d6b10bd301dd8e0d1d638a7737d0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The works of Philo Judaeus, the contemporary of Josephus, volume 4. Yonge, C. D., translator. London: Henry G. Bohn, 1855."
+    }
+  ]
+}

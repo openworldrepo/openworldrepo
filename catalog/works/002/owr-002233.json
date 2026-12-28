@@ -1,0 +1,47 @@
+{
+  "id": "owr-002233",
+  "slug": "solonis-epistulae-epistulae",
+  "title": {
+    "canonical": "Epistulae",
+    "la": "Epistulae"
+  },
+  "author": {
+    "canonical": "Solonis Epistulae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1681.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1681/tlg001/tlg1681.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher",
+      "publisher": "A. F. Didot",
+      "publication_year": "1873",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1681/tlg1681.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1681/tlg001/tlg1681.tlg001.1st1K-grc1.xml",
+      "size_bytes": 12567,
+      "checksum_sha256": "4ef66d5a761b22ed4f9a442f0362d008c6bf8cdeb7fd604a79e1b7c6640fcb68",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Solonis Epistulae. Epistolographi Graeci. Hercher, Rudolph, editor. Paris: A. F. Didot, 1873."
+    }
+  ]
+}

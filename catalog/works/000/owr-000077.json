@@ -1,0 +1,47 @@
+{
+  "id": "owr-000077",
+  "slug": "democritus-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Democritus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 460-ca. 370 B.C",
+  "author_century": -5,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1304.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1304/tlg002/tlg1304.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Diels",
+      "publisher": "Weidmann",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1304/tlg1304.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1304/tlg002/tlg1304.tlg002.1st1K-grc1.xml",
+      "size_bytes": 312985,
+      "checksum_sha256": "b1cf70451cba3b046b5857d2f379e0b174ce9d41d73509a91616388880753fa9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Democritus. Die Fragmente der Vorsokratiker, Vol. 2. Diels, Hermann, editor. Berlin: Weidmann, 1922."
+    }
+  ]
+}

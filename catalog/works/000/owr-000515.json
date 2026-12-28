@@ -1,0 +1,47 @@
+{
+  "id": "owr-000515",
+  "slug": "euclid-phaenomena-demonstrationes-alterae-recensionis-b",
+  "title": {
+    "canonical": "Phaenomena (demonstrationes alterae recensionis b)",
+    "la": "Phaenomena (demonstrationes alterae recensionis b)"
+  },
+  "author": {
+    "canonical": "Euclid"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "astronomy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1799.tlg014.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1799/tlg014/tlg1799.tlg014.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Heinrich Menge",
+      "publisher": "Leipzig",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1799/tlg1799.tlg014.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1799/tlg014/tlg1799.tlg014.1st1K-grc1.xml",
+      "size_bytes": 37720,
+      "checksum_sha256": "1e7f3f7e33c0330e68aaaa7716da0a789a21a746678f4e5c41d1c014dfd8b4d7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Euclid. Euclidis Opera Omnia, Volume 8. Menge, Heinrich, editor. Leipzig: Teubner, 1916."
+    }
+  ]
+}

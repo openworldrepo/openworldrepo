@@ -1,0 +1,47 @@
+{
+  "id": "owr-001668",
+  "slug": "iamblichus-de-vita-pythagorica",
+  "title": {
+    "canonical": "De Vita Pythagorica",
+    "la": "De Vita Pythagorica"
+  },
+  "author": {
+    "canonical": "Iamblichus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 250-ca. 330",
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2023.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2023/tlg001/tlg2023.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "August Nauck",
+      "publisher": "Eggers, I. Glausunof",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2023/tlg2023.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2023/tlg001/tlg2023.tlg001.1st1K-grc1.xml",
+      "size_bytes": 444618,
+      "checksum_sha256": "cc4ce646cfe899232c178745bdfd99b0bf21e063404fc6fd0327a1b7fbbfd822",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Iamblicus. De vita Pythagorica liber ad fidem codicis Florentini. Nauck, August, editor. St. Petersburg: Eggers, I. Glausunof, 1884."
+    }
+  ]
+}

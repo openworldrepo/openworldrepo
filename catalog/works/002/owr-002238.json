@@ -1,0 +1,47 @@
+{
+  "id": "owr-002238",
+  "slug": "testamentum-abrahae-testamentum-abrahae-recensio-b",
+  "title": {
+    "canonical": "Testamentum Abrahae (recensio B)",
+    "la": "Testamentum Abrahae (recensio B)"
+  },
+  "author": {
+    "canonical": "Testamentum Abrahae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1701.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1701/tlg002/tlg1701.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Montague Rhodes James",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1701/tlg1701.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1701/tlg002/tlg1701.tlg002.1st1K-grc1.xml",
+      "size_bytes": 81926,
+      "checksum_sha256": "87aa7462530201d1e1f5020f66506a51f41f68556d067733aaaf2ad50bad83e8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Testament of Abraham (Texts and Studies 2.2). James, M.R., editor. Cambridge: Cambridge University Press, 1892."
+    }
+  ]
+}

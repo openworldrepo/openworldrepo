@@ -1,0 +1,71 @@
+{
+  "id": "owr-000061",
+  "slug": "antiphon-on-the-choreutes",
+  "title": {
+    "canonical": "On the Choreutes",
+    "en": "On the Choreutes"
+  },
+  "author": {
+    "canonical": "Antiphon"
+  },
+  "aliases": [],
+  "author_dates": "ca. 480-411 B.C",
+  "author_century": -5,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0028.tlg006.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg006/tlg0028.tlg006.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Kenneth John Maidment",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1941",
+      "volumes": null,
+      "path": "text/perseus/tlg0028/tlg0028.tlg006.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg006/tlg0028.tlg006.perseus-grc2.xml",
+      "size_bytes": 73617,
+      "checksum_sha256": "e2054a3a311b36ae937081ff816ec4addfc184d844a45133f61d4974cb3a0c33",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Antiphon. Minor Attic Orators, Vol. 1. Maidment, Kenneth John, editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1941 (printing); 1960 (reprint)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0028.tlg006.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg006/tlg0028.tlg006.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Kenneth John Maidment",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1941",
+      "volumes": null,
+      "path": "text/perseus/tlg0028/tlg0028.tlg006.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg006/tlg0028.tlg006.perseus-eng2.xml",
+      "size_bytes": 50227,
+      "checksum_sha256": "e56ea301d174cec6e502f8733b3d110126de5dcd20cfd77e87f42426dbcd3239",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Antiphon. Minor Attic Orators, Vol. 1. Maidment, Kenneth John, translator. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1941 (printing); 1960 (reprint)."
+    }
+  ]
+}

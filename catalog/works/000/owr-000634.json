@@ -1,0 +1,71 @@
+{
+  "id": "owr-000634",
+  "slug": "cicero-marcus-tullius-letters-to-his-friends",
+  "title": {
+    "canonical": "Letters to his Friends",
+    "en": "Letters to his Friends"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi056.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi056/phi0474.phi056.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Louis Claude Purser",
+      "publisher": "Clarendon Press",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi056.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi056/phi0474.phi056.perseus-lat2.xml",
+      "size_bytes": 1159100,
+      "checksum_sha256": "217d2b97bb12904ce99586c1c65e344db70ab9d0af75c0c29a5477156d010aa0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tullius Ciceronis. Epistulae, Vol. 1. Purser, Louis Claude, editor. Oxford: Clarendon Press, 1901."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi056.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi056/phi0474.phi056.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Evelyn Shuckburgh",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1908-1909",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi056.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi056/phi0474.phi056.perseus-eng2.xml",
+      "size_bytes": 1517095,
+      "checksum_sha256": "dbcfb207da59cb25cce4104ea447ea85908b9562baaa695578808c01b3c80e2a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Letters of Cicero, Vol. 1-4. Shuckburgh, Evelyn S, translator. London: George Bell and Sons, 1908-1909."
+    }
+  ]
+}

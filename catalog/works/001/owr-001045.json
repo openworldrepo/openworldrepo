@@ -1,0 +1,70 @@
+{
+  "id": "owr-001045",
+  "slug": "epictetus-fragments-2",
+  "title": {
+    "canonical": "Fragments",
+    "en": "Fragments"
+  },
+  "author": {
+    "canonical": "Epictetus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0557.tlg003a.perseus-eng3",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0557/tlg003a/tlg0557.tlg003a.perseus-eng3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "George Long",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1890",
+      "volumes": null,
+      "path": "text/perseus/tlg0557/tlg0557.tlg003a.perseus-eng3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0557/tlg003a/tlg0557.tlg003a.perseus-eng3.xml",
+      "size_bytes": 74531,
+      "checksum_sha256": "5336c7ba70d89cce9fdc306e13591113e44e1c1531d237fac929970d66669193",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Epictetus. The Discourses of Epictetus, with the Encheridion and Fragments. Long, George, translator. London: George Bell and Sons, 1887."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0557.tlg003a.perseus-eng4",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0557/tlg003a/tlg0557.tlg003a.perseus-eng4.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Thomas Wentworth Higginson",
+      "publisher": "Thomas Nelson and Sons",
+      "publication_year": "1890",
+      "volumes": null,
+      "path": "text/perseus/tlg0557/tlg0557.tlg003a.perseus-eng4.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0557/tlg003a/tlg0557.tlg003a.perseus-eng4.xml",
+      "size_bytes": 52569,
+      "checksum_sha256": "bba501263cd41a963005fcbf6d6b31b178024aa4fccaf7f9b33972b3778ca7d2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Epictetus. The Works of Epictetus, His Discourses, in Four Books, the Enchiridion, and Fragments. Higginson, Thomas Wentworth, translator. New York: Thomas Nelson and Sons. 1890."
+    }
+  ]
+}

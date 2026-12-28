@@ -1,0 +1,47 @@
+{
+  "id": "owr-000732",
+  "slug": "aristonicus-of-alexandria-de-signis-odysseae",
+  "title": {
+    "canonical": "De signis Odysseae",
+    "la": "De signis Odysseae"
+  },
+  "author": {
+    "canonical": "Aristonicus of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1194.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1194/tlg001/tlg1194.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Otto Carnuth",
+      "publisher": "Hirzel",
+      "publication_year": "1869",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1194/tlg1194.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1194/tlg001/tlg1194.tlg001.1st1K-grc1.xml",
+      "size_bytes": 601994,
+      "checksum_sha256": "9149c4954c2eff14f564a35db711235fdc3f05e1d5e468c846fe20b6b8faebef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristonicus. Aristonici Περὶ Σημίων Ὀδυσσείας. Carnuth, Otto, editor. Leipzig: Hirzel, 1869."
+    }
+  ]
+}

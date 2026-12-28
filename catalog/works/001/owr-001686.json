@@ -1,0 +1,47 @@
+{
+  "id": "owr-001686",
+  "slug": "julian-emperor-of-rome-tlg2003-tlg017",
+  "title": {
+    "canonical": "Κατὰ Γαλιλαίων",
+    "grc": "Κατὰ Γαλιλαίων"
+  },
+  "author": {
+    "canonical": "Julian, Emperor of Rome"
+  },
+  "aliases": [],
+  "author_dates": "331-363",
+  "author_century": 4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg2003.tlg017.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg2003/tlg017/tlg2003.tlg017.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilmer Cave Wright",
+      "publisher": "William Heinemann",
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/perseus/tlg2003/tlg2003.tlg017.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg2003/tlg017/tlg2003.tlg017.perseus-grc2.xml",
+      "size_bytes": 156873,
+      "checksum_sha256": "2cb06905767658c01441a40f2f26a8e2b004817a11d1a37d4e4054f28cbfc7f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Julian. The Works of the Emperor Julian, Vol. 3. Wright, Wilmer Cave, editor. London: William Heinemann; New York: The Macmillan Co., 1923."
+    }
+  ]
+}

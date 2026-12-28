@@ -1,0 +1,47 @@
+{
+  "id": "owr-000519",
+  "slug": "heraclides-criticus-descriptio-graeciae",
+  "title": {
+    "canonical": "Descriptio Graeciae",
+    "la": "Descriptio Graeciae"
+  },
+  "author": {
+    "canonical": "Heraclides, Criticus"
+  },
+  "aliases": [],
+  "author_dates": "4th cent. B.C",
+  "author_century": -3,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0066.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0066/tlg001/tlg0066.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Carolus Müllerus",
+      "publisher": "Ambroise-Firmin Didot",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0066/tlg0066.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0066/tlg001/tlg0066.tlg001.1st1K-grc1.xml",
+      "size_bytes": 54822,
+      "checksum_sha256": "7f2039bbf64119e9132035f9e15055a8f2a28913744d7fd8bcbc5c14b8a25a47",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dicaearchus, Messenius (Pseudo). Heraclides, Criticus. Geographi Graeci Minores, Volume 1. Müller, Karl. Paris: Ambroise Firmin Didot, 1855."
+    }
+  ]
+}

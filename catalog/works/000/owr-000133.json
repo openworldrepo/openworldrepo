@@ -1,0 +1,70 @@
+{
+  "id": "owr-000133",
+  "slug": "aristotle-analytica-priora",
+  "title": {
+    "canonical": "Analytica priora",
+    "la": "Analytica priora"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Immanuel Bekker",
+      "publisher": "Oxford University Press",
+      "publication_year": "1837",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc1.xml",
+      "size_bytes": 735639,
+      "checksum_sha256": "ef52ffb967f1946dcf1f71e68af4e3dc4df94b59c26bad2e8e03de4e31a95e3c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Opera, Volume 1. Bekker, Immanuel, editor. Oxford: Oxford University Press, 1837."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0086.tlg001.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "W.D. Ross",
+      "publisher": "Oxonii",
+      "publication_year": "1964",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg001/tlg0086.tlg001.1st1K-grc2.xml",
+      "size_bytes": 673360,
+      "checksum_sha256": "17c56f5d9ee593649e062f5d44473e5a4d7aeae446cdaf7b4d07c3c730285232",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Aristotle. Analytica Priora et Posteriora. Ross, W. D., editor. Oxford: E. Typographeo Clarendoniano, 1964."
+    }
+  ]
+}

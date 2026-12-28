@@ -1,0 +1,71 @@
+{
+  "id": "owr-000348",
+  "slug": "isocrates-letter-8-to-the-rulers-of-the-mytilenaeans",
+  "title": {
+    "canonical": "Letter 8. To the Rulers of the Mytilenaeans",
+    "grc": "To the Rulers of the Mytilenaeans"
+  },
+  "author": {
+    "canonical": "Isocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0010.tlg025.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg025/tlg0010.tlg025.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Larue Van Hook",
+      "publisher": "Harvard University Press",
+      "publication_year": "1945",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg025.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg025/tlg0010.tlg025.perseus-grc2.xml",
+      "size_bytes": 16495,
+      "checksum_sha256": "3bc41215269100b1d33bf1558d11ce175371a8c986264c8cae338b93df6fa281",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 3. Van Hook, Larue, editor. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1945 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0010.tlg025.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg025/tlg0010.tlg025.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Larue Van Hook",
+      "publisher": "Harvard University Press",
+      "publication_year": "1945",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg025.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg025/tlg0010.tlg025.perseus-eng2.xml",
+      "size_bytes": 13595,
+      "checksum_sha256": "9b7ef411be84f7915c8eca18e23b3aa2531c9a68dcc29eb1d6a5bd00787b2929",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 3. Van Hook, Larue, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1945 (printing)."
+    }
+  ]
+}

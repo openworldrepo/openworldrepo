@@ -1,0 +1,47 @@
+{
+  "id": "owr-001596",
+  "slug": "athanasius-oratio-iii-contra-arianos",
+  "title": {
+    "canonical": "Oratio III contra Arianos",
+    "la": "Oratio III contra Arianos"
+  },
+  "author": {
+    "canonical": "Athanasius"
+  },
+  "aliases": [],
+  "author_dates": "d. 373",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2035.tlg132.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg132/tlg2035.tlg132.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Bright",
+      "publisher": "Clarendon",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2035/tlg2035.tlg132.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg132/tlg2035.tlg132.1st1K-grc1.xml",
+      "size_bytes": 309827,
+      "checksum_sha256": "3aa1d5f6995e478c9765eebb8cdb85205d754b49b219b9791184064bbfcd17a4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athanasius. The Orations of St. Athanasius against the Arians. Bright, William, editor. Oxford: Clarendon, 1884."
+    }
+  ]
+}

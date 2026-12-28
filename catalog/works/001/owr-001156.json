@@ -1,0 +1,47 @@
+{
+  "id": "owr-001156",
+  "slug": "hermogenes-tlg0592-tlg002",
+  "title": {
+    "canonical": "Περὶ στάσεων",
+    "grc": "Περὶ στάσεων"
+  },
+  "author": {
+    "canonical": "Hermogenes"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century",
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0592.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0592/tlg002/tlg0592.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugo Rabe",
+      "publisher": "Teubner",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0592/tlg0592.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0592/tlg002/tlg0592.tlg002.1st1K-grc1.xml",
+      "size_bytes": 216665,
+      "checksum_sha256": "20d3e46e78c0690af8833173c3865bce7c0a93b508f1a7162f871832d2c836d5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermogenes. Hermogenis Opera. Rabe, Hugo, editor. Leipzig: Teubner, 1913."
+    }
+  ]
+}

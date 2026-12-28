@@ -1,0 +1,47 @@
+{
+  "id": "owr-001848",
+  "slug": "marinus-commentarium-in-euclidis-data",
+  "title": {
+    "canonical": "Commentarium in Euclidis data",
+    "la": "Commentarium in Euclidis data"
+  },
+  "author": {
+    "canonical": "Marinus"
+  },
+  "aliases": [],
+  "author_dates": "5th cent",
+  "author_century": 5,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4075.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4075/tlg002/tlg4075.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Heinrich Menge",
+      "publisher": "Teubner",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4075/tlg4075.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4075/tlg002/tlg4075.tlg002.1st1K-grc1.xml",
+      "size_bytes": 38553,
+      "checksum_sha256": "8a843b44e2ae92c0ca26abd189172f15f828f16defd3e13ea38b3339f194aa79",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Marinus. Euclidis opera omnia, Vol. 6. Menge, Heinrich, editor. Leipzig: Teubner, 1896."
+    }
+  ]
+}

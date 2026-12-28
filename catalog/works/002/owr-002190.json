@@ -1,0 +1,71 @@
+{
+  "id": "owr-002190",
+  "slug": "pseudo-lucian-halcyon",
+  "title": {
+    "canonical": "Halcyon",
+    "la": "Halcyon"
+  },
+  "author": {
+    "canonical": "Pseudo-Lucian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0061.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0061/tlg004/tlg0061.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Jacobitz",
+      "publisher": "Teubner",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0061/tlg0061.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0061/tlg004/tlg0061.tlg004.1st1K-grc1.xml",
+      "size_bytes": 17094,
+      "checksum_sha256": "ff08bc8d7ca32550a1f56020f56bcb31ccd53aa7f730822eed6cd884408f0732",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lucian (Pseudo). Luciani Samosatensis Opera, Vol. 1. Jacobitz, Karl, editor. Leipzig: Teuber, 1909."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0061.tlg004.perseus-eng1",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0061/tlg004/tlg0061.tlg004.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Emily James Smith",
+      "publisher": "Harper and Brothers",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/perseus/tlg0061/tlg0061.tlg004.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0061/tlg004/tlg0061.tlg004.perseus-eng1.xml",
+      "size_bytes": 10637,
+      "checksum_sha256": "987c34b89836e957d054bd3a71a85ee6468e6d5b19b0669850452d0a3d6f7e2f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Selections from Lucian. Smith, Emily James, translator. New York: Harper Brothers, 1892."
+    }
+  ]
+}

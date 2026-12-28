@@ -1,0 +1,71 @@
+{
+  "id": "owr-000111",
+  "slug": "pindar-nemean",
+  "title": {
+    "canonical": "Nemean",
+    "en": "Nemean"
+  },
+  "author": {
+    "canonical": "Pindar"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0033.tlg003.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0033/tlg003/tlg0033.tlg003.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Sir John Sandys",
+      "publisher": "Harvard University Press; William Heinemann Ltd.",
+      "publication_year": "1937",
+      "volumes": null,
+      "path": "text/perseus/tlg0033/tlg0033.tlg003.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0033/tlg003/tlg0033.tlg003.perseus-grc2.xml",
+      "size_bytes": 158357,
+      "checksum_sha256": "b46e7873b0da092d14571a794db8d41ed85d1c3b61589bad4314e88d08accbb5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pindar. The Odes of Pindar. Sandys, John Edwin, editor. London: William Heinemann; Cambridge: Harvard University Press. 1937 (reprint)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0033.tlg003.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0033/tlg003/tlg0033.tlg003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Diane Arnson Svarlien",
+      "publisher": "Perseus Project",
+      "publication_year": "1990",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0033/tlg003/tlg0033.tlg003.perseus-eng2.xml",
+      "size_bytes": 89810,
+      "checksum_sha256": "e940e2478d74e006e0de4c14ee61dfb12610fab3461915eafa61475ee11ca07b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Pindar. Arnson Svarlien, Diane, translator. Created for the Perseus Project, 1990."
+    }
+  ]
+}

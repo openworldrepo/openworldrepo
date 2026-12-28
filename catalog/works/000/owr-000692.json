@@ -1,0 +1,68 @@
+{
+  "id": "owr-000692",
+  "slug": "p-vergilius-maro-virgil-eclogues",
+  "title": {
+    "canonical": "Eclogues"
+  },
+  "author": {
+    "canonical": "P. Vergilius Maro (Virgil)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0690.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi001/phi0690.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "J. B. Greenough",
+      "publisher": "Ginn and Company",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/perseus/phi0690/phi0690.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi001/phi0690.phi001.perseus-lat2.xml",
+      "size_bytes": 76737,
+      "checksum_sha256": "9ee345595bb859b452b421df0dd32eb4b9f99e3abaa383fafbb8ec9832299005",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0690.phi001.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi001/phi0690.phi001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "James Rhoades",
+      "publisher": "Oxford University Press",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/phi0690/phi0690.phi001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0690/phi001/phi0690.phi001.perseus-eng2.xml",
+      "size_bytes": 92187,
+      "checksum_sha256": "3e9a0e6eda11793349918598b96aa0a6e7d23cd2433611c2e18226e9bb1ddded",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

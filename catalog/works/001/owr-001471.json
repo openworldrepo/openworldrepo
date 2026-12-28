@@ -1,0 +1,47 @@
+{
+  "id": "owr-001471",
+  "slug": "diophantus-alexandrinus-fragmentum-sp-e-cod-paris-453",
+  "title": {
+    "canonical": "Fragmentum [Sp.] (e cod. Paris. 453)",
+    "la": "Fragmentum [Sp.] (e cod. Paris. 453)"
+  },
+  "author": {
+    "canonical": "Diophantus Alexandrinus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "mathematics",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2039.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2039/tlg004/tlg2039.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Paul Tannery",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2039/tlg2039.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2039/tlg004/tlg2039.tlg004.1st1K-grc1.xml",
+      "size_bytes": 36236,
+      "checksum_sha256": "ac379c89cc0ff14a7464d7ac04e77da3ca662ac343563deaa0c2fa86bd6e4719",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diophantus Alexandrinus, Fragmentum [Sp.] (e cod. Paris. 453), Diophanti Alexandrini Opera omnia,Vol 2, Tannery, Teubner, 1895"
+    }
+  ]
+}

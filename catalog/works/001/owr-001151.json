@@ -1,0 +1,48 @@
+{
+  "id": "owr-001151",
+  "slug": "hephaestion-on-poems",
+  "title": {
+    "canonical": "On Poems",
+    "la": "De poematis",
+    "en": "On Poems"
+  },
+  "author": {
+    "canonical": "Hephaestion"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1402.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1402/tlg003/tlg1402.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Maximilian Consbruch",
+      "publisher": "Teubner",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1402/tlg1402.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1402/tlg003/tlg1402.tlg003.1st1K-grc1.xml",
+      "size_bytes": 42299,
+      "checksum_sha256": "bfeb40ce83d04613be12c8a984f294e25a53b49bbc9e1d025c073750cdc339b8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hephaestion. Hephaestionis Enchiridion cum commentariis veteribus. Consbruch, Maxmilian, editor. Leipzig: Teubner, 1906."
+    }
+  ]
+}

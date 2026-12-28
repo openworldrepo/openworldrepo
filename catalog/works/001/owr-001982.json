@@ -1,0 +1,47 @@
+{
+  "id": "owr-001982",
+  "slug": "anonymous-anametresis-pontou",
+  "title": {
+    "canonical": "Anametresis Pontou",
+    "la": "Anametresis Pontou"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "geography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "ggm0001.ggm001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/ggm0001/ggm001/ggm0001.ggm001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Müller",
+      "publisher": "Ambroise-Firmin Didot",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/ggm0001/ggm0001.ggm001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/ggm0001/ggm001/ggm0001.ggm001.1st1K-grc1.xml",
+      "size_bytes": 13260,
+      "checksum_sha256": "6a9533f0539e8083e97e0badb1d924d72b26686950e373fc27eb4ef1527e8ec0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymous. Geographi graeci minores, Volume 1. Müller, Karl, editor. Paris: Ambroise Firmin Didot, 1855."
+    }
+  ]
+}

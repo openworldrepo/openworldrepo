@@ -1,0 +1,47 @@
+{
+  "id": "owr-001477",
+  "slug": "menander-rhetor-tlg2586-tlg002",
+  "title": {
+    "canonical": "Περὶ ἐπιδεικτικῶν",
+    "grc": "Περὶ ἐπιδεικτικῶν"
+  },
+  "author": {
+    "canonical": "Menander Rhetor"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2586.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2586/tlg002/tlg2586.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leonhard von Spengel",
+      "publisher": "Teubner",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2586/tlg2586.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2586/tlg002/tlg2586.tlg002.1st1K-grc1.xml",
+      "size_bytes": 318861,
+      "checksum_sha256": "8f1e8ef1320c58fcddd5936625a25363eddb825da9801aab308951ee114c80ad",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Menander Rhetor. Rhetores Graeci, Vol. 3. Spengel, Leonard von, editor. Leipzig: Teubner, 1856."
+    }
+  ]
+}

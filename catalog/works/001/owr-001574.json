@@ -1,0 +1,47 @@
+{
+  "id": "owr-001574",
+  "slug": "tertullian-de-oratione",
+  "title": {
+    "canonical": "De Oratione",
+    "la": "De Oratione"
+  },
+  "author": {
+    "canonical": "Tertullian"
+  },
+  "aliases": [],
+  "author_dates": "ca. 160-ca. 230",
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0275.stoa020.opp-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0275/stoa020/stoa0275.stoa020.opp-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Franz Oehler",
+      "publisher": "T. O. Weigel",
+      "publication_year": "1853",
+      "volumes": null,
+      "path": "text/perseus/stoa0275/stoa0275.stoa020.opp-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0275/stoa020/stoa0275.stoa020.opp-lat1.xml",
+      "size_bytes": 38356,
+      "checksum_sha256": "f6be61c79aa71d220b4818b09b8694a89c50c2b1b95c1b4532162c18a381727d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tertullian. Quinti Septimii Florentis Tertulliani Quae Supersunt Omnia, Volume 1. Oehler, Franz, editor. Leipzig: Weigel, 1853."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-000257",
+  "slug": "hippocrates-de-diaeta-acutorum",
+  "title": {
+    "canonical": "De diaeta acutorum",
+    "la": "De diaeta acutorum"
+  },
+  "author": {
+    "canonical": "Hippocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0627.tlg005.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0627/tlg005/tlg0627.tlg005.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Émile Littré",
+      "publisher": "Adolf M. Hakkert",
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/perseus/tlg0627/tlg0627.tlg005.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0627/tlg005/tlg0627.tlg005.perseus-grc2.xml",
+      "size_bytes": 76327,
+      "checksum_sha256": "c23e93be767a4d3eef22d3df136d3e0aebab6ebbcfe54456cafe8ca6284036d8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippocrates. Oeuvres complètes d’Hippocrate, Vol. 2. Littré, Émile, editor. Adolf M. Hakkert: Amsterdam, 1961 (printing)."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0627.tlg005.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg005/tlg0627.tlg005.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Émile Littré",
+      "publisher": "Baillière",
+      "publication_year": "1840",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0627/tlg0627.tlg005.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg005/tlg0627.tlg005.1st1K-grc1.xml",
+      "size_bytes": 93910,
+      "checksum_sha256": "3435758027ef5694ecc8ee27882b41549e95381f6a5599b594195114845c9f5c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippocrates. Oeuvres complètes d'Hippocrate, Vol. 2. Littré, Émile, editor. Paris: Baillière, 1840"
+    }
+  ]
+}

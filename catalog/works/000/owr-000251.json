@@ -1,0 +1,47 @@
+{
+  "id": "owr-000251",
+  "slug": "hecataeus-of-abderita-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Hecataeus of Abderita"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1390.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1390/tlg004/tlg1390.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Diels",
+      "publisher": "Weidmann",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1390/tlg1390.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1390/tlg004/tlg1390.tlg004.1st1K-grc1.xml",
+      "size_bytes": 34361,
+      "checksum_sha256": "0c5aed23f159696c2f2c5989d988423906f2f75122245791a15147c8acf36c1d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hecataeus of Abderita. Die Fragmente der Vorsokratiker, Vol. 2. Diels, Hermann, editor. Berlin: Weidmann, 1922."
+    }
+  ]
+}

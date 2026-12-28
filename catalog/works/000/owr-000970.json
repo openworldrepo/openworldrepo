@@ -1,0 +1,47 @@
+{
+  "id": "owr-000970",
+  "slug": "aristides-aelius-orationes-16",
+  "title": {
+    "canonical": "Orationes 16",
+    "la": "Orationes 16"
+  },
+  "author": {
+    "canonical": "Aristides, Aelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0284.tlg016.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg016/tlg0284.tlg016.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Dindorf",
+      "publisher": "Reimer",
+      "publication_year": "1829",
+      "volumes": null,
+      "path": "text/perseus/tlg0284/tlg0284.tlg016.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg016/tlg0284.tlg016.perseus-grc2.xml",
+      "size_bytes": 44726,
+      "checksum_sha256": "b0295f6f14ae550cde226963d800a3aabb81442881b0e8fb40348239e9841b8f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristides. Vol. 1. Dindorf, Wilhelm, editor. Leipzig: Reimer, 1829."
+    }
+  ]
+}

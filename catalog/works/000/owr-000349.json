@@ -1,0 +1,71 @@
+{
+  "id": "owr-000349",
+  "slug": "isocrates-to-timotheus",
+  "title": {
+    "canonical": "To Timotheus",
+    "en": "To Timotheus"
+  },
+  "author": {
+    "canonical": "Isocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0010.tlg026.perseus-grc3",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg026/tlg0010.tlg026.perseus-grc3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Larue Van Hook",
+      "publisher": "Harvard University Press",
+      "publication_year": "1945",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg026.perseus-grc3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg026/tlg0010.tlg026.perseus-grc3.xml",
+      "size_bytes": 18065,
+      "checksum_sha256": "a0de689564d3e8d37d6a4430957f47ecb604f0afd8cf1bd2e9207426a07185d3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 3. Van Hook, Larue, editor. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1945 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0010.tlg026.perseus-eng3",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg026/tlg0010.tlg026.perseus-eng3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Larue Van Hook",
+      "publisher": "Harvard University Press",
+      "publication_year": "1945",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg026.perseus-eng3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg026/tlg0010.tlg026.perseus-eng3.xml",
+      "size_bytes": 13566,
+      "checksum_sha256": "5a9d444f0806c10f607880040545083df6b8470f5e58c4ecbc8461b92222931e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol. 3. Van Hook, Larue, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1945 (printing)."
+    }
+  ]
+}

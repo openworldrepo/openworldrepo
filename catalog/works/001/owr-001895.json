@@ -1,0 +1,47 @@
+{
+  "id": "owr-001895",
+  "slug": "olympiodorus-in-aristotelis-meteora-commentaria",
+  "title": {
+    "canonical": "In Aristotelis Meteora Commentaria",
+    "la": "In Aristotelis Meteora Commentaria"
+  },
+  "author": {
+    "canonical": "Olympiodorus"
+  },
+  "aliases": [],
+  "author_dates": "active 6th century",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4019.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4019/tlg003/tlg4019.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Stuve",
+      "publisher": "Reimer",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4019/tlg4019.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4019/tlg003/tlg4019.tlg003.1st1K-grc1.xml",
+      "size_bytes": 1651148,
+      "checksum_sha256": "dff8f351cc386c9f7ef089c682cd2150d3fdeaa94f31716875251c22c3fcc1dc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Olympiodorus. Olympiodori in Aristotelis Meteora Commentaria (Commentaria in Aristotelem Graeca 12.2). Stuve, Wilhelm, editor. Leipzig: Reimer, 1900."
+    }
+  ]
+}

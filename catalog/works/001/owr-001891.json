@@ -1,0 +1,47 @@
+{
+  "id": "owr-001891",
+  "slug": "john-philoponus-in-aristotelis-libros-de-anima-commentaria",
+  "title": {
+    "canonical": "In Aristotelis Libros De Anima Commentaria",
+    "la": "In Aristotelis Libros De Anima Commentaria"
+  },
+  "author": {
+    "canonical": "John Philoponus"
+  },
+  "aliases": [],
+  "author_dates": "6th cent",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4015.tlg008.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg008/tlg4015.tlg008.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Michael Hayduck",
+      "publisher": "Reimer",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4015/tlg4015.tlg008.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg008/tlg4015.tlg008.1st1K-grc1.xml",
+      "size_bytes": 3298468,
+      "checksum_sha256": "b296177b5f040a132f340c8ef82934f1dab83ac0dcb60605c000d40ca0f623c4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "John Philoponus. Ioannis Philoponi in Aristotelis de anima libros commentaria (Commentaria in Aristotelem Graeca 15). Hayduck, Michael, editor. Berlin: Reimer, 1897."
+    }
+  ]
+}

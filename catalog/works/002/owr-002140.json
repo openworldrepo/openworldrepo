@@ -1,0 +1,70 @@
+{
+  "id": "owr-002140",
+  "slug": "old-testament-ecclesiasticus-sive-siracides-sapientia-jesu-filii-sirach",
+  "title": {
+    "canonical": "Ecclesiasticus sive Siracides (Sapientia Jesu filii Sirach)",
+    "la": "Ecclesiasticus sive Siracides (Sapientia Jesu filii Sirach)"
+  },
+  "author": {
+    "canonical": "Old Testament"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0527.tlg034.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg034/tlg0527.tlg034.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Henry Arthur Hart",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0527/tlg0527.tlg034.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg034/tlg0527.tlg034.1st1K-grc1.xml",
+      "size_bytes": 357746,
+      "checksum_sha256": "e133067f04b110275486f3999607f292ad1af71bc8d58be6e8b936b8ebb0bc90",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Septuaginta. Ecclesiasticus: the Greek text of Codex 248. Hart, John Henry Arthur, editor. Cambridge: Cambridge University Press, 1909."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0527.tlg034.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg034/tlg0527.tlg034.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Henry Barclay Swete D.D.",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0527/tlg0527.tlg034.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg034/tlg0527.tlg034.1st1K-grc2.xml",
+      "size_bytes": 458384,
+      "checksum_sha256": "554121f0ed01f9754eb0a3910c28e7ffd9337fe59bf4cadcc54f6b13857ca7a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Septuaginta. The Old Testament in Greek According to the Septuagint. Volume 2: I Chronicles-Tobit. Swete, Henry Barclay, editor. Cambridge: Cambridge University Press, 1896."
+    }
+  ]
+}

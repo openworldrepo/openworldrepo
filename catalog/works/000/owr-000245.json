@@ -1,0 +1,71 @@
+{
+  "id": "owr-000245",
+  "slug": "demosthenes-the-erotic-essay",
+  "title": {
+    "canonical": "The Erotic Essay",
+    "en": "The Erotic Essay"
+  },
+  "author": {
+    "canonical": "Demosthenes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0014.tlg061.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg061/tlg0014.tlg061.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William Rennie",
+      "publisher": "Clarendon Press",
+      "publication_year": "1931",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg061.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg061/tlg0014.tlg061.perseus-grc2.xml",
+      "size_bytes": 53575,
+      "checksum_sha256": "d91f40c3a4b8e1b65c39c60f2ad51f1774623fc63e6d67c0a8037601c3555be5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes. Orationes, Vol. III. Rennie, W., editor. Oxford: Clarendon Press, 1931."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0014.tlg061.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg061/tlg0014.tlg061.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Norman W. DeWitt; Norman J. DeWitt",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1949",
+      "volumes": null,
+      "path": "text/perseus/tlg0014/tlg0014.tlg061.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0014/tlg061/tlg0014.tlg061.perseus-eng2.xml",
+      "size_bytes": 47086,
+      "checksum_sha256": "4a3846ca85ded01d23d3f88b6ad93e5c6efad75c6bbbca775edb7b4620b95d09",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Demosthenes, Vol. VII: Funeral Speech, Erotic Essay, LX, LXI, Exordia and Letters. DeWitt, Norman W. and Norman J., translators. Cambridge, MA: Harvard University Press, 1949 (printing)."
+    }
+  ]
+}

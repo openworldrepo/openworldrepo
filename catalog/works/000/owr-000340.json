@@ -1,0 +1,71 @@
+{
+  "id": "owr-000340",
+  "slug": "isocrates-on-the-peace",
+  "title": {
+    "canonical": "On the Peace",
+    "en": "On the Peace"
+  },
+  "author": {
+    "canonical": "Isocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0010.tlg017.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg017/tlg0010.tlg017.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "George Norlin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg017.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg017/tlg0010.tlg017.perseus-grc2.xml",
+      "size_bytes": 127868,
+      "checksum_sha256": "d71eb756f0b7c7451df8adf6a634548898be373320bfb10d08c162c938ca3759",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol 2. Norlin, George, editor. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1929 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0010.tlg017.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg017/tlg0010.tlg017.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "George Norlin",
+      "publisher": "Harvard University Press",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/perseus/tlg0010/tlg0010.tlg017.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0010/tlg017/tlg0010.tlg017.perseus-eng2.xml",
+      "size_bytes": 141539,
+      "checksum_sha256": "015399d1a38698f468fc660548354943b9e9f9729efb29d2245f13ffda79990e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isocrates, Vol 2. Norlin, George, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1929 (printing)."
+    }
+  ]
+}

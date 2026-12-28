@@ -1,0 +1,47 @@
+{
+  "id": "owr-000080",
+  "slug": "epicharmus-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Epicharmus"
+  },
+  "aliases": [],
+  "author_dates": "5th cent. B.C",
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0521.tlg008.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0521/tlg008/tlg0521.tlg008.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Diels",
+      "publisher": "Weidmann",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0521/tlg0521.tlg008.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0521/tlg008/tlg0521.tlg008.1st1K-grc1.xml",
+      "size_bytes": 45567,
+      "checksum_sha256": "543abde7eeb5d2f2ca4cff1dd6d172af8e2bc2a041ed1a8fb96bb31baee68c22",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Epicharmus. Die Fragmente der Vorsokratiker, Vol. 1. Diels, Hermann, editor. Berlin: Weidmann, 1922."
+    }
+  ]
+}

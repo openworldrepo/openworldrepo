@@ -1,0 +1,71 @@
+{
+  "id": "owr-001980",
+  "slug": "anonymi-paradoxographi-de-incredibilibus-excerpta-vaticana",
+  "title": {
+    "canonical": "De Incredibilibus (excerpta Vaticana)",
+    "la": "De Incredibilibus (excerpta Vaticana)"
+  },
+  "author": {
+    "canonical": "Anonymi Paradoxographi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4037.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4037/tlg001/tlg4037.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Nicola Festa",
+      "publisher": "Teubner",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4037/tlg4037.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4037/tlg001/tlg4037.tlg001.1st1K-grc1.xml",
+      "size_bytes": 31078,
+      "checksum_sha256": "c00dfe3a2a8b317a70c36125f14e29e9e4c77b667153b9edd644363a55b1a5cb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymi Paradoxographi. Mythographi Graeci. Vol. 3, fasc. 2.Festa, Nicola, editor. Leipzig: Teubner, 1902."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg4037.tlg001.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4037/tlg001/tlg4037.tlg001.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Greta Hawes",
+      "publisher": "Oxford University Press",
+      "publication_year": "2014",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4037/tlg001/tlg4037.tlg001.1st1K-eng1.xml",
+      "size_bytes": 27350,
+      "checksum_sha256": "8bdb5037d3944800246e3866834822a3b54585d5f0f636b74023f7bbd37e992d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Anonymi Paradoxographi. Rationalizing Myth in Antiquity, Hawes, Greta, author and translator. Oxford: Oxford University Press, 2014"
+    }
+  ]
+}

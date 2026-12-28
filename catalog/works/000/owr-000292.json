@@ -1,0 +1,47 @@
+{
+  "id": "owr-000292",
+  "slug": "hippocrates-de-anatomia",
+  "title": {
+    "canonical": "De anatomia",
+    "la": "De anatomia"
+  },
+  "author": {
+    "canonical": "Hippocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0627.tlg040.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg040/tlg0627.tlg040.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Émile Littré",
+      "publisher": "Baillière",
+      "publication_year": "1853",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0627/tlg0627.tlg040.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg040/tlg0627.tlg040.1st1K-grc1.xml",
+      "size_bytes": 8476,
+      "checksum_sha256": "a36c3e588e8e9ccacf233ca87ef91cccf668bc1b61b4c89ea03df694f05b9fb9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippocrates. Oeuvres complètes d'Hippocrate, Vol. 8. Littré, Émile, editor. Paris: Baillière, 1853"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000105",
+  "slug": "herodotus-histories",
+  "title": {
+    "canonical": "Histories",
+    "en": "Histories"
+  },
+  "author": {
+    "canonical": "Herodotus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0016.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "A.D. Godley",
+      "publisher": "Harvard University Press",
+      "publication_year": "1920-1925",
+      "volumes": null,
+      "path": "text/perseus/tlg0016/tlg0016.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-grc2.xml",
+      "size_bytes": 2951175,
+      "checksum_sha256": "e6b87d6a1cc3c5cf676dbf897ceb76d12c1019c62d7953e05cc05042bfba0b93",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Herodotus. Godley, Alfred Denis, editor. Cambridge, MA; London: Harvard University Press; William Heinemann, Ltd., 1920-1925 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0016.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "A. D. Godley",
+      "publisher": "Harvard University Press",
+      "publication_year": "1920-1925",
+      "volumes": null,
+      "path": "text/perseus/tlg0016/tlg0016.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+      "size_bytes": 3784897,
+      "checksum_sha256": "517fcce78c9f461dad4f7d9e9cd599b325b6ee53241c46ddfd1a49a511303a3e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Herodotus. Godley, Alfred Denis, translator. Cambridge, MA; London: Harvard University Press; William Heinemann, Ltd., 1920-1925 (printing). (Modernized by Perseus.)"
+    }
+  ]
+}

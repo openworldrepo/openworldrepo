@@ -1,0 +1,71 @@
+{
+  "id": "owr-001667",
+  "slug": "hegemonius-acta-archelai",
+  "title": {
+    "canonical": "Acta Archelai",
+    "la": "Acta Archelai"
+  },
+  "author": {
+    "canonical": "Hegemonius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "stoa0146d.stoa001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/stoa0146d/stoa001/stoa0146d.stoa001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Charles Henry Beeson",
+      "publisher": "J. C. Hinrichs",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/stoa0146d/stoa0146d.stoa001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/stoa0146d/stoa001/stoa0146d.stoa001.1st1K-grc1.xml",
+      "size_bytes": 51481,
+      "checksum_sha256": "04bd624eea03c4c7555b569159f0d6aa8e3ec34b7fcb80fd8d9f118afc73d884",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hegemonius. Acta Archelai. Beeson, Charles Henry. Leipzig: J.C. Hinrichs, 1906."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "stoa0146d.stoa001.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/stoa0146d/stoa001/stoa0146d.stoa001.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Charles Henry Beeson",
+      "publisher": "J. C. Hinrichs",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/stoa0146d/stoa0146d.stoa001.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/stoa0146d/stoa001/stoa0146d.stoa001.1st1K-lat1.xml",
+      "size_bytes": 289172,
+      "checksum_sha256": "8dc6a6b376c2fc9f3b87364bba2d971982a8f6ec69a99557081cd86ddd686617",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hegemonius. Acta Archelai. Beeson, Charles Henry. Leipzig: J.C. Hinrichs, 1906."
+    }
+  ]
+}

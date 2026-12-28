@@ -1,0 +1,47 @@
+{
+  "id": "owr-001546",
+  "slug": "plotinus-enneades",
+  "title": {
+    "canonical": "Enneades",
+    "la": "Enneades"
+  },
+  "author": {
+    "canonical": "Plotinus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2000.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2000/tlg001/tlg2000.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard Volkmann",
+      "publisher": "Teubner",
+      "publication_year": "1883-1884",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2000/tlg2000.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2000/tlg001/tlg2000.tlg001.1st1K-grc1.xml",
+      "size_bytes": 3076139,
+      "checksum_sha256": "e58a3e4bc5a91526654274883b45a862c81e6d9dfe8a211b7124f1a86621039b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plotini Enneades, Volumes 1-2. Volkmann, Richard, editor. Leipzig: Teubner, 1883-1884."
+    }
+  ]
+}

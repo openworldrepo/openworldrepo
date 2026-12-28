@@ -1,0 +1,47 @@
+{
+  "id": "owr-002139",
+  "slug": "old-testament-sapientia-salomonis",
+  "title": {
+    "canonical": "Sapientia Salomonis",
+    "la": "Sapientia Salomonis"
+  },
+  "author": {
+    "canonical": "Old Testament"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0527.tlg033.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg033/tlg0527.tlg033.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Henry Barclay Swete D.D.",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0527/tlg0527.tlg033.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg033/tlg0527.tlg033.1st1K-grc1.xml",
+      "size_bytes": 165225,
+      "checksum_sha256": "a4e14aeeafb3c88a6dc8e71bc62cb71d2026b95fb1a014f7e14609db394fa297",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Septuaginta. The Old Testament in Greek According to the Septuagint. Volume 2: I Chronicles-Tobit. Swete, Henry Barclay, editor. Cambridge: Cambridge University Press, 1896."
+    }
+  ]
+}

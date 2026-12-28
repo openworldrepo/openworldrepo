@@ -1,0 +1,71 @@
+{
+  "id": "owr-000459",
+  "slug": "xenophon-cyropaedia",
+  "title": {
+    "canonical": "Cyropaedia",
+    "en": "Cyropaedia"
+  },
+  "author": {
+    "canonical": "Xenophon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0032.tlg007.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg007/tlg0032.tlg007.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Edgar Carew Marchant",
+      "publisher": "Clarendon Press",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg007.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg007/tlg0032.tlg007.perseus-grc2.xml",
+      "size_bytes": 1126869,
+      "checksum_sha256": "2bb8735ec3cc3083d329d9b0c98bfbb1353cc23c5e3bdca2ce63714de080fa37",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon. Opera omnia, Vol. 4. Marchant, Edgar Cardew, editor. Oxford: Clarendon Press, 1910."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0032.tlg007.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg007/tlg0032.tlg007.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Walter Miller",
+      "publisher": "Harvard University Press",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/tlg0032/tlg0032.tlg007.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0032/tlg007/tlg0032.tlg007.perseus-eng2.xml",
+      "size_bytes": 907923,
+      "checksum_sha256": "26495ee43c1b1551c104107a54d09cc63f7c749e3fe4c316708a5436ca0837a0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon in Seven Volumes, Vol 5-6. Miller, Walter,editor, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1914."
+    }
+  ]
+}

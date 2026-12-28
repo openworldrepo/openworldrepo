@@ -1,0 +1,47 @@
+{
+  "id": "owr-000717",
+  "slug": "anonymus-londinensis-iatrica-fragmenta-reliqua",
+  "title": {
+    "canonical": "Iatrica Fragmenta Reliqua",
+    "la": "Iatrica Fragmenta Reliqua"
+  },
+  "author": {
+    "canonical": "Anonymus Londinensis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0643.opp003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0643/opp003/tlg0643.opp003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Diels",
+      "publisher": "Reimer",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0643/tlg0643.opp003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0643/opp003/tlg0643.opp003.1st1K-grc1.xml",
+      "size_bytes": 10327,
+      "checksum_sha256": "111e10bd4037ea3a7dd03be8dd92f00a3317b136b6c306c00dc5fbcf39288a45",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonymi Londinensis ex Aristotelis Iatricis Menoniis et aliis medicis eclogae (Supplementum Aristotelicum, Volume 3). Diels, Hermann, editor. Berlin: Reimer, 1893."
+    }
+  ]
+}

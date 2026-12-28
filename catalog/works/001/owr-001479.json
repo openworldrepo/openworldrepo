@@ -1,0 +1,71 @@
+{
+  "id": "owr-001479",
+  "slug": "methodius-de-libero-arbitrio",
+  "title": {
+    "canonical": "De Libero Arbitrio",
+    "la": "De Libero Arbitrio"
+  },
+  "author": {
+    "canonical": "Methodius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "de",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2959.tlg002.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg002/tlg2959.tlg002.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "D.G. Nathanael Bonwetsch",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2959/tlg2959.tlg002.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg002/tlg2959.tlg002.opp-grc1.xml",
+      "size_bytes": 250372,
+      "checksum_sha256": "50f241f4a895bcec75676b2249210dbe7b326105f6ec42b25c36db454d9a36e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Methodius, De Libero Arbitrio, Bonwetsch, Hinrichs, 1917"
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2959.tlg002.opp-ger1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg002/tlg2959.tlg002.opp-ger1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": "D.G. Nathanael Bonwetsch",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2959/tlg2959.tlg002.opp-ger1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg002/tlg2959.tlg002.opp-ger1.xml",
+      "size_bytes": 28199,
+      "checksum_sha256": "6541389a71b45cf73d1472b6bd74e19314d2e170859c3a72bf0710e75716e16d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Methodius, De Libero Arbitrio, Bonwetsch, Hinrichs, 1917"
+    }
+  ]
+}

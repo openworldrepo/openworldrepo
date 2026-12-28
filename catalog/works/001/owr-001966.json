@@ -1,0 +1,47 @@
+{
+  "id": "owr-001966",
+  "slug": "alypius-isagoge-musica",
+  "title": {
+    "canonical": "Isagoge musica",
+    "la": "Isagoge musica"
+  },
+  "author": {
+    "canonical": "Alypius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "music",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2135.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2135/tlg001/tlg2135.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl von Jan",
+      "publisher": "Teubner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2135/tlg2135.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2135/tlg001/tlg2135.tlg001.1st1K-grc1.xml",
+      "size_bytes": 88080,
+      "checksum_sha256": "6a08c77d90f69c825ccbef6529f9fb5fa5beaf5c557f8af0eed9aeea23cda60d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Alypius. Musici Scriptores Graeci. Jan, Karl von, editor. Leipzig: Teubner, 1895."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owr-001859",
+  "slug": "theodoretus-historia-ecclesiastica",
+  "title": {
+    "canonical": "Historia Ecclesiastica",
+    "la": "Historia Ecclesiastica"
+  },
+  "author": {
+    "canonical": "Theodoretus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4089.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4089/tlg003/tlg4089.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johann Ludwig Schulze",
+      "publisher": "J.P. Migne",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4089/tlg4089.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4089/tlg003/tlg4089.tlg003.1st1K-grc1.xml",
+      "size_bytes": 1134648,
+      "checksum_sha256": "03ec2684b35c8be54218e84fd64e58e17f8ae6085782fa6cc348c00307750ca3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theodoret, Bishop of Cyrus, Theodoretus Cyrensis Episcopus Opera Omnia, Volume 3. (Patrologiae Graecae Tomus 82). Schulze, Johann Ludwig, editor. Paris: Migne, 1864."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg4089.tlg003.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4089/tlg003/tlg4089.tlg003.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Léon Parmentier",
+      "publisher": "Hinrichs",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4089/tlg4089.tlg003.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4089/tlg003/tlg4089.tlg003.opp-grc1.xml",
+      "size_bytes": 1598582,
+      "checksum_sha256": "bb9292886a0206ed3473a3fa3f8888c7759ed6b0f955480e74ceff33325ad02e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theodoret, Bishop of Cyrus. Theodoret Kirchengeschichte. Parmentier, Léon, editor. Leipzig: Hinrichs, 1911."
+    }
+  ]
+}

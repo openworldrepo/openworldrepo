@@ -1,0 +1,71 @@
+{
+  "id": "owr-000804",
+  "slug": "ovid-epistulae",
+  "title": {
+    "canonical": "Epistulae",
+    "la": "Epistulae"
+  },
+  "author": {
+    "canonical": "Ovid"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0959.phi002.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi002/phi0959.phi002.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Rudolf Ehwald",
+      "publisher": "B. G. Teubner",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi002.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi002/phi0959.phi002.perseus-lat2.xml",
+      "size_bytes": 278042,
+      "checksum_sha256": "a50d1ccf4a668633b7dc76540ace1ac4852c9b633b9ff8b2c9adaa03cccadb18",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid. P. Ovidius Naso, Volume 1: Amores, Epistulae, Medicamina faciei femineae, Ars amatoria, Remedia amoris. Ehwald, Rudolf; Merkel, Rudolph; editors. Leipzig: B. G. Teubner, 1907."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0959.phi002.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi002/phi0959.phi002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "J. Nunn",
+      "publication_year": "1813",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi002.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi002/phi0959.phi002.perseus-eng2.xml",
+      "size_bytes": 265543,
+      "checksum_sha256": "c984102a653a436f20a86e0503b7296f5103bd846233856d5f8bfdac776b984c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid. The Epistles of Ovid. London: J. Nunn, 1813."
+    }
+  ]
+}

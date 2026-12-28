@@ -1,0 +1,70 @@
+{
+  "id": "owr-000490",
+  "slug": "callimachus-hymn-to-zeus",
+  "title": {
+    "canonical": "Hymn to Zeus",
+    "en": "Hymn to Zeus"
+  },
+  "author": {
+    "canonical": "Callimachus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0533.tlg015.perseus-grc3",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0533/tlg015/tlg0533.tlg015.perseus-grc3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "A. W. Mair",
+      "publisher": "William Heinemann",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/perseus/tlg0533/tlg0533.tlg015.perseus-grc3.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0533/tlg015/tlg0533.tlg015.perseus-grc3.xml",
+      "size_bytes": 23104,
+      "checksum_sha256": "9caa4b7e4b1ea2b2724c06285dba69c89c25596e1f6ff97e744d87a9a4cac2cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Callimachus and Lycophron; Aratus. Mair, A. W., editor. London: William Heinemann; New York: G. P. Putnam's Sons, 1921."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0533.tlg015.perseus-grc4",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0533/tlg015/tlg0533.tlg015.perseus-grc4.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ulrich von Wilamowitz-Moellendorff",
+      "publisher": "Weidmann",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/perseus/tlg0533/tlg0533.tlg015.perseus-grc4.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0533/tlg015/tlg0533.tlg015.perseus-grc4.xml",
+      "size_bytes": 20415,
+      "checksum_sha256": "ead1ee12d28a348a80cff538e8fa7292bdee820b763cc58b8c072aa85b1956c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Callimachus. Callimachi Hymni et Epigrammata. Wilamowitz-Moellendorff, Ulrich von, editor. Berlin: Weidmann, 1897."
+    }
+  ]
+}

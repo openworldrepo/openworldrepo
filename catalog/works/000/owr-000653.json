@@ -1,0 +1,47 @@
+{
+  "id": "owr-000653",
+  "slug": "dionysius-of-halicarnassus-de-compositione-verborum-epitome",
+  "title": {
+    "canonical": "De compositione verborum (epitome)",
+    "la": "De compositione verborum (epitome)"
+  },
+  "author": {
+    "canonical": "Dionysius of Halicarnassus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0081.tlg013.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0081/tlg013/tlg0081.tlg013.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Usener; Ludwig Radermacher",
+      "publisher": "Teubner",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0081/tlg0081.tlg013.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0081/tlg013/tlg0081.tlg013.1st1K-grc1.xml",
+      "size_bytes": 143195,
+      "checksum_sha256": "174440a2b6144ac1dbcb9dcf7c7dd2f11ec16369e21d819a0a802bf1ce148305",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dionysius of Halicarnassus. Dionysii Halicarnasei quae exstant, Volume 5.2: Opuscula, Volume 2. Usener, Hermann; Radermacher, Ludwig; editors. Leipzig: Teubner, 1904."
+    }
+  ]
+}

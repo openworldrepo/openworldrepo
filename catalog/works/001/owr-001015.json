@@ -1,0 +1,47 @@
+{
+  "id": "owr-001015",
+  "slug": "arrian-tactica",
+  "title": {
+    "canonical": "Tactica",
+    "la": "Tactica"
+  },
+  "author": {
+    "canonical": "Arrian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "military",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0074.tlg005.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0074/tlg005/tlg0074.tlg005.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher; Alfred Eberhard",
+      "publisher": "Teubner",
+      "publication_year": "1885",
+      "volumes": null,
+      "path": "text/perseus/tlg0074/tlg0074.tlg005.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0074/tlg005/tlg0074.tlg005.perseus-grc2.xml",
+      "size_bytes": 155560,
+      "checksum_sha256": "e36322b46b350ded0849c1b1c765f7308ab5baaf97b25eece39fb238e2772339",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arrian. Arriani Nicomediensis Scripta Minora. Hercher, Rudolf; Eberhard, Alfred, editors. Leipzig: Teubner, 1885."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000418",
+  "slug": "plato-meno",
+  "title": {
+    "canonical": "Meno",
+    "en": "Meno"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg024.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg024/tlg0059.tlg024.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg024.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg024/tlg0059.tlg024.perseus-grc2.xml",
+      "size_bytes": 163322,
+      "checksum_sha256": "709778fae0c383601225b2cf2b74b041159183977e5f694474647f3035379f70",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera, Tomus III: Tetralogia V-VII. Burnet, John, editor. Oxford: Clarendon Press, 1903."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg024.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg024/tlg0059.tlg024.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Walter Rangeley Maitland Lamb",
+      "publisher": "Harvard University Press",
+      "publication_year": "1924",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg024.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg024/tlg0059.tlg024.perseus-eng2.xml",
+      "size_bytes": 120587,
+      "checksum_sha256": "4a4e7fe22ae100a3267da7c1af27079713be8998f5270f0f940862473ed0f0f9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 2. Lamb, W.R.M., translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1924 (printing)."
+    }
+  ]
+}

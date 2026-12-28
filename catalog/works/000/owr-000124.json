@@ -1,0 +1,71 @@
+{
+  "id": "owr-000124",
+  "slug": "aeschines-against-timarchus",
+  "title": {
+    "canonical": "Against Timarchus",
+    "en": "Against Timarchus"
+  },
+  "author": {
+    "canonical": "Aeschines"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0026.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0026/tlg001/tlg0026.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Charles Darwin Adams",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/perseus/tlg0026/tlg0026.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0026/tlg001/tlg0026.tlg001.perseus-grc2.xml",
+      "size_bytes": 235050,
+      "checksum_sha256": "dbd5bfc59ef168138a05e907ff6ecfc302f3a06bc7ebe4fab9ff3cf661b042ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Speeches of Aeschines. Adams, Charles Darwin, editor. London: William Heinemann, Ltd.; New York: G.P. Putnam's Sons, 1919 (1958 printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0026.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0026/tlg001/tlg0026.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Darwin Adams",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/perseus/tlg0026/tlg0026.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0026/tlg001/tlg0026.tlg001.perseus-eng2.xml",
+      "size_bytes": 171638,
+      "checksum_sha256": "09198581cd49184217691f9add00cb68d49599878cbc80f181e5b6c2f84f91fd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Speeches of Aeschines. Adams, Charles Darwin, translator. London: William Heinemann, Ltd.; New York: G.P. Putnam's Sons, 1919 (1958 printing)."
+    }
+  ]
+}

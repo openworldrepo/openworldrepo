@@ -1,0 +1,47 @@
+{
+  "id": "owr-000108",
+  "slug": "philolaus-of-croton-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Philolaus of Croton"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1596.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1596/tlg002/tlg1596.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Diels",
+      "publisher": "Weidmann",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1596/tlg1596.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1596/tlg002/tlg1596.tlg002.1st1K-grc1.xml",
+      "size_bytes": 35031,
+      "checksum_sha256": "4ba487fdf52b07a0496ee424ef826c97ec12eb750ad31e93d632f989074a0ff8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philolaus of Croton. Die Fragmente der Vorsokratiker, Vol. 1. Diels, Hermann, editor. Berlin: Weidmann, 1922."
+    }
+  ]
+}

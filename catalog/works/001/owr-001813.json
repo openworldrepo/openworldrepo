@@ -1,0 +1,47 @@
+{
+  "id": "owr-001813",
+  "slug": "scriptores-historiae-augustae-severus",
+  "title": {
+    "canonical": "Severus",
+    "la": "Severus"
+  },
+  "author": {
+    "canonical": "Scriptores Historiae Augustae"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi2331.phi010.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi010/phi2331.phi010.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "David Magie",
+      "publisher": "William Heinemann",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/perseus/phi2331/phi2331.phi010.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2331/phi010/phi2331.phi010.perseus-lat2.xml",
+      "size_bytes": 50182,
+      "checksum_sha256": "9e9a88713e2d934a6ef4b1b546f070b66dba1cddfa097ecb37d62d780c6a2c33",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scriptores Historiae Augustae, Volume 1. Magie, David, editor. London, New York: William Heinemann, G. P. Putnam's Sons, 1922."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000943",
+  "slug": "appianus-of-alexandria-wars-in-spain",
+  "title": {
+    "canonical": "Wars in Spain",
+    "en": "Wars in Spain"
+  },
+  "author": {
+    "canonical": "Appianus of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0551.tlg007.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0551/tlg007/tlg0551.tlg007.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ludwig Mendelssohn",
+      "publisher": "Teubner",
+      "publication_year": "1879",
+      "volumes": null,
+      "path": "text/perseus/tlg0551/tlg0551.tlg007.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0551/tlg007/tlg0551.tlg007.perseus-grc2.xml",
+      "size_bytes": 229191,
+      "checksum_sha256": "56f818b4d5e734426b93adf855b3812ac04de933c564b86237b5b24fd4bf30e8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Appianus. Appiani Historia Romana, Volume 1. Mendelssohn, Ludwig, editor. Leipzig: Teubner, 1879."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0551.tlg007.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0551/tlg007/tlg0551.tlg007.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Horace White",
+      "publisher": "The Macmillan Company",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/perseus/tlg0551/tlg0551.tlg007.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0551/tlg007/tlg0551.tlg007.perseus-eng2.xml",
+      "size_bytes": 158993,
+      "checksum_sha256": "d0f0c9bf904790ebb6de9ff712928ee7063177c289065c31820ab2c0429befda",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Appianus. The Roman History of Appian of Alexandria, Volume 1: The Foreign Wars. White, Horace, translator. New York: The Macmillan Company. London: Macmillan and Co. Ltd. 1899."
+    }
+  ]
+}

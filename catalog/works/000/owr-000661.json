@@ -1,0 +1,72 @@
+{
+  "id": "owr-000661",
+  "slug": "horace-satires",
+  "title": {
+    "canonical": "Satires",
+    "en": "Satires",
+    "la": "Sermones"
+  },
+  "author": {
+    "canonical": "Horace"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0893.phi004.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0893/phi004/phi0893.phi004.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Christopher Smart",
+      "publisher": "Joseph Whetham",
+      "publication_year": "1836",
+      "volumes": null,
+      "path": "text/perseus/phi0893/phi0893.phi004.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0893/phi004/phi0893.phi004.perseus-lat2.xml",
+      "size_bytes": 176367,
+      "checksum_sha256": "120f783301be71355c8fe43a2e698f577f9a8c1fb27cb26f1fc183db5be58f49",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Horace. The Works of Horace. Vol. II. Smart, Christopher, editor. Philadelphia: J. Whetham, 1836."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0893.phi004.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0893/phi004/phi0893.phi004.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Christopher Smart",
+      "publisher": "Harper and Brothers",
+      "publication_year": "1863",
+      "volumes": null,
+      "path": "text/perseus/phi0893/phi0893.phi004.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0893/phi004/phi0893.phi004.perseus-eng2.xml",
+      "size_bytes": 313152,
+      "checksum_sha256": "9f35f44e89ca3e0a8acd454f78becbb82f978f4b4209479dd90b4317ed29ecb2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Horace. The Works of Horace. Vol. II. Smart, Christopher, translator. Buckley, Theodoore Alois, editor. New York: Harper and Brothers, 1862."
+    }
+  ]
+}

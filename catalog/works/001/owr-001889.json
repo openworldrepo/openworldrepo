@@ -1,0 +1,47 @@
+{
+  "id": "owr-001889",
+  "slug": "john-philoponus-in-aristotelis-libros-de-generatione-et-corruptione-commentaria",
+  "title": {
+    "canonical": "In Aristotelis Libros De Generatione Et Corruptione Commentaria",
+    "la": "In Aristotelis Libros De Generatione Et Corruptione Commentaria"
+  },
+  "author": {
+    "canonical": "John Philoponus"
+  },
+  "aliases": [],
+  "author_dates": "6th cent",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4015.tlg006.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg006/tlg4015.tlg006.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Girolamo Vitelli",
+      "publisher": "Reimer",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4015/tlg4015.tlg006.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4015/tlg006/tlg4015.tlg006.1st1K-grc1.xml",
+      "size_bytes": 1648702,
+      "checksum_sha256": "09e34cfbd60dc7a35ad8fee316ff27ba8ab34d35bc64882539d30f586f3bd757",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "John Philoponus. Ioannis Philoponi in Aristotelis libros de generatione et corruptione commentaria (Commentaria in Aristotelem Graeca 14.2). Vitelli, Girolamo, editor. Berlin: Reimer, 1897."
+    }
+  ]
+}

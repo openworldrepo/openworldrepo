@@ -1,0 +1,70 @@
+{
+  "id": "owr-001050",
+  "slug": "galen-adhortatio-ad-artes-addiscendas",
+  "title": {
+    "canonical": "Adhortatio ad artes addiscendas",
+    "la": "Adhortatio ad artes addiscendas"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg001/tlg0057.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1821",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg001/tlg0057.tlg001.1st1K-grc1.xml",
+      "size_bytes": 82043,
+      "checksum_sha256": "16d34fea2eb24bca854d8331670cd034b65db01ccda3d3809d3a433088882ed2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 1. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1821."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0057.tlg001.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg001/tlg0057.tlg001.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Georg Kaibel",
+      "publisher": "Weidmann",
+      "publication_year": "1894",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg001.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg001/tlg0057.tlg001.1st1K-grc2.xml",
+      "size_bytes": 81071,
+      "checksum_sha256": "9956abec9dd5c9b7cf9a94efbb844113f811aa204236678cba8a4f99211b6937",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Protreptici quae supersunt. Kaibel, Georg, editor. Berlin: Weidmann, 1894."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000181",
+  "slug": "aristoxenus-elementa-harmonica",
+  "title": {
+    "canonical": "Elementa Harmonica",
+    "grc": "Ἁρμονικὰ στοιχεῖα"
+  },
+  "author": {
+    "canonical": "Aristoxenus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "music",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0088.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0088/tlg001/tlg0088.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Henry Stewart Macran",
+      "publisher": "Clarendon Press",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0088/tlg0088.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0088/tlg001/tlg0088.tlg001.1st1K-grc1.xml",
+      "size_bytes": 262517,
+      "checksum_sha256": "2f805cad570b7218c8e675cc42e7fd6d2be4845a1251e594b92086de87d892f9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristoxenus. The Harmonics of Aristoxenus. Macran, Henry S., editor. Oxford: Clarendon Press, 1902."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000982",
+  "slug": "aristides-aelius-orationes-28",
+  "title": {
+    "canonical": "Orationes 28",
+    "la": "Orationes 28"
+  },
+  "author": {
+    "canonical": "Aristides, Aelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0284.tlg028.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg028/tlg0284.tlg028.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Wilhelm Dindorf",
+      "publisher": "Reimer",
+      "publication_year": "1829",
+      "volumes": null,
+      "path": "text/perseus/tlg0284/tlg0284.tlg028.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0284/tlg028/tlg0284.tlg028.perseus-grc2.xml",
+      "size_bytes": 5317,
+      "checksum_sha256": "8e4659960c8ec7929a0f868c003646d27b5275a2e7c626486cd6e5426b1098de",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristides. Vol. 1. Dindorf, Wilhelm, editor. Leipzig: Reimer, 1829."
+    }
+  ]
+}

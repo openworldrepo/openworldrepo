@@ -1,0 +1,47 @@
+{
+  "id": "owr-001063",
+  "slug": "galen-de-instrumento-odoratus",
+  "title": {
+    "canonical": "De instrumento odoratus",
+    "la": "De instrumento odoratus"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg015.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg015/tlg0057.tlg015.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1821",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg015.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg015/tlg0057.tlg015.1st1K-grc1.xml",
+      "size_bytes": 62846,
+      "checksum_sha256": "4c086e313d3fefe652d705503980a607d3341e868fca3b37303d1bfde56e6f91",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 2. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1821."
+    }
+  ]
+}

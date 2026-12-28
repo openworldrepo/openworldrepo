@@ -1,0 +1,47 @@
+{
+  "id": "owr-001048",
+  "slug": "florus-lucius-annaeus-epitome-rerum-romanorum",
+  "title": {
+    "canonical": "Epitome Rerum Romanorum",
+    "la": "Epitome Rerum Romanorum"
+  },
+  "author": {
+    "canonical": "Florus, Lucius Annaeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1242.phi001.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1242/phi001/phi1242.phi001.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Edward Seymour Forster",
+      "publisher": "William Heinemann",
+      "publication_year": "1929",
+      "volumes": null,
+      "path": "text/perseus/phi1242/phi1242.phi001.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1242/phi001/phi1242.phi001.perseus-lat1.xml",
+      "size_bytes": 328484,
+      "checksum_sha256": "c073f48451919bc1b6b7d26507dd44b463228158bb680c4c06fe43f583e3083c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Florus, Lucius Annaeus. Lucius Annaeus Florus, Epitome of Roman history. Cornelius Nepos. Forster, E. S. (Edward Seymour), editor. Rolfe, John C., editor. London, New York: William Heinemann, G. P. Putnam's Sons, 1929 (printing)."
+    }
+  ]
+}

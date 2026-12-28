@@ -1,0 +1,68 @@
+{
+  "id": "owr-001910",
+  "slug": "bede-the-venerable-ecclesiastical-history-of-the-english-nation",
+  "title": {
+    "canonical": "Ecclesiastical History of the English Nation"
+  },
+  "author": {
+    "canonical": "Bede the Venerable"
+  },
+  "aliases": [],
+  "author_dates": "673-735",
+  "author_century": 8,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0054.stoa006.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0054/stoa006/stoa0054.stoa006.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Charles Plummer",
+      "publisher": "Clarendon",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/perseus/stoa0054/stoa0054.stoa006.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0054/stoa006/stoa0054.stoa006.perseus-lat1.xml",
+      "size_bytes": 722419,
+      "checksum_sha256": "41e3dc7c5efb7274f74ed3a81141224cd10949b2d61ff790cf5626e914a6effe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0054.stoa006.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0054/stoa006/stoa0054.stoa006.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "J.E. King",
+      "publisher": "William Heinemann Ltd; Harvard University Press",
+      "publication_year": "1930",
+      "volumes": null,
+      "path": "text/perseus/stoa0054/stoa0054.stoa006.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0054/stoa006/stoa0054.stoa006.perseus-eng1.xml",
+      "size_bytes": 410065,
+      "checksum_sha256": "bb6eb4c6464d082bca7e7a8f7dd891fada2b912e2ad38b91fd67b5d7d7faad18",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

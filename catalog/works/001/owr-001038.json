@@ -1,0 +1,47 @@
+{
+  "id": "owr-001038",
+  "slug": "diogenianus-of-heraclea-paroemiae-epitome-operis-sub-nomine-diogeniani-e-cod-mazarinco",
+  "title": {
+    "canonical": "Paroemiae (epitome operis sub nomine Diogeniani) (e cod. Mazarinco)",
+    "la": "Paroemiae (epitome operis sub nomine Diogeniani) (e cod. Mazarinco)"
+  },
+  "author": {
+    "canonical": "Diogenianus of Heraclea"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0097.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0097/tlg001/tlg0097.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ernst von Leutsch; Friedrich Wilhelm Schneidewin",
+      "publisher": "Vandenhoeck and Ruprecht",
+      "publication_year": "1839",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0097/tlg0097.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0097/tlg001/tlg0097.tlg001.1st1K-grc1.xml",
+      "size_bytes": 265283,
+      "checksum_sha256": "2d2c3e8ce21cd31fade2d98a3ec6f15809a79c23234cd2d3e379bc6e644b90d0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diogenianus of Heraclea. Corpus paroemiographorum Graecorum, Vol. 1. Leutsch, Ernst von; Schneidewin, Friedrich Wilhelm, editors. Göttingen: Vandenhoeck and Ruprecht, 1839."
+    }
+  ]
+}

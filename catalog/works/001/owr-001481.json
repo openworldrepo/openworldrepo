@@ -1,0 +1,47 @@
+{
+  "id": "owr-001481",
+  "slug": "methodius-de-lepra-ad-sistelium",
+  "title": {
+    "canonical": "De Lepra Ad Sistelium",
+    "la": "De Lepra Ad Sistelium"
+  },
+  "author": {
+    "canonical": "Methodius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2959.tlg004.opp-ger1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg004/tlg2959.tlg004.opp-ger1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": "D.G. Nathanael Bonwetsch",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2959/tlg2959.tlg004.opp-ger1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg004/tlg2959.tlg004.opp-ger1.xml",
+      "size_bytes": 90490,
+      "checksum_sha256": "04e81e0fc68144df10bd760c12f0a473717d3f7f2cb7b209ac23bcee1a0b9970",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Methodius, De Lepra Ad Sistelium, Bonwetsch, Hinrichs, 1917"
+    }
+  ]
+}

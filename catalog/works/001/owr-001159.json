@@ -1,0 +1,46 @@
+{
+  "id": "owr-001159",
+  "slug": "hermogenes-tlg0592-tlg005",
+  "title": {
+    "canonical": "Περὶ μεθόδου δεινότητος"
+  },
+  "author": {
+    "canonical": "Hermogenes"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century",
+  "author_century": 2,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0592.tlg005.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0592/tlg005/tlg0592.tlg005.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hugo Rabe",
+      "publisher": "Teubner",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0592/tlg0592.tlg005.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0592/tlg005/tlg0592.tlg005.1st1K-grc1.xml",
+      "size_bytes": 129671,
+      "checksum_sha256": "04f47bd2b38f9cfb80967c8561e693e8666a089e52c5df7520348ca64ed5efc1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermogenes. Hermogenis Opera. Rabe, Hugo, editor. Leipzig: Teubner, 1913."
+    }
+  ]
+}

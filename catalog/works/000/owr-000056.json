@@ -1,0 +1,71 @@
+{
+  "id": "owr-000056",
+  "slug": "antiphon-against-the-stepmother-for-poisoning",
+  "title": {
+    "canonical": "Against the Stepmother for Poisoning",
+    "en": "Against the Stepmother for Poisoning"
+  },
+  "author": {
+    "canonical": "Antiphon"
+  },
+  "aliases": [],
+  "author_dates": "ca. 480-411 B.C",
+  "author_century": -5,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0028.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg001/tlg0028.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Kenneth John Maidment",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1941",
+      "volumes": null,
+      "path": "text/perseus/tlg0028/tlg0028.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg001/tlg0028.tlg001.perseus-grc2.xml",
+      "size_bytes": 36165,
+      "checksum_sha256": "27e66ed5bcb0ce40919ba536d91997259cb7a40f5fd96fe2113c4d7c4e7a1d03",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Antiphon. Minor Attic Orators, Vol. 1. Maidment, Kenneth John, editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1941 (printing); 1960 (reprint)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0028.tlg001.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg001/tlg0028.tlg001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Kenneth John Maidment",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1941",
+      "volumes": null,
+      "path": "text/perseus/tlg0028/tlg0028.tlg001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0028/tlg001/tlg0028.tlg001.perseus-eng2.xml",
+      "size_bytes": 25705,
+      "checksum_sha256": "e374dcd8fc9b554ead43834e19a11c1b1ce2cceaa93a77115c4ef79f1aaa1412",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Antiphon. Minor Attic Orators, Vol. 1. Maidment, Kenneth John, translator. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1941 (printing); 1960 (reprint)."
+    }
+  ]
+}

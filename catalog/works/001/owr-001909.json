@@ -1,0 +1,45 @@
+{
+  "id": "owr-001909",
+  "slug": "vagbhata-vrddhavagbhata-astangasangraha",
+  "title": {
+    "canonical": "Aṣṭāṅgasaṅgraha"
+  },
+  "author": {
+    "canonical": "Vāgbhaṭa (Vṛddhavāgbhaṭa)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 7,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "astangasangraha",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/astangasangraha.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Anaṃta Dāmodara Āṭhavale",
+      "publisher": "Śa. He. Gurjara at the Āyurvidyā Mudraṇālaya",
+      "publication_year": "1980",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/astangasangraha.xml",
+      "size_bytes": 2977515,
+      "checksum_sha256": "1ebebaeb463c430c4b37bb6a6dd6fe0b098a054e9a2e7036ea26acc328b67a15",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

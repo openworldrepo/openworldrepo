@@ -1,0 +1,47 @@
+{
+  "id": "owr-000877",
+  "slug": "seneca-the-elder-excerpta-controversiae",
+  "title": {
+    "canonical": "Excerpta Controversiae",
+    "la": "Excerpta Controversiae"
+  },
+  "author": {
+    "canonical": "Seneca the Elder"
+  },
+  "aliases": [],
+  "author_dates": "ca. 55 B.C.-ca. 39 A.D",
+  "author_century": 1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1014.phi002.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1014/phi002/phi1014.phi002.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Adolf Gottlieb Kiessling",
+      "publisher": "Teubner",
+      "publication_year": "1872",
+      "volumes": null,
+      "path": "text/perseus/phi1014/phi1014.phi002.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1014/phi002/phi1014.phi002.perseus-lat1.xml",
+      "size_bytes": 167430,
+      "checksum_sha256": "0365a7c196f4ac140a74661d02423bd567b6f8a8c9fc21420d9b0c2cbddf711d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Seneca the Elder. Annaei Senecae Oratorum et rhetorum sententiae divisiones colores. Kiessling, Adolf Gottlieb, editor. Leipzig: Teubner, 1872."
+    }
+  ]
+}

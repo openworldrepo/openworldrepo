@@ -1,0 +1,47 @@
+{
+  "id": "owr-000886",
+  "slug": "valerius-flaccus-gaius-argonautica",
+  "title": {
+    "canonical": "Argonautica",
+    "la": "Argonautica"
+  },
+  "author": {
+    "canonical": "Valerius Flaccus, Gaius"
+  },
+  "aliases": [],
+  "author_dates": "1st cent",
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi1035.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1035/phi001/phi1035.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Otto Kramer",
+      "publisher": "Teubner",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi1035/phi1035.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi1035/phi001/phi1035.phi001.perseus-lat2.xml",
+      "size_bytes": 906886,
+      "checksum_sha256": "5d3cc0462a43dcde00e45b42e6ee2c326a4c770cd9e2368a4398dad65879f6fe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Valerius Flaccus. C. Valeri Flacci Setini Balbi Argonauticon Libri Octo. Kramer, Otto, editor. Leipzig: Teubner, 1913."
+    }
+  ]
+}

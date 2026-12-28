@@ -1,0 +1,47 @@
+{
+  "id": "owr-001437",
+  "slug": "tatianus-oratio-ad-graecos",
+  "title": {
+    "canonical": "Oratio ad Graecos",
+    "la": "Oratio ad Graecos"
+  },
+  "author": {
+    "canonical": "Tatianus"
+  },
+  "aliases": [],
+  "author_dates": "120-173",
+  "author_century": 2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1766.tlg001.perseus-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1766/tlg001/tlg1766.tlg001.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Johann Carl Theodor Otto",
+      "publisher": "Mauke",
+      "publication_year": "1851",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1766/tlg1766.tlg001.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1766/tlg001/tlg1766.tlg001.perseus-grc1.xml",
+      "size_bytes": 150507,
+      "checksum_sha256": "8d5e72f5157418a8e666651377c45bbfad1b7eb37e2ed695599b70cc2b5c2c5c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tatianus. Oratio ad Graecos (Corpus apologetarum Christianorum saeculi secundi, Volume 6) Otto, Johann, editor. Jena: Mauke, 1851"
+    }
+  ]
+}

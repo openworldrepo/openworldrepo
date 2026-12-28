@@ -1,0 +1,47 @@
+{
+  "id": "owr-000731",
+  "slug": "appendix-vergiliana-de-est-et-non",
+  "title": {
+    "canonical": "De Est et Non",
+    "la": "De Est et Non"
+  },
+  "author": {
+    "canonical": "Appendix Vergiliana"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0692.phi013.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0692/phi013/phi0692.phi013.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Robinson Ellis",
+      "publisher": "e Typographeo Clarendoniano",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/perseus/phi0692/phi0692.phi013.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0692/phi013/phi0692.phi013.perseus-lat1.xml",
+      "size_bytes": 6675,
+      "checksum_sha256": "02df1ed2beb1ea4363e31f4eec12789a2ed01541d5a82d1067d2d38daf88cf31",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Appendix Vergiliana sive carmina minora Vergilio adtributa. Ellis, Robinson, editor. Oxford: Clarendon Press, 1907."
+    }
+  ]
+}

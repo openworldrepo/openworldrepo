@@ -1,0 +1,50 @@
+{
+  "id": "owr-001952",
+  "slug": "arunadatta-and-hemadri-sarvangasundara-and-ayurvedarasayana-on-the-astangahrdayasamhita",
+  "title": {
+    "canonical": "Sarvāṅgasundarā and Āyurvedarasāyana on the Aṣṭāṅgahṛdayasaṃhitā"
+  },
+  "author": {
+    "canonical": "Aruṇadatta and Hemādri"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 13,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [
+    {
+      "type": "commentary_on",
+      "target": "owr-001908"
+    }
+  ],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "arunadatta-sarvangasundara",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/arunadatta-sarvangasundara.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Ananta Moreśvara Kuṃṭe; Kṛṣṇaśāstrī Rāmacandra; Hariśāstrī Parādkar",
+      "publisher": "Caukhambhā Orieyanṭāliyā",
+      "publication_year": "2002",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/arunadatta-sarvangasundara.xml",
+      "size_bytes": 9002559,
+      "checksum_sha256": "72cc8dde5ddc8969ff07607a8e06d62398c82105047a16b3307a8129a3cc6569",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

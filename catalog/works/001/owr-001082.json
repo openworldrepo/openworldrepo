@@ -1,0 +1,70 @@
+{
+  "id": "owr-001082",
+  "slug": "galen-de-venereis",
+  "title": {
+    "canonical": "De venereis",
+    "la": "De venereis"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg035.1st1K-grc2",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg035/tlg0057.tlg035.1st1K-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1823",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg035.1st1K-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg035/tlg0057.tlg035.1st1K-grc2.xml",
+      "size_bytes": 11393,
+      "checksum_sha256": "43970a454eb35d46a4934ae40fa1ff5c0f09fb624be403dbaaec79a4a9b30e1e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 5. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1823."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0057.tlg035.1st1K-grc3",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg035/tlg0057.tlg035.1st1K-grc3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Ioannes Raeder",
+      "publisher": "Teubner",
+      "publication_year": "1928",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg035.1st1K-grc3.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg035/tlg0057.tlg035.1st1K-grc3.xml",
+      "size_bytes": 14337,
+      "checksum_sha256": "501bf4499de7bbf9e7ff1edb243d08ab75226858fc67dd05a5f6126fac76e4a3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Oribasii collectionum medicarum reliquiae, Volume 1.1 (Corpus medicorum Graecorum, Volume 6). Raeder, Hans, editor. Leipzig: Teubner, 1928."
+    }
+  ]
+}

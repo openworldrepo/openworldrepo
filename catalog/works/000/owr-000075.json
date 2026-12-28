@@ -1,0 +1,71 @@
+{
+  "id": "owr-000075",
+  "slug": "bacchylides-dithyrambs",
+  "title": {
+    "canonical": "Dithyrambs",
+    "en": "Dithyrambs"
+  },
+  "author": {
+    "canonical": "Bacchylides"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0199.tlg002.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0199/tlg002/tlg0199.tlg002.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Richard C. Jebb",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/perseus/tlg0199/tlg0199.tlg002.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0199/tlg002/tlg0199.tlg002.perseus-grc2.xml",
+      "size_bytes": 62339,
+      "checksum_sha256": "f88ab14f70e1e951a597a56e5ba91b65896d6852dfe33aa32a9719c3f5df0233",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bacchylides. The Poems and Fragments. Jebb, Richard C., editor. Cambridge: Cambridge University Press, 1905."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0199.tlg002.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0199/tlg002/tlg0199.tlg002.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Diane Arnson Svarlien",
+      "publisher": "Yale University Press",
+      "publication_year": "1996",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0199/tlg002/tlg0199.tlg002.perseus-eng2.xml",
+      "size_bytes": 30451,
+      "checksum_sha256": "5edc2f9e5326d2addfe545869d58634e4ce9c4136a911fab04926eab84b45891",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Bacchylides. Odes. Svarlien, Diane Arnson, translator. New Haven, CT: Yale University Press; Medford, MA: Perseus Digital Library, 1996."
+    }
+  ]
+}

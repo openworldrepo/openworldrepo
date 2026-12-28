@@ -1,0 +1,47 @@
+{
+  "id": "owr-002227",
+  "slug": "scholia-in-pindarum-scholia-in-pindarum-nemean-odes",
+  "title": {
+    "canonical": "Scholia in Pindarum Nemean Odes",
+    "la": "Scholia in Pindarum Nemean Odes"
+  },
+  "author": {
+    "canonical": "Scholia in Pindarum"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg5034.tlg001c.perseus-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5034/tlg001c/tlg5034.tlg001c.perseus-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "A. B. Drachmann",
+      "publisher": "Teubner",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg5034/tlg5034.tlg001c.perseus-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg5034/tlg001c/tlg5034.tlg001c.perseus-grc1.xml",
+      "size_bytes": 542855,
+      "checksum_sha256": "09fc855f98cfb51cc980c271f80c5c6b6cfd90ed3ef040d8a469363d6e81c7ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Scholia in Pindarum. Scholia Vetera in Pindari Carmina, Volume 3. Drachmann, A.B., editor. Leipzig: Teubner, 1927."
+    }
+  ]
+}

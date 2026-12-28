@@ -1,0 +1,47 @@
+{
+  "id": "owr-002046",
+  "slug": "damigeron-de-lapidibus",
+  "title": {
+    "canonical": "De lapidibus",
+    "la": "De lapidibus"
+  },
+  "author": {
+    "canonical": "Damigeron"
+  },
+  "aliases": [],
+  "author_dates": "active 2nd century B.C",
+  "author_century": null,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2655.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2655/tlg002/tlg2655.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Fernand de Mély",
+      "publisher": "Ernest Leroux",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2655/tlg2655.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2655/tlg002/tlg2655.tlg002.1st1K-grc1.xml",
+      "size_bytes": 52919,
+      "checksum_sha256": "b4200f83c9e89f64d8fe32a956f07fe584da7b011bdc8081f655799c13dbed89",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Damigeron. Les Lapidaires de L'antiquité et du Moyen Age; Les Lapidaires Grecs. Vol. 2, Fasc. 1. Mély, Fernand de, editor. Paris: Ernest Leroux, 1898."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-002252",
+  "slug": "vitae-homeri-vita-quarta",
+  "title": {
+    "canonical": "Vita quarta",
+    "la": "Vita quarta"
+  },
+  "author": {
+    "canonical": "Vitae Homeri"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1805.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1805/tlg004/tlg1805.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Thomas W. Allen",
+      "publisher": "Clarendon Press",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1805/tlg1805.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1805/tlg004/tlg1805.tlg004.1st1K-grc1.xml",
+      "size_bytes": 6651,
+      "checksum_sha256": "4a2ae3616dd088a66f27bdfbcc38dfc1f3ad449739e8eafdd1aedab1278944a4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Homeri Opera. Allen, Thomas W., editor. Oxford: Clarendon Press, 1912."
+    }
+  ]
+}

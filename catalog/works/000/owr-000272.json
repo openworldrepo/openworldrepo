@@ -1,0 +1,47 @@
+{
+  "id": "owr-000272",
+  "slug": "hippocrates-de-salubri-diaeta",
+  "title": {
+    "canonical": "De salubri diaeta",
+    "la": "De salubri diaeta"
+  },
+  "author": {
+    "canonical": "Hippocrates"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0627.tlg020.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg020/tlg0627.tlg020.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Émile Littré",
+      "publisher": "Baillière",
+      "publication_year": "1849",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0627/tlg0627.tlg020.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0627/tlg020/tlg0627.tlg020.1st1K-grc1.xml",
+      "size_bytes": 27943,
+      "checksum_sha256": "5d56542277ed36956119e661a253dc40c99b4573e0d827bacf2b9ef0375622ff",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hippocrates. Oeuvres complètes d'Hippocrate, Vol. 6. Littré, Émile, editor. Paris: Baillière, 1849"
+    }
+  ]
+}

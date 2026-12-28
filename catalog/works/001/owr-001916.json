@@ -1,0 +1,45 @@
+{
+  "id": "owr-001916",
+  "slug": "jayantabhatta-nyayamanjari",
+  "title": {
+    "canonical": "Nyāyamañjarī"
+  },
+  "author": {
+    "canonical": "Jayantabhaṭṭa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 9,
+  "category": "philosophy",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "nyayamanjari",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/nyayamanjari.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "K. S. Varadacharya",
+      "publisher": "Oriental Research Institute",
+      "publication_year": "1969-1983",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/nyayamanjari.xml",
+      "size_bytes": 6943279,
+      "checksum_sha256": "8de5ffbdbbf65ffefec28500f30598576bc33e89b7cbd13d042b90745463bcfb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

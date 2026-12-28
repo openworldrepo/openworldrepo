@@ -1,0 +1,47 @@
+{
+  "id": "owr-002169",
+  "slug": "paradoxographus-florentinus-mirabilia-de-aquis",
+  "title": {
+    "canonical": "Mirabilia de aquis",
+    "la": "Mirabilia de aquis"
+  },
+  "author": {
+    "canonical": "Paradoxographus Florentinus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0580.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0580/tlg001/tlg0580.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Heinrich Öhler",
+      "publisher": "J. J. Heckenhauer",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0580/tlg0580.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0580/tlg001/tlg0580.tlg001.1st1K-grc1.xml",
+      "size_bytes": 26270,
+      "checksum_sha256": "4bc575915b05ecdff75d205bdec6663d4ed3cc5e30311a0c49128d30756fc5bd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paradoxographus Florentinus. Paradoxographi Florentini Anonymi Opusculum De Aquis Mirabilibus: Ad Fidem Codicum Manu Scriptorum Ed. Commentario Instructum. Öhler, Heinrich, editor. Tübingen: J. J. Heckenhauer. 1913."
+    }
+  ]
+}

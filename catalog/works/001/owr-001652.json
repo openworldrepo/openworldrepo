@@ -1,0 +1,70 @@
+{
+  "id": "owr-001652",
+  "slug": "eusebius-of-caesarea-de-ecclesiastica-theologia",
+  "title": {
+    "canonical": "De Ecclesiastica Theologia",
+    "la": "De Ecclesiastica Theologia"
+  },
+  "author": {
+    "canonical": "Eusebius of Caesarea"
+  },
+  "aliases": [],
+  "author_dates": "ca. 260-ca. 340",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2018.tlg009.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg009/tlg2018.tlg009.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg009.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg009/tlg2018.tlg009.1st1K-grc1.xml",
+      "size_bytes": 591857,
+      "checksum_sha256": "524beda2fe0235821a2e0a2ac79725ef6c57b121b8960d5afea63e8c2f26d747",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius Werke, Volume 4. Klostermann, Erich, editor. Leipzig: J. C. Hinrichs, 1906."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2018.tlg009.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg009/tlg2018.tlg009.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2018/tlg2018.tlg009.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2018/tlg009/tlg2018.tlg009.opp-grc1.xml",
+      "size_bytes": 244384,
+      "checksum_sha256": "843e3838e5f2b4f6b6bd3ece2bfee312c4e1eb853e22a8310c0071248bababd3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eusebius Werke, Volume 4. Klostermann, Erich, editor. Leipzig: J. C. Hinrichs, 1906."
+    }
+  ]
+}

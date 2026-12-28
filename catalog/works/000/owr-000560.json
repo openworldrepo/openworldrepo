@@ -1,0 +1,71 @@
+{
+  "id": "owr-000560",
+  "slug": "plautus-titus-maccius-poenulus",
+  "title": {
+    "canonical": "Poenulus",
+    "la": "Poenulus"
+  },
+  "author": {
+    "canonical": "Plautus, Titus Maccius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0119.phi015.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0119/phi015/phi0119.phi015.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Friedrich Leo",
+      "publisher": "Weidmann",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/perseus/phi0119/phi0119.phi015.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0119/phi015/phi0119.phi015.perseus-lat2.xml",
+      "size_bytes": 265244,
+      "checksum_sha256": "bcb43c55ac1385372ef6268ac2db09934e0a7a000d92b1ed847aac3b6e155727",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plautus. Plauti Comoediae, Volume 2. Leo, Friedrich, editor. Berlin: Weidmann, 1896."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0119.phi015.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0119/phi015/phi0119.phi015.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Henry Thomas Riley",
+      "publisher": "G. Bell and Sons",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0119/phi0119.phi015.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0119/phi015/phi0119.phi015.perseus-eng2.xml",
+      "size_bytes": 312934,
+      "checksum_sha256": "f44ed2deb4761da5a234547b7f6564b1ee5dab2ce8635a5a8f461e702293bf1a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plautus. The Comedies of Plautus, Volume 2. Riley, Henry Thomas, translator. London: G. Bell and Sons, Ltd., 1913."
+    }
+  ]
+}

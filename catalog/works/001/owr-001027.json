@@ -1,0 +1,71 @@
+{
+  "id": "owr-001027",
+  "slug": "claudius-ptolemaeus-tetrabiblos",
+  "title": {
+    "canonical": "Tetrabiblos",
+    "en": "Tetrabiblos",
+    "la": "Apotelesmatica (= Tetrabiblos)"
+  },
+  "author": {
+    "canonical": "Claudius Ptolemaeus"
+  },
+  "aliases": [],
+  "author_dates": "2nd cent",
+  "author_century": 2,
+  "category": "astronomy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0363.tlg007.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0363/tlg007/tlg0363.tlg007.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Frank Egleston Robbins",
+      "publisher": "Harvard University Press",
+      "publication_year": "1964",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0363/tlg007/tlg0363.tlg007.perseus-grc2.xml",
+      "size_bytes": 505569,
+      "checksum_sha256": "d924fd23f55b0761f9f3fe408db258cd7d9c27d1b3f61ac18e028f9aff746749",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Ptolemy. Tetrabiblos. Robbins, Frank Egleston, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1964 (printing)."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0363.tlg007.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0363/tlg007/tlg0363.tlg007.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Franz Johannes Boll; Emilie Boer",
+      "publisher": "B.G. Teubner",
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0363/tlg0363.tlg007.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0363/tlg007/tlg0363.tlg007.1st1K-grc1.xml",
+      "size_bytes": 784508,
+      "checksum_sha256": "1e5416c839535960e46a21335d3b43d02f2c6604fa0bb485ff981faa51c20cda",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Claudius Ptolemaeus. Claudii Ptolemaei opera quae exstant omnia, Volume 3.1. Boll, Franz, and Boer, Emilie, editors. Leipzig: Teubner, 1954."
+    }
+  ]
+}

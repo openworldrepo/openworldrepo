@@ -1,0 +1,47 @@
+{
+  "id": "owr-002257",
+  "slug": "vitae-homeri-eustathii-vita",
+  "title": {
+    "canonical": "Eustathii vita",
+    "la": "Eustathii vita"
+  },
+  "author": {
+    "canonical": "Vitae Homeri"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1805.tlg009.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1805/tlg009/tlg1805.tlg009.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Thomas W. Allen",
+      "publisher": "Clarendon Press",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1805/tlg1805.tlg009.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1805/tlg009/tlg1805.tlg009.1st1K-grc1.xml",
+      "size_bytes": 5800,
+      "checksum_sha256": "534eea7fa7852c7d5c3072c408a1610cb47f7e5e70e8b5ed2096a27b5c993526",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Homeri Opera. Allen, Thomas W., editor. Oxford: Clarendon Press, 1912."
+    }
+  ]
+}

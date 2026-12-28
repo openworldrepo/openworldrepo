@@ -1,0 +1,47 @@
+{
+  "id": "owr-001840",
+  "slug": "themistius-in-aristotelis-metaphysicorum",
+  "title": {
+    "canonical": "In Aristotelis Metaphysicorum",
+    "la": "In Aristotelis Metaphysicorum"
+  },
+  "author": {
+    "canonical": "Themistius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2001.tlg044.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2001/tlg044/tlg2001.tlg044.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Samuel Landauer",
+      "publisher": "Reimer",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2001/tlg2001.tlg044.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2001/tlg044/tlg2001.tlg044.1st1K-lat1.xml",
+      "size_bytes": 122210,
+      "checksum_sha256": "e21ac2d9988a95624e55e1d4b1608423bb4a0b8031b6fae35be34722a2c66526",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Themistius. In Aristotelis Metaphysicorum Librum a Paraphrasis (Commentaria in Aristotelem Graeca, Volume 5.5). Landauer, Samuel, editor. Berlin: Reimer, 1903."
+    }
+  ]
+}

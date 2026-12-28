@@ -1,0 +1,47 @@
+{
+  "id": "owr-001967",
+  "slug": "anacharsis-epistulae",
+  "title": {
+    "canonical": "Epistulae",
+    "la": "Epistulae"
+  },
+  "author": {
+    "canonical": "Anacharsis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0037.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0037/tlg001/tlg0037.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher",
+      "publisher": "A. F. Didot",
+      "publication_year": "1873",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0037/tlg0037.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0037/tlg001/tlg0037.tlg001.1st1K-grc1.xml",
+      "size_bytes": 24807,
+      "checksum_sha256": "8e10b5cdce8dc76b09c30e5ff9e8eda11d967bc3b41686b76709b213a828f557",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anacharsis Epistulae. Epistolographi Graeci. Hercher, Rudolph, editor. Paris: A. F. Didot, 1873."
+    }
+  ]
+}

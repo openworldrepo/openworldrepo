@@ -1,0 +1,47 @@
+{
+  "id": "owr-001441",
+  "slug": "xenophon-of-ephesus-ephesiaca",
+  "title": {
+    "canonical": "Ephesiaca",
+    "la": "Ephesiaca"
+  },
+  "author": {
+    "canonical": "Xenophon of Ephesus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0641.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0641/tlg001/tlg0641.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher",
+      "publisher": "Teubner",
+      "publication_year": "1858",
+      "volumes": null,
+      "path": "text/perseus/tlg0641/tlg0641.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0641/tlg001/tlg0641.tlg001.perseus-grc2.xml",
+      "size_bytes": 271718,
+      "checksum_sha256": "279edd134105c0c6f46dd6e4d06cdeb3bd11c21fe349da8bca116bcc468ad8ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Xenophon of Ephesus. Erotici Scriptores Graeci, Vol. 1. Hercher, Rudolf, editor. Leipzig: Teubner, 1858."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-002181",
+  "slug": "pseudo-galen-de-remediis-parabilibus",
+  "title": {
+    "canonical": "De remediis parabilibus",
+    "la": "De remediis parabilibus"
+  },
+  "author": {
+    "canonical": "Pseudo-Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0530.tlg029.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0530/tlg029/tlg0530.tlg029.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Cnobloch",
+      "publication_year": "1827",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0530/tlg0530.tlg029.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0530/tlg029/tlg0530.tlg029.1st1K-grc1.xml",
+      "size_bytes": 643310,
+      "checksum_sha256": "a79112f140d52c74718105adba73a4a2ff2297d30dd53afc9165e6d5d9e0e0da",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pseudo-Galen. Claudii Galeni Opera Omnia, Volume 14. Kühn, Karl Gottlob, editor. Leipzig: Cnobloch, 1827."
+    }
+  ]
+}

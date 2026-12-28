@@ -1,0 +1,47 @@
+{
+  "id": "owr-000154",
+  "slug": "aristotle-magna-moralia",
+  "title": {
+    "canonical": "Magna Moralia",
+    "la": "Magna Moralia"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg022.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg022/tlg0086.tlg022.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Franz Susemihl",
+      "publisher": "Teubner",
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0086/tlg0086.tlg022.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0086/tlg022/tlg0086.tlg022.1st1K-grc1.xml",
+      "size_bytes": 390880,
+      "checksum_sha256": "421808927cf7c1af58c1b449ba58cacee873d2e7d70e851651c715836abbb047",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Quae Feruntur Magna Moralia. Susemihl, Franz, editor. Leipzig: Teubner, 1883"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000429",
+  "slug": "plato-epinomis",
+  "title": {
+    "canonical": "Epinomis",
+    "en": "Epinomis"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg035.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg035.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg035/tlg0059.tlg035.perseus-grc2.xml",
+      "size_bytes": 89422,
+      "checksum_sha256": "69e6b4c134488c83c01ab67124cb665a6d9ba49f0bf7b339471751dae921d5be",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera, Tomus V: Tetralogia VIII. Burnet, John, editor. Oxford: Clarendon Press, 1914."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg035.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg035/tlg0059.tlg035.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Walter Rangeley Maitland Lamb",
+      "publisher": "Harvard University Press",
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg035.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg035/tlg0059.tlg035.perseus-eng2.xml",
+      "size_bytes": 75285,
+      "checksum_sha256": "acdb96f4ade64165fc4896b300cc56f973389537db78ef81c4ee219c211f5e5b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 12. Lamb. W.R.M., translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1927 (printing)."
+    }
+  ]
+}

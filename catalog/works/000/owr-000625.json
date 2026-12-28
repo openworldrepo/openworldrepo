@@ -1,0 +1,47 @@
+{
+  "id": "owr-000625",
+  "slug": "cicero-marcus-tullius-paradoxa-stoicorum",
+  "title": {
+    "canonical": "Paradoxa Stoicorum",
+    "la": "Paradoxa Stoicorum"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi047.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi047/phi0474.phi047.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Johann Georg Baiter",
+      "publisher": "Tauchnitz",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi047.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi047/phi0474.phi047.perseus-lat2.xml",
+      "size_bytes": 49795,
+      "checksum_sha256": "14b4a801e4123da8361906b9df9ae35cdc14497f2a633532b9290866af2ba5a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tullii Ciceronis Opera Philosopha et Politica, Vol. 2. Baiter, J. G., editor. Leipzig: B. Tauchnitz, 1864."
+    }
+  ]
+}

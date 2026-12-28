@@ -1,0 +1,47 @@
+{
+  "id": "owr-000531",
+  "slug": "theocritus-syrinx",
+  "title": {
+    "canonical": "Syrinx",
+    "en": "Syrinx"
+  },
+  "author": {
+    "canonical": "Theocritus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0005.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0005/tlg003/tlg0005.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "A. S. F. Gow",
+      "publisher": "Clarendon Press",
+      "publication_year": "1952",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0005/tlg0005.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0005/tlg003/tlg0005.tlg003.1st1K-grc1.xml",
+      "size_bytes": 6804,
+      "checksum_sha256": "3c4458e4c77ee8f53b7f01cb09654b23a09d2d48f225b995e459613aacbca870",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theocritus. Bucolici Graeci. Gow, A. S. F., editor. Oxford: Clarendon Press, 1952 (printing)."
+    }
+  ]
+}

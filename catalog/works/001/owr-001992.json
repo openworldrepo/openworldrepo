@@ -1,0 +1,47 @@
+{
+  "id": "owr-001992",
+  "slug": "apicius-de-re-coquinaria",
+  "title": {
+    "canonical": "De Re Coquinaria",
+    "la": "De Re Coquinaria"
+  },
+  "author": {
+    "canonical": "Apicius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "science",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi2003.phi001.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2003/phi001/phi2003.phi001.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Christian Theophil Schuch",
+      "publisher": "C. Winter",
+      "publication_year": "1867",
+      "volumes": null,
+      "path": "text/perseus/phi2003/phi2003.phi001.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi2003/phi001/phi2003.phi001.perseus-lat1.xml",
+      "size_bytes": 228107,
+      "checksum_sha256": "20b6fda5b2b03b246da810a748a830df9c7f385c7ca4ab8a69d66360fba97a81",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apicius. Apici Caeli De re coquinaria libri decem. Schuch, Christian Theophil, editor. Heidelberg: Winter, 1867."
+    }
+  ]
+}

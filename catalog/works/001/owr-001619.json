@@ -1,0 +1,47 @@
+{
+  "id": "owr-001619",
+  "slug": "ausonius-decimus-magnus-praefatiunculae",
+  "title": {
+    "canonical": "Praefatiunculae",
+    "la": "Praefatiunculae"
+  },
+  "author": {
+    "canonical": "Ausonius, Decimus Magnus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0045.stoa025.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa025/stoa0045.stoa025.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.; Harvard University Press",
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/perseus/stoa0045/stoa0045.stoa025.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa025/stoa0045.stoa025.perseus-lat2.xml",
+      "size_bytes": 11331,
+      "checksum_sha256": "f8d32f44e94ce29e21adfcc26eb91b01e69337843771de8181af09351a32b64f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ausonius, Decimus Magnus. Ausonius, Volume 1. Evelyn-White, Hugh G. (Hugh Gerard), editor. London, Cambridge, MA: William Heinemann, Ltd.; Harvard University Press, 1919."
+    }
+  ]
+}

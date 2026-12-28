@@ -1,0 +1,72 @@
+{
+  "id": "owr-000664",
+  "slug": "julius-caesar-gallic-war",
+  "title": {
+    "canonical": "Gallic War",
+    "en": "Gallic War",
+    "la": "De Bello Gallico"
+  },
+  "author": {
+    "canonical": "Julius Caesar"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0448.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0448/phi001/phi0448.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "T. Rice Holmes",
+      "publisher": "Clarendon",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/perseus/phi0448/phi0448.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0448/phi001/phi0448.phi001.perseus-lat2.xml",
+      "size_bytes": 692009,
+      "checksum_sha256": "56a4e44f8a0ba3416980ed6b8ae82d51a621b9c5288658fe7fa63d6d50e1edab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Julius Caesar. Aulus Hirtius. C. Iuli Commentarii Rerum in Gallia Gestarum VII A. Hirti Commentarius VII. Holmes, Thomas Rice, editor. Oxford: Clarendon Press, 1914."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0448.phi001.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0448/phi001/phi0448.phi001.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "William Alexander McDevitte; W. S. Bohn",
+      "publisher": "Harper and Brothers",
+      "publication_year": "1870-1872",
+      "volumes": null,
+      "path": "text/perseus/phi0448/phi0448.phi001.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0448/phi001/phi0448.phi001.perseus-eng2.xml",
+      "size_bytes": 658664,
+      "checksum_sha256": "fa4aa7c8892d986e6a12660c39ff2906d7295a7fee915fc2e23cf54d65b52d7c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Julius Caesar. Aulus Hirtius. Caesar’s Commentaries on the Gallic and Civil Wars. McDevitte, William Alexander and Bohn, W. S, translators. New York: Harper and Brothers, 1870-1872."
+    }
+  ]
+}

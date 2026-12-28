@@ -1,0 +1,71 @@
+{
+  "id": "owr-000613",
+  "slug": "cicero-marcus-tullius-pro-rege-deiotaro",
+  "title": {
+    "canonical": "Pro Rege Deiotaro",
+    "la": "Pro Rege Deiotaro"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi034.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi034/phi0474.phi034.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Albert Curtis Clark",
+      "publisher": "Clarendon Press",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi034.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi034/phi0474.phi034.perseus-lat2.xml",
+      "size_bytes": 66070,
+      "checksum_sha256": "c06ad05472f74cf5bdfca26b668fe4e05a6e7500edb8c987b9593a137dcc65b8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. M. Tulli Ciceronis Orationes, Vol. 6. Clark, Albert Curtis, editor. Oxford: Clarendon Press, 1918."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi034.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi034/phi0474.phi034.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1875",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi034.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi034/phi0474.phi034.perseus-eng2.xml",
+      "size_bytes": 56721,
+      "checksum_sha256": "fd3bcdcc9a32c46dab0cb1c35d635ae54647b99de28b32a04a96acbe706912b5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Orations of Marcus Tullius Cicero, Volume 3. Yonge, Charles Duke, translator. London: George Bell and Sons, 1875, 1886."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-001219",
+  "slug": "lucian-of-samosata-eunuchus",
+  "title": {
+    "canonical": "Eunuchus",
+    "la": "Eunuchus"
+  },
+  "author": {
+    "canonical": "Lucian of Samosata"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0062.tlg047.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0062/tlg047/tlg0062.tlg047.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Austin Morris Harmon",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/perseus/tlg0062/tlg0062.tlg047.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0062/tlg047/tlg0062.tlg047.perseus-grc2.xml",
+      "size_bytes": 25110,
+      "checksum_sha256": "201171eff55d6c8e2a38c616032a9c560bbaefc1c1ef3ba1df224b55f8ec733d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lucian, Vol. 5. Harmon, Austin Morris, editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1936 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0062.tlg047.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0062/tlg047/tlg0062.tlg047.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Austin Morris Harmon",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/perseus/tlg0062/tlg0062.tlg047.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0062/tlg047/tlg0062.tlg047.perseus-eng2.xml",
+      "size_bytes": 18247,
+      "checksum_sha256": "333e57b38ac2c7d7c67ba7269f0571f9acb94879e0903d6bdbd215212cbb25ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lucian, Vol. 5. Harmon, Austin Morris, editor. London: William Heinemann, Ltd.; Cambridge, MA: Harvard University Press, 1936 (printing)."
+    }
+  ]
+}

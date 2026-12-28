@@ -1,0 +1,47 @@
+{
+  "id": "owr-000746",
+  "slug": "curtius-rufus-quintus-historiarum-alexandri-magni",
+  "title": {
+    "canonical": "Historiarum Alexandri Magni",
+    "la": "Historiarum Alexandri Magni"
+  },
+  "author": {
+    "canonical": "Curtius Rufus, Quintus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0860.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0860/phi001/phi0860.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Edmund Hedicke",
+      "publisher": "Teubner",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/perseus/phi0860/phi0860.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0860/phi001/phi0860.phi001.perseus-lat2.xml",
+      "size_bytes": 912195,
+      "checksum_sha256": "4e78d639860877c68c63f3b8d32ba30dde09f0f82dfccc6b6ba04213caae9bdb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Curtius Rufus, Quintus, creator; Hedicke, Edmund, editor"
+    }
+  ]
+}

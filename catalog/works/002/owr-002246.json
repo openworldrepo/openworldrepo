@@ -1,0 +1,47 @@
+{
+  "id": "owr-002246",
+  "slug": "vitae-aesopi-vita-aesopi-fort-auctore-aphthonio",
+  "title": {
+    "canonical": "Vita Aesopi (fort. auctore Aphthonio)",
+    "la": "Vita Aesopi (fort. auctore Aphthonio)"
+  },
+  "author": {
+    "canonical": "Vitae Aesopi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1765.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1765/tlg004/tlg1765.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Alfred Eberhard",
+      "publisher": "Teubner",
+      "publication_year": "1872",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1765/tlg1765.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1765/tlg004/tlg1765.tlg004.1st1K-grc1.xml",
+      "size_bytes": 10265,
+      "checksum_sha256": "d939a4eea3447baddff74b41da88bcd1161e869e0b95fd368321fd6d72eabc32",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Vitae Aesopi. Fabulae romanenses Graece conscriptae, Volume 1. Eberhard, Alfred, editor. Leipzig: Teubner, 1872."
+    }
+  ]
+}

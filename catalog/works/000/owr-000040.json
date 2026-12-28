@@ -1,0 +1,70 @@
+{
+  "id": "owr-000040",
+  "slug": "aesop-fabulae",
+  "title": {
+    "canonical": "Fabulae",
+    "la": "Fabulae"
+  },
+  "author": {
+    "canonical": "Aesop"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -6,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0096.tlg002.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0096/tlg002/tlg0096.tlg002.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Halm",
+      "publisher": "Leipzig",
+      "publication_year": "1872",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0096/tlg0096.tlg002.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0096/tlg002/tlg0096.tlg002.1st1K-grc1.xml",
+      "size_bytes": 577661,
+      "checksum_sha256": "aa9746109d01c907d2c76bb8ab15ba43cedb1a80ff2cbd1edc7aae4ecd3dc90f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Fabulae Aesopicae Collectae. Halm, Karl, editor. Leipzig: Teubner, 1872"
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0096.tlg002.opp-grc3",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0096/tlg002/tlg0096.tlg002.opp-grc3.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Émile Chambry",
+      "publisher": "Société d'Édition \"Les Belles Lettres\"",
+      "publication_year": "1925",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0096/tlg0096.tlg002.opp-grc3.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0096/tlg002/tlg0096.tlg002.opp-grc3.xml",
+      "size_bytes": 474672,
+      "checksum_sha256": "9457ad5ef86d31848a491306f5c229aec07f081aa63ab976d3d29b6e3ddfda05",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aesopi Fabulae. Chambry, Émile, editor. Paris: Société d'Édition \"Les Belles Lettres\", 1925."
+    }
+  ]
+}

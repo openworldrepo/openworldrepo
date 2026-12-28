@@ -1,0 +1,71 @@
+{
+  "id": "owr-000629",
+  "slug": "cicero-marcus-tullius-de-senectute",
+  "title": {
+    "canonical": "De Senectute",
+    "la": "De Senectute"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi051.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "William Armistead Falconer",
+      "publisher": "William Heinemann",
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi051.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
+      "size_bytes": 88317,
+      "checksum_sha256": "747c400c98be7571faf0104a9fef712e4312468e204109a16ae217dbf8280fa8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. De Senectute, De Amicitia, De Divinatione. Falconer, William Armistead, editor. London: William Heinemann; New York: G. P. Putnam's Sons, 1923 (printing), 1927 (reprint)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi051.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi051/phi0474.phi051.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "William Armistead Falconer",
+      "publisher": "William Heinemann",
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi051.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi051/phi0474.phi051.perseus-eng2.xml",
+      "size_bytes": 110875,
+      "checksum_sha256": "297b28d23fd34d634cee326959dba576a488e4c4b28fab4a8905a156ed6973b0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. De Senectute, De Amicitia, De Divinatione. Falconer, William Armistead, translator. London: William Heinemann; New York: G. P. Putnam's Sons, 1923 (printing), 1927 (reprint)."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-001617",
+  "slug": "ausonius-decimus-magnus-ordo-urbium-nobilium",
+  "title": {
+    "canonical": "Ordo Urbium Nobilium",
+    "la": "Ordo Urbium Nobilium"
+  },
+  "author": {
+    "canonical": "Ausonius, Decimus Magnus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0045.stoa021.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa021/stoa0045.stoa021.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Hugh G. Evelyn-White",
+      "publisher": "William Heinemann Ltd.; Harvard University Press",
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/perseus/stoa0045/stoa0045.stoa021.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0045/stoa021/stoa0045.stoa021.perseus-lat2.xml",
+      "size_bytes": 19053,
+      "checksum_sha256": "14d20e528b9b1f60235d4ade49f57580c419d84db40b6cb68b2a62d41a81e6b6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ausonius, Decimus Magnus. Ausonius, Volume 1. Evelyn-White, Hugh G. (Hugh Gerard), editor. London, Cambridge, MA: William Heinemann, Ltd.; Harvard University Press, 1919."
+    }
+  ]
+}

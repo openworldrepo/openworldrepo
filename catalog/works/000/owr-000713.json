@@ -1,0 +1,47 @@
+{
+  "id": "owr-000713",
+  "slug": "aelius-theon-progymnasmata",
+  "title": {
+    "canonical": "Progymnasmata",
+    "grc": "Προγυμνάσματα"
+  },
+  "author": {
+    "canonical": "Aelius Theon"
+  },
+  "aliases": [],
+  "author_dates": "active 1st century",
+  "author_century": 1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0607.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0607/tlg001/tlg0607.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leonhard von Spengel",
+      "publisher": null,
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0607/tlg0607.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0607/tlg001/tlg0607.tlg001.1st1K-grc1.xml",
+      "size_bytes": 155413,
+      "checksum_sha256": "8a4fc74afcfd07b6b576ed6482719283312ebf95e0fe9ee8145924dd4bdb9200",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aelius Theon, Ars rhetorica, Rhetores Graeci, Volume 2, Spengel, Teubner, 1855"
+    }
+  ]
+}

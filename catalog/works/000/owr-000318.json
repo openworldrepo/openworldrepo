@@ -1,0 +1,71 @@
+{
+  "id": "owr-000318",
+  "slug": "isaeus-on-the-estate-of-apollodorus",
+  "title": {
+    "canonical": "On The Estate of Apollodorus",
+    "en": "On The Estate of Apollodorus"
+  },
+  "author": {
+    "canonical": "Isaeus"
+  },
+  "aliases": [],
+  "author_dates": "ca. 420-ca. 350 B.C",
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0017.tlg007.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0017/tlg007/tlg0017.tlg007.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Edward Seymour Forster",
+      "publisher": "Harvard University Press",
+      "publication_year": "1962",
+      "volumes": null,
+      "path": "text/perseus/tlg0017/tlg0017.tlg007.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0017/tlg007/tlg0017.tlg007.perseus-grc2.xml",
+      "size_bytes": 51895,
+      "checksum_sha256": "1de03b7a9da8d5655be7b0fa13af741c389b8385f545e069afa7eaa998b0a41f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isaeus. Forster, Edward Seymour, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1927 (1962 printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0017.tlg007.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0017/tlg007/tlg0017.tlg007.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Edward Seymour Forster",
+      "publisher": "Harvard University Press",
+      "publication_year": "1962",
+      "volumes": null,
+      "path": "text/perseus/tlg0017/tlg0017.tlg007.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0017/tlg007/tlg0017.tlg007.perseus-eng2.xml",
+      "size_bytes": 35977,
+      "checksum_sha256": "7d926492b58d1a8ec98c3de2c5da5e4a8debf015f911ba05a3e2a34d58ea4990",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Isaeus. Forster, Edward Seymour, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1927 (1962 printing)."
+    }
+  ]
+}

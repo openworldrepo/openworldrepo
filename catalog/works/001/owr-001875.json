@@ -1,0 +1,70 @@
+{
+  "id": "owr-001875",
+  "slug": "boethius-quomodo-trinitas-unus-deus-ac-non-tres-dii-de-trinitate",
+  "title": {
+    "canonical": "Quomodo Trinitas Unus Deus Ac Non Tres Dii (De Trinitate)",
+    "la": "Quomodo Trinitas Unus Deus Ac Non Tres Dii (De Trinitate)"
+  },
+  "author": {
+    "canonical": "Boethius"
+  },
+  "aliases": [],
+  "author_dates": "d. 524",
+  "author_century": 6,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "stoa0058.stoa025.perseus-lat1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa025/stoa0058.stoa025.perseus-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "H. F. Stewart",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/stoa0058/stoa0058.stoa025.perseus-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa025/stoa0058.stoa025.perseus-lat1.xml",
+      "size_bytes": 30540,
+      "checksum_sha256": "9c7b529074dd5b84902801c9a7e69afb3d44cb24ab150902fe9f14173e76ecbc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Boethius. Theological Tractates. The Consolation of Philosophy. Stewart, Hugh Fraser and Rand, Edward Kennard, editors. Cambridge, MA, London: William Heinemann Ltd., Harvard University Press, 1918."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "stoa0058.stoa025.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa025/stoa0058.stoa025.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "H. F. Stewart; E. K. Rand",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/perseus/stoa0058/stoa0058.stoa025.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/stoa0058/stoa025/stoa0058.stoa025.perseus-eng1.xml",
+      "size_bytes": 25646,
+      "checksum_sha256": "5aa019010e3f3d8f3783ed7aebdbdc29d4c8640b2f8d2946a583aa36874aded4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

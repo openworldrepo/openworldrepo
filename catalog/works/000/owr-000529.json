@@ -1,0 +1,47 @@
+{
+  "id": "owr-000529",
+  "slug": "theocritus-tlg0005-tlg001",
+  "title": {
+    "canonical": "Εἰδύλλια",
+    "grc": "Εἰδύλλια"
+  },
+  "author": {
+    "canonical": "Theocritus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0005.tlg001.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0005/tlg001/tlg0005.tlg001.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Roger James Cholmeley",
+      "publisher": "George Bell and Sons, Ltd.",
+      "publication_year": "1901-1919",
+      "volumes": null,
+      "path": "text/perseus/tlg0005/tlg0005.tlg001.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0005/tlg001/tlg0005.tlg001.perseus-grc2.xml",
+      "size_bytes": 474414,
+      "checksum_sha256": "19be1ec429dad99a4b713f29e8fc56c2d60260dd6131e85d0361486f43a5b881",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theocritus. The Idylls of Theocritus. Cholmeley, Roger James, editor. London: George Bell and Sons, Ltd.,1901-1919."
+    }
+  ]
+}

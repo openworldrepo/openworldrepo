@@ -1,0 +1,47 @@
+{
+  "id": "owr-000431",
+  "slug": "plato-definitiones",
+  "title": {
+    "canonical": "Definitiones",
+    "la": "Definitiones"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg037.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0059/tlg037/tlg0059.tlg037.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0059/tlg0059.tlg037.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0059/tlg037/tlg0059.tlg037.1st1K-grc1.xml",
+      "size_bytes": 33684,
+      "checksum_sha256": "76a06b492f1705074c59577b5822ad790e51d48f846aa3f2f5c7bd99be3c83c0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera, Tomus V: Tetralogia VIII. Burnet, John, editor. Oxford: Clarendon Press, 1914."
+    }
+  ]
+}

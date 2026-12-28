@@ -1,0 +1,45 @@
+{
+  "id": "owr-001842",
+  "slug": "bhartrhari-vakyapadiya",
+  "title": {
+    "canonical": "Vākyapadīya"
+  },
+  "author": {
+    "canonical": "Bhartṛhari"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "language",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "bhartrhari-vakyapadiya",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/bhartrhari-vakyapadiya.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Wilhelm Rau",
+      "publisher": "Deutsche Morgenlaendischen Gesellschaft",
+      "publication_year": "1977",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/bhartrhari-vakyapadiya.xml",
+      "size_bytes": 370227,
+      "checksum_sha256": "6fc99eb15247dda1be03c87f594f1548457195b35e062bb9472504dfbfa67a93",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

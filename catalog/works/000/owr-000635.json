@@ -1,0 +1,71 @@
+{
+  "id": "owr-000635",
+  "slug": "cicero-marcus-tullius-letters-to-atticus",
+  "title": {
+    "canonical": "Letters to Atticus",
+    "en": "Letters to Atticus"
+  },
+  "author": {
+    "canonical": "Cicero, Marcus Tullius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "letters",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0474.phi057.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi057/phi0474.phi057.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Louis Claude Purser",
+      "publisher": "Clarendon Press",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi057.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi057/phi0474.phi057.perseus-lat2.xml",
+      "size_bytes": 1355156,
+      "checksum_sha256": "1c4ecd00a33ca408aa6ab4e469dae21a1e50d3fa18f365f17b4c23a9ab6784f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. Ciceronis, M. Tullius. Epistulae, Vol. 2. Pars Prior and Pars Posterior. Purser, Louis Claude, editor. Oxford: Clarendon Press, 1903."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0474.phi057.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi057/phi0474.phi057.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Evelyn Shuckburgh",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1908-1909",
+      "volumes": null,
+      "path": "text/perseus/phi0474/phi0474.phi057.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0474/phi057/phi0474.phi057.perseus-eng2.xml",
+      "size_bytes": 1811107,
+      "checksum_sha256": "379d53ce1520cbaebc1990eb115dbba853f82ed9bb2f950ff58de04d0ce58fc5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Letters of Cicero, Vol. 1-4. Shuckburgh, Evelyn S, translator. London: George Bell and Sons, 1908-1909."
+    }
+  ]
+}

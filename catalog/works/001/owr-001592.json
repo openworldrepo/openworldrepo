@@ -1,0 +1,71 @@
+{
+  "id": "owr-001592",
+  "slug": "athanasius-de-decretis-nicaenae-synodi",
+  "title": {
+    "canonical": "De decretis Nicaenae synodi",
+    "la": "De decretis Nicaenae synodi"
+  },
+  "author": {
+    "canonical": "Athanasius"
+  },
+  "aliases": [],
+  "author_dates": "d. 373",
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2035.tlg003.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg003/tlg2035.tlg003.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Gerhard Loeschke; Margret Heinemann",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2035/tlg2035.tlg003.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg003/tlg2035.tlg003.1st1K-grc1.xml",
+      "size_bytes": 30232,
+      "checksum_sha256": "81227ff55a2c203e3a8cdcd6ec49c83b01eefc334c86cde3ebf59005a198e3b9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athanasius. Gelasius Kirchengeschichte. Loeschke, Gerhard; Heinemann, Margret; editors. Leipzig: Hinrichs, 1918."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2035.tlg003.1st1K-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg003/tlg2035.tlg003.1st1K-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Gerhard Loeschke; Margret Heinemann",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2035/tlg2035.tlg003.1st1K-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2035/tlg003/tlg2035.tlg003.1st1K-lat1.xml",
+      "size_bytes": 14895,
+      "checksum_sha256": "4b681a8a3515d8d08c3ffc28accb406e014c143ac475692cf60e5f5007afb02d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athanasius. Gelasius Kirchengeschichte. Loeschke, Gerhard; Heinemann, Margret; editors. Leipzig: Hinrichs, 1918."
+    }
+  ]
+}

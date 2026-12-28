@@ -1,0 +1,47 @@
+{
+  "id": "owr-001586",
+  "slug": "valerius-apsines-ars-rhetorica",
+  "title": {
+    "canonical": "Ars rhetorica",
+    "la": "Ars rhetorica"
+  },
+  "author": {
+    "canonical": "Valerius Apsines"
+  },
+  "aliases": [],
+  "author_dates": "active 3rd century",
+  "author_century": 3,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2027.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2027/tlg001/tlg2027.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Leonhard von Spengel",
+      "publisher": "Teubner",
+      "publication_year": "1853",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2027/tlg2027.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2027/tlg001/tlg2027.tlg001.1st1K-grc1.xml",
+      "size_bytes": 317754,
+      "checksum_sha256": "b9e5d70c499b0f543b3d2d78bed4d8073a4f8462b9fd652957b100cc753a47b4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Valerius Apsines, Ars rhetorica, Spengel, Teubner, 1853"
+    }
+  ]
+}

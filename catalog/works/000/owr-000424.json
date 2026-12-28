@@ -1,0 +1,71 @@
+{
+  "id": "owr-000424",
+  "slug": "plato-republic",
+  "title": {
+    "canonical": "Republic",
+    "en": "Republic"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg030.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg030.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml",
+      "size_bytes": 1298251,
+      "checksum_sha256": "407923d0bef74751f44a624276b9fb8d617e710fcf25ef12e829b04b2c20b40e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera Tomus IV: Tetralogia VIII. Burnet, John, editor. Oxford: Clarendon Press, 1905."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg030.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg030/tlg0059.tlg030.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Paul Shorey",
+      "publisher": "Harvard University Press",
+      "publication_year": "1935-37",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg030.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg030/tlg0059.tlg030.perseus-eng2.xml",
+      "size_bytes": 1786889,
+      "checksum_sha256": "df88f199e74e1e9f2ee9f4793f3d4692e5e41818cc34df8fb3b643e60aa561f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 5-6. Shorey, Paul, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1935-37 (printing)."
+    }
+  ]
+}

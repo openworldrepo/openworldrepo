@@ -1,0 +1,71 @@
+{
+  "id": "owr-000833",
+  "slug": "philo-judaeus-de-congressu-eruditionis-gratia",
+  "title": {
+    "canonical": "De Congressu Eruditionis Gratia",
+    "la": "De Congressu Eruditionis Gratia"
+  },
+  "author": {
+    "canonical": "Philo Judaeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0018.tlg016.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg016/tlg0018.tlg016.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Paul Wendland",
+      "publisher": "Reimer",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg016.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg016/tlg0018.tlg016.1st1K-grc1.xml",
+      "size_bytes": 203629,
+      "checksum_sha256": "0af3aebfd14538d08aca058d95e4fba09e018f01145f38b70e8225630dbbff4e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philo Judaeus. Opera quae supersunt, Volume 3. Wendland, Paul, editor. Berlin: Reimer, 1898."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg0018.tlg016.1st1K-eng1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg016/tlg0018.tlg016.1st1K-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Charles Duke Yonge",
+      "publisher": "Henry G. Bohn",
+      "publication_year": "1854",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0018/tlg0018.tlg016.1st1K-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0018/tlg016/tlg0018.tlg016.1st1K-eng1.xml",
+      "size_bytes": 118122,
+      "checksum_sha256": "d8fb7eee8808e6b9f8b611e7621c737c77c69d9bd5188ed694a6f33bbf08de04",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The works of Philo Judaeus, the contemporary of Josephus, Volume 2. Yonge, C. D., translator. London: Henry G. Bohn, 1854."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-000165",
+  "slug": "aristotle-politics",
+  "title": {
+    "canonical": "Politics",
+    "en": "Politics"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "politics",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg035.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William David Ross",
+      "publisher": "Clarendon Press",
+      "publication_year": "1957",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg035.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml",
+      "size_bytes": 919396,
+      "checksum_sha256": "2098a515dae41d04d2272dc999bf587ca3bb2f7b613f13664a5fa8827878a141",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Politica. Ross, William David, editor. Oxford: Clarendon Press, 1957 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0086.tlg035.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg035/tlg0086.tlg035.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Harris Rackham",
+      "publisher": "William Heinemann Ltd.",
+      "publication_year": "1944",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg035.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg035/tlg0086.tlg035.perseus-eng2.xml",
+      "size_bytes": 775773,
+      "checksum_sha256": "cc5df6648d97e2d3776feeebf7f78a3a7e1dca2a2429834408b4d5ddbb46f74f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Politics. Rackham, Harris, translator. London: William Heinemann Ltd.; Cambridge, MA: Harvard University Press, 1944 (printing)."
+    }
+  ]
+}

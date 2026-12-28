@@ -1,0 +1,45 @@
+{
+  "id": "owr-002236",
+  "slug": "susruta-susrutasamhita",
+  "title": {
+    "canonical": "Suśrutasaṃhitā"
+  },
+  "author": {
+    "canonical": "Suśruta"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "susrutasamhita",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/susrutasamhita.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Yādavaśarman Trivikramātmaja Ācārya; Yādavaśarman Trivikramātmaja Ācāryā; Nārāyaṇ Rām Āchārya",
+      "publisher": "Pāndurang Jāvaji",
+      "publication_year": "1931",
+      "volumes": null,
+      "path": "text/sarit/susrutasamhita.xml",
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/susrutasamhita.xml",
+      "size_bytes": 2808552,
+      "checksum_sha256": "d6e7618db94ae665f465e63d9c08a1cc1d5358a9f07f58cc5b079e53388c1002",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

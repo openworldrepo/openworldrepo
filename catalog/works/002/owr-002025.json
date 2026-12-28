@@ -1,0 +1,47 @@
+{
+  "id": "owr-002025",
+  "slug": "catenae-novum-testamentum-catena-in-epistulam-ii-ad-thessalonicenses-typus-parisinus",
+  "title": {
+    "canonical": "Catena In Epistulam II Ad Thessalonicenses (Typus Parisinus)",
+    "la": "Catena In Epistulam II Ad Thessalonicenses (Typus Parisinus)"
+  },
+  "author": {
+    "canonical": "Catenae (Novum Testamentum)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4102.tlg024.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4102/tlg024/tlg4102.tlg024.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Anthony Cramer",
+      "publisher": "Oxford University Press",
+      "publication_year": "1842",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4102/tlg4102.tlg024.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4102/tlg024/tlg4102.tlg024.1st1K-grc1.xml",
+      "size_bytes": 131292,
+      "checksum_sha256": "ca7a72173125ea089c01d867ad545638032e53db98e414f5d6327997f75a1bea",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Catenae (Novum Testamentum). Catenae Graecorum Patrum in Novum Testamentum, Vol 6. Cramer, John Anthony, editor. Oxford: Oxford University Pres, 1842."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-000708",
+  "slug": "tibullus-elegiae",
+  "title": {
+    "canonical": "Elegiae",
+    "la": "Elegiae"
+  },
+  "author": {
+    "canonical": "Tibullus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0660.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0660/phi001/phi0660.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "J.P. Postgate",
+      "publisher": "Scriptorum classicorum bibliotheca Oxoniensis",
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/perseus/phi0660/phi0660.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0660/phi001/phi0660.phi001.perseus-lat2.xml",
+      "size_bytes": 117909,
+      "checksum_sha256": "bcbec6571f86a3f34717cb88f039432af72495d1270ac39fcf239a1ed39b97b8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tibullus. Aliorumque carminum libri tres. Postgate, J. P. (John Percival), editor. Oxford: Scriptorum classicorum bibliotheca Oxoniensis, 1915."
+    }
+  ]
+}

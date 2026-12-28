@@ -1,0 +1,47 @@
+{
+  "id": "owr-001948",
+  "slug": "michael-of-ephesus-in-libros-de-animalium-motione-commentarium",
+  "title": {
+    "canonical": "In libros de animalium motione commentarium",
+    "la": "In libros de animalium motione commentarium"
+  },
+  "author": {
+    "canonical": "Michael of Ephesus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg4034.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4034/tlg004/tlg4034.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Michael Hayduck",
+      "publisher": "Reimer",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg4034/tlg4034.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg4034/tlg004/tlg4034.tlg004.1st1K-grc1.xml",
+      "size_bytes": 153654,
+      "checksum_sha256": "0459fa17811f2bcaa1c2509eba58987ed91cdaf8d1154715c6436b85e791a40a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Michaelis Ephesii in libros de partibus animalium, de animalium motione, de animalium incessu commentaria (Commentaria in Aristotelem Graeca 22.2). Hayduck, Michael, editor. Berlin: Reimer, 1904."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "owr-001509",
+  "slug": "origen-commentarium-in-evangelium-matthaei-lib-12-17",
+  "title": {
+    "canonical": "Commentarium In Evangelium Matthaei (Lib. 12-17)",
+    "la": "Commentarium In Evangelium Matthaei (Lib. 12-17)"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg030.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg030/tlg2042.tlg030.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1935-1937",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg030.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg030/tlg2042.tlg030.opp-grc1.xml",
+      "size_bytes": 1534557,
+      "checksum_sha256": "f7dae137caa9508f1b7a411802719ac8146de21c20b72ba2bbdb51ab25dab980",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenes Werke Vol 10.1-10.2. Klostermann, Erich, editor. Leipzig: Hinrichs, 1935-1937."
+    },
+    {
+      "source_id": "first1kgreek",
+      "role": "secondary",
+      "upstream_id": "tlg2042.tlg030.opp-lat1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg030/tlg2042.tlg030.opp-lat1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Erich Klostermann",
+      "publisher": "J. C. Hinrichs'sche Buchhandlung",
+      "publication_year": "1935-1937",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg030.opp-lat1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg030/tlg2042.tlg030.opp-lat1.xml",
+      "size_bytes": 819287,
+      "checksum_sha256": "31b04315e69c95ed0ed47737650634cb856f4c218681e7fba0ae4ca197b9eb7a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenes Werke Vol 10.1-10. 2. Klostermann, Erich, translator. Leipzig: Hinrichs, 1935-1937."
+    }
+  ]
+}

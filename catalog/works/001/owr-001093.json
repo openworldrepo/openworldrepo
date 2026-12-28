@@ -1,0 +1,47 @@
+{
+  "id": "owr-001093",
+  "slug": "galen-de-morborum-temporibus",
+  "title": {
+    "canonical": "De morborum temporibus",
+    "la": "De morborum temporibus"
+  },
+  "author": {
+    "canonical": "Galen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0057.tlg046.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg046/tlg0057.tlg046.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Karl Gottlob Kühn",
+      "publisher": "Knobloch",
+      "publication_year": "1824",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0057/tlg0057.tlg046.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0057/tlg046/tlg0057.tlg046.1st1K-grc1.xml",
+      "size_bytes": 88295,
+      "checksum_sha256": "a7319bb5bf3927c843dc41c35aeadf7e38075543fb2162c7c34e1539da849937",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Galen. Claudii Galeni Opera Omnia, Volume 7. Kühn, Karl Gottlob, editor. Leipzig: Knobloch, 1824."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-002164",
+  "slug": "old-testament-bel-et-draco-translatio-graeca",
+  "title": {
+    "canonical": "Bel et Draco (translatio Graeca)",
+    "la": "Bel et Draco (translatio Graeca)"
+  },
+  "author": {
+    "canonical": "Old Testament"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0527.tlg058.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg058/tlg0527.tlg058.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Henry Barclay Swete D.D.",
+      "publisher": "Cambridge University Press",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0527/tlg0527.tlg058.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0527/tlg058/tlg0527.tlg058.1st1K-grc1.xml",
+      "size_bytes": 18114,
+      "checksum_sha256": "dd29011364fb416457382406c463a21a43a26ca692c480668a2423e94f7d5e35",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Septuaginta. The Old Testament in Greek According to the Septuagint. Volume 3: Hosea-4 Maccabees, Psalms of Solomon, Enoch, The Odes. Swete, Henry Barclay, editor. Cambridge: Cambridge University Press, 1905"
+    }
+  ]
+}

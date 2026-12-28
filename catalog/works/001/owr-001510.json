@@ -1,0 +1,47 @@
+{
+  "id": "owr-001510",
+  "slug": "origen-fragmenta-in-psalmos-1-150-dub",
+  "title": {
+    "canonical": "Fragmenta in Psalmos 1-150 [Dub.]",
+    "la": "Fragmenta in Psalmos 1-150 [Dub.]"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg044.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg044/tlg2042.tlg044.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Jean Baptiste Pitra",
+      "publisher": "A. Jouby et Roger",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg044.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg044/tlg2042.tlg044.1st1K-grc1.xml",
+      "size_bytes": 131684,
+      "checksum_sha256": "98cd722ba90ffec6fad4d49b1796ccb239715af520f17b20b491689357b959da",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origen. Analecta sacra spicilegio solesmensi parata, Vol. 2-3. Pitra, Jean Baptiste, editor. Paris: A. Jouby et Roger, 1884."
+    }
+  ]
+}

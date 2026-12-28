@@ -1,0 +1,68 @@
+{
+  "id": "owr-000817",
+  "slug": "phaedrus-the-fables-of-phaedrus",
+  "title": {
+    "canonical": "The Fables of Phaedrus"
+  },
+  "author": {
+    "canonical": "Phaedrus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0975.phi001.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0975/phi001/phi0975.phi001.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Lucian Mueller",
+      "publisher": "B. G. Teubner",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/perseus/phi0975/phi0975.phi001.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0975/phi001/phi0975.phi001.perseus-lat2.xml",
+      "size_bytes": 121116,
+      "checksum_sha256": "b3377d7ebc9e07e769311a9d5b12c9b396e3f41b7d03013e2fc7dee7cfa12d07",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0975.phi001.perseus-eng1",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0975/phi001/phi0975.phi001.perseus-eng1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Christopher Smart",
+      "publisher": "G. Bell and Sons, Ltd.",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/perseus/phi0975/phi0975.phi001.perseus-eng1.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0975/phi001/phi0975.phi001.perseus-eng1.xml",
+      "size_bytes": 123021,
+      "checksum_sha256": "d528a143b95ff665f40a2ff2911d1db88ed205b8b4bc2345cfa00bab58c8ff87",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

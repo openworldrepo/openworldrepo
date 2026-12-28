@@ -1,0 +1,47 @@
+{
+  "id": "owr-001447",
+  "slug": "aelian-fragmenta",
+  "title": {
+    "canonical": "Fragmenta",
+    "la": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Aelian"
+  },
+  "aliases": [],
+  "author_dates": "3rd cent",
+  "author_century": 3,
+  "category": "other",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg0545.tlg004.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0545/tlg004/tlg0545.tlg004.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Rudolf Hercher",
+      "publisher": "Teubner",
+      "publication_year": "1866",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg0545/tlg0545.tlg004.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg0545/tlg004/tlg0545.tlg004.1st1K-grc1.xml",
+      "size_bytes": 233748,
+      "checksum_sha256": "5201d05462b9268d76052ee3328ad3f6450f4c1fff3075e7855d78a66e1ec30b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aelian. Claudii Aeliani De Animalium Natura Libri XVII, Varia Historia, Epistolae Fragmenta. Vol 2. Hercher Rudolf, editor. Leipzig: Teubner, 1866."
+    }
+  ]
+}

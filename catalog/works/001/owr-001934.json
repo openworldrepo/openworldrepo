@@ -1,0 +1,50 @@
+{
+  "id": "owr-001934",
+  "slug": "cakrapanidatta-ayurvedadipika-on-the-carakasamhita",
+  "title": {
+    "canonical": "Āyurvedadīpikā on the Carakasaṃhitā"
+  },
+  "author": {
+    "canonical": "Cakrapāṇidatta"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 11,
+  "category": "medicine",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [
+    {
+      "type": "commentary_on",
+      "target": "owr-002007"
+    }
+  ],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "cakrapanidatta-ayurvedadipika",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/cakrapanidatta-ayurvedadipika.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "Yādavaśarman Trivikramātmaja Ācārya",
+      "publisher": "Śa. He. Gurjara at the Āyurvidyā Mudraṇālaya",
+      "publication_year": "1981",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/cakrapanidatta-ayurvedadipika.xml",
+      "size_bytes": 7116525,
+      "checksum_sha256": "b4f85da6828fcf20e1ce9f19c760940ba4901b478f182e5f8f2d94b82d56e4ed",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

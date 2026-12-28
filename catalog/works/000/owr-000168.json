@@ -1,0 +1,71 @@
+{
+  "id": "owr-000168",
+  "slug": "aristotle-rhetoric",
+  "title": {
+    "canonical": "Rhetoric",
+    "en": "Rhetoric"
+  },
+  "author": {
+    "canonical": "Aristotle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0086.tlg038.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "William David Ross",
+      "publisher": "Clarendon Press",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg038.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml",
+      "size_bytes": 713319,
+      "checksum_sha256": "fae178ee6be622231d89b0208d98c7d141397a21f504270bfa040fb24fb2ccfd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. Aristotelis Ars Rhetorica. Ross, William David, editor. Oxford: Clarendon Press,1959 (printing)."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0086.tlg038.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg038/tlg0086.tlg038.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "John Henry Freese",
+      "publisher": "William Heinemann, Ltd.",
+      "publication_year": "1926",
+      "volumes": null,
+      "path": "text/perseus/tlg0086/tlg0086.tlg038.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg038/tlg0086.tlg038.perseus-eng2.xml",
+      "size_bytes": 673111,
+      "checksum_sha256": "9b376a0eb82ceab13d4783e446a729240ff7c0468dd1c8a43bb48d4c48896bfd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aristotle. The \"Art\" of Rhetoric. Freese, John Henry, translator. London: William Heinemann, Ltd.; Cambridge, MA, Harvard University Press, 1926 (printing)."
+    }
+  ]
+}

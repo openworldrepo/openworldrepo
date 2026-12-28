@@ -1,0 +1,47 @@
+{
+  "id": "owr-000810",
+  "slug": "ovid-tristia",
+  "title": {
+    "canonical": "Tristia",
+    "la": "Tristia"
+  },
+  "author": {
+    "canonical": "Ovid"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0959.phi008.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi008/phi0959.phi008.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Arthur Leslie Wheeler",
+      "publisher": "Harvard University Press",
+      "publication_year": "1939 (printing)",
+      "volumes": null,
+      "path": "text/perseus/phi0959/phi0959.phi008.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0959/phi008/phi0959.phi008.perseus-lat2.xml",
+      "size_bytes": 296675,
+      "checksum_sha256": "78df3c5b2bfeba99f0e81ce3b6b9bfeb8aeff263dd846a120d2c842480f73eab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ovid: Tristia. Ponto. Wheeler, Arthur Leslie, editor. Cambridge, MA; London, UK: Harvard University Press; William Heinemann Ltd., 1939 (printing)."
+    }
+  ]
+}

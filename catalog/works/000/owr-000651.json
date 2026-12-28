@@ -1,0 +1,47 @@
+{
+  "id": "owr-000651",
+  "slug": "dionysius-of-halicarnassus-de-thucydidis-idiomatibus",
+  "title": {
+    "canonical": "De Thucydidis idiomatibus",
+    "la": "De Thucydidis idiomatibus"
+  },
+  "author": {
+    "canonical": "Dionysius of Halicarnassus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0081.tlg011.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg011/tlg0081.tlg011.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hermann Usener; Ludwig Radermacher",
+      "publisher": "Teubner",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/perseus/tlg0081/tlg0081.tlg011.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0081/tlg011/tlg0081.tlg011.perseus-grc2.xml",
+      "size_bytes": 41355,
+      "checksum_sha256": "7483dbc28f78b8ef5a8a5089191d80a9244a8cbf9409a47a30921fa9d40f50ce",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dionysius of Halicarnassus. Dionysii Halicarnasei Opuscula, Vol 1. Usener, Hermann; Radermacher, Ludwig, editors. Leipzig: Teubner, 1899."
+    }
+  ]
+}

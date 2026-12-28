@@ -1,0 +1,47 @@
+{
+  "id": "owr-001484",
+  "slug": "methodius-fragmenta-in-job-in-catenis",
+  "title": {
+    "canonical": "Fragmenta In Job (In Catenis)",
+    "la": "Fragmenta In Job (In Catenis)"
+  },
+  "author": {
+    "canonical": "Methodius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2959.tlg007.opp-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg007/tlg2959.tlg007.opp-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "D.G. Nathanael Bonwetsch",
+      "publisher": "J. C. Hinrichs'Sche Buchhandlung",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2959/tlg2959.tlg007.opp-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2959/tlg007/tlg2959.tlg007.opp-grc1.xml",
+      "size_bytes": 39520,
+      "checksum_sha256": "49d3e6877877478827409f652de16b51b26220d2eb6b6c8076644947ee69a1c8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Methodius, Fragmenta In Job (In Catenis), Bonwetsch, Hinrichs, 1917"
+    }
+  ]
+}

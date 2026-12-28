@@ -1,0 +1,71 @@
+{
+  "id": "owr-000426",
+  "slug": "plato-critias",
+  "title": {
+    "canonical": "Critias",
+    "en": "Critias"
+  },
+  "author": {
+    "canonical": "Plato"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "en",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "tlg0059.tlg032.perseus-grc2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "John Burnet",
+      "publisher": "Clarendon Press",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg032.perseus-grc2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml",
+      "size_bytes": 71355,
+      "checksum_sha256": "69974e6587b807549a2feed2dd8ffc0dc8eb10ee6c6db4f67b3ae70088fb2f2b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Platonis Opera Tomus IV: Tetralogia VIII. Burnet, John, editor. Oxford: Clarendon Press, 1905."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "tlg0059.tlg032.perseus-eng2",
+      "upstream_version": "7d430e7",
+      "upstream_url": "https://github.com/PerseusDL/canonical-greekLit/blob/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg032/tlg0059.tlg032.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Robert Gregg Bury",
+      "publisher": "Harvard University Press",
+      "publication_year": "1929",
+      "volumes": null,
+      "path": "text/perseus/tlg0059/tlg0059.tlg032.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg032/tlg0059.tlg032.perseus-eng2.xml",
+      "size_bytes": 57170,
+      "checksum_sha256": "e8f7762939f5e6c56c32f44d569dbabd2600b196b4dca7ebfa189740333ed8a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Plato in Twelve Volumes, Vol. 9. Bury, R. G., translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1929 (printing)."
+    }
+  ]
+}

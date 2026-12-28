@@ -1,0 +1,71 @@
+{
+  "id": "owr-000703",
+  "slug": "quintus-tullius-cicero-commentariolum-petitionis",
+  "title": {
+    "canonical": "Commentariolum Petitionis",
+    "la": "Commentariolum Petitionis"
+  },
+  "author": {
+    "canonical": "Quintus Tullius Cicero"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "politics",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "en",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "perseus",
+      "role": "primary",
+      "upstream_id": "phi0478.phi003.perseus-lat2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0478/phi003/phi0478.phi003.perseus-lat2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": "Louis Claude Purser",
+      "publisher": "Oxonii",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/perseus/phi0478/phi0478.phi003.perseus-lat2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0478/phi003/phi0478.phi003.perseus-lat2.xml",
+      "size_bytes": 47457,
+      "checksum_sha256": "bd10da7d8ca24517e6d37fabeaee133478934450e8957067c1acee64c5c91def",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero, Quintus Tullius. M. Tullis Ciceronis. Epistulae, Volume 3. Purser, Louis Claude, editor. Oxford: Clarendon Press, 1902."
+    },
+    {
+      "source_id": "perseus",
+      "role": "secondary",
+      "upstream_id": "phi0478.phi003.perseus-eng2",
+      "upstream_version": "b90cd90",
+      "upstream_url": "https://github.com/PerseusDL/canonical-latinLit/blob/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0478/phi003/phi0478.phi003.perseus-eng2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Evelyn Shuckburgh",
+      "publisher": "George Bell and Sons",
+      "publication_year": "1908-1909",
+      "volumes": null,
+      "path": "text/perseus/phi0478/phi0478.phi003.perseus-eng2.xml",
+      "external_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/b90cd90b1721c76bbf692540a9d006a2373c1e8a/data/phi0478/phi003/phi0478.phi003.perseus-eng2.xml",
+      "size_bytes": 65946,
+      "checksum_sha256": "e28f8b52836238a99451c29309053dee4d220a75481562c50bc093589ed74831",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicero. The Letters of Cicero, Vol. 1. Shuckburgh, Evelyn S, translator. London: George Bell and Sons, 1908-1909."
+    }
+  ]
+}

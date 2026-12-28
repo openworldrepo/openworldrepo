@@ -1,0 +1,45 @@
+{
+  "id": "owr-002095",
+  "slug": "manu-traditional-manusmrti",
+  "title": {
+    "canonical": "Manusmṛti"
+  },
+  "author": {
+    "canonical": "Manu (traditional)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "law",
+  "region": "south-asia",
+  "original_language": "sa",
+  "languages": [
+    "sa"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "sarit",
+      "role": "primary",
+      "upstream_id": "manusmrti",
+      "upstream_version": "1eac9ee",
+      "upstream_url": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/manusmrti.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sa",
+      "editor": "J. L. Shastri; J. Jolly; P. Olivelle",
+      "publisher": "Motīlāla Banārasīdāsa",
+      "publication_year": "1983",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/sarit/SARIT-corpus/1eac9ee0b055c8d11147edac4a75c76008ccc363/manusmrti.xml",
+      "size_bytes": 1332462,
+      "checksum_sha256": "eca7717e1543f60bc0784a02f9a900dc572496e74845a8f51c08aaf0c9490ee3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown"
+    }
+  ]
+}

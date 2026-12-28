@@ -1,0 +1,47 @@
+{
+  "id": "owr-001511",
+  "slug": "origen-epistula-ad-africanum",
+  "title": {
+    "canonical": "Epistula ad Africanum",
+    "la": "Epistula ad Africanum"
+  },
+  "author": {
+    "canonical": "Origen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg2042.tlg045.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg045/tlg2042.tlg045.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Charles de La Rue; Charles Vincent de La Rue",
+      "publisher": "J. P. Migne",
+      "publication_year": "1857",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg2042/tlg2042.tlg045.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2042/tlg045/tlg2042.tlg045.1st1K-grc1.xml",
+      "size_bytes": 85089,
+      "checksum_sha256": "8e6a6b7e2f2af21d50e4d73098dff0bfcab7605ddd3a346a2632f130ce73508e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Origenes. Origenis Opera Omnia, Volume 1 (Patrologia Graeca, Tomus 11). La Rue, Charles de, editor; La Rue, Charles Vincent de, editor. Paris: J. P. Migne, 1857."
+    }
+  ]
+}

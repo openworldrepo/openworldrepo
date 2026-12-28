@@ -1,0 +1,47 @@
+{
+  "id": "owr-000484",
+  "slug": "ariston-of-chios-testimonia-et-fragmenta",
+  "title": {
+    "canonical": "Testimonia et Fragmenta",
+    "la": "Testimonia et Fragmenta"
+  },
+  "author": {
+    "canonical": "Ariston of Chios"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "first1kgreek",
+      "role": "primary",
+      "upstream_id": "tlg1193.tlg001.1st1K-grc1",
+      "upstream_version": "7d1ceb0",
+      "upstream_url": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1193/tlg001/tlg1193.tlg001.1st1K-grc1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": "Hans Friedrich August von Arnim",
+      "publisher": "Teubner",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/first1kgreek/tlg1193/tlg1193.tlg001.1st1K-grc1.xml",
+      "external_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg1193/tlg001/tlg1193.tlg001.1st1K-grc1.xml",
+      "size_bytes": 73385,
+      "checksum_sha256": "c2c4df219fb6f843f5b333e8dcef183ad31fc3ebc39d240906bd093a3622ca4f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ariston. Stoicorum veterum fragmenta, Vol. 1. von Arnim, Hans Friedrich August, editor. Stuttgart: Teubner, 1903. (1964 printing.)"
+    }
+  ]
+}

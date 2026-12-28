@@ -1,0 +1,46 @@
+{
+  "id": "owr-005654",
+  "slug": "dorimond-la-femme-industrieuse",
+  "title": {
+    "canonical": "La Femme Industrieuse",
+    "fr": "La Femme Industrieuse"
+  },
+  "author": {
+    "canonical": "Dorimond"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dorimond-femme-industrieuse",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorimond-femme-industrieuse.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dorimond-femme-industrieuse.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorimond-femme-industrieuse.xml",
+      "size_bytes": 98798,
+      "checksum_sha256": "8e37744f491f781aacf37b48576d24e258d285d6a6db1d2668ea13ec18212a22",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

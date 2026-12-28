@@ -1,0 +1,46 @@
+{
+  "id": "owr-003535",
+  "slug": "ouida-under-two-flags-a-story-of-the-household-and-the-desert",
+  "title": {
+    "canonical": "Under Two Flags: A Story of the Household and the Desert"
+  },
+  "author": {
+    "canonical": "Ouida"
+  },
+  "aliases": [],
+  "author_dates": "1839-1908",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18670_Ouida",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18670_Ouida.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Chapman and Hall",
+      "publication_year": "1867",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18670_Ouida.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18670_Ouida.xml",
+      "size_bytes": 1452936,
+      "checksum_sha256": "5c33217f0730a8d5325075204b4a1e9b6f0555f6c956ba4adc2319c5384c1b94",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Chapman and Hall, 1867"
+    }
+  ]
+}

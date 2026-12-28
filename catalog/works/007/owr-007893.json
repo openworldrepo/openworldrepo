@@ -1,0 +1,52 @@
+{
+  "id": "owr-007893",
+  "slug": "alexander-ostrovsky-wolves-and-sheep",
+  "title": {
+    "canonical": "Wolves and Sheep",
+    "ru": "Волки и овцы",
+    "en": "Wolves and Sheep"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Volki i ovtsy"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-volki-i-ovtsy",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-volki-i-ovtsy.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-volki-i-ovtsy.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-volki-i-ovtsy.xml",
+      "size_bytes": 462535,
+      "checksum_sha256": "922e9c6ebe67c590a7563ffdd2c7b7a0f8f20c84bacdcfdb2e96a4603623694f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том 7. – М.: Гослитиздат, 1950."
+    }
+  ]
+}

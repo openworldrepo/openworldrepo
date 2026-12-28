@@ -1,0 +1,47 @@
+{
+  "id": "owr-007243",
+  "slug": "august-von-kotzebue-der-wirrwarr-oder-der-muthwillige",
+  "title": {
+    "canonical": "Der Wirrwarr, oder der Muthwillige",
+    "de": "Der Wirrwarr, oder der Muthwillige"
+  },
+  "author": {
+    "canonical": "August von Kotzebue"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kotzebue-der-wirrwarr",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kotzebue-der-wirrwarr.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kotzebue-der-wirrwarr.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kotzebue-der-wirrwarr.xml",
+      "size_bytes": 274461,
+      "checksum_sha256": "4249924e4d2fb016def6689fb68640386dc2f9c66aa537a3570fc22550fcd574",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August von Kotzebue: Der Wirrwarr, oder der Muthwillige. Eine Posse in fünf Akten. Neue Auflage. Leipzig: Eduard Kummer 1836."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003674",
+  "slug": "michel-corday-les-revelees",
+  "title": {
+    "canonical": "Les révélées",
+    "fr": "Les révélées"
+  },
+  "author": {
+    "canonical": "Michel Corday"
+  },
+  "aliases": [],
+  "author_dates": "1869-1937",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA04801_Corday",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04801_Corday.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA04801_Corday.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04801_Corday.xml",
+      "size_bytes": 219162,
+      "checksum_sha256": "313ab9b9ddac86cdca43a4e30be3606eba940aefc243ffc0ccad5ca9545a3d3e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1909"
+    }
+  ]
+}

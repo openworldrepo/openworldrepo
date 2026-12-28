@@ -1,0 +1,57 @@
+{
+  "id": "owr-003212",
+  "slug": "anonymous-martyrdom-of-saint-victor",
+  "title": {
+    "canonical": "Martyrdom of Saint Victor",
+    "en": "Martyrdom of Saint Victor"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "martyrdom.victor",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/martyrdom-victor/martyrdom.victor_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/martyrdom.victor",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/martyrdom-victor/martyrdom.victor_TEI",
+      "size_bytes": 1120571,
+      "checksum_sha256": "bba4a617ea3586a0b44330234de98d7cd47e45bd950f71b140ba507d68a10033",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "martyrdom.victor.01.xml",
+        "martyrdom.victor.02.xml",
+        "martyrdom.victor.03.xml",
+        "martyrdom.victor.04.xml",
+        "martyrdom.victor.05.xml",
+        "martyrdom.victor.06.xml",
+        "martyrdom.victor.07.xml",
+        "martyrdom.victor.08.xml"
+      ]
+    }
+  ]
+}

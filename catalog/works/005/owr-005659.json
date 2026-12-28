@@ -1,0 +1,46 @@
+{
+  "id": "owr-005659",
+  "slug": "dorneval-alain-rene-lesage-l-opera-comique-assiege",
+  "title": {
+    "canonical": "L'Opéra Comique Assiégé",
+    "fr": "L'Opéra Comique Assiégé"
+  },
+  "author": {
+    "canonical": "Dorneval, Alain-René Lesage"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dorneval-lesage-opera-comique",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorneval-lesage-opera-comique.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dorneval-lesage-opera-comique.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorneval-lesage-opera-comique.xml",
+      "size_bytes": 64561,
+      "checksum_sha256": "4ca475eca85a3666c71ba879e819a36151a42f8ff59925c74e652c6583528db2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

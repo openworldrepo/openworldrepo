@@ -1,0 +1,47 @@
+{
+  "id": "owr-007163",
+  "slug": "hugo-von-hofmannsthal-die-frau-im-fenster",
+  "title": {
+    "canonical": "Die Frau im Fenster",
+    "de": "Die Frau im Fenster"
+  },
+  "author": {
+    "canonical": "Hugo von Hofmannsthal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hofmannsthal-die-frau-im-fenster",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-die-frau-im-fenster.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hofmannsthal-die-frau-im-fenster.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-die-frau-im-fenster.xml",
+      "size_bytes": 82483,
+      "checksum_sha256": "4ec0d2443a2ae24fdb5ec45b8676638e6db77b076344334e2c213f59770c6087",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hugo von Hofmannsthal: Gesammelte Werke in zehn Einzelbänden. Band 1: Gedichte, Dramen, Band 2–5: Dramen, Herausgegeben von Bernd Schoeller in Beratung mit Rudolf Hirsch, Frankfurt a.M.: S. Fischer, 1979."
+    }
+  ]
+}

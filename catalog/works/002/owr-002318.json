@@ -1,0 +1,63 @@
+{
+  "id": "owr-002318",
+  "slug": "zhao-ye-spring-and-autumn-annals-of-wu-and-yue",
+  "title": {
+    "canonical": "Spring and Autumn Annals of Wu and Yue",
+    "en": "Spring and Autumn Annals of Wu and Yue",
+    "lzh": "吳越春秋"
+  },
+  "author": {
+    "canonical": "Zhao Ye"
+  },
+  "aliases": [
+    "Wu Yue Chunqiu"
+  ],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0001",
+      "upstream_version": "4935d0e",
+      "upstream_url": "https://github.com/kanripo/KR2i0001/tree/4935d0ec8f85c4f2c88ee7cee57630f45e265501",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR2i0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0001/4935d0ec8f85c4f2c88ee7cee57630f45e265501",
+      "size_bytes": 183329,
+      "checksum_sha256": "6550e5361440ded250518a356afd1758c6429f1451f32b73d282c3dd0be12de8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0001_000.txt",
+        "KR2i0001_001.txt",
+        "KR2i0001_002.txt",
+        "KR2i0001_003.txt",
+        "KR2i0001_004.txt",
+        "KR2i0001_005.txt",
+        "KR2i0001_006.txt",
+        "KR2i0001_007.txt",
+        "KR2i0001_008.txt",
+        "KR2i0001_009.txt",
+        "KR2i0001_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

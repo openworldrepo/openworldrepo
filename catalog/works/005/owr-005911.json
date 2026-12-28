@@ -1,0 +1,46 @@
+{
+  "id": "owr-005911",
+  "slug": "jacques-grevin-cesar",
+  "title": {
+    "canonical": "César",
+    "fr": "César"
+  },
+  "author": {
+    "canonical": "Jacques Grévin"
+  },
+  "aliases": [],
+  "author_dates": "1538-1570",
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.grevin-cesar",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/grevin-cesar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/grevin-cesar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/grevin-cesar.xml",
+      "size_bytes": 128866,
+      "checksum_sha256": "7d35eed765cdae0621aa3da6f3015581897c60ebae97d32fcac44e2f9ffc6fec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-004478",
+  "slug": "janko-m-veselinovic-hajduk-stanko-a-historical-novel",
+  "title": {
+    "canonical": "Hajduk Stanko: a historical novel",
+    "sr": "Хајдук Станко : историјски роман",
+    "en": "Hajduk Stanko: a historical novel"
+  },
+  "author": {
+    "canonical": "Janko M. Veselinović",
+    "sr": "Јанко М. Веселиновић"
+  },
+  "aliases": [
+    "Hajduk Stanko : istorijski roman"
+  ],
+  "author_dates": "1862-1905",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18963_Hajduk_Stanko",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18963_Hajduk_Stanko.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Издање књижаре Ђоке Анастасијевића",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18963_Hajduk_Stanko.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18963_Hajduk_Stanko.xml",
+      "size_bytes": 977148,
+      "checksum_sha256": "59fea4608ab7240adb348e23da4e319ce315dd45779678f263a17fb10ec0ab29",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Издање књижаре Ђоке Анастасијевића, Београд, 1896"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-004937",
+  "slug": "anonyme-vende",
+  "title": {
+    "canonical": "Vende",
+    "fr": "Vende"
+  },
+  "author": {
+    "canonical": "[anonyme]"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.anonyme-vende",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-vende.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/anonyme-vende.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-vende.xml",
+      "size_bytes": 33334,
+      "checksum_sha256": "06ab62e6eff0999d1dd946e82bbe825e9a8f9f889c3fbba121a49faad2eaec9b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

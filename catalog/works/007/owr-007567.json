@@ -1,0 +1,47 @@
+{
+  "id": "owr-007567",
+  "slug": "christian-felix-weisse-die-jagd",
+  "title": {
+    "canonical": "Die Jagd",
+    "de": "Die Jagd"
+  },
+  "author": {
+    "canonical": "Christian Felix Weiße"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.weisse-die-jagd",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/weisse-die-jagd.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/weisse-die-jagd.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/weisse-die-jagd.xml",
+      "size_bytes": 252363,
+      "checksum_sha256": "f6056f542631fa6571abcc900aade8d7f6d072f0905399029506daaf82849288",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Adam Hiller: Die Jagd. Eine komische Oper in drey Aufzügen, Leipzig: Dykischen Buchhandlung, 1770."
+    }
+  ]
+}

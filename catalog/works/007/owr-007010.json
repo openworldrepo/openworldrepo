@@ -1,0 +1,47 @@
+{
+  "id": "owr-007010",
+  "slug": "salomon-gessner-evander-und-alcimna",
+  "title": {
+    "canonical": "Evander und Alcimna",
+    "de": "Evander und Alcimna"
+  },
+  "author": {
+    "canonical": "Salomon Gessner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gessner-evander-und-alcimna",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gessner-evander-und-alcimna.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gessner-evander-und-alcimna.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gessner-evander-und-alcimna.xml",
+      "size_bytes": 98944,
+      "checksum_sha256": "55772ef1613ce22f0d9213520a8aabe00fe136240c16facaa8b9420d60b1faab",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S[alomon] Gessner: Schriften. Zürich: Orell, Geßner und Comp., 1762 [Faksimiledruck: Hildesheim und New York: Georg Olms Verlag, 1976]."
+    }
+  ]
+}

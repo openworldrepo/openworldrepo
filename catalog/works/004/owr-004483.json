@@ -1,0 +1,51 @@
+{
+  "id": "owr-004483",
+  "slug": "svetolik-rankovic-forest-emperor-a-novel",
+  "title": {
+    "canonical": "Forest emperor: a novel",
+    "sr": "Горски цар : роман",
+    "en": "Forest emperor: a novel"
+  },
+  "author": {
+    "canonical": "Svetolik Ranković",
+    "sr": "Светолик Ранковић"
+  },
+  "aliases": [
+    "Gorski car : roman"
+  ],
+  "author_dates": "1863-1899",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18971_SvetolikR_GorskiCar",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18971_SvetolikR_GorskiCar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Српска књижевна задруга",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18971_SvetolikR_GorskiCar.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18971_SvetolikR_GorskiCar.xml",
+      "size_bytes": 659070,
+      "checksum_sha256": "01fb5c476304a8cd0452b60a4b1d1cc38aa3186d30202ae307326c1fbb9fd3d0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Српска књижевна задруга, Београд, 1897"
+    }
+  ]
+}

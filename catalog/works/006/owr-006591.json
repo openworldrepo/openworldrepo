@@ -1,0 +1,46 @@
+{
+  "id": "owr-006591",
+  "slug": "claude-louis-michel-de-sacy-le-benefice-ou-le-tour-de-page",
+  "title": {
+    "canonical": "Le Bénéfice ou Le Tour de Page",
+    "fr": "Le Bénéfice ou Le Tour de Page"
+  },
+  "author": {
+    "canonical": "Claude-Louis-Michel de Sacy"
+  },
+  "aliases": [],
+  "author_dates": "1746-1794",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sacy-benefice",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-benefice.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sacy-benefice.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-benefice.xml",
+      "size_bytes": 34301,
+      "checksum_sha256": "2f2baddbab43cc9214a60e22074752f151797197c30f417dc58f865a42ee82cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

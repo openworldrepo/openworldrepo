@@ -1,0 +1,64 @@
+{
+  "id": "owr-002327",
+  "slug": "wang-su-school-sayings-of-confucius",
+  "title": {
+    "canonical": "School Sayings of Confucius",
+    "en": "School Sayings of Confucius",
+    "lzh": "孔子家語"
+  },
+  "author": {
+    "canonical": "Wang Su"
+  },
+  "aliases": [
+    "Kongzi Jiayu"
+  ],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0001",
+      "upstream_version": "47dc84a",
+      "upstream_url": "https://github.com/kanripo/KR3a0001/tree/47dc84abb7d01b95480800bff2e53be7a3440f6a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3a0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0001/47dc84abb7d01b95480800bff2e53be7a3440f6a",
+      "size_bytes": 252224,
+      "checksum_sha256": "6e79a1dd0bf5641766805c12e1b86ea2ed80c7f07139eb87ccaab644d669fb42",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0001_000.txt",
+        "KR3a0001_001.txt",
+        "KR3a0001_002.txt",
+        "KR3a0001_003.txt",
+        "KR3a0001_004.txt",
+        "KR3a0001_005.txt",
+        "KR3a0001_006.txt",
+        "KR3a0001_007.txt",
+        "KR3a0001_008.txt",
+        "KR3a0001_009.txt",
+        "KR3a0001_010.txt",
+        "KR3a0001_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

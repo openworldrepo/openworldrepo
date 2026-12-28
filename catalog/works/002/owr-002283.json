@@ -1,0 +1,70 @@
+{
+  "id": "owr-002283",
+  "slug": "anonymous-erya",
+  "title": {
+    "canonical": "Erya",
+    "en": "Erya",
+    "lzh": "爾雅"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0002",
+      "upstream_version": "d05339b",
+      "upstream_url": "https://github.com/kanripo/KR1j0002/tree/d05339be5792db658c46460693891d9c8fc6a2b7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR1j0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0002/d05339be5792db658c46460693891d9c8fc6a2b7",
+      "size_bytes": 116799,
+      "checksum_sha256": "1d6bc5cda2c2801db389c4281cbb499a2272f59eadedc344e59bc4c7538ce12b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0002_000.txt",
+        "KR1j0002_001.txt",
+        "KR1j0002_002.txt",
+        "KR1j0002_003.txt",
+        "KR1j0002_004.txt",
+        "KR1j0002_005.txt",
+        "KR1j0002_006.txt",
+        "KR1j0002_007.txt",
+        "KR1j0002_008.txt",
+        "KR1j0002_009.txt",
+        "KR1j0002_010.txt",
+        "KR1j0002_011.txt",
+        "KR1j0002_012.txt",
+        "KR1j0002_013.txt",
+        "KR1j0002_014.txt",
+        "KR1j0002_015.txt",
+        "KR1j0002_016.txt",
+        "KR1j0002_017.txt",
+        "KR1j0002_018.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

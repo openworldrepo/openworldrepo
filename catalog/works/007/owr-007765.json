@@ -1,0 +1,51 @@
+{
+  "id": "owr-007765",
+  "slug": "mikhail-bulgakov-war-and-peace",
+  "title": {
+    "canonical": "War and Peace",
+    "ru": "Война и мир",
+    "en": "War and Peace"
+  },
+  "author": {
+    "canonical": "Mikhail Bulgakov",
+    "ru": "Михаил Афанасьевич Булгаков"
+  },
+  "aliases": [
+    "Voyna i mir"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.bulgakov-vojna-i-mir",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-vojna-i-mir.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/bulgakov-vojna-i-mir.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-vojna-i-mir.xml",
+      "size_bytes": 273991,
+      "checksum_sha256": "0fbd90948b517055c6ab497736e299c411926c484390f4f42bf8da6dd03b73a9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Собрание сочинений в десяти томах. Том 6. М., \"Голос\", 1999."
+    }
+  ]
+}

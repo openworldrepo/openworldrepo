@@ -1,0 +1,46 @@
+{
+  "id": "owr-006228",
+  "slug": "jules-moinaux-oreste-et-pylade",
+  "title": {
+    "canonical": "Oreste et Pylade.",
+    "fr": "Oreste et Pylade."
+  },
+  "author": {
+    "canonical": "Jules Moinaux"
+  },
+  "aliases": [],
+  "author_dates": "1815-1895",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moinaux-oreste-et-pylade",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moinaux-oreste-et-pylade.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moinaux-oreste-et-pylade.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moinaux-oreste-et-pylade.xml",
+      "size_bytes": 14806,
+      "checksum_sha256": "ab1f41bf02a761ebdbe7f5cf16d520fc63162ea5d763f42f9576f8e99a30f927",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

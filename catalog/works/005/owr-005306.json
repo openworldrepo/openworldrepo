@@ -1,0 +1,46 @@
+{
+  "id": "owr-005306",
+  "slug": "louis-carrogis-de-carmontelle-le-bon-mari",
+  "title": {
+    "canonical": "Le Bon Mari",
+    "fr": "Le Bon Mari"
+  },
+  "author": {
+    "canonical": "Louis Carrogis de Carmontelle"
+  },
+  "aliases": [],
+  "author_dates": "1717-1806",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carmontelle-le-bon-mari",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-le-bon-mari.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carmontelle-le-bon-mari.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-le-bon-mari.xml",
+      "size_bytes": 36747,
+      "checksum_sha256": "eba2863e54e6fd1d9758e73bb1d9ed090dabc83bf6da85066ca790935e76b221",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

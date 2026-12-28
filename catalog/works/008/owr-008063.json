@@ -1,0 +1,50 @@
+{
+  "id": "owr-008063",
+  "slug": "galiasgar-kamal-first-theatre",
+  "title": {
+    "canonical": "First Theatre",
+    "tt": "Беренче театр",
+    "en": "First Theatre"
+  },
+  "author": {
+    "canonical": "Ğäliäsğar Kamal",
+    "tt": "Галиәсгар Камал"
+  },
+  "aliases": [
+    "Berenche teatr"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "tt",
+  "languages": [
+    "tt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "tatdracor.qamal-berenche-teatr",
+      "upstream_version": "bc833a3",
+      "upstream_url": "https://github.com/dracor-org/tatdracor/blob/bc833a3978e6fbbc480d9c8689969a0110129c19/tei/qamal-berenche-teatr.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "tt",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/tat/qamal-berenche-teatr.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/tatdracor/bc833a3978e6fbbc480d9c8689969a0110129c19/tei/qamal-berenche-teatr.xml",
+      "size_bytes": 82833,
+      "checksum_sha256": "b439855ef8e1ab85bf92ada962f739d5a6cdbb7850898dc31bd81c76947f267b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

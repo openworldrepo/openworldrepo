@@ -1,0 +1,47 @@
+{
+  "id": "owr-007588",
+  "slug": "ernst-von-wildenbruch-die-karolinger",
+  "title": {
+    "canonical": "Die Karolinger",
+    "de": "Die Karolinger"
+  },
+  "author": {
+    "canonical": "Ernst von Wildenbruch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wildenbruch-die-karolinger",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildenbruch-die-karolinger.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wildenbruch-die-karolinger.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildenbruch-die-karolinger.xml",
+      "size_bytes": 291851,
+      "checksum_sha256": "dc779fb01606a4c9644fe00f50f5713ba0b054c8c64329a6155c49de57cb7700",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst von Wildenbruch: Gesammelte Werke. Herausgegeben von Berthold Litzmann, Berlin: G. Grotesche Verlagsbuchhandlung, 1911–1918."
+    }
+  ]
+}

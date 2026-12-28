@@ -1,0 +1,50 @@
+{
+  "id": "owr-008065",
+  "slug": "galiasgar-kamal-qaynis",
+  "title": {
+    "canonical": "Qayniş",
+    "tt": "Кайниш",
+    "en": "Qayniş"
+  },
+  "author": {
+    "canonical": "Ğäliäsğar Kamal",
+    "tt": "Галиәсгар Камал"
+  },
+  "aliases": [
+    "Kaynish"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "tt",
+  "languages": [
+    "tt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "tatdracor.qamal-kaynish",
+      "upstream_version": "bc833a3",
+      "upstream_url": "https://github.com/dracor-org/tatdracor/blob/bc833a3978e6fbbc480d9c8689969a0110129c19/tei/qamal-kaynish.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "tt",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/tat/qamal-kaynish.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/tatdracor/bc833a3978e6fbbc480d9c8689969a0110129c19/tei/qamal-kaynish.xml",
+      "size_bytes": 73012,
+      "checksum_sha256": "80fffcea9342c15f73a8ae87f6a5435a33939adc8dd67c5ed46fd5e7bfa01068",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

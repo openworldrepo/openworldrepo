@@ -1,0 +1,46 @@
+{
+  "id": "owr-006156",
+  "slug": "pierre-de-marivaux-la-fausse-suivante-ou-le-fourbe-puni",
+  "title": {
+    "canonical": "La Fausse Suivante ou Le Fourbe Puni",
+    "fr": "La Fausse Suivante ou Le Fourbe Puni"
+  },
+  "author": {
+    "canonical": "Pierre de Marivaux"
+  },
+  "aliases": [],
+  "author_dates": "1688-1763",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.marivaux-fausse-suivante",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-fausse-suivante.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/marivaux-fausse-suivante.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-fausse-suivante.xml",
+      "size_bytes": 262816,
+      "checksum_sha256": "0e4cdf5c35cb7b7b69c04851c3734092d3f40d224b9f08c41498f9c965174f30",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

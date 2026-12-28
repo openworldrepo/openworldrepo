@@ -1,0 +1,52 @@
+{
+  "id": "owr-007884",
+  "slug": "alexander-ostrovsky-the-snow-maiden",
+  "title": {
+    "canonical": "The Snow Maiden",
+    "ru": "Снегурочка",
+    "en": "The Snow Maiden"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Snegurochka"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-snegurochka",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-snegurochka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-snegurochka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-snegurochka.xml",
+      "size_bytes": 320911,
+      "checksum_sha256": "6549f0be4d030265a92bde61392a4d5d7d8ea78e233524d81c52ee00a3eb7e9a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том 7. — М.: Гослитиздат, 1950."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004796",
+  "slug": "pedro-calderon-de-la-barca-la-inmunidad-del-sagrado",
+  "title": {
+    "canonical": "La inmunidad del sagrado",
+    "es": "La inmunidad del sagrado"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-inmunidad-del-sagrado",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-inmunidad-del-sagrado.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-inmunidad-del-sagrado.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-inmunidad-del-sagrado.xml",
+      "size_bytes": 135900,
+      "checksum_sha256": "5e7ed7a5e571781a4dc96dd24123e0b2caf5f25817d67dcb9499327ea3a2950c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto crítico preparado por José María Ruano de la Haza, Delia Gavela y Rafael Martín procedente de la edición Calderón de la Barca, Pedro, La inmunidad del sagrado, José María Ruano de la Haza, Delia Gavela y Rafael Martín, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 1997. 3-931887-0"
+    }
+  ]
+}

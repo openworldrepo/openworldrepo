@@ -1,0 +1,46 @@
+{
+  "id": "owr-005464",
+  "slug": "thomas-corneille-la-mort-d-annibal",
+  "title": {
+    "canonical": "La Mort d'Annibal",
+    "fr": "La Mort d'Annibal"
+  },
+  "author": {
+    "canonical": "Thomas Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1625-1709",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillet-mort-annibal",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-mort-annibal.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillet-mort-annibal.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-mort-annibal.xml",
+      "size_bytes": 220141,
+      "checksum_sha256": "d1f6be0325f93967c80f076a134319b44ac87242cc90da5fb3ead68b10ad1c8d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003604",
+  "slug": "marguerite-audoux-marie-claire",
+  "title": {
+    "canonical": "Marie-Claire",
+    "fr": "Marie-Claire"
+  },
+  "author": {
+    "canonical": "Marguerite Audoux"
+  },
+  "aliases": [],
+  "author_dates": "1863-1937",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00201_Audoux",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00201_Audoux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "A. Fayard et Cie",
+      "publication_year": "1925",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00201_Audoux.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00201_Audoux.xml",
+      "size_bytes": 231706,
+      "checksum_sha256": "36585c090263783c9cb303a2ba4e473fe7e499ec1eafd72a25dc65b297679cc6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A. Fayard et Cie, Paris, 1925"
+    }
+  ]
+}

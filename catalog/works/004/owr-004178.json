@@ -1,0 +1,47 @@
+{
+  "id": "owr-004178",
+  "slug": "ioan-pop-florantin-decebal-nuvela-istorica",
+  "title": {
+    "canonical": "Decebal. Nuvelă istorică",
+    "ro": "Decebal. Nuvelă istorică"
+  },
+  "author": {
+    "canonical": "Ioan Pop-Florantin"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM049",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM049.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA LIBRĂRIEI FRAȚII ȘARAGA",
+      "publication_year": "1882",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM049.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM049.xml",
+      "size_bytes": 88678,
+      "checksum_sha256": "c36613432d4f99662f7465756b601d5397ff565d77eb29f9cee9139ed927a016",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA LIBRĂRIEI FRAȚII ȘARAGA, Iasi, 1882"
+    }
+  ]
+}

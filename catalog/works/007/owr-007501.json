@@ -1,0 +1,47 @@
+{
+  "id": "owr-007501",
+  "slug": "august-stramm-sancta-susanna",
+  "title": {
+    "canonical": "Sancta Susanna",
+    "de": "Sancta Susanna"
+  },
+  "author": {
+    "canonical": "August Stramm"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.stramm-sancta-susanna",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/stramm-sancta-susanna.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/stramm-sancta-susanna.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/stramm-sancta-susanna.xml",
+      "size_bytes": 35898,
+      "checksum_sha256": "57554f778cb49c8f3792fb18ebc7b921faefb88dd60e89de189338bf223b7aae",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August Stramm: Die Haidebraut. In: Das Werk. Herausgegeben von René Radrizzani. Wiesbaden: Limes 1963, S. 131–143."
+    }
+  ]
+}

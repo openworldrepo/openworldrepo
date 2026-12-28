@@ -1,0 +1,61 @@
+{
+  "id": "owr-002403",
+  "slug": "lie-yukou-liezi",
+  "title": {
+    "canonical": "Liezi",
+    "en": "Liezi",
+    "lzh": "列子",
+    "tr": "Liezi"
+  },
+  "author": {
+    "canonical": "Lie Yukou",
+    "tr": "Lie Yukou"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0125",
+      "upstream_version": "ea17a1e",
+      "upstream_url": "https://github.com/kanripo/KR5c0125/tree/ea17a1eefd5971f03af422be1afddd9c990c520a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR5c0125",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0125/ea17a1eefd5971f03af422be1afddd9c990c520a",
+      "size_bytes": 207453,
+      "checksum_sha256": "a50c2c4810c1c4a8d7e8cf898bb8cf8d34e09b9613d2d6865c35e4871d0e06e2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0125_000.txt",
+        "KR5c0125_001.txt",
+        "KR5c0125_002.txt",
+        "KR5c0125_003.txt",
+        "KR5c0125_004.txt",
+        "KR5c0125_005.txt",
+        "KR5c0125_006.txt",
+        "KR5c0125_007.txt",
+        "KR5c0125_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

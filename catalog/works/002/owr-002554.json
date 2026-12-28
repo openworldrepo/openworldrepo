@@ -1,0 +1,49 @@
+{
+  "id": "owr-002554",
+  "slug": "new-testament-hebrews-peshitta-version",
+  "title": {
+    "canonical": "Hebrews (Peshitta Version)",
+    "en": "Hebrews (Peshitta Version)",
+    "syr": "ܐܓܪܬܐ ܕܠܘܬ ܥܒܪ̈ܝܐ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-137",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/137.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "G. H. Gwilliam; J. Pinkerton; John Gwynn",
+      "publisher": "British and Foreign Bible Society",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/137.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/137.xml",
+      "size_bytes": 101505,
+      "checksum_sha256": "daadc16494b2f7c21d78962c92964272db1751478dbbc9592631347e70708c3a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The New Testament in Syriac [ ܕܝܬܝܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ]"
+    }
+  ]
+}

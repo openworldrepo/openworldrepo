@@ -1,0 +1,47 @@
+{
+  "id": "owr-004737",
+  "slug": "pedro-calderon-de-la-barca-el-maestro-de-danzar",
+  "title": {
+    "canonical": "El maestro de danzar",
+    "es": "El maestro de danzar"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-maestro-de-danzar",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-maestro-de-danzar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-maestro-de-danzar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-maestro-de-danzar.xml",
+      "size_bytes": 242805,
+      "checksum_sha256": "a8bdbab5761b73ee65b73bb7700a1cb19035bae034f4e073f7bd6065caea4317",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, Comedias. El maestro de danzar. Edición de Luis Iglesias Feijoo. Tercera Parte de comedias. Dirección de Don William Cruickshank y Luis Iglesias Feijoo. Madrid: Fundación José Antonio de Castro, 2007."
+    }
+  ]
+}

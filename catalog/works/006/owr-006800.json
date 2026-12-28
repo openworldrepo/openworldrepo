@@ -1,0 +1,46 @@
+{
+  "id": "owr-006800",
+  "slug": "voltaire-samson",
+  "title": {
+    "canonical": "Samson",
+    "fr": "Samson"
+  },
+  "author": {
+    "canonical": "Voltaire"
+  },
+  "aliases": [],
+  "author_dates": "1694-1778",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.voltaire-samson",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-samson.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/voltaire-samson.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-samson.xml",
+      "size_bytes": 93277,
+      "checksum_sha256": "e6305f76a9a7a8e02162b371c2e2fa5416340ba5cdfa6dedf2e12603fea69550",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

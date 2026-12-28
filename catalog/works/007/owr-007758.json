@@ -1,0 +1,49 @@
+{
+  "id": "owr-007758",
+  "slug": "mikhail-bulgakov-batum",
+  "title": {
+    "canonical": "Batum",
+    "ru": "Батум",
+    "en": "Batum"
+  },
+  "author": {
+    "canonical": "Mikhail Bulgakov",
+    "ru": "Михаил Афанасьевич Булгаков"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.bulgakov-batum",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-batum.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/bulgakov-batum.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-batum.xml",
+      "size_bytes": 296816,
+      "checksum_sha256": "ec4dbc2a8f66958dc19905d5c57ea324010e55861f203f6763fbe32243fbbdfd",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Собр. соч. в 5 т. Т.3. Пьесы. М.: Худож. лит., 1992."
+    }
+  ]
+}

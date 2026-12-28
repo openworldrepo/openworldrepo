@@ -1,0 +1,47 @@
+{
+  "id": "owr-007006",
+  "slug": "georg-von-preussen-sappho",
+  "title": {
+    "canonical": "Sappho",
+    "de": "Sappho"
+  },
+  "author": {
+    "canonical": "Georg von Preußen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.georg-von-preussen-sappho",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/georg-von-preussen-sappho.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/georg-von-preussen-sappho.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/georg-von-preussen-sappho.xml",
+      "size_bytes": 69526,
+      "checksum_sha256": "006369715df2b7e221c843b6d0935971ba636763003b4a4497eb0b0d6f84d7eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "G. Conrad [= Georg von Preußen]: Sappho. Drama in einem Aufzuge. Berlin: Voß 1887. (S. 1–41.)"
+    }
+  ]
+}

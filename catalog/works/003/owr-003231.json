@@ -1,0 +1,61 @@
+{
+  "id": "owr-003231",
+  "slug": "shenoute-acephalous-work-22",
+  "title": {
+    "canonical": "Acephalous Work 22",
+    "en": "Acephalous Work 22"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.a22",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-a22/shenoute.a22_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.a22",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-a22/shenoute.a22_TEI",
+      "size_bytes": 1031369,
+      "checksum_sha256": "af45981a5b3321c0aef1636374e03906d33329a76d6ee6456b9ce1c5cbda61cf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "a22.YA293-300.xml",
+        "a22.YA303-04.xml",
+        "a22.YA309-310.xml",
+        "a22.YA311-316.xml",
+        "a22.YA421-428.xml",
+        "a22.YA517-518.xml",
+        "a22.YB67-80.xml",
+        "a22.YB83-96.xml",
+        "a22.YB245-46.xml",
+        "a22.YB251-52.xml",
+        "a22.YB307-320.xml",
+        "a22.ZC301-308.xml"
+      ]
+    }
+  ]
+}

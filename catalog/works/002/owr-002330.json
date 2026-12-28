@@ -1,0 +1,64 @@
+{
+  "id": "owr-002330",
+  "slug": "jia-yi-new-writings",
+  "title": {
+    "canonical": "New Writings",
+    "en": "New Writings",
+    "lzh": "新書"
+  },
+  "author": {
+    "canonical": "Jia Yi"
+  },
+  "aliases": [
+    "Xinshu"
+  ],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0005",
+      "upstream_version": "49feb50",
+      "upstream_url": "https://github.com/kanripo/KR3a0005/tree/49feb5022f4144b2d43dd4274715c80cb994dc52",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3a0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0005/49feb5022f4144b2d43dd4274715c80cb994dc52",
+      "size_bytes": 178816,
+      "checksum_sha256": "52e18451685eb6f883b779ff535fc7068e53aed652927799b2fbf9e0c40d01f5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0005_000.txt",
+        "KR3a0005_001.txt",
+        "KR3a0005_002.txt",
+        "KR3a0005_003.txt",
+        "KR3a0005_004.txt",
+        "KR3a0005_005.txt",
+        "KR3a0005_006.txt",
+        "KR3a0005_007.txt",
+        "KR3a0005_008.txt",
+        "KR3a0005_009.txt",
+        "KR3a0005_010.txt",
+        "KR3a0005_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

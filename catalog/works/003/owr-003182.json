@@ -1,0 +1,50 @@
+{
+  "id": "owr-003182",
+  "slug": "anonymous-o-my-lady-mary",
+  "title": {
+    "canonical": "O My Lady Mary",
+    "en": "O My Lady Mary",
+    "gez": "ኦእግዝእትየ፡ ማርያም"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "ʾO-ʾƎgzǝʾǝtǝya Māryām"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT7498OEgzeteyaMaryam",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/new/LIT7498OEgzeteyaMaryam.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT7498OEgzeteyaMaryam.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/new/LIT7498OEgzeteyaMaryam.xml",
+      "size_bytes": 34543,
+      "checksum_sha256": "2efbd29301216d06a6d7bf852cb1dfa825072810c870222fb61cbb99f4e0377b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

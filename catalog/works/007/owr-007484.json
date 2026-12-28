@@ -1,0 +1,47 @@
+{
+  "id": "owr-007484",
+  "slug": "joseph-sonnleithner-stephan-von-breuning-georg-fidelio",
+  "title": {
+    "canonical": "Fidelio",
+    "de": "Fidelio"
+  },
+  "author": {
+    "canonical": "Joseph Sonnleithner, Stephan von Breuning, Georg Friedrich Treitschke"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sonnleithner-fidelio",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sonnleithner-fidelio.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sonnleithner-fidelio.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sonnleithner-fidelio.xml",
+      "size_bytes": 125108,
+      "checksum_sha256": "6452a9c8ebdc05f036a6031366b899acdcd598c916c0d43d36eacc9135ee0e42",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ludwig van Beethoven: Fidelio. Oper in zwei Aufzügen, hg. v. Wilhelm Zentner, Stuttgart: Reclam, 1970."
+    }
+  ]
+}

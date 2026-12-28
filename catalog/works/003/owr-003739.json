@@ -1,0 +1,47 @@
+{
+  "id": "owr-003739",
+  "slug": "degre-alajos-a-szamuzott-leanya-regeny",
+  "title": {
+    "canonical": "A száműzött leánya : Regény",
+    "hu": "A száműzött leánya : Regény"
+  },
+  "author": {
+    "canonical": "Degré Alajos"
+  },
+  "aliases": [],
+  "author_dates": "1819-1896",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU07693",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07693.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Franklin-Társ.",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/hun/HU07693.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07693.xml",
+      "size_bytes": 512783,
+      "checksum_sha256": "02c30d6216dc2de1af7289f9e3737847e1351d386df46e9b2b718c33efeb8968",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franklin-Társ., Budapest, 1906"
+    }
+  ]
+}

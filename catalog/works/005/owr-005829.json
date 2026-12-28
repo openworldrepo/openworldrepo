@@ -1,0 +1,46 @@
+{
+  "id": "owr-005829",
+  "slug": "charles-georges-thomas-garnier-les-joueuses-ou-le-vingt-un",
+  "title": {
+    "canonical": "Les Joueuses ou Le Vingt-un",
+    "fr": "Les Joueuses ou Le Vingt-un"
+  },
+  "author": {
+    "canonical": "Charles-Georges-Thomas Garnier"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.garniert-joueuses",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/garniert-joueuses.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/garniert-joueuses.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/garniert-joueuses.xml",
+      "size_bytes": 47553,
+      "checksum_sha256": "e810568e69b4b35d30d3945c29f908a721990310c1491c3d8f5ee49c4121f351",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

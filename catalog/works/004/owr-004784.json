@@ -1,0 +1,47 @@
+{
+  "id": "owr-004784",
+  "slug": "pedro-calderon-de-la-barca-la-desdicha-de-la-voz",
+  "title": {
+    "canonical": "La desdicha de la voz",
+    "es": "La desdicha de la voz"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-desdicha-de-la-voz",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-desdicha-de-la-voz.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-desdicha-de-la-voz.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-desdicha-de-la-voz.xml",
+      "size_bytes": 299179,
+      "checksum_sha256": "405b8e18d701a50ec64e605a9909a28f8080c6eca13e44d0ff5760022cb647a3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Ignacio Arellano, (sin publicar)."
+    }
+  ]
+}

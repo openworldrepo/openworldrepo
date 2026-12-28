@@ -1,0 +1,57 @@
+{
+  "id": "owr-002387",
+  "slug": "meng-haoran-collected-poems-of-meng-haoran",
+  "title": {
+    "canonical": "Collected Poems of Meng Haoran",
+    "en": "Collected Poems of Meng Haoran",
+    "lzh": "孟浩然集"
+  },
+  "author": {
+    "canonical": "Meng Haoran"
+  },
+  "aliases": [
+    "Meng Haoran Ji"
+  ],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0025",
+      "upstream_version": "6225612",
+      "upstream_url": "https://github.com/kanripo/KR4c0025/tree/62256120702ca36b4771fe9431af205047db2977",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR4c0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0025/62256120702ca36b4771fe9431af205047db2977",
+      "size_bytes": 58501,
+      "checksum_sha256": "3159c7e0bb1591907895bc37c3fca8f1a9383f59d1254f139f436c4cea285ebe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0025_000.txt",
+        "KR4c0025_001.txt",
+        "KR4c0025_002.txt",
+        "KR4c0025_003.txt",
+        "KR4c0025_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

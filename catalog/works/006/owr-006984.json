@@ -1,0 +1,47 @@
+{
+  "id": "owr-006984",
+  "slug": "bruno-ertler-das-spiel-von-doktor-faust",
+  "title": {
+    "canonical": "Das Spiel von Doktor Faust",
+    "de": "Das Spiel von Doktor Faust"
+  },
+  "author": {
+    "canonical": "Bruno Ertler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.ertler-das-spiel-von-doktor-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ertler-das-spiel-von-doktor-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/ertler-das-spiel-von-doktor-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ertler-das-spiel-von-doktor-faust.xml",
+      "size_bytes": 203257,
+      "checksum_sha256": "c0e83d7b9ff2db54085264fdaf194f39e9c115013ea47b812615a40e0d953743",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bruno Ertler: Dramatische Werke. Herausgegeben von Prof. Dr. Emil Noack unter Mithilfe von Fini Haus-Ertler, Wien: Europäischer Verlag, 1957."
+    }
+  ]
+}

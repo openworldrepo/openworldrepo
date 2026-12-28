@@ -1,0 +1,47 @@
+{
+  "id": "owr-004146",
+  "slug": "dimitrie-bolintineanu-elena-roman-original-de-datine-politic-filosofic",
+  "title": {
+    "canonical": "Elena. Roman original de datine politic filosofic",
+    "ro": "Elena. Roman original de datine politic filosofic"
+  },
+  "author": {
+    "canonical": "Dimitrie Bolintineanu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM017",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM017.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Minerva",
+      "publication_year": "1984",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM017.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM017.xml",
+      "size_bytes": 486013,
+      "checksum_sha256": "960bea3f1dfc43a6bc1b42c6c0cd2c799fa208ad8248c0cb5e1a82075494ffae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Minerva, Bucharest, 1984"
+    }
+  ]
+}

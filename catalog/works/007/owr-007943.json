@@ -1,0 +1,48 @@
+{
+  "id": "owr-007943",
+  "slug": "aleksey-tolstoy-tsar-boris",
+  "title": {
+    "canonical": "Tsar Boris",
+    "ru": "Царь Борис",
+    "en": "Tsar Boris"
+  },
+  "author": {
+    "canonical": "Aleksey Tolstoy",
+    "ru": "Алексей Константинович Толстой"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.tolstoy-tsar-boris",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-tsar-boris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/tolstoy-tsar-boris.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-tsar-boris.xml",
+      "size_bytes": 411659,
+      "checksum_sha256": "07b3ad206bf463dbc79a973ed230bb36bb6f34f4100dc1565274e6b7393001d8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

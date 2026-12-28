@@ -1,0 +1,47 @@
+{
+  "id": "owr-004129",
+  "slug": "luciano-cordeiro-a-senhora-duquesa",
+  "title": {
+    "canonical": "A senhora duquesa",
+    "pt": "A senhora duquesa"
+  },
+  "author": {
+    "canonical": "Luciano Cordeiro"
+  },
+  "aliases": [],
+  "author_dates": "1844-1900",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0100_LucCor_Duquesa",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0100_LucCor_Duquesa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Livraria Ferin",
+      "publication_year": "1889",
+      "volumes": null,
+      "path": "text/eltec/por/POR0100_LucCor_Duquesa.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0100_LucCor_Duquesa.xml",
+      "size_bytes": 854479,
+      "checksum_sha256": "6a94d675d8eabdd31284d19682b2de78e759c1499edf9de1efbda578aeb78f0f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Livraria Ferin, Lisboa, 1889"
+    }
+  ]
+}

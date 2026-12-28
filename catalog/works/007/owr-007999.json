@@ -1,0 +1,46 @@
+{
+  "id": "owr-007999",
+  "slug": "alfhild-agrell-hvarfor",
+  "title": {
+    "canonical": "\"Hvarför?\"",
+    "sv": "\"Hvarför?\""
+  },
+  "author": {
+    "canonical": "Alfhild Agrell"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.agrell-hvarfor",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/agrell-hvarfor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/agrell-hvarfor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/agrell-hvarfor.xml",
+      "size_bytes": 123290,
+      "checksum_sha256": "5279a61e08f3015c33924bd82722bf6d242330a2f78563ad758fafd9bedb06eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

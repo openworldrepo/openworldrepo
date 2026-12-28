@@ -1,0 +1,46 @@
+{
+  "id": "owr-003614",
+  "slug": "comtesse-dash-le-chateau-de-pinon-i",
+  "title": {
+    "canonical": "Le château de Pinon I",
+    "fr": "Le château de Pinon I"
+  },
+  "author": {
+    "canonical": "Comtesse Dash"
+  },
+  "aliases": [],
+  "author_dates": "1804-1872",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00801_Dash",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00801_Dash.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00801_Dash.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00801_Dash.xml",
+      "size_bytes": 291419,
+      "checksum_sha256": "4d8ff2478eca5d4c88c5cf2b4701b1b697ec1d3515a1c50db547d5fc7e55a444",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

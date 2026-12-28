@@ -1,0 +1,48 @@
+{
+  "id": "owr-002900",
+  "slug": "rabbula-of-edessa-rabbula-corpus-advice-to-solitaries",
+  "title": {
+    "canonical": "Rabbula Corpus: Advice to Solitaries",
+    "en": "Rabbula Corpus: Advice to Solitaries",
+    "syr": "ܙܘܗܪ̈ܐ ܡܛܠ ܕܝܪ̈ܝܐܼ"
+  },
+  "author": {
+    "canonical": "Rabbula of Edessa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-492",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/492.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Julian Joseph Overbeck",
+      "publisher": "Clarendoniano",
+      "publication_year": "1865",
+      "volumes": null,
+      "path": "text/syriac/492.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/492.xml",
+      "size_bytes": 12814,
+      "checksum_sha256": "9616d2b22d4cfbd1d44ff68c13dc9d851966f679454783e0226a01b6fb9e47bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Ephraemi Syri, Rabulae episcopi Edesseni, Balaei aliorumque Opera selecta e codicibus syriacis manuscriptis in museo Britannico et bibliotheca Bodleiana asservatis primus"
+    }
+  ]
+}

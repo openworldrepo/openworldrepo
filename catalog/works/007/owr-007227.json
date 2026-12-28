@@ -1,0 +1,47 @@
+{
+  "id": "owr-007227",
+  "slug": "karl-koch-die-mannerfeindin",
+  "title": {
+    "canonical": "Die Männerfeindin",
+    "de": "Die Männerfeindin"
+  },
+  "author": {
+    "canonical": "Karl Koch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.koch-die-maennerfeindin",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koch-die-maennerfeindin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/koch-die-maennerfeindin.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koch-die-maennerfeindin.xml",
+      "size_bytes": 112566,
+      "checksum_sha256": "a020c98f08285e4df9a632bac080d426c43c3347a33cddb2981ce0bdc0c89bbf",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Karl Koch: Die Männerfeindin. Schauspiel in einem Aufzuge. Hamburg: Kratzsch 1803. (S. 1–71.)"
+    }
+  ]
+}

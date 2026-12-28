@@ -1,0 +1,47 @@
+{
+  "id": "owr-004682",
+  "slug": "pedro-calderon-de-la-barca-auristela-y-lisidante",
+  "title": {
+    "canonical": "Auristela y Lisidante",
+    "es": "Auristela y Lisidante"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.auristela-y-lisidante",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/auristela-y-lisidante.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/auristela-y-lisidante.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/auristela-y-lisidante.xml",
+      "size_bytes": 356291,
+      "checksum_sha256": "bce190afe596f41cd1391ab440cdd9488a9ed94bab29611ad19630fe8a646b18",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, Auristela y Lisidante. Edición crítica de Rocío Arana. Biblioteca Áurea Hispánica. Dirección de Ignacio Arellano. Universidad de Navarra / Iberoamericana / Vervuert, 2012. 74. Comedias completas de Calderón 7. https://doi.org/10.31819/9783865279842"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003642",
+  "slug": "henry-greville-ariadne",
+  "title": {
+    "canonical": "Ariadne",
+    "fr": "Ariadne"
+  },
+  "author": {
+    "canonical": "Henry Gréville"
+  },
+  "aliases": [],
+  "author_dates": "1842-1902",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA02303_Greville",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02303_Greville.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "E. Plon et Cie",
+      "publication_year": "1879",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA02303_Greville.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02303_Greville.xml",
+      "size_bytes": 340086,
+      "checksum_sha256": "152b60e22553710f784c971a44d78034699332c0eda8f723f6762c0da6f08b24",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "E. Plon et Cie, Paris, 1879"
+    }
+  ]
+}

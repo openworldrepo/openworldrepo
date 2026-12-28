@@ -1,0 +1,46 @@
+{
+  "id": "owr-005596",
+  "slug": "dancourt-le-tuteur",
+  "title": {
+    "canonical": "Le Tuteur",
+    "fr": "Le Tuteur"
+  },
+  "author": {
+    "canonical": "Dancourt"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dancourt-tuteur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-tuteur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dancourt-tuteur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-tuteur.xml",
+      "size_bytes": 140070,
+      "checksum_sha256": "a971f9b644bf0fab3b27cf9d8f69be96ad50b4c5b8c6bf403f9edddc11cd02c5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

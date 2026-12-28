@@ -1,0 +1,50 @@
+{
+  "id": "owr-003132",
+  "slug": "old-testament-book-of-hosea",
+  "title": {
+    "canonical": "Book of Hosea",
+    "en": "Book of Hosea",
+    "gez": "ዘሆሴዕ፡ ነቢይ"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [
+    "Za-Hoseʿ nabiyy"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT3144Hosea",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3144Hosea.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT3144Hosea.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3144Hosea.xml",
+      "size_bytes": 74949,
+      "checksum_sha256": "6e479dee151b6615aec674ed34590ccb65829f1b067ba867674a2e4f0e3bad0e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

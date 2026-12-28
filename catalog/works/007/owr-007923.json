@@ -1,0 +1,51 @@
+{
+  "id": "owr-007923",
+  "slug": "vladimir-sollogub-the-civil-servant",
+  "title": {
+    "canonical": "The Civil Servant",
+    "ru": "Чиновник",
+    "en": "The Civil Servant"
+  },
+  "author": {
+    "canonical": "Vladimir Sollogub",
+    "ru": "Владимир Александрович Соллогуб"
+  },
+  "aliases": [
+    "Chinovnik"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sollogub-chinovnik",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sollogub-chinovnik.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sollogub-chinovnik.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sollogub-chinovnik.xml",
+      "size_bytes": 167438,
+      "checksum_sha256": "020954ac2df2a01ec6997e5820f718159728e94ff4b20be35023c90ad7113fc2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Русская драма эпохи А. Н. Островского. Составление, общая редакция, вступительная статья А. И. Журавлевой. М., Издательство Московского университета"
+    }
+  ]
+}

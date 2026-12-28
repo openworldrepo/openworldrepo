@@ -1,0 +1,47 @@
+{
+  "id": "owr-007230",
+  "slug": "theodor-korner-zriny",
+  "title": {
+    "canonical": "Zriny",
+    "de": "Zriny"
+  },
+  "author": {
+    "canonical": "Theodor Körner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.koerner-zriny",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koerner-zriny.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/koerner-zriny.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koerner-zriny.xml",
+      "size_bytes": 258377,
+      "checksum_sha256": "19a590e17d26d7cd05a4e534fb58e20985935ebeea0162baa155465bb5f25a67",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theodor Körner: Sämtliche Werke in vier Bänden. Stuttgart: J.G. Cotta’sche Buchhandlung Nachfolger, [o.J.]."
+    }
+  ]
+}

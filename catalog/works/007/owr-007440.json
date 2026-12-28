@@ -1,0 +1,47 @@
+{
+  "id": "owr-007440",
+  "slug": "johann-elias-schlegel-canut",
+  "title": {
+    "canonical": "Canut",
+    "de": "Canut"
+  },
+  "author": {
+    "canonical": "Johann Elias Schlegel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schlegel-canut",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schlegel-canut.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schlegel-canut.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schlegel-canut.xml",
+      "size_bytes": 161392,
+      "checksum_sha256": "7189f12d937621698fac97abef580142e2c46ed6cb2e338b296acfd79e0abae3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Elias Schlegel: Canut, ein Trauerspiel. In: Ausgewählte Werke. Herausgegeben von Werner Schubert. Weimar: Arion 1963, S. 172–216."
+    }
+  ]
+}

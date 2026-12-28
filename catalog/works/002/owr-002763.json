@@ -1,0 +1,48 @@
+{
+  "id": "owr-002763",
+  "slug": "jacob-of-serugh-the-memre-of-jacob-of-serugh-on-the-prodigal-son",
+  "title": {
+    "canonical": "The Memre of Jacob of Serugh: On the Prodigal Son",
+    "en": "The Memre of Jacob of Serugh: On the Prodigal Son",
+    "syr": "ܥܲܠ ܗܵܘ̇ ܒܪܵܐ ܕܦܲܪܲܚ̣ ܢܸܟ̣ܣܵܘ̈ܗܝ"
+  },
+  "author": {
+    "canonical": "Jacob of Serugh"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-351",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/351.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Paul Bedjan",
+      "publisher": "Harrassowitz",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/351.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/351.xml",
+      "size_bytes": 91293,
+      "checksum_sha256": "9339d58586ae225e078515e2b094397e658532782dcdb434cada7c1431332c0a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Homiliae selectae Mar-Jacobi Sarugensis"
+    }
+  ]
+}

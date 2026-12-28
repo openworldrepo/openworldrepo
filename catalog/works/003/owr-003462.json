@@ -1,0 +1,47 @@
+{
+  "id": "owr-003462",
+  "slug": "karl-bleibtreu-grossenwahn",
+  "title": {
+    "canonical": "Größenwahn",
+    "de": "Größenwahn"
+  },
+  "author": {
+    "canonical": "Karl Bleibtreu"
+  },
+  "aliases": [],
+  "author_dates": "1859-1928",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU061",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU061.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Wilhelm Friedrich",
+      "publication_year": "1888",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU061.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU061.xml",
+      "size_bytes": 1969760,
+      "checksum_sha256": "2abaa79770c2a4a47ac5fc827de93a1bc19f35f52d8f05c32f842c8e21a7b4b3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Wilhelm Friedrich, Leipzig, 1888"
+    }
+  ]
+}

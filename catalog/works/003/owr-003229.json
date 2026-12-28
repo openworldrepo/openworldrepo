@@ -1,0 +1,65 @@
+{
+  "id": "owr-003229",
+  "slug": "new-testament-first-epistle-to-the-corinthians-2",
+  "title": {
+    "canonical": "First Epistle to the Corinthians",
+    "en": "First Epistle to the Corinthians"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "sahidica.1corinthians",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/sahidica.1corinthians/sahidica.1corinthians_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/sahidica.1corinthians",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/sahidica.1corinthians/sahidica.1corinthians_TEI",
+      "size_bytes": 781604,
+      "checksum_sha256": "78418da3be2a97bf1cb1b00348d6ca5d4204df1d88c302bd816b9b4f4f75e528",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "1Cor_01.xml",
+        "1Cor_02.xml",
+        "1Cor_03.xml",
+        "1Cor_04.xml",
+        "1Cor_05.xml",
+        "1Cor_06.xml",
+        "1Cor_07.xml",
+        "1Cor_08.xml",
+        "1Cor_09.xml",
+        "1Cor_10.xml",
+        "1Cor_11.xml",
+        "1Cor_12.xml",
+        "1Cor_13.xml",
+        "1Cor_14.xml",
+        "1Cor_15.xml",
+        "1Cor_16.xml"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "owr-007792",
+  "slug": "nikolai-gogol-a-fragment",
+  "title": {
+    "canonical": "A Fragment",
+    "ru": "Отрывок",
+    "en": "A Fragment"
+  },
+  "author": {
+    "canonical": "Nikolai Gogol",
+    "ru": "Николай Васильевич Гоголь",
+    "tr": "Nikolay Gogol"
+  },
+  "aliases": [
+    "Otryvok"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gogol-otryvok",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-otryvok.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gogol-otryvok.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-otryvok.xml",
+      "size_bytes": 58178,
+      "checksum_sha256": "113d6aaf3aea6439df8342f2b2c4f2db34f1a84d31870a438f58f87ef90ee413",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Н. В. Гоголь. Собрание сочинений в 9 т. Т. 4 Повести. М.: Русская книга, 1994."
+    }
+  ]
+}

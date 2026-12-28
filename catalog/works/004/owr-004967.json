@@ -1,0 +1,46 @@
+{
+  "id": "owr-004967",
+  "slug": "louis-dominique-laurent-audiffret-l-epreuve",
+  "title": {
+    "canonical": "L'Epreuve",
+    "fr": "L'Epreuve"
+  },
+  "author": {
+    "canonical": "Louis-Dominique-Laurent Audiffret"
+  },
+  "aliases": [],
+  "author_dates": "1790-1869",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.audiffret-epreuve",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/audiffret-epreuve.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/audiffret-epreuve.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/audiffret-epreuve.xml",
+      "size_bytes": 29514,
+      "checksum_sha256": "f76d2066de5cda9e9c0bc0ad187beaa8867c5df45d1d1941bd712e973838132e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

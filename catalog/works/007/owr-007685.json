@@ -1,0 +1,47 @@
+{
+  "id": "owr-007685",
+  "slug": "girolamo-gigli-i-litiganti",
+  "title": {
+    "canonical": "I litiganti",
+    "it": "I litiganti"
+  },
+  "author": {
+    "canonical": "Girolamo Gigli"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.gigli-i-litiganti",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/gigli-i-litiganti.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/gigli-i-litiganti.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/gigli-i-litiganti.xml",
+      "size_bytes": 263100,
+      "checksum_sha256": "124bb3c4cef3b9c794644d5182955148762e06c605951a6f016898b5dc2d7b8b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gigli, Girolamo: I litiganti ovvero il giudice impazzato, ed. by Françoise Decroisette. Venezia: lineadacqua, 2017"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "owr-002281",
+  "slug": "mencius-mencius",
+  "title": {
+    "canonical": "Mencius",
+    "en": "Mencius",
+    "lzh": "孟子",
+    "tr": "Mengzi"
+  },
+  "author": {
+    "canonical": "Mencius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0002",
+      "upstream_version": "45cd662",
+      "upstream_url": "https://github.com/kanripo/KR1h0002/tree/45cd66285110e35f94b467cba3c27640a83034f0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR1h0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0002/45cd66285110e35f94b467cba3c27640a83034f0",
+      "size_bytes": 322891,
+      "checksum_sha256": "75dc628c74780ad97ae76635189b6c9de50702276c6c3cb09993d1df9c36a7ab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0002_000.txt",
+        "KR1h0002_001.txt",
+        "KR1h0002_002.txt",
+        "KR1h0002_003.txt",
+        "KR1h0002_004.txt",
+        "KR1h0002_005.txt",
+        "KR1h0002_006.txt",
+        "KR1h0002_007.txt",
+        "KR1h0002_008.txt",
+        "KR1h0002_009.txt",
+        "KR1h0002_010.txt",
+        "KR1h0002_011.txt",
+        "KR1h0002_012.txt",
+        "KR1h0002_013.txt",
+        "KR1h0002_014.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

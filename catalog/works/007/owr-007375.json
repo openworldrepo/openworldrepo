@@ -1,0 +1,47 @@
+{
+  "id": "owr-007375",
+  "slug": "friedrich-eberhard-rambach-die-kuhpocken",
+  "title": {
+    "canonical": "Die Kuhpocken",
+    "de": "Die Kuhpocken"
+  },
+  "author": {
+    "canonical": "Friedrich Eberhard Rambach"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.rambach-die-kuhpocken",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/rambach-die-kuhpocken.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/rambach-die-kuhpocken.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/rambach-die-kuhpocken.xml",
+      "size_bytes": 111469,
+      "checksum_sha256": "7e93c619439547058b2e92b3a0654a1c3ca8dc31ccf41b9c9c0ff83ae087cebb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Rambach: Die Kuhpocken. Ein Familiengemälde in einem Akt. Berlin: Quien 1802. (S. 1–79.)"
+    }
+  ]
+}

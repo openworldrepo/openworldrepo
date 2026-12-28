@@ -1,0 +1,49 @@
+{
+  "id": "owr-002896",
+  "slug": "anonymous-letter-of-mara-bar-serapion",
+  "title": {
+    "canonical": "Letter of Mara bar Serapion",
+    "en": "Letter of Mara bar Serapion",
+    "syr": "ܐܓܪܬܐ ܕܡܪܐ ܒܪ ܣܪܦܝܘܢ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "letters",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-488",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/488.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "William Cureton",
+      "publisher": "F. and J. Rivington",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/syriac/488.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/488.xml",
+      "size_bytes": 26067,
+      "checksum_sha256": "dae1463e4fc031db0ef3486ea2c0b540e57744f76b3200b4a52971cc3f55d9ab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Spicilegium syriacum: containing remains of Bardesan, Meliton, Ambrose and Mara Bar Serapion. Now first edited, with an English translation and notes"
+    }
+  ]
+}

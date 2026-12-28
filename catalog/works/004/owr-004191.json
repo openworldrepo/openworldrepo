@@ -1,0 +1,47 @@
+{
+  "id": "owr-004191",
+  "slug": "constantin-mille-dinu-milian",
+  "title": {
+    "canonical": "DINU MILIAN",
+    "ro": "DINU MILIAN"
+  },
+  "author": {
+    "canonical": "Constantin Mille"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM062",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM062.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "ATELIERELE SOCIETĂȚII ANONIME PE ACȚIUNI „ADEVERUL”",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM062.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM062.xml",
+      "size_bytes": 365498,
+      "checksum_sha256": "243d29719e5700fa262999cdd4b06cf74e794d4781647d066083cc5fd1347497",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "ATELIERELE SOCIETĂȚII ANONIME PE ACȚIUNI „ADEVERUL”, Bucharest, 1913"
+    }
+  ]
+}

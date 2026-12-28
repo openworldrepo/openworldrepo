@@ -1,0 +1,47 @@
+{
+  "id": "owr-003736",
+  "slug": "nagy-ignac-magyar-titkok-regeny",
+  "title": {
+    "canonical": "Magyar titkok : Regény",
+    "hu": "Magyar titkok : Regény"
+  },
+  "author": {
+    "canonical": "Nagy Ignác"
+  },
+  "aliases": [],
+  "author_dates": "1810-1854",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU07551",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07551.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Franklin-Társ.",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/eltec/hun/HU07551.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07551.xml",
+      "size_bytes": 1895619,
+      "checksum_sha256": "63057ad282c18b2812c2600ccead74869158a1c11effe870b7baa4ac97aa3aeb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franklin-Társ., Budapest, 1908"
+    }
+  ]
+}

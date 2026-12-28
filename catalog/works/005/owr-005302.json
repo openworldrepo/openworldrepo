@@ -1,0 +1,46 @@
+{
+  "id": "owr-005302",
+  "slug": "louis-carrogis-de-carmontelle-la-rose-rouge",
+  "title": {
+    "canonical": "La Rose Rouge",
+    "fr": "La Rose Rouge"
+  },
+  "author": {
+    "canonical": "Louis Carrogis de Carmontelle"
+  },
+  "aliases": [],
+  "author_dates": "1717-1806",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carmontelle-la-rose-rouge",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-la-rose-rouge.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carmontelle-la-rose-rouge.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-la-rose-rouge.xml",
+      "size_bytes": 58974,
+      "checksum_sha256": "309575f2b68c00946650ed02c2575c20aac76e53c8e71a9a9c6b79d86e0930f9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003489",
+  "slug": "theodor-fontane-mathilde-mohring",
+  "title": {
+    "canonical": "Mathilde Möhring",
+    "de": "Mathilde Möhring"
+  },
+  "author": {
+    "canonical": "Theodor Fontane"
+  },
+  "aliases": [],
+  "author_dates": "1819-1898",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU088",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU088.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Aufbau",
+      "publication_year": "1973",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU088.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU088.xml",
+      "size_bytes": 251937,
+      "checksum_sha256": "e2e979a070d48dd5d8130d7c94c3bebffca8b930c4f0bbbbddc6a26131b3bc53",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aufbau, Berlin, 1973"
+    }
+  ]
+}

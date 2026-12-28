@@ -1,0 +1,46 @@
+{
+  "id": "owr-005165",
+  "slug": "louis-de-boissy-la-frivolite",
+  "title": {
+    "canonical": "La Frivolité",
+    "fr": "La Frivolité"
+  },
+  "author": {
+    "canonical": "Louis de Boissy"
+  },
+  "aliases": [],
+  "author_dates": "1694-1758",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.boissy-frivolite",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boissy-frivolite.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/boissy-frivolite.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boissy-frivolite.xml",
+      "size_bytes": 99471,
+      "checksum_sha256": "2839669e98db12fe5b35b31e773f2ce07c54087a65d1b148b33920687a6a3e1d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005403",
+  "slug": "pierre-corneille-andromede",
+  "title": {
+    "canonical": "Andromède",
+    "fr": "Andromède"
+  },
+  "author": {
+    "canonical": "Pierre Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1606-1684",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillep-andromede",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-andromede.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillep-andromede.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-andromede.xml",
+      "size_bytes": 218129,
+      "checksum_sha256": "13995ccb3e23aa1254998b6f5b1ad8776b8b358d4cad60f0f57fe8b80fd04d0d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

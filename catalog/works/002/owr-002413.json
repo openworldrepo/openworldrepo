@@ -1,0 +1,61 @@
+{
+  "id": "owr-002413",
+  "slug": "kangyur-heap-of-jewels-ratnakuta",
+  "title": {
+    "canonical": "Heap of Jewels (Ratnakūṭa)",
+    "en": "Heap of Jewels (Ratnakūṭa)",
+    "bo": "དཀོན་བརྩེགས"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "dkon brtsegs",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "dkon-brtsegs",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 6,
+      "path": "text/esukhia/derge-kangyur/dkon-brtsegs",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 16324773,
+      "checksum_sha256": "158cf440252ff19d2afb30e569bf364cc885664bbc8020d4ce0463ce67f878c9",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "039_དཀོན་བརྩེགས།_ཀ.txt",
+        "040_དཀོན་བརྩེགས།_ཁ.txt",
+        "041_དཀོན་བརྩེགས།_ག.txt",
+        "042_དཀོན་བརྩེགས།_ང.txt",
+        "043_དཀོན་བརྩེགས།_ཅ.txt",
+        "044_དཀོན་བརྩེགས།_ཆ.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

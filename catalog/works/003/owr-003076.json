@@ -1,0 +1,50 @@
+{
+  "id": "owr-003076",
+  "slug": "anonymous-book-of-clement",
+  "title": {
+    "canonical": "Book of Clement",
+    "en": "Book of Clement",
+    "gez": "መጽሐፈ፡ ቀሌምንጦስ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "Maṣḥafa Qalemǝnṭos"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT1957Mashaf",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1957Mashaf.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT1957Mashaf.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1957Mashaf.xml",
+      "size_bytes": 16865,
+      "checksum_sha256": "db5f90e9b78079a7befae9a7a081ec72c10c1bedfaef79ef847d3f466796dd6e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

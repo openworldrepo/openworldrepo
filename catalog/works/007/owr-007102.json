@@ -1,0 +1,47 @@
+{
+  "id": "owr-007102",
+  "slug": "friedrich-halm-der-sohn-der-wildnis",
+  "title": {
+    "canonical": "Der Sohn der Wildnis",
+    "de": "Der Sohn der Wildnis"
+  },
+  "author": {
+    "canonical": "Friedrich Halm"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.halm-der-sohn-der-wildnis",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/halm-der-sohn-der-wildnis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/halm-der-sohn-der-wildnis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/halm-der-sohn-der-wildnis.xml",
+      "size_bytes": 279705,
+      "checksum_sha256": "b1b47b6cbdf0c134eaa6dc0b2a8266c7464326430a6868b35330bce0560dc342",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Halm: Werke. Herausgegeben und mit einem Lebensbild versehen von Rudolf Fürst, Berlin, Leipzig, Wien, Stuttgart: Deutsches Verlagshaus Bong & Co., [o.J.]."
+    }
+  ]
+}

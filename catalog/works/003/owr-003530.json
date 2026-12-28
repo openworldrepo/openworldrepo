@@ -1,0 +1,46 @@
+{
+  "id": "owr-003530",
+  "slug": "anthony-trollope-can-you-forgive-her",
+  "title": {
+    "canonical": "Can You Forgive Her?"
+  },
+  "author": {
+    "canonical": "Anthony Trollope"
+  },
+  "aliases": [],
+  "author_dates": "1815-1882",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18650_Trollope",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18650_Trollope.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Chapman and Hall",
+      "publication_year": "1865",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18650_Trollope.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18650_Trollope.xml",
+      "size_bytes": 1855186,
+      "checksum_sha256": "8b2036c70b882653d2ae3e3d4542d91e11b4d05924baa5c0ccddb90fbcf31799",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Chapman and Hall, 1865"
+    }
+  ]
+}

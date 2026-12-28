@@ -1,0 +1,47 @@
+{
+  "id": "owr-004810",
+  "slug": "pedro-calderon-de-la-barca-la-serpiente-de-metal",
+  "title": {
+    "canonical": "La serpiente de metal",
+    "es": "La serpiente de metal"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-serpiente-de-metal",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-serpiente-de-metal.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-serpiente-de-metal.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-serpiente-de-metal.xml",
+      "size_bytes": 182305,
+      "checksum_sha256": "4c85488f9daa16f6e5449209b9a2da3073f3548003399931e87fdffcb33f2116",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Luis Galván, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2012. 978-3-937734-94-1."
+    }
+  ]
+}

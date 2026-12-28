@@ -1,0 +1,47 @@
+{
+  "id": "owr-007359",
+  "slug": "august-von-platen-berengar",
+  "title": {
+    "canonical": "Berengar",
+    "de": "Berengar"
+  },
+  "author": {
+    "canonical": "August von Platen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.platen-berengar",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/platen-berengar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/platen-berengar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/platen-berengar.xml",
+      "size_bytes": 54472,
+      "checksum_sha256": "0bf9bb3f568bdcf887daffe70e0a62c08a61570156765945303b0253ee2bd675",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August von Platen: Berengar. Comödie in einem Akt. In: Gesammelte Werke des Grafen August von Platen. In fünf Bänden. Dritter Band. Stuttgart und Tübingen: Cotta 1843. S. 125–154."
+    }
+  ]
+}

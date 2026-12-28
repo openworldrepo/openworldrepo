@@ -1,0 +1,47 @@
+{
+  "id": "owr-003608",
+  "slug": "honore-de-balzac-albert-savarus",
+  "title": {
+    "canonical": "Albert Savarus",
+    "fr": "Albert Savarus"
+  },
+  "author": {
+    "canonical": "Honoré de Balzac"
+  },
+  "aliases": [],
+  "author_dates": "1799-1850",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00501_Balzac",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00501_Balzac.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Furne, J.-J. Dubochet et Cie, J. Hetzel et Paulin",
+      "publication_year": "1842",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00501_Balzac.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00501_Balzac.xml",
+      "size_bytes": 261137,
+      "checksum_sha256": "9f998280b128add5cc85c97b77636f8859fe89d87403d7090b3359b1f833351b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Furne, J.-J. Dubochet et Cie, J. Hetzel et Paulin, Paris, 1842"
+    }
+  ]
+}

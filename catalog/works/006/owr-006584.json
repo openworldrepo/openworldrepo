@@ -1,0 +1,46 @@
+{
+  "id": "owr-006584",
+  "slug": "jean-baptiste-rousseau-jason-ou-la-toison-d-or",
+  "title": {
+    "canonical": "Jason, ou La Toison d'or",
+    "fr": "Jason, ou La Toison d'or"
+  },
+  "author": {
+    "canonical": "Jean Baptiste Rousseau"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rousseaujb-jason",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rousseaujb-jason.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rousseaujb-jason.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rousseaujb-jason.xml",
+      "size_bytes": 99180,
+      "checksum_sha256": "79fcf4b063dc6a0b6447c50e29fab35086cc16241cbf3be7f93c9e638e281704",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

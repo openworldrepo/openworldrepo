@@ -1,0 +1,47 @@
+{
+  "id": "owr-004801",
+  "slug": "pedro-calderon-de-la-barca-la-primer-flor-del-carmelo",
+  "title": {
+    "canonical": "La primer flor del Carmelo",
+    "es": "La primer flor del Carmelo"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-primer-flor-del-carmelo",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-primer-flor-del-carmelo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-primer-flor-del-carmelo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-primer-flor-del-carmelo.xml",
+      "size_bytes": 139110,
+      "checksum_sha256": "345c7de2fbbddf756c8c54e920415098a3d6fe844e0250c1edc1979d66eb1071",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto crítico preparado por Fernando Plata Parga procedente de la edición Calderón de la Barca, Pedro, La primer flor del Carmelo, Fernando Plata Parga, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 1998. 3-931887-46-4."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-003536",
+  "slug": "laurence-oliphant-piccadilly",
+  "title": {
+    "canonical": "Piccadilly"
+  },
+  "author": {
+    "canonical": "Laurence Oliphant"
+  },
+  "aliases": [],
+  "author_dates": "1829-1888",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18700_Oliphant",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18700_Oliphant.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "William Blackwood and sons",
+      "publication_year": "1870",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18700_Oliphant.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18700_Oliphant.xml",
+      "size_bytes": 512004,
+      "checksum_sha256": "de4c0c498825e73f8896552a3d60cefa42d0159e3bf3f6015a0d131a5846f729",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "William Blackwood and sons, 1870"
+    }
+  ]
+}

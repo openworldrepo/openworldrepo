@@ -1,0 +1,47 @@
+{
+  "id": "owr-003743",
+  "slug": "wohl-stefania-aranyfust",
+  "title": {
+    "canonical": "Aranyfüst",
+    "hu": "Aranyfüst"
+  },
+  "author": {
+    "canonical": "Wohl Stefánia"
+  },
+  "aliases": [],
+  "author_dates": "1848-1889",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU07729",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07729.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Franklin Társulat",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/eltec/hun/HU07729.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07729.xml",
+      "size_bytes": 938723,
+      "checksum_sha256": "0c83d5fa0e3174db4f0c8c3e071f96b36d14786a6b58413eba857a12129b40e3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franklin Társulat, Budapest, 1907"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "owr-007878",
+  "slug": "alexander-ostrovsky-the-last-sacrifice",
+  "title": {
+    "canonical": "The Last Sacrifice",
+    "ru": "Последняя жертва",
+    "en": "The Last Sacrifice"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Poslednyaya zhertva"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-poslednyaya-zhertva",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-poslednyaya-zhertva.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-poslednyaya-zhertva.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-poslednyaya-zhertva.xml",
+      "size_bytes": 437720,
+      "checksum_sha256": "6d36545d9d1229170c951ee705a4d52be74bec46e77c6c843b254a52c76c56e5",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Москва, ГИХЛ, 1960, Собрание сочинений в десяти томах, т. 7"
+    }
+  ]
+}

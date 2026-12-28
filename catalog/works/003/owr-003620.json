@@ -1,0 +1,47 @@
+{
+  "id": "owr-003620",
+  "slug": "paul-henri-corentin-feval-les-errants-de-la-nuit",
+  "title": {
+    "canonical": "Les Errants de la nuit",
+    "fr": "Les Errants de la nuit"
+  },
+  "author": {
+    "canonical": "Paul Henri Corentin Féval"
+  },
+  "aliases": [],
+  "author_dates": "1816-1887",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA01202_Feval",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01202_Feval.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "V. Palmé",
+      "publication_year": "1880",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA01202_Feval.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01202_Feval.xml",
+      "size_bytes": 660763,
+      "checksum_sha256": "fcd3516225b01e952efb359139b553b6e582353ff32956dd829a6ddf5eb1b5ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "V. Palmé, Paris, 1880"
+    }
+  ]
+}

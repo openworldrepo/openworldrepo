@@ -1,0 +1,51 @@
+{
+  "id": "owr-007906",
+  "slug": "kozma-prutkov-fantasy",
+  "title": {
+    "canonical": "Fantasy",
+    "ru": "Фантазия",
+    "en": "Fantasy"
+  },
+  "author": {
+    "canonical": "Kozma Prutkov",
+    "ru": "Козьма Прутков"
+  },
+  "aliases": [
+    "Fantaziya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.prutkov-fantaziya",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/prutkov-fantaziya.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/prutkov-fantaziya.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/prutkov-fantaziya.xml",
+      "size_bytes": 122328,
+      "checksum_sha256": "67961ac8262002c1cf7ae7bce05e9c1a6b5261130f12aad2df8da0e973504f94",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Сочинения Козьмы Пруткова. — М.: Художественная литература, 1976."
+    }
+  ]
+}

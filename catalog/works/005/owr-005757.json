@@ -1,0 +1,46 @@
+{
+  "id": "owr-005757",
+  "slug": "barthelemy-christophe-fagan-la-pupille",
+  "title": {
+    "canonical": "La Pupille",
+    "fr": "La Pupille"
+  },
+  "author": {
+    "canonical": "Barthélemy-Christophe Fagan"
+  },
+  "aliases": [],
+  "author_dates": "1702-1755",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.fagan-pupille",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/fagan-pupille.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/fagan-pupille.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/fagan-pupille.xml",
+      "size_bytes": 108459,
+      "checksum_sha256": "a65192dd24f1539356ac6dc35be5e77e50c6060721a43c73d2d1bdf0742a9155",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

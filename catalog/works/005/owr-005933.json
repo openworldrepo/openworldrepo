@@ -1,0 +1,46 @@
+{
+  "id": "owr-005933",
+  "slug": "thomas-simon-gueullette-deuxieme-parade-farce",
+  "title": {
+    "canonical": "Deuxième Parade, Farce.",
+    "fr": "Deuxième Parade, Farce."
+  },
+  "author": {
+    "canonical": "Thomas-Simon Gueullette"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.gueullette-parade-2",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gueullette-parade-2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/gueullette-parade-2.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gueullette-parade-2.xml",
+      "size_bytes": 159518,
+      "checksum_sha256": "59c313abf026d6b7f89aa5aba26648ecc87a09cf5dbef72be7e02b52e4f52fba",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

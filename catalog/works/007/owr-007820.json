@@ -1,0 +1,51 @@
+{
+  "id": "owr-007820",
+  "slug": "yakov-knyazhnin-the-boaster",
+  "title": {
+    "canonical": "The Boaster",
+    "ru": "Хвастун",
+    "en": "The Boaster"
+  },
+  "author": {
+    "canonical": "Yakov Knyazhnin",
+    "ru": "Яков Борисович Княжнин"
+  },
+  "aliases": [
+    "Khvastun"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.knyazhnin-hvastun",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-hvastun.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/knyazhnin-hvastun.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-hvastun.xml",
+      "size_bytes": 323279,
+      "checksum_sha256": "ef8c88b3b8ccef956ea19172de279e6c4a6fa29f992856cf9486f2cafc9112cf",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Я.Б. Княжнин. Хвастун // Княжнин Я.Б. Избранные произведения. Л.: Советский писатель, 1961. С. 305–427. (Библиотека поэта; Большая серия)."
+    }
+  ]
+}

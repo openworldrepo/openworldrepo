@@ -1,0 +1,46 @@
+{
+  "id": "owr-005479",
+  "slug": "georges-courteline-cochon-de-cocher",
+  "title": {
+    "canonical": "Cochon de Cocher !",
+    "fr": "Cochon de Cocher !"
+  },
+  "author": {
+    "canonical": "Georges Courteline"
+  },
+  "aliases": [],
+  "author_dates": "1858-1929",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.courteline-cochon-de-cocher",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-cochon-de-cocher.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/courteline-cochon-de-cocher.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-cochon-de-cocher.xml",
+      "size_bytes": 9834,
+      "checksum_sha256": "995ca9a54a64ddf8fe6bb6067e7494e0c23f5f7b93cdb4613514894f989d93a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

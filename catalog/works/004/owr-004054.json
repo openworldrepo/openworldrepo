@@ -1,0 +1,47 @@
+{
+  "id": "owr-004054",
+  "slug": "manuel-maria-rodrigues-a-rosa-do-adro",
+  "title": {
+    "canonical": "A Rosa do Adro",
+    "pt": "A Rosa do Adro"
+  },
+  "author": {
+    "canonical": "Manuel Maria Rodrigues"
+  },
+  "aliases": [],
+  "author_dates": "1847-1899",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0025_ManMRod_Rosa",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0025_ManMRod_Rosa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1870",
+      "volumes": null,
+      "path": "text/eltec/por/POR0025_ManMRod_Rosa.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0025_ManMRod_Rosa.xml",
+      "size_bytes": 368863,
+      "checksum_sha256": "d5365ffd2d123ffc445ceb2b08e109e71b642bc02ca35baf9325beb20614a600",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1870"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007036",
+  "slug": "johann-wolfgang-goethe-proserpina",
+  "title": {
+    "canonical": "Proserpina",
+    "de": "Proserpina"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-proserpina",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-proserpina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-proserpina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-proserpina.xml",
+      "size_bytes": 12932,
+      "checksum_sha256": "4f5478dc5aaf8e9a994b8571fba9e6cd310ff08b8e2e013ec744347c20b853ce",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff."
+    }
+  ]
+}

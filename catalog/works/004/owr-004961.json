@@ -1,0 +1,46 @@
+{
+  "id": "owr-004961",
+  "slug": "abbe-d-aubignac-la-pucelle-d-orleans",
+  "title": {
+    "canonical": "La Pucelle d'Orléans",
+    "fr": "La Pucelle d'Orléans"
+  },
+  "author": {
+    "canonical": "Abbé d' Aubignac"
+  },
+  "aliases": [],
+  "author_dates": "1604-1676",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.aubignac-pucelle-prose",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/aubignac-pucelle-prose.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/aubignac-pucelle-prose.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/aubignac-pucelle-prose.xml",
+      "size_bytes": 164318,
+      "checksum_sha256": "22353891c9e93d5cd0e0e16da1fc4196d9c329e4d8b140f8f7a1b5ff891c989d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

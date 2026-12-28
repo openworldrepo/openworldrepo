@@ -1,0 +1,46 @@
+{
+  "id": "owr-005794",
+  "slug": "georges-feydeau-un-coup-de-tete-2",
+  "title": {
+    "canonical": "Un Coup de Tête",
+    "fr": "Un Coup de Tête"
+  },
+  "author": {
+    "canonical": "Georges Feydeau"
+  },
+  "aliases": [],
+  "author_dates": "1862-1921",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.feydeau-un-coup-de-tete",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/feydeau-un-coup-de-tete.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/feydeau-un-coup-de-tete.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/feydeau-un-coup-de-tete.xml",
+      "size_bytes": 11378,
+      "checksum_sha256": "13f3f770afe629c104e4973a3ed4214eba69f03a0bc983c0e17c2a95a79b6d2c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

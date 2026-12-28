@@ -1,0 +1,47 @@
+{
+  "id": "owr-006864",
+  "slug": "jens-baggesen-der-vollendete-faust-oder-romanien-in-jauer",
+  "title": {
+    "canonical": "Der vollendete Faust oder Romanien in Jauer",
+    "de": "Der vollendete Faust oder Romanien in Jauer"
+  },
+  "author": {
+    "canonical": "Jens Baggesen"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.baggesen-der-vollendete-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/baggesen-der-vollendete-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/baggesen-der-vollendete-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/baggesen-der-vollendete-faust.xml",
+      "size_bytes": 824055,
+      "checksum_sha256": "fbe543270a1e7e5363410c1ff47f98acc0b04ed603f1576d7eac734f46b81f5f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Baggesen, Jens: Der vollendete Faust oder Romanien in Jauer. Jens Baggesen's Poetische Werke in deutscher Sprache, Bd. 3, Leipzig: Brockhaus, 1836 [Nachdruck: Bern, Frankfurt am Main, New York: Peter Lang, 1985]."
+    }
+  ]
+}

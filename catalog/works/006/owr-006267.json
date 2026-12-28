@@ -1,0 +1,46 @@
+{
+  "id": "owr-006267",
+  "slug": "moliere-don-garcie-de-navarre",
+  "title": {
+    "canonical": "Don Garcie de Navarre",
+    "fr": "Don Garcie de Navarre"
+  },
+  "author": {
+    "canonical": "Molière"
+  },
+  "aliases": [],
+  "author_dates": "1622-1673",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moliere-dom-garcie-de-navarre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-dom-garcie-de-navarre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moliere-dom-garcie-de-navarre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-dom-garcie-de-navarre.xml",
+      "size_bytes": 206474,
+      "checksum_sha256": "e5d9f39f9338a0e1dd09fc50a1caaf88b7b4e82b90a3bf6358a2334996f8bbe3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-002487",
+  "slug": "narsai-the-homilies-of-mar-narsai-on-the-martyrs",
+  "title": {
+    "canonical": "The Homilies of Mar Narsai: On the Martyrs",
+    "en": "The Homilies of Mar Narsai: On the Martyrs",
+    "syr": "ܥܲܠ ܣܵܗ̈ܕܹܿܐ"
+  },
+  "author": {
+    "canonical": "Narsai"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "biography",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-69",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/69.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Alphonse Mingana",
+      "publisher": "Typis Fratrum Prædicatorum",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/69.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/69.xml",
+      "size_bytes": 47628,
+      "checksum_sha256": "2b4d86ec993e67ea7b6f9f8e0f7850a8c60f88f0a1b2dc6716aa6649ef4baafc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Narsai doctoris Syri homiliæ et carmina"
+    }
+  ]
+}

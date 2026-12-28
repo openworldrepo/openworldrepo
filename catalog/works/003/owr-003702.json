@@ -1,0 +1,47 @@
+{
+  "id": "owr-003702",
+  "slug": "vachott-sandorne-deru-es-boru",
+  "title": {
+    "canonical": "Derű és ború",
+    "hu": "Derű és ború"
+  },
+  "author": {
+    "canonical": "Vachott Sándorné"
+  },
+  "aliases": [],
+  "author_dates": "1828-1896",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00011",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00011.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Müller Gyula Bizománya",
+      "publication_year": "1854",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00011.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00011.xml",
+      "size_bytes": 607732,
+      "checksum_sha256": "8428f34e672f2f4cde396c772c82ba4ccca105977e50ddc5f480596ea3b79261",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Müller Gyula Bizománya, Pest, 1854"
+    }
+  ]
+}

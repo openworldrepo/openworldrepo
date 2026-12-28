@@ -1,0 +1,47 @@
+{
+  "id": "owr-004318",
+  "slug": "josip-stritar-sodnikovi",
+  "title": {
+    "canonical": "Sodnikovi",
+    "sl": "Sodnikovi"
+  },
+  "author": {
+    "canonical": "Josip Stritar"
+  },
+  "aliases": [],
+  "author_dates": "1836-1923",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV10024",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10024.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1875",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV10024.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10024.xml",
+      "size_bytes": 339716,
+      "checksum_sha256": "d9b545f0d069c1d04a6bcd8ce3b6604b943a6d3494d74d8d4dfbe77b76363026",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1875"
+    }
+  ]
+}

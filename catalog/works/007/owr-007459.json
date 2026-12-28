@@ -1,0 +1,47 @@
+{
+  "id": "owr-007459",
+  "slug": "arthur-schnitzler-komodie-der-verfuhrung",
+  "title": {
+    "canonical": "Komödie der Verführung",
+    "de": "Komödie der Verführung"
+  },
+  "author": {
+    "canonical": "Arthur Schnitzler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schnitzler-komoedie-der-verfuehrung",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-komoedie-der-verfuehrung.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schnitzler-komoedie-der-verfuehrung.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-komoedie-der-verfuehrung.xml",
+      "size_bytes": 502500,
+      "checksum_sha256": "85e2535416276bfeac34d68b31c87ff674ca754f5702b7ac7610a292ec17cfce",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arthur Schnitzler: Komödie der Verführung in drei Akten. Berlin: S. Fischer 1924. (S. 5–264.)"
+    }
+  ]
+}

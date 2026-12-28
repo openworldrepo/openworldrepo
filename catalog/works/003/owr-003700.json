@@ -1,0 +1,47 @@
+{
+  "id": "owr-003700",
+  "slug": "georges-darien-le-voleur",
+  "title": {
+    "canonical": "Le Voleur",
+    "fr": "Le Voleur"
+  },
+  "author": {
+    "canonical": "Georges Darien"
+  },
+  "aliases": [],
+  "author_dates": "1862-1921",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA07501_Darien",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07501_Darien.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "P.-V. Stock",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA07501_Darien.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07501_Darien.xml",
+      "size_bytes": 868348,
+      "checksum_sha256": "b8c955d59d5351ec82165e4d419a49864b32cc3661fe710e6b5d40a6388ae239",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.-V. Stock, Paris, 1898"
+    }
+  ]
+}

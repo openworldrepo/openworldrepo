@@ -1,0 +1,46 @@
+{
+  "id": "owr-006729",
+  "slug": "francois-tristan-l-hermite-la-mort-de-seneque",
+  "title": {
+    "canonical": "La Mort de Sénèque",
+    "fr": "La Mort de Sénèque"
+  },
+  "author": {
+    "canonical": "François Tristan l'Hermite"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.tristan-mort-seneque",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/tristan-mort-seneque.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/tristan-mort-seneque.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/tristan-mort-seneque.xml",
+      "size_bytes": 220573,
+      "checksum_sha256": "fc6490976b6c2e0f3090443e18d9ccab96bd29396777301abb77f8c94acf8560",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

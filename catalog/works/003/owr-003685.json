@@ -1,0 +1,47 @@
+{
+  "id": "owr-003685",
+  "slug": "hugues-rebell-les-nuits-chaudes-du-cap-francais",
+  "title": {
+    "canonical": "Les Nuits chaudes du Cap français",
+    "fr": "Les Nuits chaudes du Cap français"
+  },
+  "author": {
+    "canonical": "Hugues Rebell"
+  },
+  "aliases": [],
+  "author_dates": "1867-1905",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA06001_Rebell",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06001_Rebell.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "éditions de la Plume",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA06001_Rebell.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06001_Rebell.xml",
+      "size_bytes": 333873,
+      "checksum_sha256": "e51ef30da69d0b56b824a07915d7d34880ad05533e76207ce419df31d685553a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "éditions de la Plume, Paris, 1918"
+    }
+  ]
+}

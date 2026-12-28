@@ -1,0 +1,47 @@
+{
+  "id": "owr-007608",
+  "slug": "balassi-balint-szep-magyar-komedia",
+  "title": {
+    "canonical": "Szép magyar komédia",
+    "hu": "Szép magyar komédia"
+  },
+  "author": {
+    "canonical": "Balassi Bálint"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.balassi-szep-magyar-komedia",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/balassi-szep-magyar-komedia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/balassi-szep-magyar-komedia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/balassi-szep-magyar-komedia.xml",
+      "size_bytes": 135247,
+      "checksum_sha256": "f3d4c40c4730bb04936151add1aefbe787310653e79d3351a712c41344134f8f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szép magyar komédia Gyarmati Balassi Bálint Q379599 1990 Budapest Szépirodalmi Könyvkiadó ISBN 963 15 4129 0"
+    }
+  ]
+}

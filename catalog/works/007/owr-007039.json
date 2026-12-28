@@ -1,0 +1,47 @@
+{
+  "id": "owr-007039",
+  "slug": "johann-wolfgang-goethe-torquato-tasso",
+  "title": {
+    "canonical": "Torquato Tasso",
+    "de": "Torquato Tasso"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-torquato-tasso",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-torquato-tasso.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-torquato-tasso.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-torquato-tasso.xml",
+      "size_bytes": 281711,
+      "checksum_sha256": "7744c08dcc11b93cec88d6c99e4519d8757749913d0680e4bf4c61c09f2e38ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Torquato Tasso. Ein Schauspiel. In: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band V: Dramatische Dichtungen. Dritter Band. Textkritisch durchgesehen und mit Anmerkungen versehen von Josef Kunz. Vierte Auflage. Hamburg: Wegner 1960, S. 73–167."
+    }
+  ]
+}

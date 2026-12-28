@@ -1,0 +1,46 @@
+{
+  "id": "owr-003555",
+  "slug": "ward-humphry-mrs-robert-elsmere",
+  "title": {
+    "canonical": "Robert Elsmere"
+  },
+  "author": {
+    "canonical": "Ward, Humphry, Mrs."
+  },
+  "aliases": [],
+  "author_dates": "1851-1920",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18880_Ward",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18880_Ward.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Macmillan and co",
+      "publication_year": "1888",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18880_Ward.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18880_Ward.xml",
+      "size_bytes": 1798332,
+      "checksum_sha256": "446af23dd029cccfbafc448a1ce5d77d8b319bda59cac9f739ecdd1f3adf44f5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Macmillan and co, 1888"
+    }
+  ]
+}

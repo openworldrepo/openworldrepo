@@ -1,0 +1,63 @@
+{
+  "id": "owr-003300",
+  "slug": "old-testament-zacharias-bohairic",
+  "title": {
+    "canonical": "Zacharias (Bohairic)",
+    "en": "Zacharias (Bohairic)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.ot.38-zacharias",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.ot/38-zacharias",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "size_bytes": 524604,
+      "checksum_sha256": "7ff4f3e17975a6093ac3eda69eeac49ff6c34f64989a27f7a00acc5f1ac396c0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "38_Zacharias_01.xml",
+        "38_Zacharias_02.xml",
+        "38_Zacharias_03.xml",
+        "38_Zacharias_04.xml",
+        "38_Zacharias_05.xml",
+        "38_Zacharias_06.xml",
+        "38_Zacharias_07.xml",
+        "38_Zacharias_08.xml",
+        "38_Zacharias_09.xml",
+        "38_Zacharias_10.xml",
+        "38_Zacharias_11.xml",
+        "38_Zacharias_12.xml",
+        "38_Zacharias_13.xml",
+        "38_Zacharias_14.xml"
+      ]
+    }
+  ]
+}

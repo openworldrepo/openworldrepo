@@ -1,0 +1,47 @@
+{
+  "id": "owr-007104",
+  "slug": "otto-erich-hartleben-hanna-jagert",
+  "title": {
+    "canonical": "Hanna Jagert",
+    "de": "Hanna Jagert"
+  },
+  "author": {
+    "canonical": "Otto Erich Hartleben"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hartleben-hanna-jagert",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hartleben-hanna-jagert.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hartleben-hanna-jagert.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hartleben-hanna-jagert.xml",
+      "size_bytes": 241476,
+      "checksum_sha256": "418b72da4f171bd2705c8f657c1cca81a52b3b4fe57ebb0d8675c363076a1f14",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Erich Hartleben: Ausgewählte Werke in drei Bänden. Auswahl und Einleitung von Franz Ferdinand Heitmüller, Berlin: S. Fischer Verlag, 1913."
+    }
+  ]
+}

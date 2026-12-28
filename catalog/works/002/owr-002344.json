@@ -1,0 +1,52 @@
+{
+  "id": "owr-002344",
+  "slug": "deng-xi-deng-xizi",
+  "title": {
+    "canonical": "Deng Xizi",
+    "en": "Deng Xizi",
+    "lzh": "鄧析子"
+  },
+  "author": {
+    "canonical": "Deng Xi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -6,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3c0003",
+      "upstream_version": "45e4cf7",
+      "upstream_url": "https://github.com/kanripo/KR3c0003/tree/45e4cf7738bd1011281a04aad8a1269f5a6ba237",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3c0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3c0003/45e4cf7738bd1011281a04aad8a1269f5a6ba237",
+      "size_bytes": 13481,
+      "checksum_sha256": "1aae2506d0acda975b1a8eac4162d9eeb24809a220c6d40319a7c45a0458fc0f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3c0003_000.txt",
+        "KR3c0003_001.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

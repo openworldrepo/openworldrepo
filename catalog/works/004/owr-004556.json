@@ -1,0 +1,47 @@
+{
+  "id": "owr-004556",
+  "slug": "sophie-elkan-john-hall",
+  "title": {
+    "canonical": "John Hall",
+    "sv": "John Hall"
+  },
+  "author": {
+    "canonical": "Sophie Elkan"
+  },
+  "aliases": [],
+  "author_dates": "1853-1921",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SWE1662766_Elkan",
+      "upstream_version": "eef89d9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-swe/blob/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE1662766_Elkan.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": "Albert Bonniers förlag, Stockholm 1899.",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/swe/SWE1662766_Elkan.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-swe/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE1662766_Elkan.xml",
+      "size_bytes": 805867,
+      "checksum_sha256": "6213580c3d7326852bec4e1a5a2ac97acb93e37de42894b6b890f95a73a525fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Albert Bonniers förlag, Stockholm 1899., 1899."
+    }
+  ]
+}

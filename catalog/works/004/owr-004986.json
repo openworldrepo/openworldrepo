@@ -1,0 +1,46 @@
+{
+  "id": "owr-004986",
+  "slug": "marie-anne-barbier-le-faucon",
+  "title": {
+    "canonical": "Le Faucon",
+    "fr": "Le Faucon"
+  },
+  "author": {
+    "canonical": "Marie-Anne Barbier"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.barbier-faucon",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/barbier-faucon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/barbier-faucon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/barbier-faucon.xml",
+      "size_bytes": 87996,
+      "checksum_sha256": "ac002fe16c404f4c199e7adbd6dcd8ba58306e1fb264b476d2ffec54bb4bfc0b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

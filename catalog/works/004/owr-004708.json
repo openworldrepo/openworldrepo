@@ -1,0 +1,47 @@
+{
+  "id": "owr-004708",
+  "slug": "pedro-calderon-de-la-barca-el-conde-lucanor",
+  "title": {
+    "canonical": "El conde Lucanor",
+    "es": "El conde Lucanor"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-conde-lucanor",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-conde-lucanor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-conde-lucanor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-conde-lucanor.xml",
+      "size_bytes": 330578,
+      "checksum_sha256": "836619fd9f468597acedbef21f11f4aa30e8b6b92ec776f7eeced98756a5751d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, El conde Lucanor. En: Comedias, 4. Dirección de Luis Iglesias Feijoo y Sebastian Neumeister. Madrid: Fundación José Antonio de Castro, 2010. 978-84-96452-89-3"
+    }
+  ]
+}

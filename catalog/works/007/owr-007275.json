@@ -1,0 +1,47 @@
+{
+  "id": "owr-007275",
+  "slug": "heinrich-lautensack-hahnenkampf",
+  "title": {
+    "canonical": "Hahnenkampf",
+    "de": "Hahnenkampf"
+  },
+  "author": {
+    "canonical": "Heinrich Lautensack"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lautensack-hahnenkampf",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lautensack-hahnenkampf.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lautensack-hahnenkampf.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lautensack-hahnenkampf.xml",
+      "size_bytes": 148471,
+      "checksum_sha256": "ebd3ee72d14d42d403a15f5780b7d1c6631c8e21ccd36b5ed054ebe208f0b6b2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Lautensack: Das verstörte Fest. Gesammelte Werke. Herausgegeben von Wilhelm Lukas Kristl, München: Carl Hanser Verlag, 1966."
+    }
+  ]
+}

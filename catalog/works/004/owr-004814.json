@@ -1,0 +1,47 @@
+{
+  "id": "owr-004814",
+  "slug": "pedro-calderon-de-la-barca-la-universal-redencion",
+  "title": {
+    "canonical": "La universal redención",
+    "es": "La universal redención"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-universal-redencion",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-universal-redencion.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-universal-redencion.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-universal-redencion.xml",
+      "size_bytes": 85211,
+      "checksum_sha256": "7ad6739149d1f086db703c77e67607638aca0d05f1c73483ac924df246cc304f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de M. Roig, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2009. 978-3-937734-55-2."
+    }
+  ]
+}

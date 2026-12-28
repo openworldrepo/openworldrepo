@@ -1,0 +1,47 @@
+{
+  "id": "owr-004147",
+  "slug": "dimitrie-bolintineanu-doritorii-nebuni",
+  "title": {
+    "canonical": "Doritorii nebuni",
+    "ro": "Doritorii nebuni"
+  },
+  "author": {
+    "canonical": "Dimitrie Bolintineanu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM018",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM018.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Minerva",
+      "publication_year": "1984",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM018.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM018.xml",
+      "size_bytes": 430732,
+      "checksum_sha256": "1bdcb7618c6b77ea87eff2fa289217ec7413934f77022e76bdb4f04bc141c4fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Minerva, Bucharest, 1984"
+    }
+  ]
+}

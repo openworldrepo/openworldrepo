@@ -1,0 +1,47 @@
+{
+  "id": "owr-007181",
+  "slug": "august-wilhelm-iffland-das-gewissen",
+  "title": {
+    "canonical": "Das Gewissen",
+    "de": "Das Gewissen"
+  },
+  "author": {
+    "canonical": "August Wilhelm Iffland"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.iffland-das-gewissen",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/iffland-das-gewissen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/iffland-das-gewissen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/iffland-das-gewissen.xml",
+      "size_bytes": 333057,
+      "checksum_sha256": "8da7a08d5574ddcc8ceae2ddb227010d4aa493fbbb4ca5ea38727617e096a39c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August Wilhelm Iffland: Das Gewissen. Ein bürgerliches Trauerspiel in fünf Aufzügen. Leipzig: Göschen 1799. (S. 1–158.)"
+    }
+  ]
+}

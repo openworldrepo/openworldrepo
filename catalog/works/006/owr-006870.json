@@ -1,0 +1,47 @@
+{
+  "id": "owr-006870",
+  "slug": "eduard-von-bauernfeld-grossjahrig",
+  "title": {
+    "canonical": "Großjährig",
+    "de": "Großjährig"
+  },
+  "author": {
+    "canonical": "Eduard von Bauernfeld"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.bauernfeld-grossjaehrig",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/bauernfeld-grossjaehrig.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/bauernfeld-grossjaehrig.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/bauernfeld-grossjaehrig.xml",
+      "size_bytes": 191964,
+      "checksum_sha256": "2c66d53957016bcd420985adfe34f09bfb7f3753064e61ddea2e71d655c6fa8c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Der deutsche Michel, Revolutionskomödien der Achtundvierziger. Herausgegeben von Horst Denkler, Stuttgart: Philipp Reclam jun., 1971 [Universal-Bibliothek Nr. 9300 [6]]."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007694",
+  "slug": "fulvio-testi-l-isola-di-alcina",
+  "title": {
+    "canonical": "L'isola di Alcina",
+    "it": "L'isola di Alcina"
+  },
+  "author": {
+    "canonical": "Fulvio Testi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.testi-isola-alcina",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/testi-isola-alcina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/testi-isola-alcina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/testi-isola-alcina.xml",
+      "size_bytes": 79503,
+      "checksum_sha256": "6d0a74df46f16c520683ee6c9b427b5fcf405d86582426f3027a99a38c08a672",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Testi, Fulvio: Le poesie liriche del conte d. Fulvio Testi divise in quattro parti. Volume 1. Brescia: Venturini, 1822"
+    }
+  ]
+}

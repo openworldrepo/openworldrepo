@@ -1,0 +1,47 @@
+{
+  "id": "owr-007525",
+  "slug": "ludwig-tieck-ritter-blaubart",
+  "title": {
+    "canonical": "Ritter Blaubart",
+    "de": "Ritter Blaubart"
+  },
+  "author": {
+    "canonical": "Ludwig Tieck"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.tieck-ritter-blaubart",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-ritter-blaubart.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/tieck-ritter-blaubart.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-ritter-blaubart.xml",
+      "size_bytes": 252432,
+      "checksum_sha256": "5d4fd5e435fba90a2d0d37a4b062774dd9436963a583fdd262a16a74ad44048a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ludwig Tieck: Werke in einem Band. Mit einem Nachwort von Richard Alewyn, Hamburg: Hoffmann und Campe, 1967."
+    }
+  ]
+}

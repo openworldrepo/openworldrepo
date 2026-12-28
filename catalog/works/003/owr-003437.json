@@ -1,0 +1,47 @@
+{
+  "id": "owr-003437",
+  "slug": "gottfried-keller-der-grune-heinrich2-zweite-fassung",
+  "title": {
+    "canonical": "Der grüne Heinrich2 [Zweite Fassung]",
+    "de": "Der grüne Heinrich2 [Zweite Fassung]"
+  },
+  "author": {
+    "canonical": "Gottfried Keller"
+  },
+  "aliases": [],
+  "author_dates": "1819-1890",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU036",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU036.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Aufbau",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU036.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU036.xml",
+      "size_bytes": 2076671,
+      "checksum_sha256": "5d7e630df03f4ae53da3b624583b80272956aef2857158e86685f66d91106817",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aufbau, Berlin, 1958–1961"
+    }
+  ]
+}

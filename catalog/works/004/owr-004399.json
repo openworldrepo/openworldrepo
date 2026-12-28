@@ -1,0 +1,47 @@
+{
+  "id": "owr-004399",
+  "slug": "eduardo-lopez-bago-la-buscona",
+  "title": {
+    "canonical": "La buscona",
+    "es": "La buscona"
+  },
+  "author": {
+    "canonical": "Eduardo López Bago"
+  },
+  "aliases": [],
+  "author_dates": "1853-1931",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA3025_LopezBago_LaBuscona",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA3025_LopezBago_LaBuscona.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Juan Muñoz y Cia. Editores",
+      "publication_year": "1885",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA3025_LopezBago_LaBuscona.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA3025_LopezBago_LaBuscona.xml",
+      "size_bytes": 260743,
+      "checksum_sha256": "a39d62c650727134e6fd57e7cb070b7b0c8a7864b406bd03926c9b88fbac1011",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Juan Muñoz y Cia. Editores, Madrid, 1885"
+    }
+  ]
+}

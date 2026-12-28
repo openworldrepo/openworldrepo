@@ -1,0 +1,47 @@
+{
+  "id": "owr-003672",
+  "slug": "rene-bazin-le-ble-qui-leve",
+  "title": {
+    "canonical": "Le blé qui lève",
+    "fr": "Le blé qui lève"
+  },
+  "author": {
+    "canonical": "René Bazin"
+  },
+  "aliases": [],
+  "author_dates": "1853-1932",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA04601_Bazin",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04601_Bazin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Calmann-Lévy",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA04601_Bazin.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04601_Bazin.xml",
+      "size_bytes": 540064,
+      "checksum_sha256": "69183e74e0c46e5cc529a98372abebbdaac7e4f319cb3c061763c204f4971fae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Calmann-Lévy, Paris, 1911"
+    }
+  ]
+}

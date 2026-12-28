@@ -1,0 +1,47 @@
+{
+  "id": "owr-007132",
+  "slug": "heinrich-heine-almansor",
+  "title": {
+    "canonical": "Almansor",
+    "de": "Almansor"
+  },
+  "author": {
+    "canonical": "Heinrich Heine"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.heine-almansor",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heine-almansor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/heine-almansor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heine-almansor.xml",
+      "size_bytes": 161185,
+      "checksum_sha256": "a539af14eaa7758565c581bc8358921d4100b199ef9a623fb212a3af58cac33a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Heine: Werke und Briefe in zehn Bänden. Herausgegeben von Hans Kaufmann, 2. Auflage, Berlin und Weimar: Aufbau, 1972."
+    }
+  ]
+}

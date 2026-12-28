@@ -1,0 +1,47 @@
+{
+  "id": "owr-004215",
+  "slug": "theodor-a-miller-in-jassy",
+  "title": {
+    "canonical": "IN JASSY",
+    "ro": "IN JASSY"
+  },
+  "author": {
+    "canonical": "Theodor A. Miller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM086",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM086.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Tipographia C. Petrescu- G. J. G. Costescu",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM086.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM086.xml",
+      "size_bytes": 231903,
+      "checksum_sha256": "667bb4eaf02f349bc5574be33fa8e3db3449d69abd95942e5c47d2b15b0cc93e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tipographia C. Petrescu- G. J. G. Costescu, Bucharest, 1871"
+    }
+  ]
+}

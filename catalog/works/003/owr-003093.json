@@ -1,0 +1,50 @@
+{
+  "id": "owr-003093",
+  "slug": "old-testament-kings-1-ethiopic-book-of-kings-3",
+  "title": {
+    "canonical": "Kings 1 = (Ethiopic) Book of Kings 3",
+    "en": "Kings 1 = (Ethiopic) Book of Kings 3",
+    "gez": "ነገሥት፡ ሣልሳዊ"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [
+    "Nagaśt śālǝsāwi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT2699Kings",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2699Kings.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT2699Kings.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2699Kings.xml",
+      "size_bytes": 324666,
+      "checksum_sha256": "fef9c37fc664c4ccb3bf5a180a0548b0fa4fd2c67bfa4dc284c5363394ea508a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

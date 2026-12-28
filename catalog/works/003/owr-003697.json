@@ -1,0 +1,47 @@
+{
+  "id": "owr-003697",
+  "slug": "edouard-montagne-les-affames-de-londres",
+  "title": {
+    "canonical": "Les Affamés de Londres",
+    "fr": "Les Affamés de Londres"
+  },
+  "author": {
+    "canonical": "Édouard Montagne"
+  },
+  "aliases": [],
+  "author_dates": "1830-1899",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA07201_Montagne",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07201_Montagne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "L. Frinzine",
+      "publication_year": "1886",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA07201_Montagne.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07201_Montagne.xml",
+      "size_bytes": 548414,
+      "checksum_sha256": "72b7edd0ec29e07cd58693a29527e89e8b38c172a617c61176b718a0949a8055",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "L. Frinzine, Paris, 1886"
+    }
+  ]
+}

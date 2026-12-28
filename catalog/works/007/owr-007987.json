@@ -1,0 +1,45 @@
+{
+  "id": "owr-007987",
+  "slug": "william-shakespeare-the-taming-of-the-shrew",
+  "title": {
+    "canonical": "The Taming of the Shrew"
+  },
+  "author": {
+    "canonical": "William Shakespeare"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "shakedracor.the-taming-of-the-shrew",
+      "upstream_version": "0c2d7bd",
+      "upstream_url": "https://github.com/dracor-org/shakedracor/blob/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/the-taming-of-the-shrew.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Barbara A. Mowat; Paul Werstine",
+      "publisher": "Folger Shakespeare Library",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/shake/the-taming-of-the-shrew.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/shakedracor/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/the-taming-of-the-shrew.xml",
+      "size_bytes": 427328,
+      "checksum_sha256": "6db246506fc31d4d8e9710d5a954d0d92cac089c55f5e1524e177829500ee2ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-3.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

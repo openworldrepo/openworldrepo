@@ -1,0 +1,47 @@
+{
+  "id": "owr-007645",
+  "slug": "jokai-mor-dalma",
+  "title": {
+    "canonical": "Dalma",
+    "hu": "Dalma"
+  },
+  "author": {
+    "canonical": "Jókai Mór"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.jokai-dalma",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-dalma.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/jokai-dalma.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-dalma.xml",
+      "size_bytes": 223823,
+      "checksum_sha256": "033dc20d21feb32b0eb17b49da920be2fb980e0879a732aace1c637abf96e188",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Jókai Mór Összes művei Drámák I. Jókai Mór Q379621 editor Solt Andor Lengyel Dénes Nagy Miklós 1971 Budapest Akadémiai Kiadó"
+    }
+  ]
+}

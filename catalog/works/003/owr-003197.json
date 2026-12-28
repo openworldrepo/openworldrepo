@@ -1,0 +1,54 @@
+{
+  "id": "owr-003197",
+  "slug": "stephen-of-hnes-encomium-on-saint-helias",
+  "title": {
+    "canonical": "Encomium on Saint Helias",
+    "en": "Encomium on Saint Helias"
+  },
+  "author": {
+    "canonical": "Stephen of Hnes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "helias",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/helias/helias_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/helias",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/helias/helias_TEI",
+      "size_bytes": 1026954,
+      "checksum_sha256": "8f06095ea6a3ecc5d3a93a06ec9afafda4be574efbf99613dca978914d260041",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "helias_encomium.xml",
+        "helias_martyrdom_part1.xml",
+        "helias_martyrdom_part2.xml",
+        "helias_martyrdom_part3.xml",
+        "helias_martyrdom_part4.xml",
+        "helias_martyrdom_part5.xml"
+      ]
+    }
+  ]
+}

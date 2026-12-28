@@ -1,0 +1,47 @@
+{
+  "id": "owr-003240",
+  "slug": "shenoute-so-concerning-the-little-place",
+  "title": {
+    "canonical": "So Concerning the Little Place",
+    "en": "So Concerning the Little Place"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.place",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-place/shenoute.place_TEI/shenoute.place.BV277-278.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.place.BV277-278.xml",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-place/shenoute.place_TEI/shenoute.place.BV277-278.xml",
+      "size_bytes": 32773,
+      "checksum_sha256": "9df99ed379617bcadf53041c68e01e924e8e3f5a246da63fd6fab4691ebf6cdc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

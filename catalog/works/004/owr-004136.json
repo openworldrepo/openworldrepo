@@ -1,0 +1,47 @@
+{
+  "id": "owr-004136",
+  "slug": "stefan-stoenescu-corbea-istorie-originala-ilustrata-cu-7-gravuri",
+  "title": {
+    "canonical": "Corbea. Istorie originală ilustrată cu 7 gravuri",
+    "ro": "Corbea. Istorie originală ilustrată cu 7 gravuri"
+  },
+  "author": {
+    "canonical": "Stefan Stoenescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM007",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM007.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA LIBRĂRIEI H. STEINBERG",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM007.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM007.xml",
+      "size_bytes": 221883,
+      "checksum_sha256": "7cade0dd8af81220e570888dda6b913a5e13cc75ea34973f754ecdd8874c0e2e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA LIBRĂRIEI H. STEINBERG, Bucharest, 1892"
+    }
+  ]
+}

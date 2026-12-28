@@ -1,0 +1,47 @@
+{
+  "id": "owr-007159",
+  "slug": "hugo-von-hofmannsthal-der-tod-des-tizian",
+  "title": {
+    "canonical": "Der Tod des Tizian",
+    "de": "Der Tod des Tizian"
+  },
+  "author": {
+    "canonical": "Hugo von Hofmannsthal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hofmannsthal-der-tod-des-tizian",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-der-tod-des-tizian.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hofmannsthal-der-tod-des-tizian.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-der-tod-des-tizian.xml",
+      "size_bytes": 37520,
+      "checksum_sha256": "4f3872d5849345eae48d9ef2ebd61a61e43f2f8eca1265b1bc7799bca69fa3cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hugo von Hofmannsthal: Gesammelte Werke in zehn Einzelbänden. Band 1: Gedichte, Dramen, Band 2–5: Dramen, Herausgegeben von Bernd Schoeller in Beratung mit Rudolf Hirsch, Frankfurt a.M.: S. Fischer, 1979."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-007710",
+  "slug": "stanislaw-dobrzanski-kajcio",
+  "title": {
+    "canonical": "Kajcio",
+    "pl": "Kajcio"
+  },
+  "author": {
+    "canonical": "Stanisław Dobrzański"
+  },
+  "aliases": [],
+  "author_dates": "1847-1880",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "poldracor.dobrzanski-kajcio",
+      "upstream_version": "24ea7d8",
+      "upstream_url": "https://github.com/dracor-org/poldracor/blob/24ea7d846968af62d54043c5eb431da07f64b426/tei/dobrzanski-kajcio.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/pol/dobrzanski-kajcio.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/poldracor/24ea7d846968af62d54043c5eb431da07f64b426/tei/dobrzanski-kajcio.xml",
+      "size_bytes": 74529,
+      "checksum_sha256": "53e6ad3b9f8bf980698feef191da6edeb89210d9fd9e7d51a0136d57303af081",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

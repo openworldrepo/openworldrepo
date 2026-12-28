@@ -1,0 +1,47 @@
+{
+  "id": "owr-004862",
+  "slug": "pedro-calderon-de-la-barca-primero-soy-yo",
+  "title": {
+    "canonical": "Primero soy yo",
+    "es": "Primero soy yo"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.primero-soy-yo",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/primero-soy-yo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/primero-soy-yo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/primero-soy-yo.xml",
+      "size_bytes": 256737,
+      "checksum_sha256": "56d3e897f117902c9f25abd0c0032e06102d1479831ed438cf45b9ea0c68699d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, Primero soy yo. En: Comedias, 6. Dirección de Luis Iglesias Feijoo y José María Viña Liste. Madrid: Fundación José Antonio de Castro, 2010. 978-84-96452-96-1"
+    }
+  ]
+}

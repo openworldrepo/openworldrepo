@@ -1,0 +1,46 @@
+{
+  "id": "owr-005667",
+  "slug": "abraham-dreyfus-la-gifle",
+  "title": {
+    "canonical": "La Gifle",
+    "fr": "La Gifle"
+  },
+  "author": {
+    "canonical": "Abraham Dreyfus"
+  },
+  "aliases": [],
+  "author_dates": "1847-1926",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dreyfus-la-gifle",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dreyfus-la-gifle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dreyfus-la-gifle.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dreyfus-la-gifle.xml",
+      "size_bytes": 107172,
+      "checksum_sha256": "400d730be369826df81d96e6638301c87b00cdb0b5c97d69093cebafa6d79605",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

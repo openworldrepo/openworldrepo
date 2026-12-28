@@ -1,0 +1,47 @@
+{
+  "id": "owr-004260",
+  "slug": "fran-maselj-podlimbarski-potresna-povest",
+  "title": {
+    "canonical": "Potresna povest",
+    "sl": "Potresna povest"
+  },
+  "author": {
+    "canonical": "Fran Maselj Podlimbarski"
+  },
+  "aliases": [],
+  "author_dates": "1852-1917",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00310",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00310.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00310.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00310.xml",
+      "size_bytes": 237314,
+      "checksum_sha256": "3f7ca6d6a7938ec63cc3ae737f5b405527f73bb560c0e1e88a0307e168beec4e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1903"
+    }
+  ]
+}

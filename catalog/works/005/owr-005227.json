@@ -1,0 +1,46 @@
+{
+  "id": "owr-005227",
+  "slug": "william-brunach-le-chateau-yquem",
+  "title": {
+    "canonical": "Le Château-Yquem",
+    "fr": "Le Château-Yquem"
+  },
+  "author": {
+    "canonical": "William Brunach"
+  },
+  "aliases": [],
+  "author_dates": "1832-1907",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.busnach-chateau-yquem",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/busnach-chateau-yquem.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/busnach-chateau-yquem.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/busnach-chateau-yquem.xml",
+      "size_bytes": 76492,
+      "checksum_sha256": "fa435d9c49af9081e2a85988cefa6892563a27e00eb6901f5b3b207e5f503dc7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

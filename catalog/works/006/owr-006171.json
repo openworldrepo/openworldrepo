@@ -1,0 +1,46 @@
+{
+  "id": "owr-006171",
+  "slug": "pierre-de-marivaux-le-prejuge-vaincu",
+  "title": {
+    "canonical": "Le Préjuge Vaincu",
+    "fr": "Le Préjuge Vaincu"
+  },
+  "author": {
+    "canonical": "Pierre de Marivaux"
+  },
+  "aliases": [],
+  "author_dates": "1688-1763",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.marivaux-prejuge-vaincu",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-prejuge-vaincu.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/marivaux-prejuge-vaincu.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-prejuge-vaincu.xml",
+      "size_bytes": 111833,
+      "checksum_sha256": "56293a37507b4626e086de9c518e0cd56deaf1b7dbb2df698133e0a143f80f12",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

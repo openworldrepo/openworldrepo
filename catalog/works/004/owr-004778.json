@@ -1,0 +1,47 @@
+{
+  "id": "owr-004778",
+  "slug": "pedro-calderon-de-la-barca-la-aurora-en-copacabana",
+  "title": {
+    "canonical": "La aurora en Copacabana",
+    "es": "La aurora en Copacabana"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-aurora-en-copacabana",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-aurora-en-copacabana.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-aurora-en-copacabana.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-aurora-en-copacabana.xml",
+      "size_bytes": 322461,
+      "checksum_sha256": "f926f0891dc42d2a5549b7ceb06a242fa0a4f655220326b2ccc068c92f349c7e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de Cuarta parte de Comedias de Don Pedro Calderón de la Barca, Madrid, Por Bernardo de Hervada. A costa de Antonio de la Fuente, 1674. Localización: Base de Datos Teatro Español del Siglo de Oro (TESO). Autorizada por Evangelina Rodríguez Cuadros"
+    }
+  ]
+}

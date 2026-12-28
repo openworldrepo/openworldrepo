@@ -1,0 +1,47 @@
+{
+  "id": "owr-004702",
+  "slug": "pedro-calderon-de-la-barca-el-ano-santo-en-madrid",
+  "title": {
+    "canonical": "El año santo en Madrid",
+    "es": "El año santo en Madrid"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-ano-santo-de-madrid",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-ano-santo-de-madrid.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-ano-santo-de-madrid.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-ano-santo-de-madrid.xml",
+      "size_bytes": 149443,
+      "checksum_sha256": "c3843c953634a34c9eb3e6a53bd396508ccfc88b9fd3ea51b981dcb3b694758d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de I. Arellano y C. Mata, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 2005. 3-937734-18-X"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-007900",
+  "slug": "aleksander-pisarev-a-trip-to-kronstadt",
+  "title": {
+    "canonical": "A Trip to Kronstadt",
+    "ru": "Поездка в Кронштадт",
+    "en": "A Trip to Kronstadt"
+  },
+  "author": {
+    "canonical": "Aleksander Pisarev",
+    "ru": "Александр Иванович Писарев"
+  },
+  "aliases": [
+    "Poezdka v Kronshtadt"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.pisarev-poezdka-v-kronshtadt",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pisarev-poezdka-v-kronshtadt.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/pisarev-poezdka-v-kronshtadt.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pisarev-poezdka-v-kronshtadt.xml",
+      "size_bytes": 177454,
+      "checksum_sha256": "19dcaeea941f356d085b0868741d8bd0dec5ccfc40019b7f348b4ce7dfbaba17",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Стихотворная комедия конца XVIII - начала XI в. Вступительная статья, подготовка текста и примечания М. О. Янковского Серия \"Библиотека поэта\". Большая серия. Второе издание. М.-Л., \"Советский писатель\", 1964"
+    }
+  ]
+}

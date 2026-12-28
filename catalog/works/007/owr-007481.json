@@ -1,0 +1,47 @@
+{
+  "id": "owr-007481",
+  "slug": "julius-von-soden-doktor-faust",
+  "title": {
+    "canonical": "Doktor Faust",
+    "de": "Doktor Faust"
+  },
+  "author": {
+    "canonical": "Julius von Soden"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.soden-doktor-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/soden-doktor-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/soden-doktor-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/soden-doktor-faust.xml",
+      "size_bytes": 313512,
+      "checksum_sha256": "23bb8fbf422455f97d72b81502a2dea5e6677a8e3f90d015d43934f8732ec61e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Soden, Julius von: Doktor Faust. Volksschauspiel in fünf Akten, Neudruck der Originalausgabe von 1797 zu seinem 100. Todestage (13.Juli 1931) mit literargeschichtlicher Einleitung herausgegeben von Dr. Christoph Beck, Neustadt a.d. Aisch: Verlag von Ph. C.W. Schmidt, 1931."
+    }
+  ]
+}

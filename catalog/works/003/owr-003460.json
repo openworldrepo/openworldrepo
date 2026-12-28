@@ -1,0 +1,47 @@
+{
+  "id": "owr-003460",
+  "slug": "theodor-fontane-irrungen-wirrungen",
+  "title": {
+    "canonical": "Irrungen, Wirrungen",
+    "de": "Irrungen, Wirrungen"
+  },
+  "author": {
+    "canonical": "Theodor Fontane"
+  },
+  "aliases": [],
+  "author_dates": "1819-1898",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU059",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU059.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Aufbau",
+      "publication_year": "1973",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU059.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU059.xml",
+      "size_bytes": 400116,
+      "checksum_sha256": "7b8dca1881ca9669f899e110eba1acd5aecb92f4fdbe2c9ac09c64d37efd7683",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aufbau, Berlin, 1973"
+    }
+  ]
+}

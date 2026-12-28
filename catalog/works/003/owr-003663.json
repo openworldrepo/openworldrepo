@@ -1,0 +1,47 @@
+{
+  "id": "owr-003663",
+  "slug": "daniel-stern-nelida",
+  "title": {
+    "canonical": "Nélida",
+    "fr": "Nélida"
+  },
+  "author": {
+    "canonical": "Daniel Stern"
+  },
+  "aliases": [],
+  "author_dates": "1805-1876",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA03802_Stern",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03802_Stern.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "MICHEL LÉVY FRÈRES, LIBRAIRES ÉDITEURS",
+      "publication_year": "1866",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA03802_Stern.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03802_Stern.xml",
+      "size_bytes": 434603,
+      "checksum_sha256": "3c6e2795ecff51517053bbc019bf4b6ac08c0238c066ec389c4bc7c8755719e5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "MICHEL LÉVY FRÈRES, LIBRAIRES ÉDITEURS, Paris, 1866"
+    }
+  ]
+}

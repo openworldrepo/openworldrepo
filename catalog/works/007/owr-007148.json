@@ -1,0 +1,47 @@
+{
+  "id": "owr-007148",
+  "slug": "paul-heyse-don-juan-s-ende",
+  "title": {
+    "canonical": "Don Juan's Ende",
+    "de": "Don Juan's Ende"
+  },
+  "author": {
+    "canonical": "Paul Heyse"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.heyse-don-juans-ende",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heyse-don-juans-ende.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/heyse-don-juans-ende.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heyse-don-juans-ende.xml",
+      "size_bytes": 230851,
+      "checksum_sha256": "0f04aef0650b70317065ff9b4e81473b707434139aa7d2b025367d8f0d3d536e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Heyse: Don Juan's Ende. Trauerspiel in fünf Akten. In: Gesammelte Werke von Paul Heyse. Neue Serie. Elfter Band: Dramen. IV. Berlin: Hertz 1886, S. 275–368."
+    }
+  ]
+}

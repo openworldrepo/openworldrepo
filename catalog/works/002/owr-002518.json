@@ -1,0 +1,49 @@
+{
+  "id": "owr-002518",
+  "slug": "new-testament-the-four-gospels-peshitta-version-gospel-of-matthew",
+  "title": {
+    "canonical": "The Four Gospels (Peshitta Version): Gospel of Matthew",
+    "en": "The Four Gospels (Peshitta Version): Gospel of Matthew",
+    "syr": "ܐܘܢܓܠܝܘܢ ܕܡܬܝ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-100",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/100.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "G. H. Gwilliam; J. Pinkerton; John Gwynn",
+      "publisher": "British and Foreign Bible Society",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/100.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/100.xml",
+      "size_bytes": 295033,
+      "checksum_sha256": "1233556a4bc22bf03185dbf6d1b1f44327498729a9a99da3cb638d17f75cc0db",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The New Testament in Syriac [ ܕܝܬܝܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ]"
+    }
+  ]
+}

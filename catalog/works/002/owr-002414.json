@@ -1,0 +1,87 @@
+{
+  "id": "owr-002414",
+  "slug": "kangyur-collection-of-sutras",
+  "title": {
+    "canonical": "Collection of Sutras",
+    "en": "Collection of Sutras",
+    "bo": "མདོ་སྡེ"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "mdo sde",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "mdo-sde",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 32,
+      "path": "text/esukhia/derge-kangyur/mdo-sde",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 91163319,
+      "checksum_sha256": "e0e9fb3de770ae6f91b84624cba508a4989b911f80a6fce3a205530010361148",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "045_མདོ་སྡེ།_ཀ.txt",
+        "046_མདོ་སྡེ།_ཁ.txt",
+        "047_མདོ་སྡེ།_ག.txt",
+        "048_མདོ་སྡེ།_ང.txt",
+        "049_མདོ་སྡེ།_ཅ.txt",
+        "050_མདོ་སྡེ།_ཆ.txt",
+        "051_མདོ་སྡེ།_ཇ.txt",
+        "052_མདོ་སྡེ།_ཉ.txt",
+        "053_མདོ་སྡེ།_ཏ.txt",
+        "054_མདོ་སྡེ།_ཐ.txt",
+        "055_མདོ་སྡེ།_ད.txt",
+        "056_མདོ་སྡེ།_ན.txt",
+        "057_མདོ་སྡེ།_པ.txt",
+        "058_མདོ་སྡེ།_ཕ.txt",
+        "059_མདོ་སྡེ།_བ.txt",
+        "060_མདོ་སྡེ།_མ.txt",
+        "061_མདོ་སྡེ།_ཙ.txt",
+        "062_མདོ་སྡེ།_ཚ.txt",
+        "063_མདོ་སྡེ།_ཛ.txt",
+        "064_མདོ་སྡེ།_ཝ.txt",
+        "065_མདོ་སྡེ།_ཞ.txt",
+        "066_མདོ་སྡེ།_ཟ.txt",
+        "067_མདོ་སྡེ།_འ.txt",
+        "068_མདོ་སྡེ།_ཡ.txt",
+        "069_མདོ་སྡེ།_ར.txt",
+        "070_མདོ་སྡེ།_ལ.txt",
+        "071_མདོ་སྡེ།_ཤ.txt",
+        "072_མདོ་སྡེ།_ས.txt",
+        "073_མདོ་སྡེ།_ཧ.txt",
+        "074_མདོ་སྡེ།_ཨ.txt",
+        "075_མདོ་སྡེ།_ཨཾ.txt",
+        "076_མདོ་སྡེ།_ཨཱཾཿ.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

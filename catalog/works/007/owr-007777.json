@@ -1,0 +1,50 @@
+{
+  "id": "owr-007777",
+  "slug": "anton-chekhov-tatyana-repina",
+  "title": {
+    "canonical": "Tatyana Repina",
+    "ru": "Татьяна Репина",
+    "en": "Tatyana Repina"
+  },
+  "author": {
+    "canonical": "Anton Chekhov",
+    "ru": "Антон Павлович Чехов",
+    "tr": "Anton Çehov"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.chekhov-tatjana-repina",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-tatjana-repina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/chekhov-tatjana-repina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-tatjana-repina.xml",
+      "size_bytes": 82221,
+      "checksum_sha256": "ac222fae5361b0c7c2706968197a6a87501ad1486746bc9395c3b28d89a14eb3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. П. Чехов. Полное собрание сочинений и писем в 30-ти томах. Сочинения. Том 12. М., \"Наука\", 1986."
+    }
+  ]
+}

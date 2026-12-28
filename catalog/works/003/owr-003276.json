@@ -1,0 +1,47 @@
+{
+  "id": "owr-003276",
+  "slug": "new-testament-jude-bohairic",
+  "title": {
+    "canonical": "Jude (Bohairic)",
+    "en": "Jude (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.26-jude",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI/26_Jude_01.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/26_Jude_01.xml",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI/26_Jude_01.xml",
+      "size_bytes": 56863,
+      "checksum_sha256": "3582ca243e715bec5e87f31c8d23bb0c165d8fd0db3c2326277a67ebd3f1a8c5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

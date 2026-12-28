@@ -1,0 +1,47 @@
+{
+  "id": "owr-004228",
+  "slug": "iosif-vulcan-ranele-natiunii",
+  "title": {
+    "canonical": "Ranele natiunii",
+    "ro": "Ranele natiunii"
+  },
+  "author": {
+    "canonical": "Iosif Vulcan"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM099",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM099.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Tipariul lui Alesandru Kocs, Calea tierei nr. 39",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM099.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM099.xml",
+      "size_bytes": 734091,
+      "checksum_sha256": "5a03030a189976dafd0395427703c3f001bf4be284a5af04f9d82cbc49697d5d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tipariul lui Alesandru Kocs, Calea tierei nr. 39, Budapesta, 1876"
+    }
+  ]
+}

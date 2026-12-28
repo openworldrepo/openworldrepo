@@ -1,0 +1,47 @@
+{
+  "id": "owr-003632",
+  "slug": "theophile-gautier-militona",
+  "title": {
+    "canonical": "Militona",
+    "fr": "Militona"
+  },
+  "author": {
+    "canonical": "Théophile Gautier"
+  },
+  "aliases": [],
+  "author_dates": "1800-1872",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA01701_GautierT",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01701_GautierT.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Hachette",
+      "publication_year": "1860",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA01701_GautierT.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01701_GautierT.xml",
+      "size_bytes": 249914,
+      "checksum_sha256": "eb474a03c977b9c9452bf26a00249caf81e6cc46544be6d7c51930d41de9af0b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hachette, Paris, 1860"
+    }
+  ]
+}

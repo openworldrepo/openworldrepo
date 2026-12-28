@@ -1,0 +1,51 @@
+{
+  "id": "owr-007814",
+  "slug": "nikolai-khmelnitsky-the-chatterbox",
+  "title": {
+    "canonical": "The Chatterbox",
+    "ru": "Говорун",
+    "en": "The Chatterbox"
+  },
+  "author": {
+    "canonical": "Nikolai Khmelnitsky",
+    "ru": "Николай Иванович Хмельницкий"
+  },
+  "aliases": [
+    "Govorun"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.khmelnitsky-govorun",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-govorun.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/khmelnitsky-govorun.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-govorun.xml",
+      "size_bytes": 81345,
+      "checksum_sha256": "2aaf53555c72acc3ab126a9b0a0e612126c19afe5767bf06f57618c0765351bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Серия \"Библиотека поэта\". Большая серия. Второе издание. М.-Л., \"Советский писатель\", 1964"
+    }
+  ]
+}

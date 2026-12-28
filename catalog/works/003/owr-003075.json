@@ -1,0 +1,50 @@
+{
+  "id": "owr-003075",
+  "slug": "anonymous-book-of-mystery",
+  "title": {
+    "canonical": "Book of Mystery",
+    "en": "Book of Mystery",
+    "gez": "መጽሐፈ፡ ምሥጢር"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "Maṣḥafa mǝśṭir"
+  ],
+  "author_dates": null,
+  "author_century": 15,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT1952Mashaf",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1952Mashaf.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT1952Mashaf.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1952Mashaf.xml",
+      "size_bytes": 278816,
+      "checksum_sha256": "3e91e941ac9f919286fe17f9d90ab9b1658ef60246a060796f4eed697b011c3a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

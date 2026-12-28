@@ -1,0 +1,46 @@
+{
+  "id": "owr-005288",
+  "slug": "louis-carrogis-de-carmontelle-l-ecrivain-des-charniers",
+  "title": {
+    "canonical": "L'Ecrivain des Charniers.",
+    "fr": "L'Ecrivain des Charniers."
+  },
+  "author": {
+    "canonical": "Louis Carrogis de Carmontelle"
+  },
+  "aliases": [],
+  "author_dates": "1717-1806",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carmontelle-ecrivain",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-ecrivain.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carmontelle-ecrivain.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-ecrivain.xml",
+      "size_bytes": 96817,
+      "checksum_sha256": "0c41a0ad45503dc6a706d091fca00164b6b12a8d39dd18ae08827ed985d0a18a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

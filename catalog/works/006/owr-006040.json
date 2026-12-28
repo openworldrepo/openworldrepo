@@ -1,0 +1,46 @@
+{
+  "id": "owr-006040",
+  "slug": "antoine-houdar-de-la-motte-scanderberg",
+  "title": {
+    "canonical": "Scanderberg",
+    "fr": "Scanderberg"
+  },
+  "author": {
+    "canonical": "Antoine Houdar de La Motte"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-motte-scanderberg",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-motte-scanderberg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-motte-scanderberg.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-motte-scanderberg.xml",
+      "size_bytes": 107221,
+      "checksum_sha256": "405ffdbe72da61cf37936fa487d31989a7968b59be39ce6f59eb5767b98064e4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

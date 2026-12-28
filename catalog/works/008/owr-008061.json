@@ -1,0 +1,46 @@
+{
+  "id": "owr-008061",
+  "slug": "anna-wahlenberg-pa-vakt",
+  "title": {
+    "canonical": "På vakt",
+    "sv": "På vakt"
+  },
+  "author": {
+    "canonical": "Anna Wahlenberg"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.wahlenberg-pa-vakt",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/wahlenberg-pa-vakt.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/wahlenberg-pa-vakt.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/wahlenberg-pa-vakt.xml",
+      "size_bytes": 350600,
+      "checksum_sha256": "daf9f38338a7df1b59e81cb1233ce1c3e1e0d2f87f56aa1dabab9160942611cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

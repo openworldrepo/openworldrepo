@@ -1,0 +1,47 @@
+{
+  "id": "owr-006816",
+  "slug": "konrad-alberti-im-suff",
+  "title": {
+    "canonical": "Im Suff",
+    "de": "Im Suff"
+  },
+  "author": {
+    "canonical": "Konrad Alberti"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.alberti-im-suff",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/alberti-im-suff.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/alberti-im-suff.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/alberti-im-suff.xml",
+      "size_bytes": 138757,
+      "checksum_sha256": "07264e9cd00915716c340fc85a80020fc3df3f83fd8adce78eadb14df55b5c76",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dramen des deutschen Naturalismus. Nach den Erstausgaben oder den Ausgaben letzter Hand, herausgegeben von Roy C. Cowen, München: Winkler Verlag, 1981."
+    }
+  ]
+}

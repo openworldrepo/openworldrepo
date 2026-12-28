@@ -1,0 +1,46 @@
+{
+  "id": "owr-005998",
+  "slug": "marie-kolb-la-soubrette-de-moliere",
+  "title": {
+    "canonical": "La Soubrette de Molière",
+    "fr": "La Soubrette de Molière"
+  },
+  "author": {
+    "canonical": "Marie Kolb"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.kolb-soubrette-de-moliere",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/kolb-soubrette-de-moliere.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/kolb-soubrette-de-moliere.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/kolb-soubrette-de-moliere.xml",
+      "size_bytes": 12555,
+      "checksum_sha256": "c2af7cc0879e45938fdeca60f23ef79910af5abace364f8a43d4d5e60328b176",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-003542",
+  "slug": "anthony-trollope-harry-heathcote-of-gangoil",
+  "title": {
+    "canonical": "Harry Heathcote of Gangoil"
+  },
+  "author": {
+    "canonical": "Anthony Trollope"
+  },
+  "aliases": [],
+  "author_dates": "1815-1882",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18742_Trollope",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18742_Trollope.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Sampson Low",
+      "publication_year": "1874",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18742_Trollope.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18742_Trollope.xml",
+      "size_bytes": 245885,
+      "checksum_sha256": "114a8eef5e88806cd5c1b62df7b2d8833397ade8360f6f54c946a3e8779eeae3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Sampson Low, 1874"
+    }
+  ]
+}

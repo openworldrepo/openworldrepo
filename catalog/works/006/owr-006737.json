@@ -1,0 +1,46 @@
+{
+  "id": "owr-006737",
+  "slug": "jean-joseph-vade-le-suffisant",
+  "title": {
+    "canonical": "Le Suffisant",
+    "fr": "Le Suffisant"
+  },
+  "author": {
+    "canonical": "Jean-Joseph Vadé"
+  },
+  "aliases": [],
+  "author_dates": "1720-1757",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.vade-le-suffisant",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vade-le-suffisant.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/vade-le-suffisant.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vade-le-suffisant.xml",
+      "size_bytes": 98895,
+      "checksum_sha256": "a4112da055b12f0b9c8c612183f2a32127c551532b2c5ec4269245d20c9b4e7a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

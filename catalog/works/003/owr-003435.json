@@ -1,0 +1,47 @@
+{
+  "id": "owr-003435",
+  "slug": "friedrich-theodor-vischer-auch-einer-1",
+  "title": {
+    "canonical": "Auch Einer 1",
+    "de": "Auch Einer 1"
+  },
+  "author": {
+    "canonical": "Friedrich Theodor Vischer"
+  },
+  "aliases": [],
+  "author_dates": "1807-1887",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU034",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU034.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Hallberger",
+      "publication_year": "1879",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU034.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU034.xml",
+      "size_bytes": 580997,
+      "checksum_sha256": "0180cad0cbd102284e83bb5aa7e5ab04c76d772e457b5d84fa267459a69e026a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hallberger, Stuttgart, 1879"
+    }
+  ]
+}

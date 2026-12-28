@@ -1,0 +1,47 @@
+{
+  "id": "owr-003422",
+  "slug": "fanny-lewald-jenny",
+  "title": {
+    "canonical": "Jenny",
+    "de": "Jenny"
+  },
+  "author": {
+    "canonical": "Fanny Lewald"
+  },
+  "aliases": [],
+  "author_dates": "1811-1889",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU021",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU021.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Otto Janke",
+      "publication_year": "1872",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU021.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU021.xml",
+      "size_bytes": 732550,
+      "checksum_sha256": "89e5bdd75f3527e879f766f925a70c5e994038382c62bc181db960aafab97755",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Janke, 1872"
+    }
+  ]
+}

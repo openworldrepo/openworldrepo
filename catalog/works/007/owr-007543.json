@@ -1,0 +1,47 @@
+{
+  "id": "owr-007543",
+  "slug": "richard-wagner-parsifal",
+  "title": {
+    "canonical": "Parsifal",
+    "de": "Parsifal"
+  },
+  "author": {
+    "canonical": "Richard Wagner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wagner-parsifal",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-parsifal.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wagner-parsifal.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-parsifal.xml",
+      "size_bytes": 135578,
+      "checksum_sha256": "f13eb0cb5ef676fb029ce3916ac693037c73a37da8774b3c57e32b166831f591",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Wagner: Die Musikdramen. Mit einem Vorwort von Joachim Kaiser, Hamburg: Hoffmann und Campe, 1971."
+    }
+  ]
+}

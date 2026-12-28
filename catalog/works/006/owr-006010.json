@@ -1,0 +1,46 @@
+{
+  "id": "owr-006010",
+  "slug": "gautier-de-costes-de-la-calprenede-la-mort-de-mitridate",
+  "title": {
+    "canonical": "La Mort de Mitridate",
+    "fr": "La Mort de Mitridate"
+  },
+  "author": {
+    "canonical": "Gautier de Costes de La Calprenede"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-calprenede-mort-mitrhidate",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-calprenede-mort-mitrhidate.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-calprenede-mort-mitrhidate.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-calprenede-mort-mitrhidate.xml",
+      "size_bytes": 197329,
+      "checksum_sha256": "5930c191a4767f14a9341dffe419f0dfb6d3180c06559ca5a6176139decd87c0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

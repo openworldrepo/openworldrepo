@@ -1,0 +1,46 @@
+{
+  "id": "owr-008027",
+  "slug": "laura-marholm-otteringning",
+  "title": {
+    "canonical": "Otteringning",
+    "sv": "Otteringning"
+  },
+  "author": {
+    "canonical": "Laura Marholm"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.marholm-otteringning",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/marholm-otteringning.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/marholm-otteringning.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/marholm-otteringning.xml",
+      "size_bytes": 56085,
+      "checksum_sha256": "3f5e648fb1e69b740bbfa73007e1ddceafb49e3bc03c1dea286e773ed6dd6dec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

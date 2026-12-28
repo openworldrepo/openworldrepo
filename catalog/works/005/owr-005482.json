@@ -1,0 +1,46 @@
+{
+  "id": "owr-005482",
+  "slug": "georges-courteline-ferme-ta-malle",
+  "title": {
+    "canonical": "Ferme ta Malle !",
+    "fr": "Ferme ta Malle !"
+  },
+  "author": {
+    "canonical": "Georges Courteline"
+  },
+  "aliases": [],
+  "author_dates": "1858-1929",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.courteline-ferme-ta-malle",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-ferme-ta-malle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/courteline-ferme-ta-malle.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-ferme-ta-malle.xml",
+      "size_bytes": 12510,
+      "checksum_sha256": "9fe46dc8ee5561722a7f94eee88b4c76a35b7b57250b21e12cf323f73e6dec85",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003439",
+  "slug": "wilhelm-raabe-der-hungerpastor",
+  "title": {
+    "canonical": "Der Hungerpastor",
+    "de": "Der Hungerpastor"
+  },
+  "author": {
+    "canonical": "Wilhelm Raabe"
+  },
+  "aliases": [],
+  "author_dates": "1831-1910",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU038",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU038.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Aufbau",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU038.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU038.xml",
+      "size_bytes": 1120313,
+      "checksum_sha256": "9909ef87615ef90aac77d66b48bf52931cc818eab58d977f310e211289f5d315",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aufbau, Berlin, 1964–1966"
+    }
+  ]
+}

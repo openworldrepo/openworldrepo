@@ -1,0 +1,47 @@
+{
+  "id": "owr-003385",
+  "slug": "karel-cervinka-rusalka",
+  "title": {
+    "canonical": "Rusalka",
+    "cs": "Rusalka"
+  },
+  "author": {
+    "canonical": "Karel Červinka"
+  },
+  "aliases": [],
+  "author_dates": "1872-1949",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "cs",
+  "languages": [
+    "cs"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "CS0084_1914_Cervinka_Rusalka",
+      "upstream_version": "18c4494",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-cze/blob/18c449461fb2b30ba08512a5ea89afe73b514a09/level1/CS0084_1914_Cervinka_Rusalka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cs",
+      "editor": null,
+      "publisher": "František Topič",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/eltec/cze/CS0084_1914_Cervinka_Rusalka.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-cze/18c449461fb2b30ba08512a5ea89afe73b514a09/level1/CS0084_1914_Cervinka_Rusalka.xml",
+      "size_bytes": 356459,
+      "checksum_sha256": "4b6539be34de1af20387675830abfe982628952baf1623d246068a0fe1dda3fe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "František Topič, Praha, 1914"
+    }
+  ]
+}

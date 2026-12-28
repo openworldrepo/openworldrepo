@@ -1,0 +1,46 @@
+{
+  "id": "owr-006554",
+  "slug": "jean-de-rotrou-la-belle-alphrede",
+  "title": {
+    "canonical": "La Belle Alphrède",
+    "fr": "La Belle Alphrède"
+  },
+  "author": {
+    "canonical": "Jean de Rotrou"
+  },
+  "aliases": [],
+  "author_dates": "1609-1650",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rotrou-belle-alphrede",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-belle-alphrede.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rotrou-belle-alphrede.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-belle-alphrede.xml",
+      "size_bytes": 230354,
+      "checksum_sha256": "aa6c152f260508b3b300a2834b88cb15fa8ae23f8cc43b39470ea3f8ef5deee2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "owr-002406",
+  "slug": "kangyur-perfection-of-wisdom-in-one-hundred-thousand-lines",
+  "title": {
+    "canonical": "Perfection of Wisdom in One Hundred Thousand Lines",
+    "en": "Perfection of Wisdom in One Hundred Thousand Lines",
+    "bo": "འབུམ"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "’bum",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "bum",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 12,
+      "path": "text/esukhia/derge-kangyur/bum",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 41912573,
+      "checksum_sha256": "af2519d54a79479a66471224baa165e103b2ff0f55c65c58d5701132d53e5ffb",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "014_འབུམ།_ཀ.txt",
+        "015_འབུམ།_ཁ.txt",
+        "016_འབུམ།_ག.txt",
+        "017_འབུམ།_ང.txt",
+        "018_འབུམ།_ཅ.txt",
+        "019_འབུམ།_ཆ.txt",
+        "020_འབུམ།_ཇ.txt",
+        "021_འབུམ།_ཉ.txt",
+        "022_འབུམ།_ཏ.txt",
+        "023_འབུམ།_ཐ.txt",
+        "024_འབུམ།_ད.txt",
+        "025_འབུམ།_ན.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

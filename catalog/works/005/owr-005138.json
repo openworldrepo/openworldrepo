@@ -1,0 +1,46 @@
+{
+  "id": "owr-005138",
+  "slug": "edme-billard-demonceau-le-pleureur-malgre-lui",
+  "title": {
+    "canonical": "Le Pleureur Malgré Lui",
+    "fr": "Le Pleureur Malgré Lui"
+  },
+  "author": {
+    "canonical": "Edme Billard-Demonceau"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.billard-pleureur-malgre-lui",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/billard-pleureur-malgre-lui.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/billard-pleureur-malgre-lui.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/billard-pleureur-malgre-lui.xml",
+      "size_bytes": 129871,
+      "checksum_sha256": "b367af66c4cdff09c45e0233ba762616e5c17c7edddacdcf5e3e81686d20472c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

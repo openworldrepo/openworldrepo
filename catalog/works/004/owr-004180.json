@@ -1,0 +1,47 @@
+{
+  "id": "owr-004180",
+  "slug": "v-a-urechia-coliba-mariucai-roman-national",
+  "title": {
+    "canonical": "COLIBA MĂRIUCĂI. Roman naţional",
+    "ro": "COLIBA MĂRIUCĂI. Roman naţional"
+  },
+  "author": {
+    "canonical": "V. A Urechia"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM051",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM051.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Tip. Göbl",
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM051.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM051.xml",
+      "size_bytes": 266634,
+      "checksum_sha256": "d2f03748af83f579a5531250669615fc562f27567bf5110e5ba3bb4396c4187d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tip. Göbl, Bucharest, 1883"
+    }
+  ]
+}

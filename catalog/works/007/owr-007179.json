@@ -1,0 +1,47 @@
+{
+  "id": "owr-007179",
+  "slug": "johann-joseph-von-huber-sapho",
+  "title": {
+    "canonical": "Sapho",
+    "de": "Sapho"
+  },
+  "author": {
+    "canonical": "Johann Joseph von Huber"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.huber-sapho",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/huber-sapho.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/huber-sapho.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/huber-sapho.xml",
+      "size_bytes": 21676,
+      "checksum_sha256": "688b953b4fd4b60c9c52b0ea6ac801ed051cd580d72be7204d1c779e00047876",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "J. J. H. [= Johann Joseph von Huber]: Sapho. Ein Melodrama. In: ders.: Sapho. Ein Melodrama nebst anderen Gedichten. Frankfurt und Leipzig 1793. (S. 3–16.)"
+    }
+  ]
+}

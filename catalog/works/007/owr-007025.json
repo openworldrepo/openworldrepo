@@ -1,0 +1,47 @@
+{
+  "id": "owr-007025",
+  "slug": "johann-wolfgang-goethe-die-naturliche-tochter",
+  "title": {
+    "canonical": "Die natürliche Tochter",
+    "de": "Die natürliche Tochter"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-die-natuerliche-tochter",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-die-natuerliche-tochter.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-die-natuerliche-tochter.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-die-natuerliche-tochter.xml",
+      "size_bytes": 266809,
+      "checksum_sha256": "6ed846a44e89d203f1fce3eee59d4113a52c546c9b725a45fffa1541d44956d1",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Die natürliche Tochter. Trauerspiel. In: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band V: Dramatische Dichtungen. Dritter Band. Textkritisch durchgesehen und mit Anmerkungen versehen von Josef Kunz. Vierte Auflage. Hamburg: Wegner 1960, S. 215–299."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003173",
+  "slug": "anonymous-treatise-on-moonrise-and-moonset",
+  "title": {
+    "canonical": "Treatise on moonrise and moonset",
+    "en": "Treatise on moonrise and moonset"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT7109Moonrise",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/7001-8000/LIT7109Moonrise.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT7109Moonrise.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/7001-8000/LIT7109Moonrise.xml",
+      "size_bytes": 15515,
+      "checksum_sha256": "2e68bd2ad3f54b6db7ff62a19934c8c24464a45a5ba7a7dc6db3117ea9370953",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

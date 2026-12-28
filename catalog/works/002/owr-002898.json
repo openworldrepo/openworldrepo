@@ -1,0 +1,49 @@
+{
+  "id": "owr-002898",
+  "slug": "anonymous-rabbula-corpus-life-of-rabbula",
+  "title": {
+    "canonical": "Rabbula Corpus: Life of Rabbula",
+    "en": "Rabbula Corpus: Life of Rabbula",
+    "syr": "ܢܨ̈ܚܢܘܗܝ ܕܡܪܝ ܪܒܘܠܐ ܐܦܣܩܦܐ ܕܐܘܪܗܝ ܡܕܝܢܬܐ ܒܪܝܟܬܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "biography",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-490",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/490.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Julian Joseph Overbeck",
+      "publisher": "Clarendoniano",
+      "publication_year": "1865",
+      "volumes": null,
+      "path": "text/syriac/490.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/490.xml",
+      "size_bytes": 106271,
+      "checksum_sha256": "1cd54a988b878b34a6ddcf0499f918121e93ddc3d4b2a800ed4bf3b031d9fe05",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Ephraemi Syri, Rabulae episcopi Edesseni, Balaei aliorumque Opera selecta e codicibus syriacis manuscriptis in museo Britannico et bibliotheca Bodleiana asservatis primus"
+    }
+  ]
+}

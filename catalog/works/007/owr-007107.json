@@ -1,0 +1,47 @@
+{
+  "id": "owr-007107",
+  "slug": "carl-hauptmann-der-antiquar",
+  "title": {
+    "canonical": "Der Antiquar",
+    "de": "Der Antiquar"
+  },
+  "author": {
+    "canonical": "Carl Hauptmann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hauptmann-carl-der-antiquar",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-carl-der-antiquar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hauptmann-carl-der-antiquar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-carl-der-antiquar.xml",
+      "size_bytes": 84102,
+      "checksum_sha256": "4b799308c23af9a45a7a529df51784bc9802acedec91a7e7ffa6a3b05d3d20ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Carl Hauptmann: Panspiele. München: Verlag von Georg D.W. Callwey, 1909."
+    }
+  ]
+}

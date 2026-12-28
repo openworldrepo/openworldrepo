@@ -1,0 +1,46 @@
+{
+  "id": "owr-004895",
+  "slug": "alphonse-allais-le-pauvre-bougre-et-le-bon-genie",
+  "title": {
+    "canonical": "Le Pauvre Bougre et le Bon Génie",
+    "fr": "Le Pauvre Bougre et le Bon Génie"
+  },
+  "author": {
+    "canonical": "Alphonse Allais"
+  },
+  "aliases": [],
+  "author_dates": "1854-1905",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.allais-bon-bougre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/allais-bon-bougre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/allais-bon-bougre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/allais-bon-bougre.xml",
+      "size_bytes": 50338,
+      "checksum_sha256": "cb02baabc22642472ba2f4819b6a8355b5bea453751ca3821a6ccd3a7dc7650e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

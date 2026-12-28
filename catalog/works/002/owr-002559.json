@@ -1,0 +1,49 @@
+{
+  "id": "owr-002559",
+  "slug": "new-testament-2-john-peshitta-version",
+  "title": {
+    "canonical": "2 John (Peshitta Version)",
+    "en": "2 John (Peshitta Version)",
+    "syr": "ܐܓܪܬܐ ܕܬܪ̈ܬܝܢ ܕܝܘܚܢܢ ܫܠܝܚܐ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-142",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/142.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "G. H. Gwilliam; J. Pinkerton; John Gwynn",
+      "publisher": "British and Foreign Bible Society",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/142.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/142.xml",
+      "size_bytes": 12178,
+      "checksum_sha256": "052feecfb76460d4e301c70b4a3a14510cd41b57e768d7e3249c93f16f9e1ad7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The New Testament in Syriac [ ܕܝܬܝܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ]"
+    }
+  ]
+}

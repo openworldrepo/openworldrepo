@@ -1,0 +1,46 @@
+{
+  "id": "owr-006425",
+  "slug": "antoine-alexandre-henri-poinsinet-les-fra-maconnes",
+  "title": {
+    "canonical": "Les Fra-Maçonnes",
+    "fr": "Les Fra-Maçonnes"
+  },
+  "author": {
+    "canonical": "Antoine-Alexandre-Henri Poinsinet"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.poinsinet-fra-maconnes",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/poinsinet-fra-maconnes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/poinsinet-fra-maconnes.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/poinsinet-fra-maconnes.xml",
+      "size_bytes": 57334,
+      "checksum_sha256": "5093a6f5e4f668700a890b3109a5f7495962daa3b3d8d564ef0088743114f613",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

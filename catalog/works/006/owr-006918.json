@@ -1,0 +1,47 @@
+{
+  "id": "owr-006918",
+  "slug": "clemens-brentano-die-grundung-prags",
+  "title": {
+    "canonical": "Die Gründung Prags",
+    "de": "Die Gründung Prags"
+  },
+  "author": {
+    "canonical": "Clemens Brentano"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.brentano-die-gruendung-prags",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brentano-die-gruendung-prags.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/brentano-die-gruendung-prags.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brentano-die-gruendung-prags.xml",
+      "size_bytes": 949955,
+      "checksum_sha256": "7d34ebb166e2ac08f2a60fafbb122c6b308a554cf36870b6724f87dba8b15054",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Clemens Brentano: Werke. Herausgegeben von Friedhelm Kemp, Band 1–4, München: Hanser, [1963–1968]."
+    }
+  ]
+}

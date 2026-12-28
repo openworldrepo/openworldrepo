@@ -1,0 +1,47 @@
+{
+  "id": "owr-007339",
+  "slug": "johann-nestroy-eulenspiegel-oder-schabernack-uber-schabernack",
+  "title": {
+    "canonical": "Eulenspiegel oder Schabernack über Schabernack",
+    "de": "Eulenspiegel oder Schabernack über Schabernack"
+  },
+  "author": {
+    "canonical": "Johann Nestroy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.nestroy-eulenspiegel",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-eulenspiegel.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/nestroy-eulenspiegel.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-eulenspiegel.xml",
+      "size_bytes": 237810,
+      "checksum_sha256": "4e8ccf0a86af65544056bb3da15eb40460811b64626cf5da57248626b148dba7",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Nestroy: Gesammelte Werke. Ausgabe in sechs Bänden, Wien: Verlag von Anton Schroll & Co., 1962."
+    }
+  ]
+}

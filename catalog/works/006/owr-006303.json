@@ -1,0 +1,46 @@
+{
+  "id": "owr-006303",
+  "slug": "charles-monselet-l-enfer-des-gens-de-lettres",
+  "title": {
+    "canonical": "L'Enfer des Gens de Lettres",
+    "fr": "L'Enfer des Gens de Lettres"
+  },
+  "author": {
+    "canonical": "Charles Monselet"
+  },
+  "aliases": [],
+  "author_dates": "1825-1888",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.monselet-enfer",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/monselet-enfer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/monselet-enfer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/monselet-enfer.xml",
+      "size_bytes": 106764,
+      "checksum_sha256": "f3636c13a70043b38dfe38f8fa44fbd0a878e75d8c8d8e653c9776f0097839cf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

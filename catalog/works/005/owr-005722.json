@@ -1,0 +1,46 @@
+{
+  "id": "owr-005722",
+  "slug": "alexandre-dumas-don-juan-de-marana",
+  "title": {
+    "canonical": "Don Juan de Marana",
+    "fr": "Don Juan de Marana"
+  },
+  "author": {
+    "canonical": "Alexandre Dumas"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dumas-don-juan",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dumas-don-juan.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dumas-don-juan.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dumas-don-juan.xml",
+      "size_bytes": 344556,
+      "checksum_sha256": "9e91369b4b73c2c49a78ef2d0d59bdba7c198273013c3025bad108902da3ee69",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

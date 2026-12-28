@@ -1,0 +1,47 @@
+{
+  "id": "owr-003413",
+  "slug": "louise-aston-aus-dem-leben-einer-frau",
+  "title": {
+    "canonical": "Aus dem Leben einer Frau",
+    "de": "Aus dem Leben einer Frau"
+  },
+  "author": {
+    "canonical": "Louise Aston"
+  },
+  "aliases": [],
+  "author_dates": "1814-1871",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU012",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU012.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Hoffmann und Campe",
+      "publication_year": "1847",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU012.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU012.xml",
+      "size_bytes": 191838,
+      "checksum_sha256": "fa5b2e1b87e756c9947372d96e3898d05060bba5fe10a4f4ad7dae5fca442457",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hoffmann und Campe, Hamburg, 1847"
+    }
+  ]
+}

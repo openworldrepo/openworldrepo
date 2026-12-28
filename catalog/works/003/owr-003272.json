@@ -1,0 +1,52 @@
+{
+  "id": "owr-003272",
+  "slug": "new-testament-ii-peter-bohairic",
+  "title": {
+    "canonical": "II Peter (Bohairic)",
+    "en": "II Peter (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.22-ii-peter",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/22-ii-peter",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 140177,
+      "checksum_sha256": "4c3204e08d66a2905f850502d32febda7ced7ffbef206b5290d0a051398f84e2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "22_II_Peter_01.xml",
+        "22_II_Peter_02.xml",
+        "22_II_Peter_03.xml"
+      ]
+    }
+  ]
+}

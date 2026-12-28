@@ -1,0 +1,46 @@
+{
+  "id": "owr-006519",
+  "slug": "jean-francois-regnard-les-menechmes-ou-les-jumeaux",
+  "title": {
+    "canonical": "Les Ménechmes, ou Les Jumeaux",
+    "fr": "Les Ménechmes, ou Les Jumeaux"
+  },
+  "author": {
+    "canonical": "Jean-François Regnard"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.regnard-menechmes",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-menechmes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/regnard-menechmes.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-menechmes.xml",
+      "size_bytes": 300369,
+      "checksum_sha256": "cdc086f1f54a533a533edf28f2220f4d0592388217a86d8859c468b4f15c0ca0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

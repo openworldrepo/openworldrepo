@@ -1,0 +1,47 @@
+{
+  "id": "owr-003629",
+  "slug": "judith-gautier-la-soeur-du-soleil-l-usurpateur",
+  "title": {
+    "canonical": "La Sœur du Soleil (L'Usurpateur)",
+    "fr": "La Sœur du Soleil (L'Usurpateur)"
+  },
+  "author": {
+    "canonical": "Judith Gautier"
+  },
+  "aliases": [],
+  "author_dates": "1845-1917",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA01601_GautierJ",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01601_GautierJ.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Dentu",
+      "publication_year": "1887",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA01601_GautierJ.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01601_GautierJ.xml",
+      "size_bytes": 683859,
+      "checksum_sha256": "11dec455c91806cba509e991f6251e7ddc77559a4fbfa33e58f4d8fc5b23a1fd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dentu, Paris, 1887"
+    }
+  ]
+}

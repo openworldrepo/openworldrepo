@@ -1,0 +1,47 @@
+{
+  "id": "owr-007014",
+  "slug": "johann-wilhelm-ludwig-gleim-philotas",
+  "title": {
+    "canonical": "Philotas",
+    "de": "Philotas"
+  },
+  "author": {
+    "canonical": "Johann Wilhelm Ludwig Gleim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gleim-philotas",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gleim-philotas.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gleim-philotas.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gleim-philotas.xml",
+      "size_bytes": 44589,
+      "checksum_sha256": "53c8800dab075b8656938e695f4c028436736bab05dd7000b8530e806b84526e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wilhelm Ludwig Gleim: Philotas. Ein Trauerspiel. Von dem Verfasser der preussischen Kriegeslieder vercificirt. In: Sämtliche Schriften. Neue vermehrte Ausgabe. Dritter Theil. Amsterdam 1767, S. 103–136."
+    }
+  ]
+}

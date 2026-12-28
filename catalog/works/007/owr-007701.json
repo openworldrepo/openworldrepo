@@ -1,0 +1,46 @@
+{
+  "id": "owr-007701",
+  "slug": "franciszek-bohomolec-czary",
+  "title": {
+    "canonical": "Czary",
+    "pl": "Czary"
+  },
+  "author": {
+    "canonical": "Franciszek Bohomolec"
+  },
+  "aliases": [],
+  "author_dates": "1720-1784",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "poldracor.bohomolec-czary",
+      "upstream_version": "24ea7d8",
+      "upstream_url": "https://github.com/dracor-org/poldracor/blob/24ea7d846968af62d54043c5eb431da07f64b426/tei/bohomolec-czary.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/pol/bohomolec-czary.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/poldracor/24ea7d846968af62d54043c5eb431da07f64b426/tei/bohomolec-czary.xml",
+      "size_bytes": 149224,
+      "checksum_sha256": "f53add00889af23d537cc3c1cd452a879b008ea63208fd09b403f6d5a8b8ce19",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

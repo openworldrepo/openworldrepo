@@ -1,0 +1,53 @@
+{
+  "id": "owr-007780",
+  "slug": "anton-chekhov-the-cherry-orchard",
+  "title": {
+    "canonical": "The Cherry Orchard",
+    "ru": "Вишневый сад",
+    "en": "The Cherry Orchard",
+    "tr": "Vişne Bahçesi"
+  },
+  "author": {
+    "canonical": "Anton Chekhov",
+    "ru": "Антон Павлович Чехов",
+    "tr": "Anton Çehov"
+  },
+  "aliases": [
+    "Vishnevyĭ sad"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.chekhov-vishnevyi-sad",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-vishnevyi-sad.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/chekhov-vishnevyi-sad.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-vishnevyi-sad.xml",
+      "size_bytes": 247198,
+      "checksum_sha256": "baf1eaa7406a24ce709b0d3f2b9b320f144ecda887dc4a8e1b42ace4d0be1e5d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. П. Чехов. Полное собрание сочинений и писем в 30-ти томах. Сочинения. Том 13. М., \"Наука\", 1986."
+    }
+  ]
+}

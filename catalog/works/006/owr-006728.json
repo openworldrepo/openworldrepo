@@ -1,0 +1,46 @@
+{
+  "id": "owr-006728",
+  "slug": "francois-tristan-l-hermite-la-mort-de-chrispe",
+  "title": {
+    "canonical": "La Mort de Chrispe",
+    "fr": "La Mort de Chrispe"
+  },
+  "author": {
+    "canonical": "François Tristan l'Hermite"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.tristan-mort-de-chrispe",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/tristan-mort-de-chrispe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/tristan-mort-de-chrispe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/tristan-mort-de-chrispe.xml",
+      "size_bytes": 198719,
+      "checksum_sha256": "dbee4cfc0d6e85832ecdbd1a7262be4c8da3cabcee99860290604d3f8d464e4d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

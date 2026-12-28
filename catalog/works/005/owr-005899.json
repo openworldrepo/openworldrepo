@@ -1,0 +1,46 @@
+{
+  "id": "owr-005899",
+  "slug": "jean-francois-thomas-goulard-agis",
+  "title": {
+    "canonical": "Agis",
+    "fr": "Agis"
+  },
+  "author": {
+    "canonical": "Jean-François-Thomas Goulard"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.goulard-agis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/goulard-agis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/goulard-agis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/goulard-agis.xml",
+      "size_bytes": 80419,
+      "checksum_sha256": "5fb7b2f7463759c6d3c7d530b8c3a5b363cfc61bc0de9937521e8643fba61ccd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

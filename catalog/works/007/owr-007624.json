@@ -1,0 +1,47 @@
+{
+  "id": "owr-007624",
+  "slug": "csiky-gergely-a-kaviar",
+  "title": {
+    "canonical": "A kaviár",
+    "hu": "A kaviár"
+  },
+  "author": {
+    "canonical": "Csiky Gergely"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.csiky-a-kaviar",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csiky-a-kaviar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/csiky-a-kaviar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csiky-a-kaviar.xml",
+      "size_bytes": 378744,
+      "checksum_sha256": "7fa89a0377ced9bb3cf388269b3e02bb18d9915a6bf9336d38f517d6da57885b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A kaviár: bohózat három felvonásban Csiky Gergely 1882 Budapest Athenaeum"
+    }
+  ]
+}

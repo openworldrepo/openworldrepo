@@ -1,0 +1,53 @@
+{
+  "id": "owr-003225",
+  "slug": "pseudo-theophilus-pseudo-theophilus-on-the-cross-and-the-thief",
+  "title": {
+    "canonical": "Pseudo-Theophilus On the Cross and the Thief",
+    "en": "Pseudo-Theophilus On the Cross and the Thief"
+  },
+  "author": {
+    "canonical": "Pseudo-Theophilus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "pseudo.theophilus",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pseudo-theophilus/pseudo.theophilus_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/pseudo.theophilus",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pseudo-theophilus/pseudo.theophilus_TEI",
+      "size_bytes": 590099,
+      "checksum_sha256": "106ea4a0643e5146bf9b2de5d0169635aa66ead1b1abcd970b104f1959d7be0e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "cross.michbr283-286.xml",
+        "cross.michbr287-290.xml",
+        "cross.michbr291-294.xml",
+        "cross.michbr295-297.xml",
+        "repentence.continence.xml"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006371",
+  "slug": "antoine-le-metel-d-ouville-les-fausses-verites",
+  "title": {
+    "canonical": "Les Fausses Vérités",
+    "fr": "Les Fausses Vérités"
+  },
+  "author": {
+    "canonical": "Antoine Le Métel d'Ouville"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.ouville-fausses-verites",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/ouville-fausses-verites.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/ouville-fausses-verites.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/ouville-fausses-verites.xml",
+      "size_bytes": 254363,
+      "checksum_sha256": "30cc500e01938dd3e9ac5558b422cda237552a4d3ee32767a2428a5508946866",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006442",
+  "slug": "nicolas-pradon-phedre-et-hippolyte",
+  "title": {
+    "canonical": "Phèdre et Hippolyte",
+    "fr": "Phèdre et Hippolyte"
+  },
+  "author": {
+    "canonical": "Nicolas Pradon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.pradon-phedre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pradon-phedre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/pradon-phedre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pradon-phedre.xml",
+      "size_bytes": 199374,
+      "checksum_sha256": "6bb6bf9e543ab3b55548e35d70abc733ce3dff16824eeca9b33aae376250d13d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006998",
+  "slug": "otto-sager-ramirus",
+  "title": {
+    "canonical": "Ramirus",
+    "de": "Ramirus"
+  },
+  "author": {
+    "canonical": "Otto Sager"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gasser-ramirus",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gasser-ramirus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gasser-ramirus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gasser-ramirus.xml",
+      "size_bytes": 48318,
+      "checksum_sha256": "1fd07c8abaa163c1cb335b38510e41585181e6d310a9db9fe461f86536127c68",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franz Gaßer (= Otto Sager): Ramirus in einem Aufzuge. In: Franz Gaßers Briefe über die Freygeister nebst einem kleinen poetischen Anhang, zur Bildung edler Herzen. Augsburg: Rieger 1775, S. 101–128."
+    }
+  ]
+}

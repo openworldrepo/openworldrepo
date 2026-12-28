@@ -1,0 +1,47 @@
+{
+  "id": "owr-007682",
+  "slug": "giacinto-andrea-cicognini-il-mustafa",
+  "title": {
+    "canonical": "Il Mustafà",
+    "it": "Il Mustafà"
+  },
+  "author": {
+    "canonical": "Giacinto Andrea Cicognini"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.cicognini-mustafa",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/cicognini-mustafa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/cicognini-mustafa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/cicognini-mustafa.xml",
+      "size_bytes": 211720,
+      "checksum_sha256": "7a1667db837780ec21956382298fc7f14a365a4c1c501ee82ed8cb494a2caa92",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cicognini, Giacinto A.: ll Mustafà opera scenica del sig. dottor Giacinto Andrea Cicognini fiorentino. Bologna: Longhi, 1678"
+    }
+  ]
+}

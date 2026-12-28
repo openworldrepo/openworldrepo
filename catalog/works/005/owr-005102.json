@@ -1,0 +1,46 @@
+{
+  "id": "owr-005102",
+  "slug": "tristan-bernard-la-maison-du-crime",
+  "title": {
+    "canonical": "La Maison du Crime",
+    "fr": "La Maison du Crime"
+  },
+  "author": {
+    "canonical": "Tristan Bernard"
+  },
+  "aliases": [],
+  "author_dates": "1866-1947",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bernardt-maison-du-crime",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-maison-du-crime.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bernardt-maison-du-crime.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-maison-du-crime.xml",
+      "size_bytes": 14472,
+      "checksum_sha256": "891af2145572fad38d8ee44c97d7a2a6edef5690ff915ae92d82ad6696c0722e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

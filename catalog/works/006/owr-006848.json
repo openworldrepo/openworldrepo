@@ -1,0 +1,47 @@
+{
+  "id": "owr-006848",
+  "slug": "achim-von-arnim-marino-caboga",
+  "title": {
+    "canonical": "Marino Caboga",
+    "de": "Marino Caboga"
+  },
+  "author": {
+    "canonical": "Achim von Arnim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.arnim-marino-caboga",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/arnim-marino-caboga.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/arnim-marino-caboga.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/arnim-marino-caboga.xml",
+      "size_bytes": 149225,
+      "checksum_sha256": "831b70f82185b5a899d1d5fe44c6d9590e50b5c1be1134f8cc94fbaed59ac498",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Achim von Arnim: Sämtliche Romane und Erzählungen. Auf Grund der Erstdrucke herausgegeben von Walther Migge, Bde. 1–3, München: Carl Hanser Verlag, 1962–1965."
+    }
+  ]
+}

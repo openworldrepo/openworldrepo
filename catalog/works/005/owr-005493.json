@@ -1,0 +1,46 @@
+{
+  "id": "owr-005493",
+  "slug": "georges-courteline-le-bout-de-l-an",
+  "title": {
+    "canonical": "Le Bout de l'An",
+    "fr": "Le Bout de l'An"
+  },
+  "author": {
+    "canonical": "Georges Courteline"
+  },
+  "aliases": [],
+  "author_dates": "1858-1929",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.courteline-le-bout-de-l-an",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-le-bout-de-l-an.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/courteline-le-bout-de-l-an.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-le-bout-de-l-an.xml",
+      "size_bytes": 11373,
+      "checksum_sha256": "87d2ed180d30daf5110b8f5260ed7b7df5048005b20ed6307f2d32c79e822e47",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

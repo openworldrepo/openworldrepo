@@ -1,0 +1,46 @@
+{
+  "id": "owr-006264",
+  "slug": "moliere-la-critique-de-l-ecole-des-femmes",
+  "title": {
+    "canonical": "La Critique de l'Ecole des Femmes",
+    "fr": "La Critique de l'Ecole des Femmes"
+  },
+  "author": {
+    "canonical": "Molière"
+  },
+  "aliases": [],
+  "author_dates": "1622-1673",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moliere-critique-ecole-des-femmes",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-critique-ecole-des-femmes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moliere-critique-ecole-des-femmes.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-critique-ecole-des-femmes.xml",
+      "size_bytes": 116798,
+      "checksum_sha256": "4b665dd8f644f87fb407730eaf518aa2a0539eabadc6ea1a0a320a986ed5db57",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

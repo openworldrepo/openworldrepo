@@ -1,0 +1,46 @@
+{
+  "id": "owr-005683",
+  "slug": "pierre-du-ryer-nitocris-reine-de-babylone",
+  "title": {
+    "canonical": "Nitocris Reine de Babylone",
+    "fr": "Nitocris Reine de Babylone"
+  },
+  "author": {
+    "canonical": "Pierre Du Ryer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.du-ryer-nitocris",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/du-ryer-nitocris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/du-ryer-nitocris.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/du-ryer-nitocris.xml",
+      "size_bytes": 194140,
+      "checksum_sha256": "12658aca4b45f63b2b2439b3896fa10771e92c7ce09b2d406446130f1a195f35",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

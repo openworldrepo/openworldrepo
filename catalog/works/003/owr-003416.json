@@ -1,0 +1,47 @@
+{
+  "id": "owr-003416",
+  "slug": "bettina-von-arnim-die-gunderode",
+  "title": {
+    "canonical": "Die Günderode",
+    "de": "Die Günderode"
+  },
+  "author": {
+    "canonical": "Bettina von Arnim"
+  },
+  "aliases": [],
+  "author_dates": "1785-1859",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU015",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU015.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Bartmann",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU015.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU015.xml",
+      "size_bytes": 1152548,
+      "checksum_sha256": "6b91cf236be71ca423048b7a2f07dee441706a7968d57620da3381001d54fc79",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bartmann, Frechen, 1959"
+    }
+  ]
+}

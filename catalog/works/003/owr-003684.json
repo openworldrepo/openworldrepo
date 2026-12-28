@@ -1,0 +1,47 @@
+{
+  "id": "owr-003684",
+  "slug": "emile-moselly-terres-lorraines",
+  "title": {
+    "canonical": "Terres lorraines",
+    "fr": "Terres lorraines"
+  },
+  "author": {
+    "canonical": "Emile Moselly"
+  },
+  "aliases": [],
+  "author_dates": "1870-1918",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA05901_Moselly",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05901_Moselly.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA05901_Moselly.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05901_Moselly.xml",
+      "size_bytes": 491418,
+      "checksum_sha256": "a1f02351844c0262443360d8a161419c8c7cee2724ee800180cc65a71ce58632",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1907"
+    }
+  ]
+}

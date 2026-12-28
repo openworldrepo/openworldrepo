@@ -1,0 +1,47 @@
+{
+  "id": "owr-003641",
+  "slug": "henry-greville-l-amie",
+  "title": {
+    "canonical": "L'amie",
+    "fr": "L'amie"
+  },
+  "author": {
+    "canonical": "Henry Gréville"
+  },
+  "aliases": [],
+  "author_dates": "1842-1902",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA02302_Greville",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02302_Greville.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "E. Plon, Nourrit et Cie",
+      "publication_year": "1878",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA02302_Greville.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02302_Greville.xml",
+      "size_bytes": 354084,
+      "checksum_sha256": "adb0461e5ec8f1aa4da8fc2d9b4716e6135f58a0431e82d2d22cd785765da5bb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "E. Plon, Nourrit et Cie, Paris, 1878"
+    }
+  ]
+}

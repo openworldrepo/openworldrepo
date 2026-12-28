@@ -1,0 +1,51 @@
+{
+  "id": "owr-003202",
+  "slug": "anonymous-life-of-cyrus-in-budge-ed",
+  "title": {
+    "canonical": "Life of Cyrus in Budge ed.",
+    "en": "Life of Cyrus in Budge ed."
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "life.cyrus",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/life-cyrus/life.cyrus_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/life.cyrus",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/life-cyrus/life.cyrus_TEI",
+      "size_bytes": 215005,
+      "checksum_sha256": "26cef0f0a77db5f652011eeb1d4a310ecf600b1517c8e54aa20075d11dc25ed4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "life.cyrus.01.xml",
+        "life.cyrus.02.xml"
+      ]
+    }
+  ]
+}

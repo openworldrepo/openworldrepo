@@ -1,0 +1,47 @@
+{
+  "id": "owr-004150",
+  "slug": "v-demetrius-pacatul-rabinului-roman",
+  "title": {
+    "canonical": "Păcatul Rabinului. Roman",
+    "ro": "Păcatul Rabinului. Roman"
+  },
+  "author": {
+    "canonical": "V. Demetrius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM021",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM021.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA LITERARA A CASEI SCOALELOR",
+      "publication_year": "1920",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM021.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM021.xml",
+      "size_bytes": 160117,
+      "checksum_sha256": "a26c847722d13f1f22801a64d8e28ab31c582e0a4541b8ef1af564cae15c86de",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA LITERARA A CASEI SCOALELOR, Bucharest, 1920"
+    }
+  ]
+}

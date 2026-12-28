@@ -1,0 +1,46 @@
+{
+  "id": "owr-005023",
+  "slug": "rene-bary-de-la-guerre",
+  "title": {
+    "canonical": "De la Guerre",
+    "fr": "De la Guerre"
+  },
+  "author": {
+    "canonical": "René Bary"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bary-de-la-guerre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-de-la-guerre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bary-de-la-guerre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-de-la-guerre.xml",
+      "size_bytes": 10544,
+      "checksum_sha256": "8f76fdd1c90078573eca4529381c6b3bcf72f33c0b4083f225165bb484de901e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

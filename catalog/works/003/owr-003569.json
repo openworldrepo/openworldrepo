@@ -1,0 +1,46 @@
+{
+  "id": "owr-003569",
+  "slug": "george-macdonald-lilith-a-romance",
+  "title": {
+    "canonical": "Lilith; A Romance"
+  },
+  "author": {
+    "canonical": "George. MacDonald"
+  },
+  "aliases": [],
+  "author_dates": "1824-1905",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18953_Macdonald",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18953_Macdonald.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Chatto and Windus",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18953_Macdonald.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18953_Macdonald.xml",
+      "size_bytes": 555348,
+      "checksum_sha256": "97ab13350d621be17a1d2053a3372ff12eb5321a0810431734f006f2f1d214f2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Chatto and Windus, 1895"
+    }
+  ]
+}

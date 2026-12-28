@@ -1,0 +1,46 @@
+{
+  "id": "owr-006454",
+  "slug": "michel-abbe-de-pure-la-deroute-des-precieuses",
+  "title": {
+    "canonical": "La Déroute des Précieuses",
+    "fr": "La Déroute des Précieuses"
+  },
+  "author": {
+    "canonical": "Michel Abbé de Pure"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.pure-deroute-des-precieuses",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pure-deroute-des-precieuses.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/pure-deroute-des-precieuses.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pure-deroute-des-precieuses.xml",
+      "size_bytes": 15046,
+      "checksum_sha256": "aabed87cd0c81b84141c2ec7b4901a4afe17b4eef5fee34a599147a456502331",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

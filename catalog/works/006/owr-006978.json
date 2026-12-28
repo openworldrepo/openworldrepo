@@ -1,0 +1,47 @@
+{
+  "id": "owr-006978",
+  "slug": "johann-jakob-engel-der-edelknabe",
+  "title": {
+    "canonical": "Der Edelknabe",
+    "de": "Der Edelknabe"
+  },
+  "author": {
+    "canonical": "Johann Jakob Engel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.engel-der-edelknabe",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/engel-der-edelknabe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/engel-der-edelknabe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/engel-der-edelknabe.xml",
+      "size_bytes": 94695,
+      "checksum_sha256": "b87f460d68e9ec850637209ab1ca6ed759505e33e65fdd47c24f26b0b173d9fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Jakob Engel: Der Edelknabe. Ein Lustspiel für Kinder in einem Aufzuge. Leipzig: Dyck 1774. (S. 1–60.)"
+    }
+  ]
+}

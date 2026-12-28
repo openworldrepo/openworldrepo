@@ -1,0 +1,46 @@
+{
+  "id": "owr-005532",
+  "slug": "charles-cros-le-hareng-saur",
+  "title": {
+    "canonical": "Le Hareng Saur",
+    "fr": "Le Hareng Saur"
+  },
+  "author": {
+    "canonical": "Charles Cros"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cros-hareng-saur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-hareng-saur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cros-hareng-saur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-hareng-saur.xml",
+      "size_bytes": 5273,
+      "checksum_sha256": "421d1f5e61ecde8af3ac91ad0985926bb906d822fc7c98823eccd3560f813941",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

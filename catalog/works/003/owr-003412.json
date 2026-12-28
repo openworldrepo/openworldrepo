@@ -1,0 +1,47 @@
+{
+  "id": "owr-003412",
+  "slug": "gustav-freytag-soll-und-haben",
+  "title": {
+    "canonical": "Soll und Haben",
+    "de": "Soll und Haben"
+  },
+  "author": {
+    "canonical": "Gustav Freytag"
+  },
+  "aliases": [],
+  "author_dates": "1816-1895",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU011",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU011.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Hanser",
+      "publication_year": "1977",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU011.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU011.xml",
+      "size_bytes": 2315401,
+      "checksum_sha256": "e4c2722d2d2f5fe0131cc8255c529125718e25b56fe4c1ece8d7a74485a6d148",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hanser, München, 1977"
+    }
+  ]
+}

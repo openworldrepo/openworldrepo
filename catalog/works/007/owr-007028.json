@@ -1,0 +1,47 @@
+{
+  "id": "owr-007028",
+  "slug": "johann-wolfgang-goethe-erwin-und-elmire",
+  "title": {
+    "canonical": "Erwin und Elmire",
+    "de": "Erwin und Elmire"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-erwin-und-elmire",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-erwin-und-elmire.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-erwin-und-elmire.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-erwin-und-elmire.xml",
+      "size_bytes": 70109,
+      "checksum_sha256": "9087a5a95d063a81453617fdd08e8d8ed9c9d29a0d5ba474e87988afc62bccac",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff."
+    }
+  ]
+}

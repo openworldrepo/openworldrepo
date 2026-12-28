@@ -1,0 +1,47 @@
+{
+  "id": "owr-007192",
+  "slug": "johann-christoph-kaffka-der-transport",
+  "title": {
+    "canonical": "Der Transport",
+    "de": "Der Transport"
+  },
+  "author": {
+    "canonical": "Johann Christoph Kaffka"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kaffka-der-transport",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kaffka-der-transport.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kaffka-der-transport.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kaffka-der-transport.xml",
+      "size_bytes": 98473,
+      "checksum_sha256": "9f9e3a04e256603ae30ce52769d5ca5ba5901d110f759c8fb730047dab8ae55c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Christian Kaffka: Der Transport. Ein Lustspiel in einem Aufzuge. Nürnberg 1777."
+    }
+  ]
+}

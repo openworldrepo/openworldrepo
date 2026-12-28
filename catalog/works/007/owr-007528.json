@@ -1,0 +1,47 @@
+{
+  "id": "owr-007528",
+  "slug": "georg-friedrich-treitschke-das-bauerngut",
+  "title": {
+    "canonical": "Das Bauerngut",
+    "de": "Das Bauerngut"
+  },
+  "author": {
+    "canonical": "Georg Friedrich Treitschke"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.treitschke-das-bauerngut",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/treitschke-das-bauerngut.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/treitschke-das-bauerngut.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/treitschke-das-bauerngut.xml",
+      "size_bytes": 95350,
+      "checksum_sha256": "d571eed9156fbb9a0ca01e7c7fcc6b5eb54d4f7d28964c258c2d0e60f25b203e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anonym (= Georg Friedrich Treitschke): Das Bauerngut. Ein Lustspiel in einem Aufzuge. Fortsetzung der beyden Billets, und des Stammbaumes. Grätz 1799. (S. 1–48.)"
+    }
+  ]
+}

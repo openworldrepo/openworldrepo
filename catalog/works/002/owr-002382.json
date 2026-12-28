@@ -1,0 +1,63 @@
+{
+  "id": "owr-002382",
+  "slug": "cao-zhi-collected-works-of-cao-zhi",
+  "title": {
+    "canonical": "Collected Works of Cao Zhi",
+    "en": "Collected Works of Cao Zhi",
+    "lzh": "曹子建集"
+  },
+  "author": {
+    "canonical": "Cao Zhi"
+  },
+  "aliases": [
+    "Cao Zijian Ji"
+  ],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0004",
+      "upstream_version": "c76f49d",
+      "upstream_url": "https://github.com/kanripo/KR4b0004/tree/c76f49d411152af31bcdb6c0e730f512b9c657ed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR4b0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0004/c76f49d411152af31bcdb6c0e730f512b9c657ed",
+      "size_bytes": 119092,
+      "checksum_sha256": "9fd5a0744e9380989ee574ded04013a4bbea16a9084a79ea90af4f297e5d8447",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0004_000.txt",
+        "KR4b0004_001.txt",
+        "KR4b0004_002.txt",
+        "KR4b0004_003.txt",
+        "KR4b0004_004.txt",
+        "KR4b0004_005.txt",
+        "KR4b0004_006.txt",
+        "KR4b0004_007.txt",
+        "KR4b0004_008.txt",
+        "KR4b0004_009.txt",
+        "KR4b0004_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

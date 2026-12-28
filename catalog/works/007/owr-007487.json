@@ -1,0 +1,47 @@
+{
+  "id": "owr-007487",
+  "slug": "reinhard-sorge-odysseus",
+  "title": {
+    "canonical": "Odysseus",
+    "de": "Odysseus"
+  },
+  "author": {
+    "canonical": "Reinhard Sorge"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sorge-odysseus",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sorge-odysseus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sorge-odysseus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sorge-odysseus.xml",
+      "size_bytes": 94786,
+      "checksum_sha256": "c5103da2d46f36d651f689e61d6a99f072ecc7bb4c42caf76e2c1ac610e711f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Reinhard Johannes Sorge: Werke in drei Bänden. Eingeleitet und herausgegeben von Hans Gerd Rötzer, Nürnberg: Glock und Lutz, 1964."
+    }
+  ]
+}

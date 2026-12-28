@@ -1,0 +1,47 @@
+{
+  "id": "owr-007659",
+  "slug": "moricz-zsigmond-uri-muri",
+  "title": {
+    "canonical": "Úri muri",
+    "hu": "Úri muri"
+  },
+  "author": {
+    "canonical": "Móricz Zsigmond"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.moricz-uri-muri",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/moricz-uri-muri.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/moricz-uri-muri.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/moricz-uri-muri.xml",
+      "size_bytes": 223274,
+      "checksum_sha256": "e5d5a0343b363c3cc4e67229b0c95dec4238a0edd3e4e9d7e50d770b53348d69",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Úri muri Színdarab hat képben Móricz Zsigmond Q227312 1980 Budapest Szépirodalmi Könyvkiadó"
+    }
+  ]
+}

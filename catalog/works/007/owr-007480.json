@@ -1,0 +1,47 @@
+{
+  "id": "owr-007480",
+  "slug": "karl-simrock-doctor-johannes-faust",
+  "title": {
+    "canonical": "Doctor Johannes Faust",
+    "de": "Doctor Johannes Faust"
+  },
+  "author": {
+    "canonical": "Karl Simrock"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.simrock-doctor-johannes-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/simrock-doctor-johannes-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/simrock-doctor-johannes-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/simrock-doctor-johannes-faust.xml",
+      "size_bytes": 137245,
+      "checksum_sha256": "fe5ce5e1d1fc6327fbfc45f6c7e64777bc9c1fe5564344381d084a5e4d819323",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Simrock, Karl: Doctor Johannes Faust. Puppenspiel in vier Aufzügen, Frankfurt am Main: H.L. Brönner, 1846."
+    }
+  ]
+}

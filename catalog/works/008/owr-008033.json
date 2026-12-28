@@ -1,0 +1,46 @@
+{
+  "id": "owr-008033",
+  "slug": "august-strindberg-den-starkare",
+  "title": {
+    "canonical": "Den starkare",
+    "sv": "Den starkare"
+  },
+  "author": {
+    "canonical": "August Strindberg"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.strindberg-den-starkare",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-den-starkare.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/strindberg-den-starkare.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-den-starkare.xml",
+      "size_bytes": 36091,
+      "checksum_sha256": "e79d259bd932d2f727647a833e206755e5f5746b9e3dcf3900a2817885a2a591",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

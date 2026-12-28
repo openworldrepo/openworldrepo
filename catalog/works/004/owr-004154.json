@@ -1,0 +1,47 @@
+{
+  "id": "owr-004154",
+  "slug": "ioan-m-bujoreanu-mistere-din-bucuresti",
+  "title": {
+    "canonical": "Mistere din București",
+    "ro": "Mistere din București"
+  },
+  "author": {
+    "canonical": "Ioan M. Bujoreanu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM025",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM025.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Minerva",
+      "publication_year": "1984",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM025.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM025.xml",
+      "size_bytes": 1003332,
+      "checksum_sha256": "99b34bbde4ad89e864f8f560cf3dba9257e3a0059f0a4f5975ca9dc5a275cf89",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Minerva, Bucharest, 1984"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "owr-007747",
+  "slug": "leonid-andreyev-to-the-stars",
+  "title": {
+    "canonical": "To the Stars",
+    "ru": "К звёздам",
+    "en": "To the Stars"
+  },
+  "author": {
+    "canonical": "Leonid Andreyev",
+    "ru": "Леонид Николаевич Андреев"
+  },
+  "aliases": [
+    "K zvezdam"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.andreyev-k-zvezdam",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/andreyev-k-zvezdam.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/andreyev-k-zvezdam.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/andreyev-k-zvezdam.xml",
+      "size_bytes": 267069,
+      "checksum_sha256": "c239ac4af8b487d94ff3d3d04eb0f14e1b9f4afbfae413926b1ac85669ce7a2d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

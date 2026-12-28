@@ -1,0 +1,47 @@
+{
+  "id": "owr-004648",
+  "slug": "jules-greber-lucie",
+  "title": {
+    "canonical": "Lucie",
+    "gsw": "Lucie"
+  },
+  "author": {
+    "canonical": "Jules Greber"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.greber-lucie",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/greber-lucie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/greber-lucie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/greber-lucie.xml",
+      "size_bytes": 119920,
+      "checksum_sha256": "fd54a2ef3b23003f7e448989e9a8085dbb02ad45dd63377c78dafe919ff41b61",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Julius Greber Lucie Dramatisches Sittenbild in einem Aufzuge in Straßburger Mundart Schlesier & Schweikhardt"
+    }
+  ]
+}

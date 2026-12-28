@@ -1,0 +1,46 @@
+{
+  "id": "owr-005631",
+  "slug": "denis-diderot-reve-de-d-alembert",
+  "title": {
+    "canonical": "Rêve de d'Alembert",
+    "fr": "Rêve de d'Alembert"
+  },
+  "author": {
+    "canonical": "Denis Diderot"
+  },
+  "aliases": [],
+  "author_dates": "1713-1784",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.diderot-reve-d-alembert",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/diderot-reve-d-alembert.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/diderot-reve-d-alembert.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/diderot-reve-d-alembert.xml",
+      "size_bytes": 190504,
+      "checksum_sha256": "baed7cfd49fb626d1551f0f55a47fef64f6c3b0239aee575bdef6985c69b6fc4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006386",
+  "slug": "charles-palissot-de-montenoy-les-tuteurs",
+  "title": {
+    "canonical": "Les Tuteurs",
+    "fr": "Les Tuteurs"
+  },
+  "author": {
+    "canonical": "Charles Palissot de Montenoy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.palissot-tuteurs",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/palissot-tuteurs.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/palissot-tuteurs.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/palissot-tuteurs.xml",
+      "size_bytes": 115864,
+      "checksum_sha256": "b88c31acdc1729f3a653f093fb1a0c43976b3533191d884548bc97ae37b07fe6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

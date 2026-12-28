@@ -1,0 +1,47 @@
+{
+  "id": "owr-007147",
+  "slug": "paul-heyse-colberg",
+  "title": {
+    "canonical": "Colberg",
+    "de": "Colberg"
+  },
+  "author": {
+    "canonical": "Paul Heyse"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.heyse-colberg",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heyse-colberg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/heyse-colberg.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heyse-colberg.xml",
+      "size_bytes": 304512,
+      "checksum_sha256": "c14de3ad257a68fc5d09fb71c4ef694c3dd2f1af94e6c973ad1c519aa226c13d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Heyse: Colberg. Historisches Schauspiel in fünf Akten. In: Gesammelte Werke von Paul Heyse. Zehnter Band: Dramen. II. Berlin: Hertz 1873, S. 357–477."
+    }
+  ]
+}

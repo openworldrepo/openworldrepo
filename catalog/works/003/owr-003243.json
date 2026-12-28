@@ -1,0 +1,62 @@
+{
+  "id": "owr-003243",
+  "slug": "shenoute-those-who-work-evil",
+  "title": {
+    "canonical": "Those Who Work Evil",
+    "en": "Those Who Work Evil"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.those",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-those/shenoute.those_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.those",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-those/shenoute.those_TEI",
+      "size_bytes": 534512,
+      "checksum_sha256": "df6932c1f4b41b733c61d0e9607fcfc1d07fb45ae52880b089070999ba76e622",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "shenoute.those.GF253-256.xml",
+        "shenoute.those.GF259-262.xml",
+        "shenoute.those.GF263-267.xml",
+        "shenoute.those.GF268-270.xml",
+        "shenoute.those.GF301-306.xml",
+        "shenoute.those.GF307-310.xml",
+        "shenoute.those.GF311-314.xml",
+        "shenoute.those.GF349-350.xml",
+        "shenoute.those.GL251-252_par_GF307-308.xml",
+        "shenoute.those.GL269-270.xml",
+        "shenoute.those.GL283-284.xml",
+        "shenoute.those.GL283_par_GF350.xml",
+        "shenoute.those.WY350-351_par_GF263-267.xml"
+      ]
+    }
+  ]
+}

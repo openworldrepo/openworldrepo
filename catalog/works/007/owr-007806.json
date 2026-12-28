@@ -1,0 +1,49 @@
+{
+  "id": "owr-007806",
+  "slug": "nikolay-gumilyov-gondla",
+  "title": {
+    "canonical": "Gondla",
+    "ru": "Гондла",
+    "en": "Gondla"
+  },
+  "author": {
+    "canonical": "Nikolay Gumilyov",
+    "ru": "Николай Степанович Гумилёв"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gumilyov-gondla",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gumilyov-gondla.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gumilyov-gondla.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gumilyov-gondla.xml",
+      "size_bytes": 113814,
+      "checksum_sha256": "418a0e7b031e8bc2703cb748f3f85ecafa88b7b58fd75e0f9c21a5cfd6d9eee8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Собрание сочинений в четырех томах (https://gumilev.ru/biblio/31/)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007505",
+  "slug": "hermann-sudermann-die-schmetterlingsschlacht",
+  "title": {
+    "canonical": "Die Schmetterlingsschlacht",
+    "de": "Die Schmetterlingsschlacht"
+  },
+  "author": {
+    "canonical": "Hermann Sudermann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sudermann-die-schmetterlingsschlacht",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sudermann-die-schmetterlingsschlacht.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sudermann-die-schmetterlingsschlacht.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sudermann-die-schmetterlingsschlacht.xml",
+      "size_bytes": 288860,
+      "checksum_sha256": "caacfcd7c8450a6d67843cc7f05ffab97c458eec424375c6909a18aff3feb2d1",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermann Sudermann: Die Schmetterlingsschlacht. Komödie in vier Akten. Fünfte Auflage. Stuttgart: Cotta 1895, S. 3–170."
+    }
+  ]
+}

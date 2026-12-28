@@ -1,0 +1,47 @@
+{
+  "id": "owr-006919",
+  "slug": "clemens-brentano-ponce-de-leon",
+  "title": {
+    "canonical": "Ponce de Leon",
+    "de": "Ponce de Leon"
+  },
+  "author": {
+    "canonical": "Clemens Brentano"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.brentano-ponce-de-leon",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brentano-ponce-de-leon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/brentano-ponce-de-leon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brentano-ponce-de-leon.xml",
+      "size_bytes": 477361,
+      "checksum_sha256": "3f5fef49135ed8176a85f20bd3a51bfb1533e02a3a8c599b584cd2c0fe1e737b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Clemens Brentano: Werke. Herausgegeben von Friedhelm Kemp, Band 1–4, München: Hanser, [1963–1968]."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-004620",
+  "slug": "mykola-chernyavskyi-vae-victis-opovidannya",
+  "title": {
+    "canonical": "Vae victis!.. (Opovidannya)",
+    "uk": "Vae victis!.. (Оповідання)"
+  },
+  "author": {
+    "canonical": "Mykola Chernyavskyi",
+    "uk": "Микола Чернявський"
+  },
+  "aliases": [],
+  "author_dates": "1868-1938",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "UKR19051_CherniavskyiVaeVictis",
+      "upstream_version": "a8c3d71",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ukr/blob/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR19051_CherniavskyiVaeVictis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": "Киев: Типография Императорского университета св. Владимира",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/eltec/ukr/UKR19051_CherniavskyiVaeVictis.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ukr/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR19051_CherniavskyiVaeVictis.xml",
+      "size_bytes": 164038,
+      "checksum_sha256": "b3d4b96257817d4cd085a2c89309400161f789b1c31dd9708f72db5e0d8c231e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Киев: Типография Императорского университета св. Владимира, 1905"
+    }
+  ]
+}

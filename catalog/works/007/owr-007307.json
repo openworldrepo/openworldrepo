@@ -1,0 +1,47 @@
+{
+  "id": "owr-007307",
+  "slug": "maler-muller-golo-und-genovefa",
+  "title": {
+    "canonical": "Golo und Genovefa",
+    "de": "Golo und Genovefa"
+  },
+  "author": {
+    "canonical": "Maler Müller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.maler-mueller-golo-und-genovefa",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/maler-mueller-golo-und-genovefa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/maler-mueller-golo-und-genovefa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/maler-mueller-golo-und-genovefa.xml",
+      "size_bytes": 550752,
+      "checksum_sha256": "698d986d3c508dcab5a27f0e68db89c3a3d8700a9560794a25b1fd59a0f27026",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Müller (Maler Müller): Werke. Heidelberg: Mohr und Zimmer, 1811 [Faksimiledruck herausgegeben von Arthur Henkel, Heidelberg: Verlag Lambert Schneider, 1982]."
+    }
+  ]
+}

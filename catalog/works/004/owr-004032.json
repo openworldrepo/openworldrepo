@@ -1,0 +1,47 @@
+{
+  "id": "owr-004032",
+  "slug": "alexandre-herculano-o-monge-de-cister",
+  "title": {
+    "canonical": "O Monge de Cister",
+    "pt": "O Monge de Cister"
+  },
+  "author": {
+    "canonical": "Alexandre Herculano"
+  },
+  "aliases": [],
+  "author_dates": "1810-1877",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0003_AleHer_Cister",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0003_AleHer_Cister.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Livrarias Aillaud e Bertrand & Livraria Francisco Alves",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/eltec/por/POR0003_AleHer_Cister.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0003_AleHer_Cister.xml",
+      "size_bytes": 811165,
+      "checksum_sha256": "0e8d60137a323628874b62ecbf7034d98beb021917d45071ed4cd62b0ac320c9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Livrarias Aillaud e Bertrand & Livraria Francisco Alves, Paris, 1918"
+    }
+  ]
+}

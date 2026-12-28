@@ -1,0 +1,47 @@
+{
+  "id": "owr-007687",
+  "slug": "vincenzo-giusti-irene",
+  "title": {
+    "canonical": "Irene",
+    "it": "Irene"
+  },
+  "author": {
+    "canonical": "Vincenzo Giusti"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.giusti-irene",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/giusti-irene.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/giusti-irene.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/giusti-irene.xml",
+      "size_bytes": 136514,
+      "checksum_sha256": "16669652ef289724c6b52ed220d8ef3957fe6dc5b2d4d18fdcddf8609c1edb4a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Giusti, Vincenzo: Irene tragedia nova di M. Vicenzo Giusti da Udine, ristampata, et con diligenza corretta. Venezia: Eredi di Francesco Rampazzetto, 1579"
+    }
+  ]
+}

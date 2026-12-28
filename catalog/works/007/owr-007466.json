@@ -1,0 +1,47 @@
+{
+  "id": "owr-007466",
+  "slug": "arthur-schnitzler-zum-grossen-wurstel",
+  "title": {
+    "canonical": "Zum grossen Wurstel",
+    "de": "Zum grossen Wurstel"
+  },
+  "author": {
+    "canonical": "Arthur Schnitzler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schnitzler-zum-grossen-wurstel",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-zum-grossen-wurstel.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schnitzler-zum-grossen-wurstel.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-zum-grossen-wurstel.xml",
+      "size_bytes": 82217,
+      "checksum_sha256": "353abc2e4c507d5db7a31b15537a6cff190b1b2e2fc33f7d58b5f181f6b9918b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arthur Schnitzler: Die Dramatischen Werke. Frankfurt a.M.: S. Fischer Verlag, 1962."
+    }
+  ]
+}

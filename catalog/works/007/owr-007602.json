@@ -1,0 +1,47 @@
+{
+  "id": "owr-007602",
+  "slug": "heinrich-zschokke-abellino",
+  "title": {
+    "canonical": "Abellino",
+    "de": "Abellino"
+  },
+  "author": {
+    "canonical": "Heinrich Zschokke"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.zschokke-abellino",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/zschokke-abellino.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/zschokke-abellino.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/zschokke-abellino.xml",
+      "size_bytes": 436618,
+      "checksum_sha256": "4235fdc751732de5b8f93208d7455d179782c80e33835f49b09d2d852302bef9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Zschokke: Abellino. Schauspiel in fünf Aufzügen. (Nach der spätern Bearbeitung.) In: Heinrich Zschokke's Gesammelte Schriften. Zweite vermehrte Ausgabe. Fünfzehnter Theil. Aarau: Sauerländer 1861, S. 37–266."
+    }
+  ]
+}

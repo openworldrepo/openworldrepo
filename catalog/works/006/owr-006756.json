@@ -1,0 +1,46 @@
+{
+  "id": "owr-006756",
+  "slug": "edouard-vierne-moliere-enfant",
+  "title": {
+    "canonical": "Molière Enfant",
+    "fr": "Molière Enfant"
+  },
+  "author": {
+    "canonical": "Édouard Vierne"
+  },
+  "aliases": [],
+  "author_dates": "1702-1755",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.vierne-moliere-enfant",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vierne-moliere-enfant.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/vierne-moliere-enfant.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vierne-moliere-enfant.xml",
+      "size_bytes": 147232,
+      "checksum_sha256": "c04a08c53a4f0e8f3010d2477f6a03821fb75eeb9ed143998157e5536cec534c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

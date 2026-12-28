@@ -1,0 +1,47 @@
+{
+  "id": "owr-004239",
+  "slug": "anton-koder-zvezdana",
+  "title": {
+    "canonical": "Zvezdana",
+    "sl": "Zvezdana"
+  },
+  "author": {
+    "canonical": "Anton Koder"
+  },
+  "aliases": [],
+  "author_dates": "1851-1918",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00103",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00103.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00103.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00103.xml",
+      "size_bytes": 216704,
+      "checksum_sha256": "5414d096cbb49e8980eb26f6fb83a7d2af71c8a3c2a5f63a8117c4ceabaa70be",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1883"
+    }
+  ]
+}

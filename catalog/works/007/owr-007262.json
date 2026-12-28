@@ -1,0 +1,47 @@
+{
+  "id": "owr-007262",
+  "slug": "hedwig-lachmann-salome",
+  "title": {
+    "canonical": "Salome",
+    "de": "Salome"
+  },
+  "author": {
+    "canonical": "Hedwig Lachmann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lachmann-salome",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lachmann-salome.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lachmann-salome.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lachmann-salome.xml",
+      "size_bytes": 75955,
+      "checksum_sha256": "915baebdf2c496dd7c92da1e5f77edd28e1f0ccd0d889eab8085a1d5a78e84cb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Strauss: Salome. Drama in einem Aufzuge, nach Oskar Wilde’s gleichnamiger Dichtung, dt. v. Hedwig Lachmann, Berlin: Adolph Fürstner, 1905."
+    }
+  ]
+}

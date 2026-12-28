@@ -1,0 +1,47 @@
+{
+  "id": "owr-003682",
+  "slug": "auguste-maquet-la-maison-du-baigneur",
+  "title": {
+    "canonical": "La Maison du baigneur",
+    "fr": "La Maison du baigneur"
+  },
+  "author": {
+    "canonical": "Auguste Maquet"
+  },
+  "aliases": [],
+  "author_dates": "1812-1888",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA05702_Maquet",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05702_Maquet.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "V. Bunel",
+      "publication_year": "1875",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA05702_Maquet.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05702_Maquet.xml",
+      "size_bytes": 1127121,
+      "checksum_sha256": "827fdc82bd0969d2b851e8e0114b5620296659bd84d44a537c6d79d54c89ca66",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "V. Bunel, Paris, 1875"
+    }
+  ]
+}

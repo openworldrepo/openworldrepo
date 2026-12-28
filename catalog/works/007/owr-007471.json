@@ -1,0 +1,47 @@
+{
+  "id": "owr-007471",
+  "slug": "clementine-schrader-der-hohlweg",
+  "title": {
+    "canonical": "Der Hohlweg",
+    "de": "Der Hohlweg"
+  },
+  "author": {
+    "canonical": "Clementine Schrader"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schrader-der-hohlweg",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schrader-der-hohlweg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schrader-der-hohlweg.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schrader-der-hohlweg.xml",
+      "size_bytes": 103159,
+      "checksum_sha256": "535dedabe6e0c99dcdcd37b5db148f153f71975437f5fcc40c38de51038b2371",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Clementine Schrader: Der Hohlweg. Lustspiel in einem Akt. In: Jahrbuch deutscher Bühnenspiele. Herausgegeben von F. W. Gubitz. Zweiundzwanzigster Jahrgang, für 1843. Berlin: Vereins-Buchhandlung 1843, 311–342."
+    }
+  ]
+}

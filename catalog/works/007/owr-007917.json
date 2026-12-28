@@ -1,0 +1,50 @@
+{
+  "id": "owr-007917",
+  "slug": "evdokiya-rostopchina-the-unsociable-woman",
+  "title": {
+    "canonical": "The Unsociable Woman",
+    "ru": "Нелюдимка",
+    "en": "The Unsociable Woman"
+  },
+  "author": {
+    "canonical": "Evdokiya Rostopchina",
+    "ru": "Евдокия Петровна Ростопчина"
+  },
+  "aliases": [
+    "Nelyudimka"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.rostopchina-neludimka",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/rostopchina-neludimka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/rostopchina-neludimka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/rostopchina-neludimka.xml",
+      "size_bytes": 297820,
+      "checksum_sha256": "fc9f48e67969abedd7c78aacb6d596fcf23a4a36f2479f1f5a76fc7c7aea5c9a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

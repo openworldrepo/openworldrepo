@@ -1,0 +1,46 @@
+{
+  "id": "owr-003600",
+  "slug": "david-herbert-lawrence-women-in-love",
+  "title": {
+    "canonical": "Women in love"
+  },
+  "author": {
+    "canonical": "David Herbert Lawrence"
+  },
+  "aliases": [],
+  "author_dates": "1885-1930",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG19200_Lawrence",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19200_Lawrence.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Martin Secker",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG19200_Lawrence.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19200_Lawrence.xml",
+      "size_bytes": 1179997,
+      "checksum_sha256": "35214dbc0f209f63ee3ef0e0487e0f863596eae54310408fd28821ca7a2a7ca9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Martin Secker, 1921"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007103",
+  "slug": "otto-erich-hartleben-die-sittliche-forderung",
+  "title": {
+    "canonical": "Die sittliche Forderung",
+    "de": "Die sittliche Forderung"
+  },
+  "author": {
+    "canonical": "Otto Erich Hartleben"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hartleben-die-sittliche-forderung",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hartleben-die-sittliche-forderung.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hartleben-die-sittliche-forderung.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hartleben-die-sittliche-forderung.xml",
+      "size_bytes": 69470,
+      "checksum_sha256": "42e33f0169c0def82a35f638e201599423a2b5ed4fab242a136fc3506d31e920",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Erich Hartleben: Ausgewählte Werke in drei Bänden. Auswahl und Einleitung von Franz Ferdinand Heitmüller, Berlin: S. Fischer Verlag, 1913."
+    }
+  ]
+}

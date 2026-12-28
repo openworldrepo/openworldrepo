@@ -1,0 +1,59 @@
+{
+  "id": "owr-002377",
+  "slug": "guo-pu-tale-of-king-mu-son-of-heaven",
+  "title": {
+    "canonical": "Tale of King Mu, Son of Heaven",
+    "en": "Tale of King Mu, Son of Heaven",
+    "lzh": "穆天子傳"
+  },
+  "author": {
+    "canonical": "Guo Pu"
+  },
+  "aliases": [
+    "Mu Tianzi Zhuan"
+  ],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0092",
+      "upstream_version": "683f287",
+      "upstream_url": "https://github.com/kanripo/KR3l0092/tree/683f28717234d3eae26f5f005614096524d22992",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3l0092",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0092/683f28717234d3eae26f5f005614096524d22992",
+      "size_bytes": 49001,
+      "checksum_sha256": "2b1fde679b7d4d41db3292fa7aacdb6670a16efb70b4b4a94a2ec418893de146",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0092_000.txt",
+        "KR3l0092_001.txt",
+        "KR3l0092_002.txt",
+        "KR3l0092_003.txt",
+        "KR3l0092_004.txt",
+        "KR3l0092_005.txt",
+        "KR3l0092_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

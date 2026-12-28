@@ -1,0 +1,47 @@
+{
+  "id": "owr-004765",
+  "slug": "pedro-calderon-de-la-barca-el-tesoro-escondido",
+  "title": {
+    "canonical": "El tesoro escondido",
+    "es": "El tesoro escondido"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-tesoro-escondido",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-tesoro-escondido.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-tesoro-escondido.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-tesoro-escondido.xml",
+      "size_bytes": 172546,
+      "checksum_sha256": "dc7edd58136da11fdd23e826303fa32ca7be035538291991d42dce8558c186cd",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de A. Robert Lauer, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2012. 978-3-937734-95-8."
+    }
+  ]
+}

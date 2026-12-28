@@ -1,0 +1,58 @@
+{
+  "id": "owr-003292",
+  "slug": "old-testament-amos-bohairic",
+  "title": {
+    "canonical": "Amos (Bohairic)",
+    "en": "Amos (Bohairic)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.ot.30-amos",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.ot/30-amos",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "size_bytes": 343759,
+      "checksum_sha256": "53de4cffef6bebfcb89408cbb20d9245d3013d24c646aed7389e36a2ea7d26f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "30_Amos_01.xml",
+        "30_Amos_02.xml",
+        "30_Amos_03.xml",
+        "30_Amos_04.xml",
+        "30_Amos_05.xml",
+        "30_Amos_06.xml",
+        "30_Amos_07.xml",
+        "30_Amos_08.xml",
+        "30_Amos_09.xml"
+      ]
+    }
+  ]
+}

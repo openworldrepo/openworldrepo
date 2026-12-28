@@ -1,0 +1,47 @@
+{
+  "id": "owr-007291",
+  "slug": "gotthold-ephraim-lessing-der-schatz",
+  "title": {
+    "canonical": "Der Schatz",
+    "de": "Der Schatz"
+  },
+  "author": {
+    "canonical": "Gotthold Ephraim Lessing"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lessing-der-schatz",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lessing-der-schatz.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lessing-der-schatz.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lessing-der-schatz.xml",
+      "size_bytes": 146938,
+      "checksum_sha256": "757b4065592c5b7ed07ead86c8e2a35b7d753f860a5ffcad60763aab390642a4",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gotthold Ephraim Lessing: Der Schatz. Ein Lustspiel in einem Aufzuge. In: Werke. Erster Band. Herausgegeben von Herbert G. Göpfert. München: Hanser 1970, S. 557–603."
+    }
+  ]
+}

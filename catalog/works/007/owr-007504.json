@@ -1,0 +1,47 @@
+{
+  "id": "owr-007504",
+  "slug": "hermann-sudermann-die-ehre",
+  "title": {
+    "canonical": "Die Ehre",
+    "de": "Die Ehre"
+  },
+  "author": {
+    "canonical": "Hermann Sudermann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sudermann-die-ehre",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sudermann-die-ehre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sudermann-die-ehre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sudermann-die-ehre.xml",
+      "size_bytes": 329983,
+      "checksum_sha256": "42507bf41b9fee8fa7212cd06298c6e742273897fda38361218ed261dc24ffc6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermann Sudermann: Die Ehre, Schauspiel in vier Akten. Nachwort von Bernd Witte, Stuttgart: Reclam, 1974."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007611",
+  "slug": "balazs-bela-hazateres",
+  "title": {
+    "canonical": "Hazatérés",
+    "hu": "Hazatérés"
+  },
+  "author": {
+    "canonical": "Balázs Béla"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.balazs-hazateres",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/balazs-hazateres.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/balazs-hazateres.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/balazs-hazateres.xml",
+      "size_bytes": 119808,
+      "checksum_sha256": "e85f5295cb05a2b4ff31c47ec3637f836b39e7875533e2946446a5c6f13af124",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Két dráma BALÁZS BÉLA Q469963 1941 MOoszkva Mezsdunarodnaja Kniga Nemzetközi Könyv"
+    }
+  ]
+}

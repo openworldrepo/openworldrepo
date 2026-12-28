@@ -1,0 +1,45 @@
+{
+  "id": "owr-007993",
+  "slug": "william-shakespeare-twelfth-night",
+  "title": {
+    "canonical": "Twelfth Night"
+  },
+  "author": {
+    "canonical": "William Shakespeare"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "shakedracor.twelfth-night",
+      "upstream_version": "0c2d7bd",
+      "upstream_url": "https://github.com/dracor-org/shakedracor/blob/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/twelfth-night.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Barbara A. Mowat; Paul Werstine",
+      "publisher": "Folger Shakespeare Library",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/shake/twelfth-night.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/shakedracor/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/twelfth-night.xml",
+      "size_bytes": 408954,
+      "checksum_sha256": "efaa7b404649a50113b4df395cd963329f5c9da0511e7aabad24e7d213839ac4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-3.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

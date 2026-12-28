@@ -1,0 +1,46 @@
+{
+  "id": "owr-006268",
+  "slug": "moliere-don-juan-ou-le-festin-de-pierre",
+  "title": {
+    "canonical": "Don Juan ou Le Festin de Pierre",
+    "fr": "Don Juan ou Le Festin de Pierre"
+  },
+  "author": {
+    "canonical": "Molière"
+  },
+  "aliases": [],
+  "author_dates": "1622-1673",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moliere-dom-juan",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-dom-juan.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moliere-dom-juan.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-dom-juan.xml",
+      "size_bytes": 216326,
+      "checksum_sha256": "d5c0494273bf607d59ed9151167bc01173b2bf8a4806f817535b6a760c8abd6d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

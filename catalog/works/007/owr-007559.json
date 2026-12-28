@@ -1,0 +1,47 @@
+{
+  "id": "owr-007559",
+  "slug": "frank-wedekind-konig-nicolo-oder-so-ist-das-leben",
+  "title": {
+    "canonical": "König Nicolo oder So ist das Leben",
+    "de": "König Nicolo oder So ist das Leben"
+  },
+  "author": {
+    "canonical": "Frank Wedekind"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wedekind-koenig-nicolo",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-koenig-nicolo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wedekind-koenig-nicolo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-koenig-nicolo.xml",
+      "size_bytes": 214338,
+      "checksum_sha256": "a86dcdb9f980d14211b365aaa727f544a396c7f82714afc7b05430c259e13b03",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Frank Wedekind: Werke in drei Bänden. Herausgegeben und eingeleitet von Manfred Hahn, Berlin und Weimar: Aufbau, 1969."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-003511",
+  "slug": "charles-dickens-dombey-and-son",
+  "title": {
+    "canonical": "Dombey and Son"
+  },
+  "author": {
+    "canonical": "Charles Dickens"
+  },
+  "aliases": [],
+  "author_dates": "1812-1870",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18481_Dickens",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18481_Dickens.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Chapman and Hall",
+      "publication_year": "1848",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18481_Dickens.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18481_Dickens.xml",
+      "size_bytes": 2155954,
+      "checksum_sha256": "4093d06560b1805c22f87ff90e00920cac9d35b56d923b963bf21d2759d3dc09",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Chapman and Hall, 1848"
+    }
+  ]
+}

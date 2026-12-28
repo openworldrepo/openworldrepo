@@ -1,0 +1,63 @@
+{
+  "id": "owr-002353",
+  "slug": "wang-shuhe-pulse-classic",
+  "title": {
+    "canonical": "Pulse Classic",
+    "en": "Pulse Classic",
+    "lzh": "新刊王氏脈經"
+  },
+  "author": {
+    "canonical": "Wang Shuhe"
+  },
+  "aliases": [
+    "Xinkan Wangshi Maijing"
+  ],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0009",
+      "upstream_version": "57decb7",
+      "upstream_url": "https://github.com/kanripo/KR3e0009/tree/57decb7a790c8f54ae57b0e01f75de67df6bf244",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3e0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0009/57decb7a790c8f54ae57b0e01f75de67df6bf244",
+      "size_bytes": 258220,
+      "checksum_sha256": "36836d2a93766972df723665b992345626d590ffc279136c62c5faf68e6ec448",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0009_000.txt",
+        "KR3e0009_001.txt",
+        "KR3e0009_002.txt",
+        "KR3e0009_003.txt",
+        "KR3e0009_004.txt",
+        "KR3e0009_005.txt",
+        "KR3e0009_006.txt",
+        "KR3e0009_007.txt",
+        "KR3e0009_008.txt",
+        "KR3e0009_009.txt",
+        "KR3e0009_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

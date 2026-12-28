@@ -1,0 +1,47 @@
+{
+  "id": "owr-003723",
+  "slug": "vas-gereben-a-poros-atyafiak-regeny",
+  "title": {
+    "canonical": "A pörös atyafiak : Regény",
+    "hu": "A pörös atyafiak : Regény"
+  },
+  "author": {
+    "canonical": "Vas Gereben"
+  },
+  "aliases": [],
+  "author_dates": "1823-1868",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU02143",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU02143.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Méhner Vilmos",
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/eltec/hun/HU02143.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU02143.xml",
+      "size_bytes": 613042,
+      "checksum_sha256": "1e64b600e7c60f1c6988af2f11c13eaa12b6e76db78005879ed0126071cd5697",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Méhner Vilmos, Budapest, 1891"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006935",
+  "slug": "heinrich-joseph-von-collin-balboa",
+  "title": {
+    "canonical": "Balboa",
+    "de": "Balboa"
+  },
+  "author": {
+    "canonical": "Heinrich Joseph von Collin"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.collin-balboa",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/collin-balboa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/collin-balboa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/collin-balboa.xml",
+      "size_bytes": 238436,
+      "checksum_sha256": "21518641697c4b38d7c2b20cd905acaf249ab514d2ca54d6a0153656d0e93460",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Joseph von Collin: Balboa. Ein Trauerspiel in fünf Aufzügen. Berlin: Unger 1806. (S. 1–131.)"
+    }
+  ]
+}

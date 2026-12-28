@@ -1,0 +1,46 @@
+{
+  "id": "owr-008022",
+  "slug": "anne-charlotte-leffler-skadespelerskan",
+  "title": {
+    "canonical": "Skådespelerskan",
+    "sv": "Skådespelerskan"
+  },
+  "author": {
+    "canonical": "Anne Charlotte Leffler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.leffler-skadespelerskan",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/leffler-skadespelerskan.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/leffler-skadespelerskan.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/leffler-skadespelerskan.xml",
+      "size_bytes": 188624,
+      "checksum_sha256": "d49a668057a9f171929b18f03b8544e27780ecaba7a47f7829f826fd2f990ad6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

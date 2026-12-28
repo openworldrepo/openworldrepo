@@ -1,0 +1,46 @@
+{
+  "id": "owr-006658",
+  "slug": "paul-scarron-l-escolier-de-salamanque",
+  "title": {
+    "canonical": "L'Escolier de Salamanque",
+    "fr": "L'Escolier de Salamanque"
+  },
+  "author": {
+    "canonical": "Paul Scarron"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.scarron-ecolier-de-salamanque",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scarron-ecolier-de-salamanque.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/scarron-ecolier-de-salamanque.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scarron-ecolier-de-salamanque.xml",
+      "size_bytes": 255728,
+      "checksum_sha256": "cea4c37f1ee2252eb72bd4a06e368ccf7c4509410b5c6e2b75eaaa031c316b94",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

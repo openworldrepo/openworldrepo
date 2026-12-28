@@ -1,0 +1,47 @@
+{
+  "id": "owr-007672",
+  "slug": "teleki-laszlo-kegyenc",
+  "title": {
+    "canonical": "Kegyenc",
+    "hu": "Kegyenc"
+  },
+  "author": {
+    "canonical": "Teleki László"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.teleki-kegyenc",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/teleki-kegyenc.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/teleki-kegyenc.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/teleki-kegyenc.xml",
+      "size_bytes": 364227,
+      "checksum_sha256": "e38b4c46eb37ef01fb5f7d0b0abfc6e458494c565e2cf8b2d3037fb06adf5988",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Kegyenc Szomorújáték öt felvonásban Teleki László Q832633 1984 Budapest Szépirodalmi"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007202",
+  "slug": "klabund-der-kreidekreis",
+  "title": {
+    "canonical": "Der Kreidekreis",
+    "de": "Der Kreidekreis"
+  },
+  "author": {
+    "canonical": "Klabund"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.klabund-der-kreidekreis",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klabund-der-kreidekreis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/klabund-der-kreidekreis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klabund-der-kreidekreis.xml",
+      "size_bytes": 197238,
+      "checksum_sha256": "ad5b127c51bce3eadbd3d87affb1d923eb53c4628442f355bbc502a3ed8336e9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Klabund: Der himmlische Vagant. Eine Auswahl aus dem Werk. Herausgegeben und mit einem Vorwort von Marianne Kesting, Köln: Kiepenheuer & Witsch, 1968."
+    }
+  ]
+}

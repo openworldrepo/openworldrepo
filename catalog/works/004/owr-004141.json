@@ -1,0 +1,47 @@
+{
+  "id": "owr-004141",
+  "slug": "grigore-h-grandea-vlasia-sau-ciocoii-noi",
+  "title": {
+    "canonical": "Vlăsia sau ciocoii noi",
+    "ro": "Vlăsia sau ciocoii noi"
+  },
+  "author": {
+    "canonical": "Grigore H. Grandea"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM012",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM012.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Minerva",
+      "publication_year": "1975",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM012.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM012.xml",
+      "size_bytes": 370530,
+      "checksum_sha256": "d88aaceacfb9d25b9366b1f649eeee1eec8480c4df9cc812c46eb8d606f23949",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Minerva, Bucharest, 1975"
+    }
+  ]
+}

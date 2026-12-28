@@ -1,0 +1,47 @@
+{
+  "id": "owr-006958",
+  "slug": "beatrice-dovsky-mona-lisa",
+  "title": {
+    "canonical": "Mona Lisa",
+    "de": "Mona Lisa"
+  },
+  "author": {
+    "canonical": "Beatrice Dovsky"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.dovsky-mona-lisa",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dovsky-mona-lisa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/dovsky-mona-lisa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dovsky-mona-lisa.xml",
+      "size_bytes": 98361,
+      "checksum_sha256": "f90cb63bfac034b992662bddf8a4fbcca7254be12ebeaf801bc1c7752c66b5a8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Schillings, Max von: Mona Lisa. Oper in zwei Akten, Dichtung von Beatrice Dovsky, Berlin: E. & J. Erdmann, [o. J.]."
+    }
+  ]
+}

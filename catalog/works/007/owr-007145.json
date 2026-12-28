@@ -1,0 +1,47 @@
+{
+  "id": "owr-007145",
+  "slug": "christian-leberecht-heyne-der-stammbaum",
+  "title": {
+    "canonical": "Der Stammbaum",
+    "de": "Der Stammbaum"
+  },
+  "author": {
+    "canonical": "Christian Leberecht Heyne"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.heyne-der-stammbaum",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heyne-der-stammbaum.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/heyne-der-stammbaum.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heyne-der-stammbaum.xml",
+      "size_bytes": 95024,
+      "checksum_sha256": "6bc42aa9e4f1c2cfa32aecab366e38763cd83561359c168c6b92e2f0c5eca58a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Anton-Wall [= Christian Leberecht Heyne ]: Der Stammbaum. Erste Fortsetzung der beyden Billets. Leipzig: Dyk 1791. (S. 1–56.)"
+    }
+  ]
+}

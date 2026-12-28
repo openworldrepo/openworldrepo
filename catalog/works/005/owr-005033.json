@@ -1,0 +1,46 @@
+{
+  "id": "owr-005033",
+  "slug": "rene-bary-des-fleurs",
+  "title": {
+    "canonical": "Des Fleurs",
+    "fr": "Des Fleurs"
+  },
+  "author": {
+    "canonical": "René Bary"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bary-des-fleurs",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-des-fleurs.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bary-des-fleurs.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-des-fleurs.xml",
+      "size_bytes": 10249,
+      "checksum_sha256": "b4c36b6a6e3e3de2c44a0fcb64d14bfdb4185d1365b620f72958750671f3a4b0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

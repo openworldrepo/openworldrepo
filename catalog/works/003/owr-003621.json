@@ -1,0 +1,47 @@
+{
+  "id": "owr-003621",
+  "slug": "paul-henri-corentin-feval-le-loup-blanc",
+  "title": {
+    "canonical": "Le Loup blanc",
+    "fr": "Le Loup blanc"
+  },
+  "author": {
+    "canonical": "Paul Henri Corentin Féval"
+  },
+  "aliases": [],
+  "author_dates": "1816-1887",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA01203_Feval",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01203_Feval.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "V. Palmé",
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA01203_Feval.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01203_Feval.xml",
+      "size_bytes": 517068,
+      "checksum_sha256": "a6f768c972be30ab3f926041035200493f4cf324be6de5d02eda89c690e3bc9d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "V. Palmé, Paris, 1883"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-004205",
+  "slug": "liviu-rebreanu-ion",
+  "title": {
+    "canonical": "Ion",
+    "ro": "Ion",
+    "tr": "Ion",
+    "en": "Ion"
+  },
+  "author": {
+    "canonical": "Liviu Rebreanu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM076",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM076.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Minerva",
+      "publication_year": "1970",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM076.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM076.xml",
+      "size_bytes": 1059298,
+      "checksum_sha256": "0e0086d49122bb9f0e6d106f1df69e9b688c2e6ef474077ad2494c33790c626f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Minerva, Bucureşti, 1970"
+    }
+  ]
+}

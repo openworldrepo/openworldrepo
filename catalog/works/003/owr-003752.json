@@ -1,0 +1,47 @@
+{
+  "id": "owr-003752",
+  "slug": "abonyi-arpad-a-nagyasszony-regeny",
+  "title": {
+    "canonical": "A nagyasszony : Regény",
+    "hu": "A nagyasszony : Regény"
+  },
+  "author": {
+    "canonical": "Abonyi Árpád"
+  },
+  "aliases": [],
+  "author_dates": "1865-1918",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU12028",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU12028.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Szépirodalmi Könyvtár",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/eltec/hun/HU12028.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU12028.xml",
+      "size_bytes": 207584,
+      "checksum_sha256": "fcd10b095b98ebfc40f97205d9acf99c23b6666afa24def3f71beda437ea4789",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szépirodalmi Könyvtár, Budapest, 1892"
+    }
+  ]
+}

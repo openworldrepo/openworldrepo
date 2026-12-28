@@ -1,0 +1,47 @@
+{
+  "id": "owr-003706",
+  "slug": "eotvos-jozsef-a-falu-jegyzoje",
+  "title": {
+    "canonical": "A falu jegyzője",
+    "hu": "A falu jegyzője"
+  },
+  "author": {
+    "canonical": "Eötvös József"
+  },
+  "aliases": [],
+  "author_dates": "1813-1871",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00642",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00642.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Szépirodalmi Könyvkiadó",
+      "publication_year": "1971",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00642.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00642.xml",
+      "size_bytes": 1890247,
+      "checksum_sha256": "a4dc0d818c273ab751d9f8bd6a972fa9fe3ec20de47ac70a646e7c5a38c1e731",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szépirodalmi Könyvkiadó, Budapest, 1971"
+    }
+  ]
+}

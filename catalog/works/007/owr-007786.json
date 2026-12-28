@@ -1,0 +1,49 @@
+{
+  "id": "owr-007786",
+  "slug": "denis-fonvizin-korion",
+  "title": {
+    "canonical": "Korion",
+    "ru": "Корион",
+    "en": "Korion"
+  },
+  "author": {
+    "canonical": "Denis Fonvizin",
+    "ru": "Денис Иванович Фонвизин"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.fonvizin-korion",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/fonvizin-korion.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/fonvizin-korion.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/fonvizin-korion.xml",
+      "size_bytes": 118764,
+      "checksum_sha256": "afdde3edb1099d88c5eb941ebb94b071d60a820fe27d6d8efe322642fe6c91f9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Д.И. Фонвизин. Собрание сочинений в двух томах. М.; Л.: Гос. Изд-во Художественной Литературы, 1959. Т. 1, с. 3—43."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007330",
+  "slug": "robert-musil-die-schwarmer",
+  "title": {
+    "canonical": "Die Schwärmer",
+    "de": "Die Schwärmer"
+  },
+  "author": {
+    "canonical": "Robert Musil"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.musil-die-schwaermer",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/musil-die-schwaermer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/musil-die-schwaermer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/musil-die-schwaermer.xml",
+      "size_bytes": 384825,
+      "checksum_sha256": "7c976aa50fd27623b13542fec9824f1b9354468a988d2ff36132dfd6294898c9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Die Schwärmer. Schauspiel. Im Anhang: Der Schwärmerskandal, Aus den Briefen und Tagebüchern (hrsg. und kommentiert von Adolf Frisé). Reinbek bei Hamburg: Rowohlt, 1982."
+    }
+  ]
+}

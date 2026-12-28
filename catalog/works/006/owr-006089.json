@@ -1,0 +1,46 @@
+{
+  "id": "owr-006089",
+  "slug": "marc-antoine-legrand-la-famille-extravagante",
+  "title": {
+    "canonical": "La Famille Extravagante",
+    "fr": "La Famille Extravagante"
+  },
+  "author": {
+    "canonical": "Marc-Antoine Legrand"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.legrand-famille-extravagante",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/legrand-famille-extravagante.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/legrand-famille-extravagante.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/legrand-famille-extravagante.xml",
+      "size_bytes": 121899,
+      "checksum_sha256": "52ac9049d7df14454d62b011cf26ade9275154fe62d773c245cf0c9c32bdfdac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

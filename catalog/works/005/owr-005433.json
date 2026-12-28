@@ -1,0 +1,46 @@
+{
+  "id": "owr-005433",
+  "slug": "pierre-corneille-surena",
+  "title": {
+    "canonical": "Suréna",
+    "fr": "Suréna"
+  },
+  "author": {
+    "canonical": "Pierre Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1606-1684",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillep-surena",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-surena.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillep-surena.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-surena.xml",
+      "size_bytes": 199997,
+      "checksum_sha256": "2655b38f264b86e9ec5d613fb2f4d08758c026e28a4c7f9a931452a4b62e2295",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

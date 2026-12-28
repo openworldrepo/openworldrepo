@@ -1,0 +1,46 @@
+{
+  "id": "owr-006678",
+  "slug": "georges-de-scudery-eudoxe",
+  "title": {
+    "canonical": "Eudoxe",
+    "fr": "Eudoxe"
+  },
+  "author": {
+    "canonical": "Georges de Scudery"
+  },
+  "aliases": [],
+  "author_dates": "1601-1667",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.scudery-eudoxe",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scudery-eudoxe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/scudery-eudoxe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scudery-eudoxe.xml",
+      "size_bytes": 240133,
+      "checksum_sha256": "a2587b16498b3ca4d568668048d026d8493e2abf038e83d52a4bfc5aa86df7f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

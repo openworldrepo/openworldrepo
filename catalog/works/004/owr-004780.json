@@ -1,0 +1,47 @@
+{
+  "id": "owr-004780",
+  "slug": "pedro-calderon-de-la-barca-la-cena-del-rey-baltasar",
+  "title": {
+    "canonical": "La cena del rey Baltasar",
+    "es": "La cena del rey Baltasar"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-cena-del-rey-baltasar-auto",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-cena-del-rey-baltasar-auto.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-cena-del-rey-baltasar-auto.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-cena-del-rey-baltasar-auto.xml",
+      "size_bytes": 109698,
+      "checksum_sha256": "22625b94e2f89212edfcc8054dc9db125450c73baae1a652ab99e52b3a28fd6c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Antonio Sánchez Jiménez y Adrián J. Sáez, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2013. 978-3-944244-17-4."
+    }
+  ]
+}

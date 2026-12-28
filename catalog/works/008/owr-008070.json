@@ -1,0 +1,51 @@
+{
+  "id": "owr-008070",
+  "slug": "ivan-franko-rjabyna-1886-edition",
+  "title": {
+    "canonical": "Rjabyna (1886 edition)",
+    "uk": "Рябина (ред. 1886 р.)",
+    "en": "Rjabyna (1886 edition)"
+  },
+  "author": {
+    "canonical": "Ivan Franko",
+    "uk": "Іван Якович Франко"
+  },
+  "aliases": [
+    "Ryabyna (red. 1886 r.)"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.franko-riabyna-1886",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-riabyna-1886.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/franko-riabyna-1886.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-riabyna-1886.xml",
+      "size_bytes": 170888,
+      "checksum_sha256": "cca89afadafa99b714636662944d36a1185002b39e7c6c8555b7e2e1a55fb785",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Франко І.Я. Зібрання творів у 50-и томах. – К.: Наукова думка, 1979 р., т. 23, с. 77–113."
+    }
+  ]
+}

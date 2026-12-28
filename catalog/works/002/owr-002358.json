@@ -1,0 +1,56 @@
+{
+  "id": "owr-002358",
+  "slug": "sunzi-mathematician-mathematical-classic-of-sunzi",
+  "title": {
+    "canonical": "Mathematical Classic of Sunzi",
+    "en": "Mathematical Classic of Sunzi",
+    "lzh": "孫子算經"
+  },
+  "author": {
+    "canonical": "Sunzi (mathematician)"
+  },
+  "aliases": [
+    "Sunzi Suanjing"
+  ],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "mathematics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0033",
+      "upstream_version": "171959f",
+      "upstream_url": "https://github.com/kanripo/KR3f0033/tree/171959f698bdb76d951a74bcd74fc5c73864c39f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3f0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0033/171959f698bdb76d951a74bcd74fc5c73864c39f",
+      "size_bytes": 36754,
+      "checksum_sha256": "3c523a831cd0776c301d7259b500f1ad082ab41b64de3b5b3543c36522c34eeb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0033_000.txt",
+        "KR3f0033_001.txt",
+        "KR3f0033_002.txt",
+        "KR3f0033_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

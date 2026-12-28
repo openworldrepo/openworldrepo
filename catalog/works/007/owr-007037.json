@@ -1,0 +1,47 @@
+{
+  "id": "owr-007037",
+  "slug": "johann-wolfgang-goethe-satyros-oder-der-vergotterte-waldteufel",
+  "title": {
+    "canonical": "Satyros oder der vergötterte Waldteufel",
+    "de": "Satyros oder der vergötterte Waldteufel"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-satyros",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-satyros.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-satyros.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-satyros.xml",
+      "size_bytes": 49804,
+      "checksum_sha256": "d59914922d68a6092623d3669ec3e7d715840eb2bcbd20a27915ab96c26d5d8e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Satyros oder der vergötterte Waldteufel. Drama. In: Goethe. Berliner Ausgabe. Band 5. Berlin und Weimar: Aufbau-Verlag 1964, S. 165–181."
+    }
+  ]
+}

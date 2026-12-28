@@ -1,0 +1,46 @@
+{
+  "id": "owr-005110",
+  "slug": "tristan-bernard-le-pretendant-piece-en-un-acte-2",
+  "title": {
+    "canonical": "Le Prétendant, Pièce en un Acte",
+    "fr": "Le Prétendant, Pièce en un Acte"
+  },
+  "author": {
+    "canonical": "Tristan Bernard"
+  },
+  "aliases": [],
+  "author_dates": "1866-1947",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bernardt-sacoche",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-sacoche.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bernardt-sacoche.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-sacoche.xml",
+      "size_bytes": 18412,
+      "checksum_sha256": "a9281e2c7367762a8ec97cc86948c4ac354bc8e9a959b06246fcceb055ea75af",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

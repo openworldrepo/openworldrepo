@@ -1,0 +1,48 @@
+{
+  "id": "owr-002909",
+  "slug": "joseph-hazzaya-on-prayer",
+  "title": {
+    "canonical": "On Prayer",
+    "en": "On Prayer",
+    "syr": "ܥܲܠ ܬܹܐܘܿܪܝܼܵܐ ܪܘܼܚܵܢܵܝܼܬܵܐ"
+  },
+  "author": {
+    "canonical": "Joseph Hazzaya"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-501",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/501.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Alphonse Mingana",
+      "publisher": "Heffer and Sons",
+      "publication_year": "1934",
+      "volumes": null,
+      "path": "text/syriac/501.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/501.xml",
+      "size_bytes": 133220,
+      "checksum_sha256": "d6ca2e8703438282343a7e5a49fbc4eaa1c91a764a84f15a78348dfc5672840d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Woodbrooke Studies VII: Early Christian Mystics"
+    }
+  ]
+}

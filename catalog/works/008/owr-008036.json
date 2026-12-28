@@ -1,0 +1,46 @@
+{
+  "id": "owr-008036",
+  "slug": "august-strindberg-forsta-varningen",
+  "title": {
+    "canonical": "Första varningen",
+    "sv": "Första varningen"
+  },
+  "author": {
+    "canonical": "August Strindberg"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.strindberg-forsta-varningen",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-forsta-varningen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/strindberg-forsta-varningen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-forsta-varningen.xml",
+      "size_bytes": 81694,
+      "checksum_sha256": "3c3aa26ff0c1c5c7c8e23c4bf022ba898913211e62acd425ed7c4c581bf7c538",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

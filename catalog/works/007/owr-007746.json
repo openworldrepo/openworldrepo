@@ -1,0 +1,49 @@
+{
+  "id": "owr-007746",
+  "slug": "alexander-afinogenov-mashenka",
+  "title": {
+    "canonical": "Mashenka",
+    "ru": "Машенька",
+    "en": "Mashenka"
+  },
+  "author": {
+    "canonical": "Alexander Afinogenov",
+    "ru": "Александр Николаевич Афиногенов"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.afinogenov-mashenka",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/afinogenov-mashenka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/afinogenov-mashenka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/afinogenov-mashenka.xml",
+      "size_bytes": 265067,
+      "checksum_sha256": "346b347f45aa34b60dc83b97aed124aaa49866760569ed4ab802e7b44d75c749",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Афиногенов А. Н. Избранное. — Москва: Советский писатель, 1951."
+    }
+  ]
+}

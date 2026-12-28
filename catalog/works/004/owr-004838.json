@@ -1,0 +1,47 @@
+{
+  "id": "owr-004838",
+  "slug": "pedro-calderon-de-la-barca-los-cabellos-de-absalon",
+  "title": {
+    "canonical": "Los cabellos de Absalón",
+    "es": "Los cabellos de Absalón"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.los-cabellos-de-absalon",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/los-cabellos-de-absalon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/los-cabellos-de-absalon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/los-cabellos-de-absalon.xml",
+      "size_bytes": 259182,
+      "checksum_sha256": "62e8bb7bda8a67172ba00b2cf4392aa4a6132ceafd231d363362a0fd48ff63a3",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Evangelina Rodríguez Cuadros, Madrid, Espasa-Calpe, 1989."
+    }
+  ]
+}

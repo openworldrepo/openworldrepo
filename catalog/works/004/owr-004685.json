@@ -1,0 +1,47 @@
+{
+  "id": "owr-004685",
+  "slug": "pedro-calderon-de-la-barca-cada-uno-para-si",
+  "title": {
+    "canonical": "Cada uno para sí",
+    "es": "Cada uno para sí"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.cada-uno-para-si",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/cada-uno-para-si.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/cada-uno-para-si.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/cada-uno-para-si.xml",
+      "size_bytes": 344022,
+      "checksum_sha256": "9c18b226b3d58224fa8f2b348ba29bdafeced5b093f61027ee0b3d495e0e5fbf",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Pedro Calderón de la Barca, Cada uno para sí, ed. José M. Ruano de la Haza, Kassel: Reichenberger, 1982."
+    }
+  ]
+}

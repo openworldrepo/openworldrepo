@@ -1,0 +1,50 @@
+{
+  "id": "owr-008076",
+  "slug": "ivan-karpenko-karyi-the-fortuneless-maiden",
+  "title": {
+    "canonical": "The Fortuneless Maiden",
+    "uk": "Безталанна",
+    "en": "The Fortuneless Maiden"
+  },
+  "author": {
+    "canonical": "Ivan Karpenko-Karyi",
+    "uk": "Іван Карпенко-Карий"
+  },
+  "aliases": [
+    "Beztalanna"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.karpenko-karyi-beztalanna",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/karpenko-karyi-beztalanna.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/karpenko-karyi-beztalanna.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/karpenko-karyi-beztalanna.xml",
+      "size_bytes": 223928,
+      "checksum_sha256": "9d93505a00c9de1b47a06cdc0fd708d84b3fe41162b60e619fb6679d3c553a75",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

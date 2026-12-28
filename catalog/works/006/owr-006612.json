@@ -1,0 +1,46 @@
+{
+  "id": "owr-006612",
+  "slug": "claude-louis-michel-de-sacy-le-mysterieux",
+  "title": {
+    "canonical": "Le Mystérieux",
+    "fr": "Le Mystérieux"
+  },
+  "author": {
+    "canonical": "Claude-Louis-Michel de Sacy"
+  },
+  "aliases": [],
+  "author_dates": "1746-1794",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sacy-mysterieux",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-mysterieux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sacy-mysterieux.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-mysterieux.xml",
+      "size_bytes": 50697,
+      "checksum_sha256": "9a6e9734650abbbdb31328746e170c0cf510a7e802589ca2f23ebb6be37e621c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

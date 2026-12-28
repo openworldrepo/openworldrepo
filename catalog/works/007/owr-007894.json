@@ -1,0 +1,52 @@
+{
+  "id": "owr-007894",
+  "slug": "alexander-ostrovsky-a-protegee-of-the-mistress",
+  "title": {
+    "canonical": "A Protégée of the Mistress",
+    "ru": "Воспитанница",
+    "en": "A Protégée of the Mistress"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Vospitannitsa"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-vospitannica",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-vospitannica.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-vospitannica.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-vospitannica.xml",
+      "size_bytes": 185757,
+      "checksum_sha256": "1d6a69252125c31cc9761e074dc3f477fb2c41c1a81980cc9a2ca72b485f1fc3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Собрание сочинений в 10 томах. Под общ. ред. Г. И. Владыкина, А. И. Ревякина, В. А. Филиппова. -- М.: Гос. изд-во худ. лит-ры, 1959. -- Том 2."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007004",
+  "slug": "pamphilus-gengenbach-der-nollhart",
+  "title": {
+    "canonical": "Der Nollhart",
+    "de": "Der Nollhart"
+  },
+  "author": {
+    "canonical": "Pamphilus Gengenbach"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gengenbach-der-nollhart",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gengenbach-der-nollhart.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gengenbach-der-nollhart.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gengenbach-der-nollhart.xml",
+      "size_bytes": 85695,
+      "checksum_sha256": "32afb262554e37e00dc0d89e464e9164e96c49f902f2eaa92eba7b2ef098d4ca",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pamphilus Gengenbach: Der Nollhart. Diß sind die prophetien sancti Methodii vnd Nollhardi. welche von wort zů wort nach jnhalt der matery vnd anzeigūg der figurē sind gespilt worden jm. xvc. vnd. xvij. Jor, vff der herren fastnacht von etlichen ersamen vnd geschicktē Burgeren einer loblichen stat Ba"
+    }
+  ]
+}

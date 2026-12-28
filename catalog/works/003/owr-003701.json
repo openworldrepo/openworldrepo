@@ -1,0 +1,46 @@
+{
+  "id": "owr-003701",
+  "slug": "gaston-leroux-la-reine-du-sabbat",
+  "title": {
+    "canonical": "La Reine du Sabbat",
+    "fr": "La Reine du Sabbat"
+  },
+  "author": {
+    "canonical": "Gaston Leroux"
+  },
+  "aliases": [],
+  "author_dates": "1868-1927",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA07601_Leroux",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07601_Leroux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/fra/FRA07601_Leroux.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07601_Leroux.xml",
+      "size_bytes": 1375492,
+      "checksum_sha256": "f03cf5e6463904dd610e893ea3b858eb1b8c8ed8eba4f76e3551e79f0b9539ba",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

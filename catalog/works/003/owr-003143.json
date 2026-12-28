@@ -1,0 +1,50 @@
+{
+  "id": "owr-003143",
+  "slug": "new-testament-epistle-of-james",
+  "title": {
+    "canonical": "Epistle of James",
+    "en": "Epistle of James",
+    "gez": "መልእክተ፡ ያዕቆብ፡ እኁሁ፡ ለእግዚእነ፡ ኢየሱስ፡ ክርስቶስ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [
+    "Malʾǝkta Yāʿqob ʾǝḫuhu la-ʾǝgziʾǝna ʾIyasus Krǝstos"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT3512Epistle",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3512Epistle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT3512Epistle.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3512Epistle.xml",
+      "size_bytes": 42509,
+      "checksum_sha256": "985018579310735be485b8b1c5944ea75ff2825d5cdc9b1ebcd4ba6756927164",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

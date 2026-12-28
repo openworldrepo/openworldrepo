@@ -1,0 +1,47 @@
+{
+  "id": "owr-007485",
+  "slug": "reinhard-sorge-der-bettler",
+  "title": {
+    "canonical": "Der Bettler",
+    "de": "Der Bettler"
+  },
+  "author": {
+    "canonical": "Reinhard Sorge"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sorge-der-bettler",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sorge-der-bettler.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sorge-der-bettler.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sorge-der-bettler.xml",
+      "size_bytes": 241053,
+      "checksum_sha256": "5553a38ee6418463c7788e4b2c590fa019187248d0ff46fd2d386cc582ae7e28",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Reinhard Johannes Sorge: Werke in drei Bänden. Eingeleitet und herausgegeben von Hans Gerd Rötzer, Nürnberg: Glock und Lutz, 1964."
+    }
+  ]
+}

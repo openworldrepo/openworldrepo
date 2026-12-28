@@ -1,0 +1,51 @@
+{
+  "id": "owr-004458",
+  "slug": "jakov-ignjatovic-the-suffering-woman",
+  "title": {
+    "canonical": "The Suffering Woman",
+    "sr": "Патница : роман",
+    "en": "The Suffering Woman"
+  },
+  "author": {
+    "canonical": "Jakov Ignjatović",
+    "sr": "Јаков Игњатовић"
+  },
+  "aliases": [
+    "Patnica : roman"
+  ],
+  "author_dates": "1822-1889",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18883_JakovI_Patnica",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18883_JakovI_Patnica.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Српска књижевна задруга",
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18883_JakovI_Patnica.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18883_JakovI_Patnica.xml",
+      "size_bytes": 1150980,
+      "checksum_sha256": "f6ecf650256a5713c445f03478bada9e82d426dbd09ce54755fa4c5f3a97b150",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Српска књижевна задруга, Београд, 1936"
+    }
+  ]
+}

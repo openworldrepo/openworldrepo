@@ -1,0 +1,47 @@
+{
+  "id": "owr-004823",
+  "slug": "pedro-calderon-de-la-barca-las-espigas-de-ruth",
+  "title": {
+    "canonical": "Las espigas de Ruth",
+    "es": "Las espigas de Ruth"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.las-espigas-de-ruth",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/las-espigas-de-ruth.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/las-espigas-de-ruth.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/las-espigas-de-ruth.xml",
+      "size_bytes": 153904,
+      "checksum_sha256": "3e6597d98706a51e805f5947bbae829e8f6659ddae5a71d7298689d9a4872981",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de C. Buezo, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2006. 3937734325."
+    }
+  ]
+}

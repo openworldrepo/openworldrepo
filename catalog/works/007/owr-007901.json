@@ -1,0 +1,51 @@
+{
+  "id": "owr-007901",
+  "slug": "aleksey-pisemsky-a-bitter-fate",
+  "title": {
+    "canonical": "A Bitter Fate",
+    "ru": "Горькая судьбина",
+    "en": "A Bitter Fate"
+  },
+  "author": {
+    "canonical": "Aleksey Pisemsky",
+    "ru": "Алексей Феофилактович Писемский"
+  },
+  "aliases": [
+    "Gorkaya sudbina"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.pisemskij-gorkaja-sudbina",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pisemskij-gorkaja-sudbina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/pisemskij-gorkaja-sudbina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pisemskij-gorkaja-sudbina.xml",
+      "size_bytes": 261856,
+      "checksum_sha256": "8a43a3f85ae480aef3b82a935eae7b1cd7d9d9703a51d30aad401240185c0ecf",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А.Ф.Писемский. Собр. соч. в 9 томах. Том 9. Издательство \"Правда\" биб-ка \"Огонек\", Москва, 1959."
+    }
+  ]
+}

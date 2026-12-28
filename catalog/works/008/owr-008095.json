@@ -1,0 +1,51 @@
+{
+  "id": "owr-008095",
+  "slug": "lesya-ukrainka-attorney-martian",
+  "title": {
+    "canonical": "Attorney Martian",
+    "uk": "Адвокат Мартіан",
+    "en": "Attorney Martian"
+  },
+  "author": {
+    "canonical": "Lesya Ukrainka",
+    "uk": "Леся Українка"
+  },
+  "aliases": [
+    "Advokat Martian"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.ukrainka-advokat-martian",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-advokat-martian.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/ukrainka-advokat-martian.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-advokat-martian.xml",
+      "size_bytes": 158287,
+      "checksum_sha256": "93c8b33d2a3359100beb88a3e162a3fe6783a62900cb9e0f7467be1bfe90fc21",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Леся Українка. Зібрання творів у 12 тт. – К.: Наукова думка, 1977 р., т. 6, с. 9–70."
+    }
+  ]
+}

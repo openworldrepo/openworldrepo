@@ -1,0 +1,53 @@
+{
+  "id": "owr-003207",
+  "slug": "anonymous-life-of-onnophrius",
+  "title": {
+    "canonical": "Life of Onnophrius",
+    "en": "Life of Onnophrius"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "life.onnophrius",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/life-onnophrius/life.onnophrius_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/life.onnophrius",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/life-onnophrius/life.onnophrius_TEI",
+      "size_bytes": 514695,
+      "checksum_sha256": "c5fc3cb19ab7c848c6b088e3aeef000437718ad2127754a7b9518c93962f72a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "life.onnophrius.01.xml",
+        "life.onnophrius.02.xml",
+        "life.onnophrius.03.xml",
+        "life.onnophrius.04.xml"
+      ]
+    }
+  ]
+}

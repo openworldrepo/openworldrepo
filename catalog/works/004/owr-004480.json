@@ -1,0 +1,51 @@
+{
+  "id": "owr-004480",
+  "slug": "kosta-petrovic-builders-a-novel-from-recent-serbian-history",
+  "title": {
+    "canonical": "Builders: a novel from recent Serbian history",
+    "sr": "Неимари : роман из новије српске историје",
+    "en": "Builders: a novel from recent Serbian history"
+  },
+  "author": {
+    "canonical": "Kosta Petrović",
+    "sr": "Коста Петровић"
+  },
+  "aliases": [
+    "Neimari : roman iz novije srpske istorije"
+  ],
+  "author_dates": "1858-1928",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18965_KostaP_Neimari_saKrajem",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18965_KostaP_Neimari_saKrajem.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Парна радикална штампарија",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18965_KostaP_Neimari_saKrajem.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18965_KostaP_Neimari_saKrajem.xml",
+      "size_bytes": 608363,
+      "checksum_sha256": "3998b101823de0fc66588a1ef628ac6a6a82a1fbe9c819755949e50f1e894397",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Парна радикална штампарија, Београд, 1896"
+    }
+  ]
+}

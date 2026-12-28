@@ -1,0 +1,63 @@
+{
+  "id": "owr-003290",
+  "slug": "old-testament-osee-bohairic",
+  "title": {
+    "canonical": "Osee (Bohairic)",
+    "en": "Osee (Bohairic)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.ot.28-osee",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.ot/28-osee",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "size_bytes": 433704,
+      "checksum_sha256": "cb2f87ff1ffd49b1cdd60d40fcc0d96dca9dd09426b1efc1033facc4d2a0324a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "28_Osee_01.xml",
+        "28_Osee_02.xml",
+        "28_Osee_03.xml",
+        "28_Osee_04.xml",
+        "28_Osee_05.xml",
+        "28_Osee_06.xml",
+        "28_Osee_07.xml",
+        "28_Osee_08.xml",
+        "28_Osee_09.xml",
+        "28_Osee_10.xml",
+        "28_Osee_11.xml",
+        "28_Osee_12.xml",
+        "28_Osee_13.xml",
+        "28_Osee_14.xml"
+      ]
+    }
+  ]
+}

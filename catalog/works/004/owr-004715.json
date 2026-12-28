@@ -1,0 +1,47 @@
+{
+  "id": "owr-004715",
+  "slug": "pedro-calderon-de-la-barca-el-divino-cazador",
+  "title": {
+    "canonical": "El divino cazador",
+    "es": "El divino cazador"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-divino-cazador",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-divino-cazador.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-divino-cazador.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-divino-cazador.xml",
+      "size_bytes": 105390,
+      "checksum_sha256": "9b9e45f394409c3ae1750e016d3cb552fc0f419f942358390ed1907aaffb7401",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Ignacio Arellano y Carmen Pinillos, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 2014. 978-3-944244-30-3"
+    }
+  ]
+}

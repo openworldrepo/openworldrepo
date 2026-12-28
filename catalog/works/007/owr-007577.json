@@ -1,0 +1,47 @@
+{
+  "id": "owr-007577",
+  "slug": "johann-karl-wezel-der-graf-von-wickham",
+  "title": {
+    "canonical": "Der Graf von Wickham",
+    "de": "Der Graf von Wickham"
+  },
+  "author": {
+    "canonical": "Johann Karl Wezel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wezel-der-graf-von-wickham",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wezel-der-graf-von-wickham.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wezel-der-graf-von-wickham.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wezel-der-graf-von-wickham.xml",
+      "size_bytes": 327374,
+      "checksum_sha256": "47e71b47489a11afd75e2cf2d4b5836a3747880284186cc486cf5547b083f13a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "[ Johann Karl Wezel:] Der Graf von Wickham. Ein Trauerspiel in Fünf Aufzügen. Leipzig: Crusius 1774. (S. 1–192.)"
+    }
+  ]
+}

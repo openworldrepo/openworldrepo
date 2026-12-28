@@ -1,0 +1,46 @@
+{
+  "id": "owr-005608",
+  "slug": "desfontaines-belisaire",
+  "title": {
+    "canonical": "Bélisaire",
+    "fr": "Bélisaire"
+  },
+  "author": {
+    "canonical": "Desfontaines"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.desfontaines-belisaire",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desfontaines-belisaire.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/desfontaines-belisaire.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desfontaines-belisaire.xml",
+      "size_bytes": 206346,
+      "checksum_sha256": "6a8196ca8d37330b07070e4479316e6c60a1d9ac6afda8de45ef3c113e55951e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007153",
+  "slug": "hugo-von-hofmannsthal-ariadne-auf-naxos",
+  "title": {
+    "canonical": "Ariadne auf Naxos",
+    "de": "Ariadne auf Naxos"
+  },
+  "author": {
+    "canonical": "Hugo von Hofmannsthal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hofmannsthal-ariadne-auf-naxos",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-ariadne-auf-naxos.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hofmannsthal-ariadne-auf-naxos.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-ariadne-auf-naxos.xml",
+      "size_bytes": 108800,
+      "checksum_sha256": "1416fa332de9db5e1a2815defb9fc92db5c9b9e0ba102f9fe822e6de33253ffd",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hugo von Hofmannsthal: Gesammelte Werke in zehn Einzelbänden. Band 1: Gedichte, Dramen, Band 2–5: Dramen, Herausgegeben von Bernd Schoeller in Beratung mit Rudolf Hirsch, Frankfurt a.M.: S. Fischer, 1979."
+    }
+  ]
+}

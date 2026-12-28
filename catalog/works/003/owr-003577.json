@@ -1,0 +1,46 @@
+{
+  "id": "owr-003577",
+  "slug": "elinor-glyn-the-visits-of-elizabeth",
+  "title": {
+    "canonical": "The Visits of Elizabeth"
+  },
+  "author": {
+    "canonical": "Elinor. Glyn"
+  },
+  "aliases": [],
+  "author_dates": "1864-1943",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG19001_Glyn",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19001_Glyn.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Duckworth and Co.",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG19001_Glyn.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19001_Glyn.xml",
+      "size_bytes": 335896,
+      "checksum_sha256": "45173be3bee3c92c2f9c2b5aea3dccf0af15b05b00f93edc354a244d8ed15796",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Duckworth and Co., 1900"
+    }
+  ]
+}

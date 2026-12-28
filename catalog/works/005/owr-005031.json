@@ -1,0 +1,46 @@
+{
+  "id": "owr-005031",
+  "slug": "rene-bary-des-beaux-yeux",
+  "title": {
+    "canonical": "Des Beaux Yeux",
+    "fr": "Des Beaux Yeux"
+  },
+  "author": {
+    "canonical": "René Bary"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bary-des-beaux-yeux",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-des-beaux-yeux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bary-des-beaux-yeux.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-des-beaux-yeux.xml",
+      "size_bytes": 10037,
+      "checksum_sha256": "0a14966eb4a5a0963e2b266ad55b3e1d2935d36a4eacd71a6410ea0edea0d8a9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

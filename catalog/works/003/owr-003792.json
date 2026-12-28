@@ -1,0 +1,47 @@
+{
+  "id": "owr-003792",
+  "slug": "kanya-emilia-szeretet-konyve",
+  "title": {
+    "canonical": "Szeretet könyve",
+    "hu": "Szeretet könyve"
+  },
+  "author": {
+    "canonical": "Kánya Emília"
+  },
+  "aliases": [],
+  "author_dates": "1830-1910",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU17999",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17999.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Emich : Horn : Wein",
+      "publication_year": "1863",
+      "volumes": null,
+      "path": "text/eltec/hun/HU17999.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17999.xml",
+      "size_bytes": 534025,
+      "checksum_sha256": "fd639a05a5ed06dd34457a8ad5a7afc60f22217a43bd5e30b9304b08f70c3dd7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Emich : Horn : Wein, Pest, 1863"
+    }
+  ]
+}

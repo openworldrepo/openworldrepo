@@ -1,0 +1,47 @@
+{
+  "id": "owr-004580",
+  "slug": "august-strindberg-i-havsbandet",
+  "title": {
+    "canonical": "I havsbandet",
+    "sv": "I havsbandet"
+  },
+  "author": {
+    "canonical": "August Strindberg"
+  },
+  "aliases": [],
+  "author_dates": "1849-1912",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SWE8203289_Strindberg",
+      "upstream_version": "eef89d9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-swe/blob/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE8203289_Strindberg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": "Nationalupplagan av August Strindbergs Samlade Verk (Stockholms universitet, Norstedts förlag), 1982.",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/swe/SWE8203289_Strindberg.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-swe/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE8203289_Strindberg.xml",
+      "size_bytes": 384626,
+      "checksum_sha256": "8dba55a7c9e1b77c73c6a932130ce1752138f148de57f4738c02932accbe09df",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Nationalupplagan av August Strindbergs Samlade Verk (Stockholms universitet, Norstedts förlag), 1982., 1982."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006955",
+  "slug": "hedwig-dohm-die-ritter-vom-goldenen-kalb",
+  "title": {
+    "canonical": "Die Ritter vom Goldenen Kalb",
+    "de": "Die Ritter vom Goldenen Kalb"
+  },
+  "author": {
+    "canonical": "Hedwig Dohm"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.dohm-die-ritter-vom-goldenen-kalb",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dohm-die-ritter-vom-goldenen-kalb.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/dohm-die-ritter-vom-goldenen-kalb.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dohm-die-ritter-vom-goldenen-kalb.xml",
+      "size_bytes": 107058,
+      "checksum_sha256": "eb5a934be6d44476043b01c1b6246f5ba964d1d2d9fe113267373137ea178d00",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eduard Bloch's Theatercorrespondenz Nr. 126. Berlin: Lassar 1879."
+    }
+  ]
+}

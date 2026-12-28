@@ -1,0 +1,46 @@
+{
+  "id": "owr-005295",
+  "slug": "louis-carrogis-de-carmontelle-l-important",
+  "title": {
+    "canonical": "L'Important",
+    "fr": "L'Important"
+  },
+  "author": {
+    "canonical": "Louis Carrogis de Carmontelle"
+  },
+  "aliases": [],
+  "author_dates": "1717-1806",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carmontelle-important",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-important.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carmontelle-important.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-important.xml",
+      "size_bytes": 33698,
+      "checksum_sha256": "a1161220959709d47b7e9c38223575cdc793b977db58407127c542c0a710ffcf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

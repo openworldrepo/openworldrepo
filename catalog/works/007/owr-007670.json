@@ -1,0 +1,47 @@
+{
+  "id": "owr-007670",
+  "slug": "szigligeti-ede-liliomfi",
+  "title": {
+    "canonical": "Liliomfi",
+    "hu": "Liliomfi"
+  },
+  "author": {
+    "canonical": "Szigligeti Ede"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.szigligeti-liliomfi",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szigligeti-liliomfi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/szigligeti-liliomfi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szigligeti-liliomfi.xml",
+      "size_bytes": 261498,
+      "checksum_sha256": "8e03b3bc593844863cab69e70332198e0f26a5f27e84e8d948a12c9c782090f2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Liliomfi Társadalmi vígjáték Szigligeti Ede Q897099 1983 Budapest Móra ISBN 963 11 3445 8"
+    }
+  ]
+}

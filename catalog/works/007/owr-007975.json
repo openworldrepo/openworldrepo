@@ -1,0 +1,45 @@
+{
+  "id": "owr-007975",
+  "slug": "william-shakespeare-love-s-labor-s-lost",
+  "title": {
+    "canonical": "Love’s Labor’s Lost"
+  },
+  "author": {
+    "canonical": "William Shakespeare"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "shakedracor.loves-labors-lost",
+      "upstream_version": "0c2d7bd",
+      "upstream_url": "https://github.com/dracor-org/shakedracor/blob/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/loves-labors-lost.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Barbara A. Mowat; Paul Werstine",
+      "publisher": "Folger Shakespeare Library",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/shake/loves-labors-lost.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/shakedracor/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/loves-labors-lost.xml",
+      "size_bytes": 458766,
+      "checksum_sha256": "356c753d19099b29b66aa29d96d2971894f6cf83c693f6f85e862c9af44f6b08",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-3.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

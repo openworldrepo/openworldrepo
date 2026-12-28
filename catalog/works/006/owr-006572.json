@@ -1,0 +1,46 @@
+{
+  "id": "owr-006572",
+  "slug": "jean-de-rotrou-les-occasions-perdues",
+  "title": {
+    "canonical": "Les Occasions Perdues",
+    "fr": "Les Occasions Perdues"
+  },
+  "author": {
+    "canonical": "Jean de Rotrou"
+  },
+  "aliases": [],
+  "author_dates": "1609-1650",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rotrou-les-occasions-perdues",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-les-occasions-perdues.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rotrou-les-occasions-perdues.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-les-occasions-perdues.xml",
+      "size_bytes": 205897,
+      "checksum_sha256": "e0bf5e40a773431f1f5f86b61617576fb995e0e782a4f384854fab71cbfe619c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

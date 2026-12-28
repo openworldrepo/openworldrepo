@@ -1,0 +1,51 @@
+{
+  "id": "owr-007807",
+  "slug": "vasily-kapnist-antigone",
+  "title": {
+    "canonical": "Antigone",
+    "ru": "Антигона",
+    "en": "Antigone"
+  },
+  "author": {
+    "canonical": "Vasily Kapnist",
+    "ru": "Василий Васильевич Капнист"
+  },
+  "aliases": [
+    "Antigona"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.kapnist-antigona",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/kapnist-antigona.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/kapnist-antigona.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/kapnist-antigona.xml",
+      "size_bytes": 157468,
+      "checksum_sha256": "f7862cf7ec96ca57961ea9aaa18e9c2b366f0fbeb7931ceb961df3bdadb9cf0a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "В.В. Капнист. Антигона. Трагедия в пяти действиях // Капнист В.В. Избранные произведения. Л.: Советский писатель, 1973. С. 469–516. (Библиотека поэта; Большая серия)."
+    }
+  ]
+}

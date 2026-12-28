@@ -1,0 +1,47 @@
+{
+  "id": "owr-007467",
+  "slug": "franz-von-schober-alfonso-und-estrella",
+  "title": {
+    "canonical": "Alfonso und Estrella",
+    "de": "Alfonso und Estrella"
+  },
+  "author": {
+    "canonical": "Franz von Schober"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schober-alfonso-und-estrella",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schober-alfonso-und-estrella.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schober-alfonso-und-estrella.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schober-alfonso-und-estrella.xml",
+      "size_bytes": 101538,
+      "checksum_sha256": "2c81e861eb906517fa966415a007df635a2e833acfec21db32cec6875bddae8d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franz Schubert: Alfonso und Estrella. Romantische Oper in drei Akten, textlich und musikalisch bearbeitet von J.H. Fuchs, Wien: Selbstverlag des k.k. Hof-Operntheaters, 1881."
+    }
+  ]
+}

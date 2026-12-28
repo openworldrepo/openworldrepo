@@ -1,0 +1,51 @@
+{
+  "id": "owr-008112",
+  "slug": "lesya-ukrainka-in-the-wilderness",
+  "title": {
+    "canonical": "In the Wilderness",
+    "uk": "У пущі",
+    "en": "In the Wilderness"
+  },
+  "author": {
+    "canonical": "Lesya Ukrainka",
+    "uk": "Леся Українка"
+  },
+  "aliases": [
+    "U pushchi"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.ukrainka-u-pushchi",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-u-pushchi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/ukrainka-u-pushchi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-u-pushchi.xml",
+      "size_bytes": 314338,
+      "checksum_sha256": "f38e15e6c1d8edfa24adf88a51e306cf45a8ac479d3f4416bdff023ea4ee815a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Леся Українка. Зібрання творів у 12 тт. – К.: Наукова думка, 1976 р., т. 5, с. 9–134."
+    }
+  ]
+}

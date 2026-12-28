@@ -1,0 +1,51 @@
+{
+  "id": "owr-007763",
+  "slug": "mikhail-bulgakov-half-witted-jourdain",
+  "title": {
+    "canonical": "Half-Witted Jourdain",
+    "ru": "Полоумный Журден",
+    "en": "Half-Witted Jourdain"
+  },
+  "author": {
+    "canonical": "Mikhail Bulgakov",
+    "ru": "Михаил Афанасьевич Булгаков"
+  },
+  "aliases": [
+    "Poloumnyy Zhurden"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.bulgakov-poloumnyj-zhurden",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-poloumnyj-zhurden.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/bulgakov-poloumnyj-zhurden.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-poloumnyj-zhurden.xml",
+      "size_bytes": 174678,
+      "checksum_sha256": "f266402998049b8fd105c13599fed720a9205591df3cfff55f2d2351fd355f02",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Собр. соч. в 10 т. Т.6, М.: Голос, 1999."
+    }
+  ]
+}

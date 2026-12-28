@@ -1,0 +1,48 @@
+{
+  "id": "owr-002946",
+  "slug": "gregorius-bar-hebraeus-treatise-of-treatises-book-1",
+  "title": {
+    "canonical": "Treatise of Treatises, Book 1",
+    "en": "Treatise of Treatises, Book 1",
+    "syr": "ܦܪܓܡܛܝܐ ܩܕܡܝܬܐ"
+  },
+  "author": {
+    "canonical": "Gregorius bar Hebraeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 13,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-538",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/538.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/syriac/538.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/538.xml",
+      "size_bytes": 217167,
+      "checksum_sha256": "545e5abec568c0deb5a6870b4dd383b858fef170385c1c85eca9fef412fabce4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Treatise of Treatises"
+    }
+  ]
+}

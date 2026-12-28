@@ -1,0 +1,47 @@
+{
+  "id": "owr-007226",
+  "slug": "franz-von-kobell-der-roaga-reiher",
+  "title": {
+    "canonical": "Der Roaga [Reiher]",
+    "de": "Der Roaga [Reiher]"
+  },
+  "author": {
+    "canonical": "Franz von Kobell"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kobell-der-roaga",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kobell-der-roaga.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kobell-der-roaga.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kobell-der-roaga.xml",
+      "size_bytes": 40036,
+      "checksum_sha256": "e534b1f99bb7d686cbc5d7d93f44f16a6cede38f13d85452a1c32ffbc298c1ff",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franz von Kobell: Ausgewählte Werke. Eingeleitet und herausgegeben von Günter Goepfert, München: Süddeutscher Verlag, 1972."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "owr-007770",
+  "slug": "anton-chekhov-the-anniversary",
+  "title": {
+    "canonical": "The Anniversary",
+    "ru": "Юбилей",
+    "en": "The Anniversary"
+  },
+  "author": {
+    "canonical": "Anton Chekhov",
+    "ru": "Антон Павлович Чехов",
+    "tr": "Anton Çehov"
+  },
+  "aliases": [
+    "Yubiley"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.chekhov-jubilej",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-jubilej.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/chekhov-jubilej.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-jubilej.xml",
+      "size_bytes": 66546,
+      "checksum_sha256": "8ce3c2e6d6e0b9c21ce67ae22fd26613c41e975235bec2f2a940d1f415194d1b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. П. Чехов Сочинения в 18 томах // Полное собрание сочинений и писем в 30 томах. — М.: Наука, 1978. — Т. 12. Пьесы. 1889—1891. — С. 203—220"
+    }
+  ]
+}

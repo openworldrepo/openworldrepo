@@ -1,0 +1,47 @@
+{
+  "id": "owr-007160",
+  "slug": "hugo-von-hofmannsthal-der-tor-und-der-tod",
+  "title": {
+    "canonical": "Der Tor und der Tod",
+    "de": "Der Tor und der Tod"
+  },
+  "author": {
+    "canonical": "Hugo von Hofmannsthal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hofmannsthal-der-tor-und-der-tod",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-der-tor-und-der-tod.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hofmannsthal-der-tor-und-der-tod.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hofmannsthal-der-tor-und-der-tod.xml",
+      "size_bytes": 45960,
+      "checksum_sha256": "ce2cd35bbbef2fdd3e49178a71a1d004f6ef4ea03143605e37fb8d49c19c6840",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hugo von Hofmannsthal: Gesammelte Werke in zehn Einzelbänden. Band 1: Gedichte, Dramen, Band 2–5: Dramen, Herausgegeben von Bernd Schoeller in Beratung mit Rudolf Hirsch, Frankfurt a.M.: S. Fischer, 1979."
+    }
+  ]
+}

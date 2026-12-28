@@ -1,0 +1,47 @@
+{
+  "id": "owr-007431",
+  "slug": "friedrich-schiller-kabale-und-liebe",
+  "title": {
+    "canonical": "Kabale und Liebe",
+    "de": "Kabale und Liebe"
+  },
+  "author": {
+    "canonical": "Friedrich Schiller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schiller-kabale-und-liebe",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-kabale-und-liebe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schiller-kabale-und-liebe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-kabale-und-liebe.xml",
+      "size_bytes": 347369,
+      "checksum_sha256": "17841859ae294a7d6659723015969e2f3edca64bba5d375fbdd111b6d0620294",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Schiller: Kabale und Liebe. Ein bürgerliches Trauerspiel in fünf Aufzügen. In: ders.: Sämtliche Werke. Auf Grund der Originaldrucke herausgegeben von Gerhard Fricke und Herbert G. Göpfert in Verbindung mit Herbert Stubenrauch. Erster Band: Gedichte. Dramen I. 3. Auflage. München: Hanser 19"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-007842",
+  "slug": "mikhail-lomonosov-demophon",
+  "title": {
+    "canonical": "Demophon",
+    "ru": "Демофонт",
+    "en": "Demophon"
+  },
+  "author": {
+    "canonical": "Mikhail Lomonosov",
+    "ru": "Михаил Васильевич Ломоносов"
+  },
+  "aliases": [
+    "Demofont"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.lomonosov-demofont",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lomonosov-demofont.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/lomonosov-demofont.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lomonosov-demofont.xml",
+      "size_bytes": 183909,
+      "checksum_sha256": "f2bc8db5d14b27390d7204739f4ed48a78cd60240c9cd4c06655f61f5d325144",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "М.В. Ломоносов. Избранные произведения. Л.: Советский писатель, 1986. С. 364—414. (Библиотека поэта; Большая серия)."
+    }
+  ]
+}

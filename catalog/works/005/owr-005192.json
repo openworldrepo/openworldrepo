@@ -1,0 +1,46 @@
+{
+  "id": "owr-005192",
+  "slug": "edme-boursault-marie-stuard",
+  "title": {
+    "canonical": "Marie Stuard",
+    "fr": "Marie Stuard"
+  },
+  "author": {
+    "canonical": "Edme Boursault"
+  },
+  "aliases": [],
+  "author_dates": "1638-1701",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.boursault-marie-stuard",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boursault-marie-stuard.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/boursault-marie-stuard.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boursault-marie-stuard.xml",
+      "size_bytes": 181637,
+      "checksum_sha256": "2850b115b2491c2c9b67506198e4fbefa0324b2b46c9b50fa8f3c5f2b5d1d050",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

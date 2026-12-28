@@ -1,0 +1,47 @@
+{
+  "id": "owr-007502",
+  "slug": "helfrich-peter-sturz-julie",
+  "title": {
+    "canonical": "Julie",
+    "de": "Julie"
+  },
+  "author": {
+    "canonical": "Helfrich Peter Sturz"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sturz-julie",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sturz-julie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sturz-julie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sturz-julie.xml",
+      "size_bytes": 156231,
+      "checksum_sha256": "10977181c40122ea79eeae8bcf29f267ef4c61c62bfa3f5aa34fafea421151c9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Peter Helfrich Sturz: Schriften. Leipzig: Weidmanns Erben und Reich, 1779–1782 [Nachdruck: München: Wilhelm Fink Verlag, 1971]."
+    }
+  ]
+}

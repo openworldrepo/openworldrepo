@@ -1,0 +1,49 @@
+{
+  "id": "owr-004574",
+  "slug": "selma-lagerlof-gosta-berlings-saga",
+  "title": {
+    "canonical": "Gösta Berlings saga",
+    "sv": "Gösta Berlings saga",
+    "tr": "Gösta Berling",
+    "en": "The Story of Gösta Berling"
+  },
+  "author": {
+    "canonical": "Selma Lagerlöf"
+  },
+  "aliases": [],
+  "author_dates": "1858-1940",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SWE3312560_Lagerlof",
+      "upstream_version": "eef89d9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-swe/blob/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE3312560_Lagerlof.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": "Albert Bonniers förlag, Stockholm 1895.",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/swe/SWE3312560_Lagerlof.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-swe/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE3312560_Lagerlof.xml",
+      "size_bytes": 809307,
+      "checksum_sha256": "833d161302a60391daed204308c8466e95c0522788aa260f1d13484f1c43d2de",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Albert Bonniers förlag, Stockholm 1895., 1895."
+    }
+  ]
+}

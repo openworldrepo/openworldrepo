@@ -1,0 +1,45 @@
+{
+  "id": "owr-007965",
+  "slug": "william-shakespeare-henry-iv-part-i",
+  "title": {
+    "canonical": "Henry IV, Part I"
+  },
+  "author": {
+    "canonical": "William Shakespeare"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "shakedracor.henry-iv-part-1",
+      "upstream_version": "0c2d7bd",
+      "upstream_url": "https://github.com/dracor-org/shakedracor/blob/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/henry-iv-part-1.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Barbara A. Mowat; Paul Werstine",
+      "publisher": "Folger Shakespeare Library",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/shake/henry-iv-part-1.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/shakedracor/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/henry-iv-part-1.xml",
+      "size_bytes": 437974,
+      "checksum_sha256": "4b683565e9ca3fef79ea555307bb6f64512c4d0965d97f35bf34f01f58c90bd2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-3.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

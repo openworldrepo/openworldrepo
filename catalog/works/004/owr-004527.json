@@ -1,0 +1,51 @@
+{
+  "id": "owr-004527",
+  "slug": "dragomir-siskovic-one-of-many-a-novel-from-the-life-of-the-capital",
+  "title": {
+    "canonical": "One of many: a novel from the life of the capital",
+    "sr": "Један од многих : роман из престоничког живота",
+    "en": "One of many: a novel from the life of the capital"
+  },
+  "author": {
+    "canonical": "Dragomir Šišković",
+    "sr": "Драгомир Шишковић"
+  },
+  "aliases": [
+    "Jedan od mnogih : roman iz prestoničkog života"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP19200_DragomirS_JedanOd",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19200_DragomirS_JedanOd.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Свесловенска књижарница",
+      "publication_year": "1920",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP19200_DragomirS_JedanOd.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19200_DragomirS_JedanOd.xml",
+      "size_bytes": 187506,
+      "checksum_sha256": "8c60073e0bc40a5442841e141312b65e27d2d701e7e71f2cd1e9e592f8dede4d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Свесловенска књижарница, Београд, 1920"
+    }
+  ]
+}

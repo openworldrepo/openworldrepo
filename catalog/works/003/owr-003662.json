@@ -1,0 +1,47 @@
+{
+  "id": "owr-003662",
+  "slug": "george-sand-horace",
+  "title": {
+    "canonical": "Horace",
+    "fr": "Horace"
+  },
+  "author": {
+    "canonical": "George Sand"
+  },
+  "aliases": [],
+  "author_dates": "1804-1876",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA03704_Sand",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03704_Sand.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "J. Hetzel",
+      "publication_year": "1854",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA03704_Sand.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03704_Sand.xml",
+      "size_bytes": 788864,
+      "checksum_sha256": "a2ddc80ab82b1d6939bebe4d0cf8c1697d336b4c6ec0b1693a32ce1e30149dfe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "J. Hetzel, Paris, 1854"
+    }
+  ]
+}

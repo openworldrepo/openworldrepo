@@ -1,0 +1,46 @@
+{
+  "id": "owr-005634",
+  "slug": "maurice-donnay-eux-saynete",
+  "title": {
+    "canonical": "Eux ! Saynète",
+    "fr": "Eux ! Saynète"
+  },
+  "author": {
+    "canonical": "Maurice Donnay"
+  },
+  "aliases": [],
+  "author_dates": "1859-1945",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.donnay-eux",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/donnay-eux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/donnay-eux.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/donnay-eux.xml",
+      "size_bytes": 53131,
+      "checksum_sha256": "c6e84c54401693630424b03d8ff4ab1458f04cda2c7b9ca2f58a16b9180e0936",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

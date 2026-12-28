@@ -1,0 +1,47 @@
+{
+  "id": "owr-007988",
+  "slug": "william-shakespeare-the-tempest",
+  "title": {
+    "canonical": "The Tempest",
+    "tr": "Fırtına",
+    "en": "The Tempest"
+  },
+  "author": {
+    "canonical": "William Shakespeare"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "shakedracor.the-tempest",
+      "upstream_version": "0c2d7bd",
+      "upstream_url": "https://github.com/dracor-org/shakedracor/blob/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/the-tempest.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": "Barbara A. Mowat; Paul Werstine",
+      "publisher": "Folger Shakespeare Library",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/shake/the-tempest.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/shakedracor/0c2d7bd754b1b3ba273753f259c7ea89a56340a3/tei/the-tempest.xml",
+      "size_bytes": 340074,
+      "checksum_sha256": "9e40e369fa8527f4ce5525ff95e79b11db445bae3b6f7f5a3aec335e97eb2bbf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-3.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

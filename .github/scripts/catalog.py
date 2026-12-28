@@ -56,8 +56,8 @@ def tree(commit, folder=None, cwd=ROOT):
 
 def origin(src):
     """Repository, commit or tag, and path of an edition at its archive."""
-    owner, name, _, ref, path = src["upstream_url"].removeprefix("https://github.com/").split("/", 4)
-    return f"https://github.com/{owner}/{name}", ref, unquote(path)
+    owner, name, _, ref, *path = src["upstream_url"].removeprefix("https://github.com/").split("/", 4)
+    return f"https://github.com/{owner}/{name}", ref, unquote(path[0]) if path else ""
 
 
 def places(src):
@@ -90,7 +90,7 @@ def groups(items, limit):
         yield group
 
 
-def receive(batch, cwd):
+def receive(batch, remotes, cwd):
     """Download the blobs of a batch in small requests, and ask again for any that did not arrive."""
     for attempt in range(1, 6):
         held = set(git("cat-file", "--batch-all-objects", "--batch-check=%(objectname)", cwd=cwd).split())
@@ -99,11 +99,13 @@ def receive(batch, cwd):
             return
         if attempt > 1:
             time.sleep(20 * attempt)
-        for part in groups(batch, 300_000_000):
-            wanted = dict.fromkeys(blob for blobs, _ in part for blob in blobs if blob not in held)
-            subprocess.run(["git", "-c", "fetch.negotiationAlgorithm=noop", "-c", "maintenance.auto=false", "fetch",
-                            "-q", "origin", "--no-tags", "--no-write-fetch-head", "--filter=blob:none", "--stdin"],
-                           cwd=cwd, input="".join(f"{blob}\n" for blob in wanted), text=True)
+        for remote in dict.fromkeys(remotes[src["upstream_url"]] for _, src in batch):
+            here = [item for item in batch if remotes[item[1]["upstream_url"]] == remote]
+            for part in groups(here, 300_000_000):
+                wanted = dict.fromkeys(blob for blobs, _ in part for blob in blobs if blob not in held)
+                subprocess.run(["git", "-c", "fetch.negotiationAlgorithm=noop", "-c", "maintenance.auto=false",
+                                "fetch", "-q", remote, "--no-tags", "--no-write-fetch-head", "--filter=blob:none",
+                                "--stdin"], cwd=cwd, input="".join(f"{blob}\n" for blob in wanted), text=True)
     sys.exit(f"{len(batch)} texts could not be downloaded, first: {batch[0][1]['upstream_id']}")
 
 
@@ -144,28 +146,34 @@ def store():
         for src in load(record)["sources"]:
             if src.get("path") and src["path"].startswith("text/"):
                 url, ref, path = origin(src)
-                archives.setdefault((src["source_id"], url, ref), []).append((src, path))
+                archives.setdefault(src["source_id"], {}).setdefault((url, ref), []).append((src, path))
     tip, main = main_tip()
     have = tree(tip, "text")
-    for (archive, url, ref), texts in sorted(archives.items(), key=lambda item: item[0]):
+    for archive, repositories in sorted(archives.items()):
         with tempfile.TemporaryDirectory(prefix="archive-") as folder:
             git("init", "-q", "--bare", folder)
-            git("remote", "add", "origin", url, cwd=folder)
-            commit = ref if re.fullmatch(r"[0-9a-f]{40}", ref) else f"refs/tags/{ref}"
-            git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", commit, cwd=folder)
-            there = tree("FETCH_HEAD", cwd=folder)
-            todo = []
-            for src, path in sorted(texts, key=lambda t: t[0]["path"]):
-                parts = src.get("parts")
-                blobs = [there.get(f"{path}/{part}") for part in parts] if parts else [there.get(path)]
-                if None in blobs:
-                    sys.exit(f"not in the archive: {src['upstream_id']}")
-                if [have.get(path) for path in places(src)] != blobs:
-                    todo.append((blobs, src))
-            print(f"{url}: {len(texts)} editions in the catalog, {len(todo)} to copy", flush=True)
+            todo, texts, remotes = [], [], {}
+            for number, ((url, ref), held) in enumerate(sorted(repositories.items(), key=lambda item: item[0])):
+                texts += held
+                if all(path in have for src, _ in held for path in places(src)):
+                    continue  # a text never changes under its name
+                remote = f"r{number}"
+                git("remote", "add", remote, url, cwd=folder)
+                commit = ref if re.fullmatch(r"[0-9a-f]{40}", ref) else f"refs/tags/{ref}"
+                git("fetch", "-q", "--depth=1", "--filter=blob:none", remote, commit, cwd=folder)
+                there = tree("FETCH_HEAD", cwd=folder)
+                for src, path in sorted(held, key=lambda t: t[0]["path"]):
+                    remotes[src["upstream_url"]] = remote
+                    names_there = [f"{path}/{part}".lstrip("/") for part in src["parts"]] if src.get("parts") else [path]
+                    blobs = [there.get(name) for name in names_there]
+                    if None in blobs:
+                        sys.exit(f"not in the archive: {src['upstream_id']}")
+                    if [have.get(path) for path in places(src)] != blobs:
+                        todo.append((blobs, src))
+            print(f"{names[archive]}: {len(texts)} editions in the catalog, {len(todo)} to copy", flush=True)
             batches = list(groups(todo, BATCH))
             for number, batch in enumerate(batches, 1):
-                receive(batch, folder)
+                receive(batch, remotes, folder)
                 check_blobs(batch, folder)
                 # The folders and the commit are written without looking at the archive: git would not
                 # store a folder that the archive has too, and the archive is deleted afterwards.
@@ -178,8 +186,7 @@ def store():
                 tip = git("-c", "user.name=github-actions[bot]",
                           "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
                           "commit-tree", new, "-p", tip, "-m",
-                          f"v{VERSION}: texts from {names[archive]}, {url.rsplit('/', 1)[1]} "
-                          f"({number} of {len(batches)})").strip()
+                          f"v{VERSION}: texts from {names[archive]} ({number} of {len(batches)})").strip()
                 archive_too = {**os.environ, "GIT_ALTERNATE_OBJECT_DIRECTORIES": f"{folder}/objects"}
                 for attempt in range(1, 4):
                     # The texts arrive compressed; searching for better compression would take hours.
@@ -197,7 +204,7 @@ def store():
             missing = [path for src, _ in texts for path in places(src) if path not in stored]
             if missing:
                 sys.exit(f"{len(missing)} files are missing, first: {missing[0]}")
-            print(f"{url}: all {len(texts)} editions are in the repository", flush=True)
+            print(f"{names[archive]}: all {len(texts)} editions are in the repository", flush=True)
 
 
 def validate():
@@ -290,7 +297,8 @@ def build():
                          s.get("external_url"), s.get("path"), s.get("size_bytes"), s.get("checksum_sha256"),
                          s["license"]) for s in w["sources"]])
     db.commit()
-    for query in ("iliad", "İLİAD", "galen", "mahabharata", "Mahābhārata", "carakasamhita"):
+    for query in ("iliad", "İLİAD", "galen", "mahabharata", "Mahābhārata", "carakasamhita", "論語", "analects", "revizor", "çehov", "madame bovary",
+                  "kebra nagast", "pistis sophia", "kangyur"):
         if not db.execute("SELECT 1 FROM search WHERE search MATCH ?", (fold(query) + "*",)).fetchone():
             sys.exit(f"search self-check failed: {query}")
     db.close()

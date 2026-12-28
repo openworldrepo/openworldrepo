@@ -1,0 +1,47 @@
+{
+  "id": "owr-003646",
+  "slug": "hector-malot-sans-famille",
+  "title": {
+    "canonical": "Sans famille",
+    "fr": "Sans famille"
+  },
+  "author": {
+    "canonical": "Hector Malot"
+  },
+  "aliases": [],
+  "author_dates": "1830-1907",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA02602_Malot",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02602_Malot.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "J. Hetzel et Cie",
+      "publication_year": "1880",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA02602_Malot.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02602_Malot.xml",
+      "size_bytes": 769227,
+      "checksum_sha256": "7162fee8d90f040b3d6037d44cfb62a1609356dc94bd5575c6d1abe3fb60cef2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "J. Hetzel et Cie, Paris, 1880"
+    }
+  ]
+}

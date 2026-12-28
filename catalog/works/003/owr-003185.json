@@ -1,0 +1,47 @@
+{
+  "id": "owr-003185",
+  "slug": "anonymous-commentary-on-chapter-76-of-the-book-of-enoch",
+  "title": {
+    "canonical": "Commentary on Chapter 76 of the Book of Enoch",
+    "en": "Commentary on Chapter 76 of the Book of Enoch"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT7755CommEnoch",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/new/LIT7755CommEnoch.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT7755CommEnoch.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/new/LIT7755CommEnoch.xml",
+      "size_bytes": 10343,
+      "checksum_sha256": "69918f3f21a4ac45fecd1de7e0fe8aada7d0dc9e714775e3fd9d4fbf51624ee3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

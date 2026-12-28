@@ -1,0 +1,47 @@
+{
+  "id": "owr-003703",
+  "slug": "vachott-sandorne-irma-hagyomanyai",
+  "title": {
+    "canonical": "Irma hagyományai",
+    "hu": "Irma hagyományai"
+  },
+  "author": {
+    "canonical": "Vachott Sándorné"
+  },
+  "aliases": [],
+  "author_dates": "1828-1896",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00012",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00012.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Heckenast",
+      "publication_year": "1859",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00012.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00012.xml",
+      "size_bytes": 446754,
+      "checksum_sha256": "c4414184ad1736ce3270a25ee878e3f00766bb880a5fd1bdab8e91f6e8bc9bcd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heckenast, Pest, 1859"
+    }
+  ]
+}

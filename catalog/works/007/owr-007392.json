@@ -1,0 +1,47 @@
+{
+  "id": "owr-007392",
+  "slug": "friedrich-roeber-konig-manfred",
+  "title": {
+    "canonical": "König Manfred",
+    "de": "König Manfred"
+  },
+  "author": {
+    "canonical": "Friedrich Roeber"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.roeber-koenig-manfred",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/roeber-koenig-manfred.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/roeber-koenig-manfred.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/roeber-koenig-manfred.xml",
+      "size_bytes": 99615,
+      "checksum_sha256": "f7b3b61d070b9509fea3cc5c9712e2aec786b4ac968343429f0ea8c3f46c89b8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Carl Reinecke: König Manfred. Oper in fünf Akten, von Fr. Roeber, Leipzig: Breitkopf & Härtel, [o. J.]."
+    }
+  ]
+}

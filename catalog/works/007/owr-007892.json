@@ -1,0 +1,52 @@
+{
+  "id": "owr-007892",
+  "slug": "alexander-ostrovsky-the-voyevoda-dream-on-the-volga",
+  "title": {
+    "canonical": "The Voyevoda (Dream on the Volga)",
+    "ru": "Воевода (Сон на Волге)",
+    "en": "The Voyevoda (Dream on the Volga)"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Voevoda (Son na Volge)"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-voevoda-son-na-volge",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-voevoda-son-na-volge.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-voevoda-son-na-volge.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-voevoda-son-na-volge.xml",
+      "size_bytes": 406844,
+      "checksum_sha256": "2ffa3f77c2114ce2019bc9d790189dea9654fc58b63a13f54c35b4b4a7b3c2d4",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Собрание сочинений в 10 томах. Под общ. ред. Г. И. Владыкина, А. И. Ревякина, В. А. Филиппова. -- М.: Гос. изд-во худ. лит-ры, 1959. -- Том 4. -- Комментарии В. А. Бочкарева."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005325",
+  "slug": "louis-carrogis-de-carmontelle-le-seigneur-auteur",
+  "title": {
+    "canonical": "Le Seigneur Auteur",
+    "fr": "Le Seigneur Auteur"
+  },
+  "author": {
+    "canonical": "Louis Carrogis de Carmontelle"
+  },
+  "aliases": [],
+  "author_dates": "1717-1806",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carmontelle-seigneur-auteur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-seigneur-auteur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carmontelle-seigneur-auteur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carmontelle-seigneur-auteur.xml",
+      "size_bytes": 39600,
+      "checksum_sha256": "3abaf4880960e14e6e1cbdb209104d65515588f9e9f1e129c3c7a153bdd42716",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

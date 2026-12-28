@@ -1,0 +1,51 @@
+{
+  "id": "owr-007751",
+  "slug": "isaac-babel-maria",
+  "title": {
+    "canonical": "Maria",
+    "ru": "Мария",
+    "en": "Maria"
+  },
+  "author": {
+    "canonical": "Isaac Babel",
+    "ru": "Исаак Эммануилович Бабель"
+  },
+  "aliases": [
+    "Mariya"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.babel-marija",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/babel-marija.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/babel-marija.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/babel-marija.xml",
+      "size_bytes": 177674,
+      "checksum_sha256": "48240256362be90c4a1b7a5904cf80cf1869b79ed4ce1f610da8e70770ca9bcd",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Бабель И. Избранное. Фрунзе, Адабият, 1989. С.450-486."
+    }
+  ]
+}

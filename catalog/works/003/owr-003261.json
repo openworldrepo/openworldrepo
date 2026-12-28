@@ -1,0 +1,53 @@
+{
+  "id": "owr-003261",
+  "slug": "new-testament-philippians-bohairic",
+  "title": {
+    "canonical": "Philippians (Bohairic)",
+    "en": "Philippians (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.11-philippians",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/11-philippians",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 189359,
+      "checksum_sha256": "98d9fc364a2e0e3b6d40caafb5f2e4edd6f56d552c7d6af1634072cda0a503c6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "11_Philippians_01.xml",
+        "11_Philippians_02.xml",
+        "11_Philippians_03.xml",
+        "11_Philippians_04.xml"
+      ]
+    }
+  ]
+}

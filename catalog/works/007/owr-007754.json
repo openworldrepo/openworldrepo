@@ -1,0 +1,51 @@
+{
+  "id": "owr-007754",
+  "slug": "alexander-blok-a-puppet-show",
+  "title": {
+    "canonical": "A Puppet Show",
+    "ru": "Балаганчик",
+    "en": "A Puppet Show"
+  },
+  "author": {
+    "canonical": "Alexander Blok",
+    "ru": "Александр Александрович Блок"
+  },
+  "aliases": [
+    "Balaganchik"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.blok-balaganchik",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/blok-balaganchik.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/blok-balaganchik.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/blok-balaganchik.xml",
+      "size_bytes": 44822,
+      "checksum_sha256": "cb25743e9327b13466593e62613eba99e8d2fc3066a309121460dd5d38edb2ee",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Александр Блок. Собрание сочинений в шести томах. Том четвертый. Драматические произведения. М., \"Правда\", 1971"
+    }
+  ]
+}

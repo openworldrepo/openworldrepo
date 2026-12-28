@@ -1,0 +1,47 @@
+{
+  "id": "owr-006945",
+  "slug": "richard-dehmel-michel-michael",
+  "title": {
+    "canonical": "Michel Michael",
+    "de": "Michel Michael"
+  },
+  "author": {
+    "canonical": "Richard Dehmel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.dehmel-michel-michael",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dehmel-michel-michael.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/dehmel-michel-michael.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dehmel-michel-michael.xml",
+      "size_bytes": 274475,
+      "checksum_sha256": "0b7fd61086a8352104dafc922311aa7fda3947c59282bbde66da778aa96144de",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Dehmel: Michel Michael. Erstes und zweites Tausend, Berlin: S. Fischer Verlag, 1911."
+    }
+  ]
+}

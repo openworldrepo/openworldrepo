@@ -1,0 +1,47 @@
+{
+  "id": "owr-003275",
+  "slug": "new-testament-iii-john-bohairic",
+  "title": {
+    "canonical": "III John (Bohairic)",
+    "en": "III John (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.25-iii-john",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI/25_III_John_01.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/25_III_John_01.xml",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI/25_III_John_01.xml",
+      "size_bytes": 26695,
+      "checksum_sha256": "b13d2dc27951787ff9cdf7cda20104a8144318efe13d2e6c8b73013a98a555c8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004646",
+  "slug": "ernst-fuchs-heimlichi-lieb",
+  "title": {
+    "canonical": "Heimlichi Lieb",
+    "gsw": "Heimlichi Lieb"
+  },
+  "author": {
+    "canonical": "Ernst Fuchs"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.fuchs-heimlichi-lieb",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/fuchs-heimlichi-lieb.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/fuchs-heimlichi-lieb.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/fuchs-heimlichi-lieb.xml",
+      "size_bytes": 189546,
+      "checksum_sha256": "67eefddf3b5225c06b924eec7beb3226d58631ff0034004937667a1cd21ceb71",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst Fuchs Heimlichi Lieb Elsässisch's Volksstüeck in 7 Bilder Gundershoffen, Édition de théatre et de musique L. Jaggi-Reiss"
+    }
+  ]
+}

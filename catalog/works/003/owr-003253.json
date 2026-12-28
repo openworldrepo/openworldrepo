@@ -1,0 +1,73 @@
+{
+  "id": "owr-003253",
+  "slug": "new-testament-luke-bohairic",
+  "title": {
+    "canonical": "Luke (Bohairic)",
+    "en": "Luke (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.03-luke",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/03-luke",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 2135527,
+      "checksum_sha256": "9bfaeeff603219ef5f007385bcc750d8bea1fec9b2ca938ffe6128c4558c6c81",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "03_Luke_01.xml",
+        "03_Luke_02.xml",
+        "03_Luke_03.xml",
+        "03_Luke_04.xml",
+        "03_Luke_05.xml",
+        "03_Luke_06.xml",
+        "03_Luke_07.xml",
+        "03_Luke_08.xml",
+        "03_Luke_09.xml",
+        "03_Luke_10.xml",
+        "03_Luke_11.xml",
+        "03_Luke_12.xml",
+        "03_Luke_13.xml",
+        "03_Luke_14.xml",
+        "03_Luke_15.xml",
+        "03_Luke_16.xml",
+        "03_Luke_17.xml",
+        "03_Luke_18.xml",
+        "03_Luke_19.xml",
+        "03_Luke_20.xml",
+        "03_Luke_21.xml",
+        "03_Luke_22.xml",
+        "03_Luke_23.xml",
+        "03_Luke_24.xml"
+      ]
+    }
+  ]
+}

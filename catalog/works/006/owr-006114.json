@@ -1,0 +1,46 @@
+{
+  "id": "owr-006114",
+  "slug": "gabriel-liquier-le-normand-et-la-gascon",
+  "title": {
+    "canonical": "Le Normand et la Gascon",
+    "fr": "Le Normand et la Gascon"
+  },
+  "author": {
+    "canonical": "Gabriel Liquier"
+  },
+  "aliases": [],
+  "author_dates": "1843-1887",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.liquier-amour-electrique",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/liquier-amour-electrique.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/liquier-amour-electrique.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/liquier-amour-electrique.xml",
+      "size_bytes": 54949,
+      "checksum_sha256": "3033e08cc39edac19fa9f676b54b51d2697a1ef0e93b0060db83fa43b6f46e7f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

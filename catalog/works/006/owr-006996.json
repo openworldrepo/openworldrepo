@@ -1,0 +1,47 @@
+{
+  "id": "owr-006996",
+  "slug": "gustav-freytag-graf-waldemar",
+  "title": {
+    "canonical": "Graf Waldemar",
+    "de": "Graf Waldemar"
+  },
+  "author": {
+    "canonical": "Gustav Freytag"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.freytag-graf-waldemar",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/freytag-graf-waldemar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/freytag-graf-waldemar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/freytag-graf-waldemar.xml",
+      "size_bytes": 251616,
+      "checksum_sha256": "ec4d9d76b0e476580a69a7dd8d31d79022ab1ec2bba5b06242fd6498db3a9e14",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gustav Freytag: Gesammelte Werke. Serie 1, Band 6, Leipzig: Hirzel / Berlin: Verlagsanstalt für Literatur und Kunst Hermann Klemm, [o.J.]."
+    }
+  ]
+}

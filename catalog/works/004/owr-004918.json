@@ -1,0 +1,46 @@
+{
+  "id": "owr-004918",
+  "slug": "anonyme-le-jeu-d-esmoree",
+  "title": {
+    "canonical": "Le Jeu d'Esmorée",
+    "fr": "Le Jeu d'Esmorée"
+  },
+  "author": {
+    "canonical": "[anonyme]"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.anonyme-jeu-d-esmoree",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-jeu-d-esmoree.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/anonyme-jeu-d-esmoree.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-jeu-d-esmoree.xml",
+      "size_bytes": 79433,
+      "checksum_sha256": "c64d211cdc20c6c07233b7ef5e30b5fd46b3b256726226a39627b1613e6f1d06",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

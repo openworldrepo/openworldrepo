@@ -1,0 +1,52 @@
+{
+  "id": "owr-007865",
+  "slug": "alexander-ostrovsky-a-profitable-position",
+  "title": {
+    "canonical": "A Profitable Position",
+    "ru": "Доходное место",
+    "en": "A Profitable Position"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Dokhodnoe mesto"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-dohodnoe-mesto",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-dohodnoe-mesto.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-dohodnoe-mesto.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-dohodnoe-mesto.xml",
+      "size_bytes": 327509,
+      "checksum_sha256": "d7fa77570c46ff7b40c8bec9ba11db7d8ee0bfe9b1ebbda571ed3a3817818c71",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Москва, Изд-во \"ЭКСМО\", 2004"
+    }
+  ]
+}

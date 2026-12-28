@@ -1,0 +1,47 @@
+{
+  "id": "owr-007614",
+  "slug": "bessenyei-gyorgy-a-filosofus",
+  "title": {
+    "canonical": "A' filosofus",
+    "hu": "A' filosofus"
+  },
+  "author": {
+    "canonical": "Bessenyei György"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.bessenyei-a-filosofus",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/bessenyei-a-filosofus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/bessenyei-a-filosofus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/bessenyei-a-filosofus.xml",
+      "size_bytes": 205692,
+      "checksum_sha256": "afb4c315ebf376453b0998ce223af0927faa9b76bdc74599e6cfae49c43d281b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A' Filosófus Bessenyei György Q794046"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006526",
+  "slug": "jules-renard-huit-jours-a-la-campagne",
+  "title": {
+    "canonical": "Huit Jours à la Campagne",
+    "fr": "Huit Jours à la Campagne"
+  },
+  "author": {
+    "canonical": "Jules Renard"
+  },
+  "aliases": [],
+  "author_dates": "1864-1910",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.renard-huit-jours-a-la-campagne",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/renard-huit-jours-a-la-campagne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/renard-huit-jours-a-la-campagne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/renard-huit-jours-a-la-campagne.xml",
+      "size_bytes": 88039,
+      "checksum_sha256": "1a2fa23c9548e6bf8eedf5e9b110b9ed26b492c57a7d8ba37c5cb371e3674875",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007491",
+  "slug": "johann-gottlieb-stephanie-der-schauspieldirektor",
+  "title": {
+    "canonical": "Der Schauspieldirektor",
+    "de": "Der Schauspieldirektor"
+  },
+  "author": {
+    "canonical": "Johann Gottlieb Stephanie"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.stephanie-der-schauspieldirektor",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/stephanie-der-schauspieldirektor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/stephanie-der-schauspieldirektor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/stephanie-der-schauspieldirektor.xml",
+      "size_bytes": 95779,
+      "checksum_sha256": "8e1e710ed2ebcfe82fe679a62143cb51def265c545f54cd02b45b4e94ee3e657",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Wolfgang Amadeus Mozart: Der Schauspieldirektor. Ein Gelegenheitsstück in einem Aufzuge, Wien: Joseph von Kurzbek, 1786."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-002610",
+  "slug": "anonymous-the-book-of-steps-memra-10",
+  "title": {
+    "canonical": "The Book of Steps: Memra 10",
+    "en": "The Book of Steps: Memra 10",
+    "syr": "ܡܺܐܡܪܳܐ ܕܥܶܣܪܳܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-197",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/197.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Robert Kitchen",
+      "publisher": "Gorgias Press",
+      "publication_year": "2009",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/197.xml",
+      "size_bytes": 29753,
+      "checksum_sha256": "6b5e09f61b0f031255af5c33720c8239761284911795e55fc9e75901d97add9c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "The Syriac Book of Steps"
+    }
+  ]
+}

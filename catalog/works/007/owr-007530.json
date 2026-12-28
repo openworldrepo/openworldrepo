@@ -1,0 +1,47 @@
+{
+  "id": "owr-007530",
+  "slug": "ludwig-uhland-ludwig-der-bayer",
+  "title": {
+    "canonical": "Ludwig der Bayer",
+    "de": "Ludwig der Bayer"
+  },
+  "author": {
+    "canonical": "Ludwig Uhland"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.uhland-ludwig-der-bayer",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/uhland-ludwig-der-bayer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/uhland-ludwig-der-bayer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/uhland-ludwig-der-bayer.xml",
+      "size_bytes": 199684,
+      "checksum_sha256": "314fd83f96eb63ee1545594ad8981c007659c5bf3de435942204d70b10c64d51",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ludwig Uhland: Werke. Herausgegeben von Hartmut Fröschle und Walter Scheffler, Band 1–4, München: Winkler, 1980."
+    }
+  ]
+}

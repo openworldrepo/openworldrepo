@@ -1,0 +1,50 @@
+{
+  "id": "owr-003134",
+  "slug": "old-testament-book-of-micah",
+  "title": {
+    "canonical": "Book of Micah",
+    "en": "Book of Micah",
+    "gez": "ዘሚክያስ፡ ነቢይ"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [
+    "Za-Mikyās nabiyy"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT3146Micah",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3146Micah.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT3146Micah.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3146Micah.xml",
+      "size_bytes": 44428,
+      "checksum_sha256": "6340d57733c72037d0ac492aa8fa0ea2edb67c201d0a12f7dc93db8f6fffb9fd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

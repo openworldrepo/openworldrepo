@@ -1,0 +1,47 @@
+{
+  "id": "owr-007211",
+  "slug": "heinrich-von-kleist-robert-guiskard-herzog-der-normanner",
+  "title": {
+    "canonical": "Robert Guiskard, Herzog der Normänner",
+    "de": "Robert Guiskard, Herzog der Normänner"
+  },
+  "author": {
+    "canonical": "Heinrich von Kleist"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kleist-robert-guiskard",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-robert-guiskard.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kleist-robert-guiskard.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-robert-guiskard.xml",
+      "size_bytes": 57479,
+      "checksum_sha256": "2f4371009b824b70c094677e7b08dda242fbe790d6a01b4b526a0f5bcb54cc06",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich von Kleist: Fragment aus dem Trauerspiel: Robert Guiskard, Herzog der Normänner. In: Werke und Briefe in vier Bänden. Herausgegeben von Siegfried Streller in Zusammenarbeit mit Peter Goldammer und Wolfgang Barthel, Anita Golz, Rudolf Loch. Band 1. Berlin und Weimar: Aufbau-Verlag 1978, S. 2"
+    }
+  ]
+}

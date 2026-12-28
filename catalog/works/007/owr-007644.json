@@ -1,0 +1,47 @@
+{
+  "id": "owr-007644",
+  "slug": "jokai-mor-a-szigetvari-vertanuk",
+  "title": {
+    "canonical": "A szigetvári vértanuk",
+    "hu": "A szigetvári vértanuk"
+  },
+  "author": {
+    "canonical": "Jókai Mór"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.jokai-a-szigetvari-vertanuk",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-a-szigetvari-vertanuk.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/jokai-a-szigetvari-vertanuk.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-a-szigetvari-vertanuk.xml",
+      "size_bytes": 224857,
+      "checksum_sha256": "490ee20b833289e210740bd4214202604277e95fafc75fe3976b5160ef9fa3a4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A szigetvári vértanúkban Eredeti szomorújáték négy felvonásban Jókai Mór Q379621 1971 Budapest Akadémiai Kiadó"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004662",
+  "slug": "gustave-stoskopf-d-r-hoflieferant",
+  "title": {
+    "canonical": "D’r Hoflieferant",
+    "gsw": "D’r Hoflieferant"
+  },
+  "author": {
+    "canonical": "Gustave Stoskopf"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.stoskopf-dr-hoflieferant",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/stoskopf-dr-hoflieferant.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/stoskopf-dr-hoflieferant.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/stoskopf-dr-hoflieferant.xml",
+      "size_bytes": 309411,
+      "checksum_sha256": "e866f5d1af506cf9d85a5577e8519400424c973e495fcb5dee5a20525e4858eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gustave Stoskopf: D’r Hoflieferant. Elsässische Komödie in 3 Aufzügen von G. Stoskopf. Strassburg: Schlesier & Schweikhardt 1906."
+    }
+  ]
+}

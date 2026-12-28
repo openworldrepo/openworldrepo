@@ -1,0 +1,46 @@
+{
+  "id": "owr-008020",
+  "slug": "anne-charlotte-leffler-moster-malvina",
+  "title": {
+    "canonical": "Moster Malvina",
+    "sv": "Moster Malvina"
+  },
+  "author": {
+    "canonical": "Anne Charlotte Leffler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.leffler-moster-malvina",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/leffler-moster-malvina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/leffler-moster-malvina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/leffler-moster-malvina.xml",
+      "size_bytes": 95961,
+      "checksum_sha256": "fd451f1eb6cd2cde2e5626e18612ec1f8d4e88480bfa176172e31dc1b6c8d8a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

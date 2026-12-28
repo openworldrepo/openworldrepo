@@ -1,0 +1,49 @@
+{
+  "id": "owr-002942",
+  "slug": "ephrem-the-syrian-prose-refutations-of-mani-marcion-and-bardaisan-against-bardaisan",
+  "title": {
+    "canonical": "Prose Refutations of Mani, Marcion, and Bardaisan: Against Bardaisan",
+    "en": "Prose Refutations of Mani, Marcion, and Bardaisan: Against Bardaisan",
+    "syr": "ܡܺܐܡܪܳܐ ܕܠܽܘܩܒܰܠ ܒܰܪܕܶܝܨܳܢ"
+  },
+  "author": {
+    "canonical": "Ephrem the Syrian",
+    "tr": "Süryani Efrem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-534",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/534.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "C. W. Mitchell",
+      "publisher": "Williams and Norgate",
+      "publication_year": "1921",
+      "volumes": null,
+      "path": "text/syriac/534.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/534.xml",
+      "size_bytes": 60901,
+      "checksum_sha256": "a233b477846791b76a89d3a058f8072e85ab48e5c7d45867ac2b824d944b47ab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Ephraim's prose refutations of Mani, Marcion, and Bardaisan. Vol. 2: The Discourse Called 'Of Domnus' and Six Other Writings"
+    }
+  ]
+}

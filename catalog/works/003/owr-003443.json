@@ -1,0 +1,47 @@
+{
+  "id": "owr-003443",
+  "slug": "balduin-mollhausen-die-mandanenwaise",
+  "title": {
+    "canonical": "Die Mandanenwaise",
+    "de": "Die Mandanenwaise"
+  },
+  "author": {
+    "canonical": "Balduin Möllhausen"
+  },
+  "aliases": [],
+  "author_dates": "1825-1905",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU042",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU042.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Otto Janke",
+      "publication_year": "1865",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU042.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU042.xml",
+      "size_bytes": 1623955,
+      "checksum_sha256": "b4dc7b9e0b64d92813eb0b37cc40091e24bb9c668224c534c678b4364f43683a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Janke, Berlin, 1865"
+    }
+  ]
+}

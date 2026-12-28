@@ -1,0 +1,46 @@
+{
+  "id": "owr-005141",
+  "slug": "bizet-les-boites-ou-la-conspiration-des-mouchoirs-divertissement-vaudeville",
+  "title": {
+    "canonical": "Les Boîtes, ou La Conspiration des Mouchoirs, Divertissement-Vaudeville",
+    "fr": "Les Boîtes, ou La Conspiration des Mouchoirs, Divertissement-Vaudeville"
+  },
+  "author": {
+    "canonical": "Bizet"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bizet-boites",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bizet-boites.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bizet-boites.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bizet-boites.xml",
+      "size_bytes": 67378,
+      "checksum_sha256": "e7636a400a9571312ed9cc66f208e6da92d79ef3f6cc393dcde98f57b5f2bed0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

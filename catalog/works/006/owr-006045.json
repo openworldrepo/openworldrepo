@@ -1,0 +1,46 @@
+{
+  "id": "owr-006045",
+  "slug": "eugene-labiche-un-coup-de-rasoir",
+  "title": {
+    "canonical": "Un Coup de Rasoir",
+    "fr": "Un Coup de Rasoir"
+  },
+  "author": {
+    "canonical": "Eugène Labiche"
+  },
+  "aliases": [],
+  "author_dates": "1815-1888",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.labiche-coup-de-rasoir",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/labiche-coup-de-rasoir.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/labiche-coup-de-rasoir.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/labiche-coup-de-rasoir.xml",
+      "size_bytes": 37513,
+      "checksum_sha256": "fa0347a07dee91f2c0ce2ef786f15fcbf89c628a426a074f9c19a805dfa69468",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

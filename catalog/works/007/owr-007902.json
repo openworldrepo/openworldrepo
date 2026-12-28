@@ -1,0 +1,51 @@
+{
+  "id": "owr-007902",
+  "slug": "pyotr-plavilshchikov-ermak-the-conqueror-of-siberia",
+  "title": {
+    "canonical": "Ermak, the Conqueror of Siberia",
+    "ru": "Ермак, покоритель Сибири",
+    "en": "Ermak, the Conqueror of Siberia"
+  },
+  "author": {
+    "canonical": "Pyotr Plavilshchikov",
+    "ru": "Пётр Алексеевич Плавильщиков"
+  },
+  "aliases": [
+    "Ermak, pokoritel Sibiri"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.plavilshchikov-ermak-pokoritel-sibiri",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/plavilshchikov-ermak-pokoritel-sibiri.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/plavilshchikov-ermak-pokoritel-sibiri.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/plavilshchikov-ermak-pokoritel-sibiri.xml",
+      "size_bytes": 182998,
+      "checksum_sha256": "1a7631a6ca4d5bf334685b215c3636c26c6d21bef7208fe7dad596566fe1a8b4",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Русская драматургия XVIII века. – М.: Современник, 1986. – С. 445–460."
+    }
+  ]
+}

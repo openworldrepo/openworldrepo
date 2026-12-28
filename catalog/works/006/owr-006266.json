@@ -1,0 +1,46 @@
+{
+  "id": "owr-006266",
+  "slug": "moliere-jean-baptiste-lully-pierre-beauchamp-le-divertissement-de-chambord",
+  "title": {
+    "canonical": "Le Divertissement de Chambord",
+    "fr": "Le Divertissement de Chambord"
+  },
+  "author": {
+    "canonical": "Molière, Jean-Baptiste Lully, Pierre Beauchamp"
+  },
+  "aliases": [],
+  "author_dates": "1622-1673",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moliere-divertissement-chambord",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-divertissement-chambord.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moliere-divertissement-chambord.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-divertissement-chambord.xml",
+      "size_bytes": 19912,
+      "checksum_sha256": "9f5b9ab087cce156629cb3cf528f292924a65f89da35d93775ca89962c6b4c3f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

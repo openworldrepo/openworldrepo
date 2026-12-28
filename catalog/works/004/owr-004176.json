@@ -1,0 +1,47 @@
+{
+  "id": "owr-004176",
+  "slug": "spiru-prasin-calea-robilor",
+  "title": {
+    "canonical": "CALEA ROBILOR",
+    "ro": "CALEA ROBILOR"
+  },
+  "author": {
+    "canonical": "Spiru Prasin"
+  },
+  "aliases": [],
+  "author_dates": "1864-1904",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM047",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM047.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Tipografia Adevarul",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM047.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM047.xml",
+      "size_bytes": 786636,
+      "checksum_sha256": "5975590849cbdf02e277db3028ecc19b1c7053fe5d34e2863cf542ab8d89f5db",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tipografia Adevarul, Bucharest, 1903"
+    }
+  ]
+}

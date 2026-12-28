@@ -1,0 +1,46 @@
+{
+  "id": "owr-006615",
+  "slug": "claude-louis-michel-de-sacy-la-quine",
+  "title": {
+    "canonical": "La Quine",
+    "fr": "La Quine"
+  },
+  "author": {
+    "canonical": "Claude-Louis-Michel de Sacy"
+  },
+  "aliases": [],
+  "author_dates": "1746-1794",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sacy-quine",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-quine.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sacy-quine.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-quine.xml",
+      "size_bytes": 60750,
+      "checksum_sha256": "9ba7477992d48570beb5d275bcdd97dfacceb3609d33ef9c23098cc1a099c8bd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

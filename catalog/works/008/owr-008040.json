@@ -1,0 +1,46 @@
+{
+  "id": "owr-008040",
+  "slug": "august-strindberg-hostslask",
+  "title": {
+    "canonical": "Höstslask",
+    "sv": "Höstslask"
+  },
+  "author": {
+    "canonical": "August Strindberg"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.strindberg-hostslask",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-hostslask.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/strindberg-hostslask.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-hostslask.xml",
+      "size_bytes": 31884,
+      "checksum_sha256": "16100f95629182dc325571878aab24e8503d7170cc68626e61a890ace591150f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

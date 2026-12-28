@@ -1,0 +1,47 @@
+{
+  "id": "owr-003724",
+  "slug": "jokai-mor-a-ketszarvu-ember",
+  "title": {
+    "canonical": "A kétszarvú ember",
+    "hu": "A kétszarvú ember"
+  },
+  "author": {
+    "canonical": "Jókai Mór"
+  },
+  "aliases": [],
+  "author_dates": "1825-1904",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU02204",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU02204.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Akadémiai Kiadó",
+      "publication_year": "1973",
+      "volumes": null,
+      "path": "text/eltec/hun/HU02204.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU02204.xml",
+      "size_bytes": 289818,
+      "checksum_sha256": "cdaf95b2813c36417cd84de00a6c7a68d99b2244cf8c724cff191f0daf9c8b08",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Akadémiai Kiadó, Budapest, 1973"
+    }
+  ]
+}

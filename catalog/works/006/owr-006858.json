@@ -1,0 +1,47 @@
+{
+  "id": "owr-006858",
+  "slug": "joseph-marius-von-babo-arno",
+  "title": {
+    "canonical": "Arno",
+    "de": "Arno"
+  },
+  "author": {
+    "canonical": "Joseph Marius von Babo"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.babo-arno",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/babo-arno.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/babo-arno.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/babo-arno.xml",
+      "size_bytes": 103541,
+      "checksum_sha256": "12a71b097ce351ba233140631bf3cfce105f693fc572aa09af8d4a6af80228db",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Joseph Maria Babo: Arno, ein militärisches Drama in zween Aufzügen. Frankfurt und Leipzig 1776. (S. 1–62.)"
+    }
+  ]
+}

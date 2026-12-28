@@ -1,0 +1,49 @@
+{
+  "id": "owr-007297",
+  "slug": "gotthold-ephraim-lessing-nathan-der-weise",
+  "title": {
+    "canonical": "Nathan der Weise",
+    "de": "Nathan der Weise",
+    "tr": "Bilge Nathan",
+    "en": "Nathan the Wise"
+  },
+  "author": {
+    "canonical": "Gotthold Ephraim Lessing"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lessing-nathan-der-weise",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lessing-nathan-der-weise.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lessing-nathan-der-weise.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lessing-nathan-der-weise.xml",
+      "size_bytes": 442038,
+      "checksum_sha256": "589407953df501b1eae89594356d1ce5f35f3985bb6b13133574bfd2fb270c50",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gotthold Ephraim Lessing: Nathan der Weise. Ein dramatisches Gedicht in fünf Aufzügen. In: Werke. Zweiter Band. Herausgegeben von Herbert G. Göpfert. München: Hanser 1971, S. 205–347."
+    }
+  ]
+}

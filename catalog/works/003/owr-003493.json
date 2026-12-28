@@ -1,0 +1,47 @@
+{
+  "id": "owr-003493",
+  "slug": "hermann-sudermann-jons-und-erdme",
+  "title": {
+    "canonical": "Jons und Erdme",
+    "de": "Jons und Erdme"
+  },
+  "author": {
+    "canonical": "Hermann Sudermann"
+  },
+  "aliases": [],
+  "author_dates": "1857-1928",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU092",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU092.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "J. G. Cotta`sche Buchhandlung Nachfolger",
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU092.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU092.xml",
+      "size_bytes": 312148,
+      "checksum_sha256": "b44467782799970fa2a67039f25f24aa5083bbe433eec6d0b5edcd4986b6b1aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "J. G. Cotta`sche Buchhandlung Nachfolger, Stuttgart, 1923"
+    }
+  ]
+}

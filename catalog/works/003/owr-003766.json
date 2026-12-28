@@ -1,0 +1,47 @@
+{
+  "id": "owr-003766",
+  "slug": "herman-ottone-kisvarosiak-regeny",
+  "title": {
+    "canonical": "Kisvárosiak: Regény",
+    "hu": "Kisvárosiak: Regény"
+  },
+  "author": {
+    "canonical": "Herman Ottóné"
+  },
+  "aliases": [],
+  "author_dates": "1856-1916",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU14564",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14564.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Athenaeum",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/eltec/hun/HU14564.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14564.xml",
+      "size_bytes": 243447,
+      "checksum_sha256": "19173f7350000eb154998602e66b06b7dd63919f62fb6d67b28c1fe246557e87",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenaeum, Budapest, 1897"
+    }
+  ]
+}

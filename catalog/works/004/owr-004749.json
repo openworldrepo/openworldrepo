@@ -1,0 +1,47 @@
+{
+  "id": "owr-004749",
+  "slug": "pedro-calderon-de-la-barca-el-pintor-de-su-deshonra-2",
+  "title": {
+    "canonical": "El pintor de su deshonra",
+    "es": "El pintor de su deshonra"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-pintor-de-su-deshonra",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-pintor-de-su-deshonra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-pintor-de-su-deshonra.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-pintor-de-su-deshonra.xml",
+      "size_bytes": 273453,
+      "checksum_sha256": "9305f14b87e30c742f93d03f3a608e94e88d4b57a9c7f155ad7881742503d35f",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la Séptima parte de Comedias de Don Pedro Calderón de la Barca que nuevamente corregidas, publica Don Juan de Vera Tassis y Villarroel, Madrid: Por Francisco Sanz, 1683. Localización: Base de Datos Teatro Español del Siglo de Oro (TESO). Autorizada por Evangelina Rodrígue"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005133",
+  "slug": "francois-georges-mareschal-de-bievre-le-seducteur",
+  "title": {
+    "canonical": "Le Séducteur",
+    "fr": "Le Séducteur"
+  },
+  "author": {
+    "canonical": "François-Georges Mareschal de Bièvre"
+  },
+  "aliases": [],
+  "author_dates": "1719-1747",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bievre-seducteur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bievre-seducteur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bievre-seducteur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bievre-seducteur.xml",
+      "size_bytes": 290413,
+      "checksum_sha256": "c3960da255532235732033478dccad91a903d5bf1d4998d396619d8198b41275",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

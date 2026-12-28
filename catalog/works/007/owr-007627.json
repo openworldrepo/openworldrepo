@@ -1,0 +1,47 @@
+{
+  "id": "owr-007627",
+  "slug": "csiky-gergely-a-vasember",
+  "title": {
+    "canonical": "A vasember",
+    "hu": "A vasember"
+  },
+  "author": {
+    "canonical": "Csiky Gergely"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.csiky-a-vasember",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csiky-a-vasember.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/csiky-a-vasember.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csiky-a-vasember.xml",
+      "size_bytes": 183230,
+      "checksum_sha256": "a27a07d83e2f8a4957874ecf1bf83fbec32f7d9d1a11bbeb988aab0153a45327",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Csiky Gergely válogatott munkái A nagymama; A vasember Csiky Gergely Q166952 1943 Budapest Magyar Népművelők Társasága"
+    }
+  ]
+}

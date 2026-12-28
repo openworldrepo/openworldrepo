@@ -1,0 +1,49 @@
+{
+  "id": "owr-002614",
+  "slug": "anonymous-the-book-of-steps-memra-14-on-the-upright-and-the-perfect",
+  "title": {
+    "canonical": "The Book of Steps: Memra 14: On the Upright and the Perfect",
+    "en": "The Book of Steps: Memra 14: On the Upright and the Perfect",
+    "syr": "ܡܺܐܡܪܳܐ ܕܰܐܪܒܰܥܬܰܥܣܰܪ ܕܥܰܠ ܟܺܐܢ̈ܶܐ ܘܥܰܠ ܓܡܺܝܪ̈ܶܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-201",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/201.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Robert Kitchen; Martien Parmentier",
+      "publisher": "Gorgias Press",
+      "publication_year": "2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/201.xml",
+      "size_bytes": 18165,
+      "checksum_sha256": "74bf8cdfe56f939b51924012b24777fb297bf524fa720be4696ece29d82a6961",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "The Syriac Book of Steps"
+    }
+  ]
+}

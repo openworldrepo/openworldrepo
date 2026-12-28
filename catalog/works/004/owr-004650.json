@@ -1,0 +1,47 @@
+{
+  "id": "owr-004650",
+  "slug": "emilie-hahn-jungi-madamme",
+  "title": {
+    "canonical": "Jungi Madamme",
+    "gsw": "Jungi Madamme"
+  },
+  "author": {
+    "canonical": "Emilie Hahn"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.hahn-jungi-madamme",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/hahn-jungi-madamme.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/hahn-jungi-madamme.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/hahn-jungi-madamme.xml",
+      "size_bytes": 101023,
+      "checksum_sha256": "d8350fac730f671c21aa869d74e82bb15eccc40decf040701551abe4a1e2d807",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Emilie Hahn Jungi Madamme Lustspiel in einem Aufzug in Strassburger Mundart Librairie Ernest Finck, Strasbourg"
+    }
+  ]
+}

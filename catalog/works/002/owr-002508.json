@@ -1,0 +1,48 @@
+{
+  "id": "owr-002508",
+  "slug": "narsai-the-homilies-of-mar-narsai-on-creation-i",
+  "title": {
+    "canonical": "The Homilies of Mar Narsai: On Creation I",
+    "en": "The Homilies of Mar Narsai: On Creation I",
+    "syr": "ܥܲܠ ܬܘܼܩܵܢܵܐ ܕܲܒܼܪܝܼܬܼܵܐ"
+  },
+  "author": {
+    "canonical": "Narsai"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-90",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/90.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Alphonse Mingana",
+      "publisher": "Typis Fratrum Prædicatorum",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/90.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/90.xml",
+      "size_bytes": 66157,
+      "checksum_sha256": "0c091dcf577a9421f97bbef775d09ec241ce58fc008a59b5d355d24be906abb8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Narsai doctoris Syri homiliæ et carmina"
+    }
+  ]
+}

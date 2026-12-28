@@ -1,0 +1,49 @@
+{
+  "id": "owr-002552",
+  "slug": "new-testament-titus-peshitta-version",
+  "title": {
+    "canonical": "Titus (Peshitta Version)",
+    "en": "Titus (Peshitta Version)",
+    "syr": "ܐܓܪܬܐ ܕܦܘܠܘܣ ܕܠܘܬ ܛܝܛܘܣ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-135",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/135.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "G. H. Gwilliam; J. Pinkerton; John Gwynn",
+      "publisher": "British and Foreign Bible Society",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/135.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/135.xml",
+      "size_bytes": 22808,
+      "checksum_sha256": "9990bb2d1b674f0c6d5ba0d03440dd67b142d6f71124b7062d71d1239c569abc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The New Testament in Syriac [ ܕܝܬܝܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ]"
+    }
+  ]
+}

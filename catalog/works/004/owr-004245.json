@@ -1,0 +1,47 @@
+{
+  "id": "owr-004245",
+  "slug": "ivan-janezic-kraljev-gospa-s-pristave",
+  "title": {
+    "canonical": "Gospa s pristave",
+    "sl": "Gospa s pristave"
+  },
+  "author": {
+    "canonical": "Ivan Janežič-Kraljev"
+  },
+  "aliases": [],
+  "author_dates": "1855-1922",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00135",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00135.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1894",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00135.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00135.xml",
+      "size_bytes": 650179,
+      "checksum_sha256": "34957e49362b7609ebf10b367028ee3aa4713af11de6da637523b82eb04b8230",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1894"
+    }
+  ]
+}

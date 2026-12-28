@@ -1,0 +1,47 @@
+{
+  "id": "owr-004182",
+  "slug": "duiliu-zamfirescu-in-razboiu-roman",
+  "title": {
+    "canonical": "În Războiu. Roman",
+    "ro": "În Războiu. Roman"
+  },
+  "author": {
+    "canonical": "Duiliu Zamfirescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM053",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM053.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA LBRĂRIEI LEON ALACLAY",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM053.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM053.xml",
+      "size_bytes": 302280,
+      "checksum_sha256": "32106de6eba66d10ab32e88c94cac64a1efa4816802542d023e54c8001ab700f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA LBRĂRIEI LEON ALACLAY, Iasi, 1907"
+    }
+  ]
+}

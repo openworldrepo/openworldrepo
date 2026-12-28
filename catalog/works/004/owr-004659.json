@@ -1,0 +1,47 @@
+{
+  "id": "owr-004659",
+  "slug": "jean-riff-sainte-barbe",
+  "title": {
+    "canonical": "Sainte Barbe",
+    "gsw": "Sainte Barbe"
+  },
+  "author": {
+    "canonical": "Jean Riff"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.riff-sainte-barbe",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/riff-sainte-barbe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/riff-sainte-barbe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/riff-sainte-barbe.xml",
+      "size_bytes": 97622,
+      "checksum_sha256": "fe38aafcbaf19471355613528ee5cdebc6d4050217fa13e58d130db1a19b24f5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Jean Riff Sainte Barbe Comédie in Aam Uffzug vun Jean Riff Imprimeur et Éditeur Imprimerie Gutemberg, J. Charles Schneider"
+    }
+  ]
+}

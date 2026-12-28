@@ -1,0 +1,46 @@
+{
+  "id": "owr-006022",
+  "slug": "jean-de-la-fontaine-les-rieurs-du-beau-richard",
+  "title": {
+    "canonical": "Les Rieurs du Beau-Richard",
+    "fr": "Les Rieurs du Beau-Richard"
+  },
+  "author": {
+    "canonical": "Jean de La Fontaine"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-fontaine-rieurs-du-beau-richard",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-fontaine-rieurs-du-beau-richard.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-fontaine-rieurs-du-beau-richard.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-fontaine-rieurs-du-beau-richard.xml",
+      "size_bytes": 32291,
+      "checksum_sha256": "b04429187dc12932a1ccee6ef50828c11449399dce4d79dc9e04488dde8f35bd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

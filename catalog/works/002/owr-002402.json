@@ -1,0 +1,64 @@
+{
+  "id": "owr-002402",
+  "slug": "guo-xiang-zhuangzi-with-commentary",
+  "title": {
+    "canonical": "Zhuangzi, with commentary",
+    "en": "Zhuangzi, with commentary",
+    "lzh": "莊子注",
+    "tr": "Zhuangzi"
+  },
+  "author": {
+    "canonical": "Guo Xiang"
+  },
+  "aliases": [
+    "Zhuangzi Zhu"
+  ],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0138",
+      "upstream_version": "7e74ad4",
+      "upstream_url": "https://github.com/kanripo/KR5c0138/tree/7e74ad4f28ae375493a20c87c75fcd82bbdc7d2d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR5c0138",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0138/7e74ad4f28ae375493a20c87c75fcd82bbdc7d2d",
+      "size_bytes": 483540,
+      "checksum_sha256": "999ca4a47c2b1b6f9256c27dc1bb79d67fc60e290dfde2637f8bf221403d0c8e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0138_000.txt",
+        "KR5c0138_001.txt",
+        "KR5c0138_002.txt",
+        "KR5c0138_003.txt",
+        "KR5c0138_004.txt",
+        "KR5c0138_005.txt",
+        "KR5c0138_006.txt",
+        "KR5c0138_007.txt",
+        "KR5c0138_008.txt",
+        "KR5c0138_009.txt",
+        "KR5c0138_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

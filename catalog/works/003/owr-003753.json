@@ -1,0 +1,47 @@
+{
+  "id": "owr-003753",
+  "slug": "zigany-arpad-a-parasztkiraly-torteneti-regeny-a-xvi-szazadbol",
+  "title": {
+    "canonical": "A parasztkirály : Történeti regény a XVI. századból",
+    "hu": "A parasztkirály : Történeti regény a XVI. századból"
+  },
+  "author": {
+    "canonical": "Zigány Árpád"
+  },
+  "aliases": [],
+  "author_dates": "1865-1936",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU12359",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU12359.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Franklin",
+      "publication_year": "1902-1903",
+      "volumes": null,
+      "path": "text/eltec/hun/HU12359.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU12359.xml",
+      "size_bytes": 614205,
+      "checksum_sha256": "16260eb20fba5de98eb491428f80a067932b10b351a57589f52e648039d2daa5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franklin, Budapest, 1902-1903"
+    }
+  ]
+}

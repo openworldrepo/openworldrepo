@@ -1,0 +1,47 @@
+{
+  "id": "owr-004224",
+  "slug": "george-baronzi-misterele-bucurescilor",
+  "title": {
+    "canonical": "Misterele Bucurescilor",
+    "ro": "Misterele Bucurescilor"
+  },
+  "author": {
+    "canonical": "George Baronzi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM095",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM095.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Typographia jurnaluluĭ Naționalul, Otelul Bossel, Nr. 18.",
+      "publication_year": "1862",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM095.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM095.xml",
+      "size_bytes": 1033796,
+      "checksum_sha256": "f06e27d91179f284840e506b3d836c67fafee74eb72bc0e716230b8376c4e3fd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Typographia jurnaluluĭ Naționalul, Otelul Bossel, Nr. 18., Bucharest, 1862"
+    }
+  ]
+}

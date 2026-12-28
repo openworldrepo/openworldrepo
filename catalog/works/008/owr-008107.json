@@ -1,0 +1,51 @@
+{
+  "id": "owr-008107",
+  "slug": "lesya-ukrainka-farewell",
+  "title": {
+    "canonical": "Farewell",
+    "uk": "Прощання",
+    "en": "Farewell"
+  },
+  "author": {
+    "canonical": "Lesya Ukrainka",
+    "uk": "Леся Українка"
+  },
+  "aliases": [
+    "Proshchannya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.ukrainka-proshchannia",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-proshchannia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/ukrainka-proshchannia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-proshchannia.xml",
+      "size_bytes": 35559,
+      "checksum_sha256": "ed426b33a2ce1777461b8861cb764d160ab12f53f7339f3a96b9101d79c6a647",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Леся Українка. Зібрання творів у 12 тт. – К.: Наукова думка, 1975 р., т. 3, с. 112–125."
+    }
+  ]
+}

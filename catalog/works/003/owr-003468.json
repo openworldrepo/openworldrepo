@@ -1,0 +1,47 @@
+{
+  "id": "owr-003468",
+  "slug": "ludwig-ganghofer-schloss-hubertus",
+  "title": {
+    "canonical": "Schloß Hubertus",
+    "de": "Schloß Hubertus"
+  },
+  "author": {
+    "canonical": "Ludwig Ganghofer"
+  },
+  "aliases": [],
+  "author_dates": "1855-1920",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU067",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU067.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Deutsche Buchgemeinschaft",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU067.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU067.xml",
+      "size_bytes": 1308870,
+      "checksum_sha256": "b4185d2c0fa546e7dd772e896fd67509e1d5a929ba3afd5bc1d3a7d7daafa746",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Deutsche Buchgemeinschaft, Berlin, 1917"
+    }
+  ]
+}

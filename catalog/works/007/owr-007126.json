@@ -1,0 +1,47 @@
+{
+  "id": "owr-007126",
+  "slug": "friedrich-hebbel-herodes-und-mariamne",
+  "title": {
+    "canonical": "Herodes und Mariamne",
+    "de": "Herodes und Mariamne"
+  },
+  "author": {
+    "canonical": "Friedrich Hebbel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hebbel-herodes-und-mariamne",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-herodes-und-mariamne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hebbel-herodes-und-mariamne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-herodes-und-mariamne.xml",
+      "size_bytes": 353090,
+      "checksum_sha256": "806889d09226e4f8537e5725b3e0a10fed4eeb74fb4546cc764f1596fbadfd5b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Hebbel: Werke. Herausgegeben von Gerhard Fricke, Werner Keller und Karl Pörnbacher, Band 1–5, München: Hanser, 1963."
+    }
+  ]
+}

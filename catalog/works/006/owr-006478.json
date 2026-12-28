@@ -1,0 +1,46 @@
+{
+  "id": "owr-006478",
+  "slug": "philippe-quinault-persee",
+  "title": {
+    "canonical": "Persée",
+    "fr": "Persée"
+  },
+  "author": {
+    "canonical": "Philippe Quinault"
+  },
+  "aliases": [],
+  "author_dates": "1635-1688",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.quinault-persee",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-persee.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/quinault-persee.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-persee.xml",
+      "size_bytes": 137903,
+      "checksum_sha256": "b5c9ddfa292dfd18526ef42e11a1815eef9631687413769d6b2f53dd587634de",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

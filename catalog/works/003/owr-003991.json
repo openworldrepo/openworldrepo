@@ -1,0 +1,47 @@
+{
+  "id": "owr-003991",
+  "slug": "boleslaw-prus-faraon",
+  "title": {
+    "canonical": "Faraon",
+    "pl": "Faraon"
+  },
+  "author": {
+    "canonical": "Bolesław Prus"
+  },
+  "aliases": [],
+  "author_dates": "1847-1912",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POL0062_prus_faraon",
+      "upstream_version": "95fe196",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-pol/blob/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0062_prus_faraon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": "Warszawa: Gebethner i Wolff",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/eltec/pol/POL0062_prus_faraon.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-pol/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0062_prus_faraon.xml",
+      "size_bytes": 1491057,
+      "checksum_sha256": "af5013db4d97a3efad3999fc07c974b1402ceb4bd5a340ba3132caa7ba890c86",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Warszawa: Gebethner i Wolff, 1897"
+    }
+  ]
+}

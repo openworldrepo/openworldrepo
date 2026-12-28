@@ -1,0 +1,46 @@
+{
+  "id": "owr-005804",
+  "slug": "bernard-le-bouyer-de-fontenelle-endymion",
+  "title": {
+    "canonical": "Endymion",
+    "fr": "Endymion"
+  },
+  "author": {
+    "canonical": "Bernard Le Bouyer de Fontenelle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.fontenelle-endymion",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/fontenelle-endymion.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/fontenelle-endymion.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/fontenelle-endymion.xml",
+      "size_bytes": 95149,
+      "checksum_sha256": "cb20fa8e99438a501540f26813fc9728e9c68899f42888e6576838b9be8b8ce3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

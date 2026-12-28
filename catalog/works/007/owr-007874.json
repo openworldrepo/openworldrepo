@@ -1,0 +1,52 @@
+{
+  "id": "owr-007874",
+  "slug": "alexander-ostrovsky-live-not-as-you-would-like-to",
+  "title": {
+    "canonical": "Live Not as You Would Like To",
+    "ru": "Не так живи, как хочется",
+    "en": "Live Not as You Would Like To"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Ne tak zhivi, kak khochetsya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-ne-tak-zhivi-kak-hochetsya",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-tak-zhivi-kak-hochetsya.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-ne-tak-zhivi-kak-hochetsya.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-tak-zhivi-kak-hochetsya.xml",
+      "size_bytes": 162772,
+      "checksum_sha256": "d73f762da04783c00c6d81a1fe80beccb147cae3ca0a5c125898e6adcf64fa9d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "По изд. А. Н. Островский. Собрание сочинений в 10 томах. Под общ. ред. Г. И. Владыкина, А. И. Ревякина, В. А. Филиппова. -- М.: Гос. изд-во худ. лит-ры, 1959. -- Том 1. (lib.ru)"
+    }
+  ]
+}

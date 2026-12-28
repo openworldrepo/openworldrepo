@@ -1,0 +1,47 @@
+{
+  "id": "owr-006876",
+  "slug": "roderich-benedix-die-hochzeitsreise",
+  "title": {
+    "canonical": "Die Hochzeitsreise",
+    "de": "Die Hochzeitsreise"
+  },
+  "author": {
+    "canonical": "Roderich Benedix"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.benedix-die-hochzeitsreise",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/benedix-die-hochzeitsreise.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/benedix-die-hochzeitsreise.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/benedix-die-hochzeitsreise.xml",
+      "size_bytes": 141463,
+      "checksum_sha256": "caa79277495d69e2f03dd0a54ec832e600842bab31ef5a4f4eecc7f80a4ab1a7",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Roderich Benedix: Haustheater. Zweite vermehrte Auflage, Leipzig: Verlagsbuchhandlung von J.J. Weber, 1865."
+    }
+  ]
+}

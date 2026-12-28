@@ -1,0 +1,46 @@
+{
+  "id": "owr-005827",
+  "slug": "charles-georges-thomas-garnier-l-epreuve",
+  "title": {
+    "canonical": "L'Epreuve",
+    "fr": "L'Epreuve"
+  },
+  "author": {
+    "canonical": "Charles-Georges-Thomas Garnier"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.garniert-epreuve",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/garniert-epreuve.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/garniert-epreuve.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/garniert-epreuve.xml",
+      "size_bytes": 41127,
+      "checksum_sha256": "869a4815cb7e7e0ef699058e9cd35bb2a907fe6758c248643dfa5ac24f026117",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

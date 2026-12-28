@@ -1,0 +1,47 @@
+{
+  "id": "owr-006903",
+  "slug": "hermann-bossdorf-bahnmeister-dood",
+  "title": {
+    "canonical": "Bahnmeister Dood",
+    "de": "Bahnmeister Dood"
+  },
+  "author": {
+    "canonical": "Hermann Boßdorf"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.bossdorf-bahnmeister-dood",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/bossdorf-bahnmeister-dood.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/bossdorf-bahnmeister-dood.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/bossdorf-bahnmeister-dood.xml",
+      "size_bytes": 200835,
+      "checksum_sha256": "af4dace9c5a440aaf3c0666089e0d37574c28a1e3a208d93821f604249023f28",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermann Bossdorf: Gesammelte Werke. Kritisch herausgegeben von Dr. Willy Krogmann, Hamburg: Richard Hermes Verlag, 1952–57."
+    }
+  ]
+}

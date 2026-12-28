@@ -1,0 +1,47 @@
+{
+  "id": "owr-007289",
+  "slug": "gotthold-ephraim-lessing-der-junge-gelehrte",
+  "title": {
+    "canonical": "Der junge Gelehrte",
+    "de": "Der junge Gelehrte"
+  },
+  "author": {
+    "canonical": "Gotthold Ephraim Lessing"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lessing-der-junge-gelehrte",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lessing-der-junge-gelehrte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lessing-der-junge-gelehrte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lessing-der-junge-gelehrte.xml",
+      "size_bytes": 296461,
+      "checksum_sha256": "947b1ec3fda92700799148178bb36ba069314aa13ef08bcf5168a6eb34fc5882",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gotthold Ephraim Lessing: Der junge Gelehrte. Ein Lustspiel in drei Aufzügen. In: Werke. Erster Band. Herausgegeben von Herbert G. Göpfert. München: Hanser 1970, S. 279–374."
+    }
+  ]
+}

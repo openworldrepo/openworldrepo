@@ -1,0 +1,47 @@
+{
+  "id": "owr-007215",
+  "slug": "christian-gottlob-klemm-der-besuch",
+  "title": {
+    "canonical": "Der Besuch",
+    "de": "Der Besuch"
+  },
+  "author": {
+    "canonical": "Christian Gottlob Klemm"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.klemm-der-besuch",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klemm-der-besuch.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/klemm-der-besuch.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klemm-der-besuch.xml",
+      "size_bytes": 41935,
+      "checksum_sha256": "48992afcb4c09fbc51507a6c541527c84228cb70e3a1ddfc4453147b7a5881b6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christian Gottlob Klemm: Der Besuch. Ein Lustspiel in einem Aufzuge. In: Der österreichische Patriot. Drey und vier und siebenzigstes Stück. Wien: Schulz 1765, S. 577–592."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005061",
+  "slug": "henry-becque-les-corbeaux-drame-en-quatre-actes-et-en-prose",
+  "title": {
+    "canonical": "Les Corbeaux Drame en Quatre Actes et en Prose",
+    "fr": "Les Corbeaux Drame en Quatre Actes et en Prose"
+  },
+  "author": {
+    "canonical": "Henry Becque"
+  },
+  "aliases": [],
+  "author_dates": "1837-1899",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.becque-corbeaux",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/becque-corbeaux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/becque-corbeaux.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/becque-corbeaux.xml",
+      "size_bytes": 395576,
+      "checksum_sha256": "ef88539f12e8dc1ca03e6bbd81872727f72b8cb8e194b329bdd036d935f77592",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

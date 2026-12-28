@@ -1,0 +1,47 @@
+{
+  "id": "owr-007426",
+  "slug": "friedrich-schiller-die-jungfrau-von-orleans",
+  "title": {
+    "canonical": "Die Jungfrau von Orleans",
+    "de": "Die Jungfrau von Orleans"
+  },
+  "author": {
+    "canonical": "Friedrich Schiller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schiller-die-jungfrau-von-orleans",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-die-jungfrau-von-orleans.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schiller-die-jungfrau-von-orleans.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-die-jungfrau-von-orleans.xml",
+      "size_bytes": 350321,
+      "checksum_sha256": "c56a67bb515418459f55bc3a7b6a65e73a2a971ff38bfb3332aaeb50179ef7bb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Schiller: Die Jungfrau von Orleans. Eine romantische Tragödie. In: ders.: Sämtliche Werke. Auf Grund der Originaldrucke herausgegeben von Gerhard Fricke und Herbert G. Göpfert in Verbindung mit Herbert Stubenrauch. Zweiter Band: Dramen II. 3. Auflage. München: Hanser 1962, S. 687–812."
+    }
+  ]
+}

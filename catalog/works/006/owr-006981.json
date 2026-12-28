@@ -1,0 +1,47 @@
+{
+  "id": "owr-006981",
+  "slug": "otto-ernst-die-grosste-sunde",
+  "title": {
+    "canonical": "Die größte Sünde",
+    "de": "Die größte Sünde"
+  },
+  "author": {
+    "canonical": "Otto Ernst"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.ernst-die-groesste-suende",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ernst-die-groesste-suende.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/ernst-die-groesste-suende.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ernst-die-groesste-suende.xml",
+      "size_bytes": 299790,
+      "checksum_sha256": "59fd4a184fb7c27078f010acd003a6cbc2d3a033f7cff6b42b339506822ea8c3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Ernst: Die größte Sünde. Drama in 5 Akten. Hamburg: Conrad Kloss 1895."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006905",
+  "slug": "albert-emil-brachvogel-narziss",
+  "title": {
+    "canonical": "Narziß",
+    "de": "Narziß"
+  },
+  "author": {
+    "canonical": "Albert Emil Brachvogel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.brachvogel-narziss",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brachvogel-narziss.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/brachvogel-narziss.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brachvogel-narziss.xml",
+      "size_bytes": 265155,
+      "checksum_sha256": "55db00073b45c66363e8012eccaaf1d201db89daa18f98240421fb19e6b6d6ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Albert Emil Brachvogel: Narziß. Herausgegeben und eingeleitet von Dr. Herbert Hirschberg, Leipzig: Verlag von Philipp Reclam jun., [o.J.]."
+    }
+  ]
+}

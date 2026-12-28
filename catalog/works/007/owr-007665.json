@@ -1,0 +1,47 @@
+{
+  "id": "owr-007665",
+  "slug": "szasz-karoly-attila-halala",
+  "title": {
+    "canonical": "Attila halála",
+    "hu": "Attila halála"
+  },
+  "author": {
+    "canonical": "Szász Károly"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.szasz-attila-halala",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szasz-attila-halala.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/szasz-attila-halala.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szasz-attila-halala.xml",
+      "size_bytes": 290076,
+      "checksum_sha256": "9325a734914ca208865b3069ffbfc49901a39990c87dadc659d365b279edfb49",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Attila halála Történeti tragédia öt fölvonásban Szász Károly Q263430 1893 Budapest M. Tud. Akadémia, Franklin Ny."
+    }
+  ]
+}

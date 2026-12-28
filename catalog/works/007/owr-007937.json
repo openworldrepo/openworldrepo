@@ -1,0 +1,49 @@
+{
+  "id": "owr-007937",
+  "slug": "alexander-sumarokov-semira",
+  "title": {
+    "canonical": "Semira",
+    "ru": "Семира",
+    "en": "Semira"
+  },
+  "author": {
+    "canonical": "Alexander Sumarokov",
+    "ru": "Александр Петрович Сумароков"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sumarokov-semira",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-semira.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sumarokov-semira.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-semira.xml",
+      "size_bytes": 174084,
+      "checksum_sha256": "9cf60af64eb6a18e5e07779a1975759274c0dd2bbe73abd3301e3072aa2602e6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А.П.Сумароков. Избранные произведения. Л.: Советский писатель, 1957. С. 317—364."
+    }
+  ]
+}

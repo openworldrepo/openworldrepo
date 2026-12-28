@@ -1,0 +1,46 @@
+{
+  "id": "owr-006755",
+  "slug": "theophile-de-viau-pyrame-et-thisbe",
+  "title": {
+    "canonical": "Pyrame et Thisbé",
+    "fr": "Pyrame et Thisbé"
+  },
+  "author": {
+    "canonical": "Théophile de Viau"
+  },
+  "aliases": [],
+  "author_dates": "1590-1626",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.viau-pyrame",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/viau-pyrame.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/viau-pyrame.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/viau-pyrame.xml",
+      "size_bytes": 141274,
+      "checksum_sha256": "6f93b9b2e65eb143a5a48c58ac65109ff5bcd4cd06797bc5ebaa1fc6ab9a27df",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

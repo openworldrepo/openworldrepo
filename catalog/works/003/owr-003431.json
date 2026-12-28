@@ -1,0 +1,46 @@
+{
+  "id": "owr-003431",
+  "slug": "gustav-freytag-die-verlorene-handschrift",
+  "title": {
+    "canonical": "Die verlorene Handschrift",
+    "de": "Die verlorene Handschrift"
+  },
+  "author": {
+    "canonical": "Gustav Freytag"
+  },
+  "aliases": [],
+  "author_dates": "1816-1895",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU030",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU030.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU030.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU030.xml",
+      "size_bytes": 2011706,
+      "checksum_sha256": "ce5a447cc63192a3d6e4bf013532e05d3c5e8fe495fcd69c81dc894b486a52c8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

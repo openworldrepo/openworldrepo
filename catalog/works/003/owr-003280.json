@@ -1,0 +1,76 @@
+{
+  "id": "owr-003280",
+  "slug": "old-testament-leviticus-bohairic",
+  "title": {
+    "canonical": "Leviticus (Bohairic)",
+    "en": "Leviticus (Bohairic)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.ot.03-leviticus",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.ot/03-leviticus",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "size_bytes": 1909754,
+      "checksum_sha256": "8389695e25cf6d578934c6db4b0fc4a56c0de9ed6632aba9c592a295df5c9412",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "03_Leviticus_01.xml",
+        "03_Leviticus_02.xml",
+        "03_Leviticus_03.xml",
+        "03_Leviticus_04.xml",
+        "03_Leviticus_05.xml",
+        "03_Leviticus_06.xml",
+        "03_Leviticus_07.xml",
+        "03_Leviticus_08.xml",
+        "03_Leviticus_09.xml",
+        "03_Leviticus_10.xml",
+        "03_Leviticus_11.xml",
+        "03_Leviticus_12.xml",
+        "03_Leviticus_13.xml",
+        "03_Leviticus_14.xml",
+        "03_Leviticus_15.xml",
+        "03_Leviticus_16.xml",
+        "03_Leviticus_17.xml",
+        "03_Leviticus_18.xml",
+        "03_Leviticus_19.xml",
+        "03_Leviticus_20.xml",
+        "03_Leviticus_21.xml",
+        "03_Leviticus_22.xml",
+        "03_Leviticus_23.xml",
+        "03_Leviticus_24.xml",
+        "03_Leviticus_25.xml",
+        "03_Leviticus_26.xml",
+        "03_Leviticus_27.xml"
+      ]
+    }
+  ]
+}

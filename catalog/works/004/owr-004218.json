@@ -1,0 +1,47 @@
+{
+  "id": "owr-004218",
+  "slug": "i-c-fundescu-scarlat-romanu-originalu",
+  "title": {
+    "canonical": "Scarlat. Romanu originalu",
+    "ro": "Scarlat. Romanu originalu"
+  },
+  "author": {
+    "canonical": "I. C. Fundescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM089",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM089.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "TIP. NAȚIONALĂ C. N. RĂDULESCU",
+      "publication_year": "1875",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM089.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM089.xml",
+      "size_bytes": 215490,
+      "checksum_sha256": "10e22dca50da09b629a1e779b59c1c620874e2c34e9cccbd3e3c2378618192c3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "TIP. NAȚIONALĂ C. N. RĂDULESCU, Bucharest, 1875"
+    }
+  ]
+}

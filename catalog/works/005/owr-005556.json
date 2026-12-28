@@ -1,0 +1,46 @@
+{
+  "id": "owr-005556",
+  "slug": "dancourt-le-chevalier-a-la-mode",
+  "title": {
+    "canonical": "Le Chevalier à la Mode",
+    "fr": "Le Chevalier à la Mode"
+  },
+  "author": {
+    "canonical": "Dancourt"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dancourt-chevalier-a-la-mode",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-chevalier-a-la-mode.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dancourt-chevalier-a-la-mode.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-chevalier-a-la-mode.xml",
+      "size_bytes": 309076,
+      "checksum_sha256": "7c4dbb62a3bb0044ac364ba99f967bef10e91eb1809081a4806966768ced0705",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

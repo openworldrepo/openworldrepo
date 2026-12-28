@@ -1,0 +1,47 @@
+{
+  "id": "owr-007378",
+  "slug": "ernst-raupach-der-degen",
+  "title": {
+    "canonical": "Der Degen",
+    "de": "Der Degen"
+  },
+  "author": {
+    "canonical": "Ernst Raupach"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.raupach-der-degen",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/raupach-der-degen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/raupach-der-degen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/raupach-der-degen.xml",
+      "size_bytes": 90187,
+      "checksum_sha256": "18c47bf059c597b5ba0318762f7fe881fbd40b843999d659046a7a93f4be777f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst Raupach: Der Degen. Dramatischer Scherz in zwei Aufzügen. In: Der Degen / Der Platzregen als Eheprokurator. Zur Aufführung durchgesehen von Carl Friedrich Wittmann. Leipzig: Reclam [ 1884 ], S. 3–27."
+    }
+  ]
+}

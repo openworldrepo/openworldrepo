@@ -1,0 +1,47 @@
+{
+  "id": "owr-004645",
+  "slug": "paul-clemens-gift",
+  "title": {
+    "canonical": "Gift!",
+    "gsw": "Gift!"
+  },
+  "author": {
+    "canonical": "Paul Clemens"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.clemens-gift",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/clemens-gift.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/clemens-gift.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/clemens-gift.xml",
+      "size_bytes": 68864,
+      "checksum_sha256": "94195a1ae7b1599b2cdecb4e36626970f2bc8b31439256678a9959ce1d635add",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Clemens Gift! Schwank in einem Akt in elsässischer Mundart Société alsacienne d'édition (Alsatia)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007634",
+  "slug": "gardonyi-geza-a-bor",
+  "title": {
+    "canonical": "A bor",
+    "hu": "A bor"
+  },
+  "author": {
+    "canonical": "Gárdonyi Géza"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.gardonyi-a-bor",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/gardonyi-a-bor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/gardonyi-a-bor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/gardonyi-a-bor.xml",
+      "size_bytes": 280344,
+      "checksum_sha256": "d9bfa7f43878d4b971da053ef036e9185507e542dc39a4552067c477dc4776b9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A bor Falusi történet 3 felvonásban Gárdonyi Géza Q221903 1933 Budapest Dante Könyvkiadó"
+    }
+  ]
+}

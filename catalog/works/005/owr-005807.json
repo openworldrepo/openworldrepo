@@ -1,0 +1,46 @@
+{
+  "id": "owr-005807",
+  "slug": "nicolas-etienne-framery-antonio-sacchini-la-colonie",
+  "title": {
+    "canonical": "La Colonie",
+    "fr": "La Colonie"
+  },
+  "author": {
+    "canonical": "Nicolas-Étienne Framery, Antonio Sacchini"
+  },
+  "aliases": [],
+  "author_dates": "1745-1810",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.framery-la-colonie",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/framery-la-colonie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/framery-la-colonie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/framery-la-colonie.xml",
+      "size_bytes": 107504,
+      "checksum_sha256": "2a8a93373109b069b2f91a18c71fd4f2e1d3288080ba919f4a5fa34d34786089",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

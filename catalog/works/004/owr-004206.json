@@ -1,0 +1,47 @@
+{
+  "id": "owr-004206",
+  "slug": "ion-agarbiceanu-arhanghelii",
+  "title": {
+    "canonical": "Arhanghelii",
+    "ro": "Arhanghelii"
+  },
+  "author": {
+    "canonical": "Ion Agârbiceanu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM077",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM077.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA LIBRĂRIEI „UNIVERSALA ALCALAY Co.",
+      "publication_year": "1929",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM077.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM077.xml",
+      "size_bytes": 1192998,
+      "checksum_sha256": "497b8f55daa69614d085647f14bf2307465044406903a95a1d0859c57a0281a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA LIBRĂRIEI „UNIVERSALA ALCALAY Co., Bucureşti, 1929"
+    }
+  ]
+}

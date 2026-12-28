@@ -1,0 +1,47 @@
+{
+  "id": "owr-003799",
+  "slug": "kelmenfy-laszlo-meghasonlott-kedely",
+  "title": {
+    "canonical": "Meghasonlott kedély",
+    "hu": "Meghasonlott kedély"
+  },
+  "author": {
+    "canonical": "Kelmenfy László"
+  },
+  "aliases": [],
+  "author_dates": "1815-1851",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU19006",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU19006.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Heckenast",
+      "publication_year": "1846",
+      "volumes": null,
+      "path": "text/eltec/hun/HU19006.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU19006.xml",
+      "size_bytes": 664147,
+      "checksum_sha256": "b91201cd6ae0e75272552e1f0888d106e8bd0f176a3eefedb16c99fd77a5350e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heckenast, Pest, 1846"
+    }
+  ]
+}

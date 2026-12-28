@@ -1,0 +1,52 @@
+{
+  "id": "owr-007791",
+  "slug": "nikolai-gogol-the-servants-hall",
+  "title": {
+    "canonical": "The Servants' Hall",
+    "ru": "Лакейская",
+    "en": "The Servants' Hall"
+  },
+  "author": {
+    "canonical": "Nikolai Gogol",
+    "ru": "Николай Васильевич Гоголь",
+    "tr": "Nikolay Gogol"
+  },
+  "aliases": [
+    "Lakeĭskaya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gogol-lakeiskaja",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-lakeiskaja.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gogol-lakeiskaja.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-lakeiskaja.xml",
+      "size_bytes": 32378,
+      "checksum_sha256": "6775e7fe3e555089de715c89af88f6b3b2fc002960396664266825fe51f09410",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Н. В. Гоголь. Собрание сочинений в 9 т. Т. 4 Повести. М.: Русская книга, 1994."
+    }
+  ]
+}

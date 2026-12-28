@@ -1,0 +1,49 @@
+{
+  "id": "owr-007649",
+  "slug": "katona-jozsef-bank-ban",
+  "title": {
+    "canonical": "Bánk bán",
+    "hu": "Bánk bán",
+    "tr": "Bánk Bán",
+    "en": "Bánk bán"
+  },
+  "author": {
+    "canonical": "Katona József"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.katona-bank-ban",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/katona-bank-ban.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/katona-bank-ban.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/katona-bank-ban.xml",
+      "size_bytes": 353918,
+      "checksum_sha256": "013dbabbc2302bcf4bbf8338fb45442854f23b732065773be4b491f290950fda",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bánk bán Katona József Q149415 1995 Interpopulart Kiadó"
+    }
+  ]
+}

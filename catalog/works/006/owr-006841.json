@@ -1,0 +1,47 @@
+{
+  "id": "owr-006841",
+  "slug": "ludwig-anzengruber-der-meineidbauer",
+  "title": {
+    "canonical": "Der Meineidbauer",
+    "de": "Der Meineidbauer"
+  },
+  "author": {
+    "canonical": "Ludwig Anzengruber"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.anzengruber-der-meineidbauer",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/anzengruber-der-meineidbauer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/anzengruber-der-meineidbauer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/anzengruber-der-meineidbauer.xml",
+      "size_bytes": 229114,
+      "checksum_sha256": "7426d9cae01ab917811cd56a8ae903c23eb3ff5922b9b759a8f23166218d9779",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ludwig Anzengruber: Der Meineidbauer. Herausgegeben und eingeleitet von Wilhelm Zentner, Stuttgart: Reclam, 1959 [Universal-Bibliothek, Band 133]."
+    }
+  ]
+}

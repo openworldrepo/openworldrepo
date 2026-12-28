@@ -1,0 +1,46 @@
+{
+  "id": "owr-005611",
+  "slug": "desfontaines-perside",
+  "title": {
+    "canonical": "Perside",
+    "fr": "Perside"
+  },
+  "author": {
+    "canonical": "Desfontaines"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.desfontaines-perside",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desfontaines-perside.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/desfontaines-perside.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desfontaines-perside.xml",
+      "size_bytes": 197770,
+      "checksum_sha256": "86484c8d5dae9a431d47d14d9f1e108107213918e38bf41ca93a22d006c4004b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

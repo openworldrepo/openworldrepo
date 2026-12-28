@@ -1,0 +1,49 @@
+{
+  "id": "owr-003659",
+  "slug": "marcel-proust-du-cote-de-chez-swann",
+  "title": {
+    "canonical": "Du côté de chez Swann",
+    "fr": "Du côté de chez Swann",
+    "tr": "Swann’ların Tarafı",
+    "en": "Swann’s Way"
+  },
+  "author": {
+    "canonical": "Marcel Proust"
+  },
+  "aliases": [],
+  "author_dates": "1871-1922",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA03601_Proust",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03601_Proust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Gallimard",
+      "publication_year": "1946-1947",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA03601_Proust.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03601_Proust.xml",
+      "size_bytes": 1047945,
+      "checksum_sha256": "eae4b3d3b7424e3da9e2e8e1b1f58fa640b8dc8470aaf9c733c33459fa6d2996",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gallimard, Paris, 1946-1947"
+    }
+  ]
+}

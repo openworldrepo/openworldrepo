@@ -1,0 +1,46 @@
+{
+  "id": "owr-006648",
+  "slug": "george-sand-le-roi-attend",
+  "title": {
+    "canonical": "Le Roi Attend",
+    "fr": "Le Roi Attend"
+  },
+  "author": {
+    "canonical": "George Sand"
+  },
+  "aliases": [],
+  "author_dates": "1804-1876",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sand-roi-attend",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sand-roi-attend.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sand-roi-attend.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sand-roi-attend.xml",
+      "size_bytes": 57817,
+      "checksum_sha256": "0239314753c674777b63d5b1c80d104554390f2583314391f8f836f850cb7a6b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004850",
+  "slug": "pedro-calderon-de-la-barca-mistica-y-real-babilonia",
+  "title": {
+    "canonical": "Mística y real Babilonia",
+    "es": "Mística y real Babilonia"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.mistica-y-real-babilonia",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/mistica-y-real-babilonia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/mistica-y-real-babilonia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/mistica-y-real-babilonia.xml",
+      "size_bytes": 165353,
+      "checksum_sha256": "a56a9eb7ed7760521243cee6aeebb10d9f85b48775a73c1dc71c1e4e3292f098",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de F. Gilbert y K. Uppendahl, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2011. 978-3-937734-87-3."
+    }
+  ]
+}

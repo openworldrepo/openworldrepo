@@ -1,0 +1,46 @@
+{
+  "id": "owr-006469",
+  "slug": "philippe-quinault-le-docteur-de-verre",
+  "title": {
+    "canonical": "Le Docteur de Verre",
+    "fr": "Le Docteur de Verre"
+  },
+  "author": {
+    "canonical": "Philippe Quinault"
+  },
+  "aliases": [],
+  "author_dates": "1635-1688",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.quinault-docteur-de-verre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-docteur-de-verre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/quinault-docteur-de-verre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-docteur-de-verre.xml",
+      "size_bytes": 69873,
+      "checksum_sha256": "3d436584e726111c19638eb3d8c44c2ade2489bb41646a8e429729aac82ab045",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

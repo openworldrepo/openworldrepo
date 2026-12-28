@@ -1,0 +1,47 @@
+{
+  "id": "owr-004198",
+  "slug": "th-sperantia-fete-de-azi",
+  "title": {
+    "canonical": "Fete de Azi",
+    "ro": "Fete de Azi"
+  },
+  "author": {
+    "canonical": "Th. Speranția"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM069",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM069.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Digital Humanities Laboratory (UAIC)",
+      "publication_year": "1908",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM069.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM069.xml",
+      "size_bytes": 616011,
+      "checksum_sha256": "71a94f8dfb0e5b74cc2c643e32cfdcaf69147792bd458fd01f181de5e6d0992d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Digital Humanities Laboratory (UAIC), Bucharest, 1908"
+    }
+  ]
+}

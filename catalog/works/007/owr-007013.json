@@ -1,0 +1,47 @@
+{
+  "id": "owr-007013",
+  "slug": "johann-wilhelm-ludwig-gleim-der-blode-schafer",
+  "title": {
+    "canonical": "Der Blöde Schäfer",
+    "de": "Der Blöde Schäfer"
+  },
+  "author": {
+    "canonical": "Johann Wilhelm Ludwig Gleim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gleim-der-bloede-schaefer",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gleim-der-bloede-schaefer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gleim-der-bloede-schaefer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gleim-der-bloede-schaefer.xml",
+      "size_bytes": 60242,
+      "checksum_sha256": "85b6b992091f5ec4182fb0f193526b353d508e02361fa6baef09fdb77e4a5355",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wilhelm Ludwig Gleim: Der Blöde Schäfer. Ein Lustspiel. Berlin: Schütze 1745. (S. 1–40.)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003772",
+  "slug": "bartok-lajos-a-szemfenyvesztok-regeny",
+  "title": {
+    "canonical": "A szemfényvesztők : Regény",
+    "hu": "A szemfényvesztők : Regény"
+  },
+  "author": {
+    "canonical": "Bartók Lajos"
+  },
+  "aliases": [],
+  "author_dates": "1851-1902",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16124",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16124.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Athenaeum",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/hun/HU16124.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16124.xml",
+      "size_bytes": 386623,
+      "checksum_sha256": "1bcfcc287d23b15a623b789d2cded58085ee00a6d815f5c748253b18cd471e0b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenaeum, Budapest, 1896"
+    }
+  ]
+}

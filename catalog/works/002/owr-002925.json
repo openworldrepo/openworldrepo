@@ -1,0 +1,48 @@
+{
+  "id": "owr-002925",
+  "slug": "anonymous-chronicle-of-zuqnin-part-1",
+  "title": {
+    "canonical": "Chronicle of Zuqnin, Part 1",
+    "en": "Chronicle of Zuqnin, Part 1"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-517",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/517.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Jean Baptiste Chabot",
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/syriac/517.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/517.xml",
+      "size_bytes": 379447,
+      "checksum_sha256": "cfc042a17e126bdba0e333eeb7cd423c93c869e4c6e418207ef4d0f0b3a59a44",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Chronicon Pseudo-Dionysianum vulgo dictum: [pars] I"
+    }
+  ]
+}

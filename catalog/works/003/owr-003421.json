@@ -1,0 +1,47 @@
+{
+  "id": "owr-003421",
+  "slug": "ida-grafin-von-hahn-hahn-sibylle",
+  "title": {
+    "canonical": "Sibylle",
+    "de": "Sibylle"
+  },
+  "author": {
+    "canonical": "Ida Gräfin von Hahn-Hahn"
+  },
+  "aliases": [],
+  "author_dates": "1805-1880",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU020",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU020.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Alexander Duncker",
+      "publication_year": "1846",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU020.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU020.xml",
+      "size_bytes": 902374,
+      "checksum_sha256": "e6a058a0cd459e47db3aecfa193ee8e4e719c90edd4d13389c3775a2cf7e04bb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Alexander Duncker, Berlin, 1846"
+    }
+  ]
+}

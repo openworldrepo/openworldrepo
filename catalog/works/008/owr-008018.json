@@ -1,0 +1,46 @@
+{
+  "id": "owr-008018",
+  "slug": "anne-charlotte-leffler-familjelycka",
+  "title": {
+    "canonical": "Familjelycka",
+    "sv": "Familjelycka"
+  },
+  "author": {
+    "canonical": "Anne Charlotte Leffler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.leffler-familjelycka",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/leffler-familjelycka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/leffler-familjelycka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/leffler-familjelycka.xml",
+      "size_bytes": 181598,
+      "checksum_sha256": "b19a93a8429bd769ea0931ef450b9f0421d209c3819054c9408e44f574af119d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

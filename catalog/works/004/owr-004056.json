@@ -1,0 +1,47 @@
+{
+  "id": "owr-004056",
+  "slug": "miguel-j-t-mascarenhas-um-conto-portuguez",
+  "title": {
+    "canonical": "Um conto portuguez",
+    "pt": "Um conto portuguez"
+  },
+  "author": {
+    "canonical": "Miguel J. T. Mascarenhas"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0027_MJTM_MariaDaFonte",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0027_MJTM_MariaDaFonte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Typographia Lusitana",
+      "publication_year": "1873",
+      "volumes": null,
+      "path": "text/eltec/por/POR0027_MJTM_MariaDaFonte.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0027_MJTM_MariaDaFonte.xml",
+      "size_bytes": 373313,
+      "checksum_sha256": "d8a48d72e0206ae0a0503fd3b26d464f962782e183377e278b2ede35c6671ea1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Typographia Lusitana, Porto, 1873"
+    }
+  ]
+}

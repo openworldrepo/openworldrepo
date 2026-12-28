@@ -1,0 +1,47 @@
+{
+  "id": "owr-003150",
+  "slug": "new-testament-mal-kta-pawlos-haba-sab-a-filp-syos",
+  "title": {
+    "canonical": "Malʾǝkta Ṗāwlos ḫaba sabʾa Filṗǝsyos",
+    "gez": "መልእክተ፡ ጳውሎስ፡ ኀበ፡ ሰብአ፡ ፊልጵስዮስ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT3520Epistle",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3520Epistle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT3520Epistle.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3520Epistle.xml",
+      "size_bytes": 42091,
+      "checksum_sha256": "8d037f36a473481136184d38ad34d469e4122340f952fcb4d57170a229c5a13c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006276",
+  "slug": "moliere-george-dandin",
+  "title": {
+    "canonical": "George Dandin",
+    "fr": "George Dandin"
+  },
+  "author": {
+    "canonical": "Molière"
+  },
+  "aliases": [],
+  "author_dates": "1622-1673",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moliere-george-dandin",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-george-dandin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moliere-george-dandin.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-george-dandin.xml",
+      "size_bytes": 173196,
+      "checksum_sha256": "bb48f510a5dd7d0541319c5a9608b4b45bf78e7ddd6e93060ec7f334c55f6462",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005935",
+  "slug": "claude-guymond-de-la-touche-iphigenie-en-tauride",
+  "title": {
+    "canonical": "Iphigénie en Tauride",
+    "fr": "Iphigénie en Tauride"
+  },
+  "author": {
+    "canonical": "Claude Guymond de la Touche"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.guimont-de-la-touche-iphigenie",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/guimont-de-la-touche-iphigenie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/guimont-de-la-touche-iphigenie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/guimont-de-la-touche-iphigenie.xml",
+      "size_bytes": 168253,
+      "checksum_sha256": "9bbbcd9ff9f589614560c5cd91eebd476461e7ea22f59cdef47ec17a89f0f96d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

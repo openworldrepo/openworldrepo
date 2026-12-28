@@ -1,0 +1,46 @@
+{
+  "id": "owr-007996",
+  "slug": "alfhild-agrell-en-hufvudsak",
+  "title": {
+    "canonical": "En hufvudsak",
+    "sv": "En hufvudsak"
+  },
+  "author": {
+    "canonical": "Alfhild Agrell"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.agrell-en-hufvudsak",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/agrell-en-hufvudsak.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/agrell-en-hufvudsak.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/agrell-en-hufvudsak.xml",
+      "size_bytes": 133688,
+      "checksum_sha256": "22291ba99bc302570959241f0d10dd1c3a1dde7918927f3c6a56bb5960d31660",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

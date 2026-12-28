@@ -1,0 +1,46 @@
+{
+  "id": "owr-003533",
+  "slug": "george-eliot-felix-holt-the-radical",
+  "title": {
+    "canonical": "Felix Holt, the Radical"
+  },
+  "author": {
+    "canonical": "George Eliot"
+  },
+  "aliases": [],
+  "author_dates": "1819-1880",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18660_Eliot",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18660_Eliot.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Edinburgh: Blackwood",
+      "publication_year": "1866",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18660_Eliot.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18660_Eliot.xml",
+      "size_bytes": 1131485,
+      "checksum_sha256": "1c48e7bb05d52f05c59311cdb48cbc36028f97fbed68623bc4e5557055269498",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edinburgh: Blackwood, 1866"
+    }
+  ]
+}

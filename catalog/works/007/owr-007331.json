@@ -1,0 +1,47 @@
+{
+  "id": "owr-007331",
+  "slug": "christlob-mylius-die-schaferinsel",
+  "title": {
+    "canonical": "Die Schäferinsel",
+    "de": "Die Schäferinsel"
+  },
+  "author": {
+    "canonical": "Christlob Mylius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.mylius-die-schaeferinsel",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/mylius-die-schaeferinsel.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/mylius-die-schaeferinsel.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/mylius-die-schaeferinsel.xml",
+      "size_bytes": 186847,
+      "checksum_sha256": "64e2acb826f153b7c3406081e2962a0886b1da83fa0610b24b8c37bfbbb0282c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christlob Mylius: Vermischte Schriften. Gesammelt von Gotthold Ephraim Lessing, Berlin: Ambr. Haude und Joh. Carl Spener, 1754 [Nachdruck: Frankfurt a.M.: Athenäum, 1971]."
+    }
+  ]
+}

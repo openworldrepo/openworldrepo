@@ -1,0 +1,51 @@
+{
+  "id": "owr-008090",
+  "slug": "mykhailo-starytskyi-christmas-night",
+  "title": {
+    "canonical": "Christmas Night",
+    "uk": "Різдвяна ніч",
+    "en": "Christmas Night"
+  },
+  "author": {
+    "canonical": "Mykhailo Starytskyi",
+    "uk": "Михайло Старицький"
+  },
+  "aliases": [
+    "Rizdvyana nich"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.starytskyi-rizdviana-nich",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/starytskyi-rizdviana-nich.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/starytskyi-rizdviana-nich.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/starytskyi-rizdviana-nich.xml",
+      "size_bytes": 231027,
+      "checksum_sha256": "b17e90d91f7a73144ca768faf2b927d964127766747bbdbdb2a51e93c1653d10",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Старицький М. Твори у 8 тт. – К.: Державне видавництво художньої літератури, 1964 р., т. 2, с. 53–120."
+    }
+  ]
+}

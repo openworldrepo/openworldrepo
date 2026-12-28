@@ -1,0 +1,52 @@
+{
+  "id": "owr-007886",
+  "slug": "alexander-ostrovsky-it-s-a-family-affair-we-ll-settle-it-ourselves",
+  "title": {
+    "canonical": "It's a Family Affair – We'll Settle It Ourselves",
+    "ru": "Свои люди – сочтемся",
+    "en": "It's a Family Affair – We'll Settle It Ourselves"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Svoi lyudi – sochtemsya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-svoi-ljudi",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-svoi-ljudi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-svoi-ljudi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-svoi-ljudi.xml",
+      "size_bytes": 309988,
+      "checksum_sha256": "5a9d7319bf03c4f80f6a0573606e66581e15fd92d9de19ed36f0ea6f28e46100",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том 1."
+    }
+  ]
+}

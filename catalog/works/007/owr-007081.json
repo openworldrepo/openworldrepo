@@ -1,0 +1,47 @@
+{
+  "id": "owr-007081",
+  "slug": "andreas-gryphius-carolus-stuardus",
+  "title": {
+    "canonical": "Carolus Stuardus",
+    "de": "Carolus Stuardus"
+  },
+  "author": {
+    "canonical": "Andreas Gryphius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gryphius-carolus-stuardus",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gryphius-carolus-stuardus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gryphius-carolus-stuardus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gryphius-carolus-stuardus.xml",
+      "size_bytes": 356761,
+      "checksum_sha256": "03951d933c78355fd3c466729f77fe7f1444bd6dd7b80a51b8d5416d0c1d87f2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Andreas Gryphius: Carolus Stuardus. Herausgegeben von Hans Wagener, Stuttgart: Philipp Reclam jun., 1972 [Universal-Bibliothek Nr. 9366/67]."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-004592",
+  "slug": "marko-vovchok-kozachka",
+  "title": {
+    "canonical": "Kozachka",
+    "uk": "Козачка"
+  },
+  "author": {
+    "canonical": "Marko Vovchok",
+    "uk": "Марко Вовчок"
+  },
+  "aliases": [],
+  "author_dates": "1833-1907",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "UKR18583_VovchokKozachka",
+      "upstream_version": "a8c3d71",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ukr/blob/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18583_VovchokKozachka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": "Типографія П.О. Куліша",
+      "publication_year": "1858",
+      "volumes": null,
+      "path": "text/eltec/ukr/UKR18583_VovchokKozachka.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ukr/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18583_VovchokKozachka.xml",
+      "size_bytes": 59703,
+      "checksum_sha256": "046a1137e4606b6c8df794abdcc7d5916b4b948e3f704564099a9ded66e2f9f7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Типографія П.О. Куліша, Санкт-Петербург, 1858"
+    }
+  ]
+}

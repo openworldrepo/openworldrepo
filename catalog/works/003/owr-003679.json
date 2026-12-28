@@ -1,0 +1,47 @@
+{
+  "id": "owr-003679",
+  "slug": "paul-de-kock-madeleine",
+  "title": {
+    "canonical": "Madeleine",
+    "fr": "Madeleine"
+  },
+  "author": {
+    "canonical": "Paul de Kock"
+  },
+  "aliases": [],
+  "author_dates": "1793-1871",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA05401_Kock",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05401_Kock.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "G. Barba",
+      "publication_year": "1850",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA05401_Kock.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05401_Kock.xml",
+      "size_bytes": 594508,
+      "checksum_sha256": "7a55e0414a986f3cdae85948b4885d36246d74285986fcbea3e3e9943c004436",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "G. Barba, Paris, 1850"
+    }
+  ]
+}

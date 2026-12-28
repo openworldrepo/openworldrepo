@@ -1,0 +1,47 @@
+{
+  "id": "owr-003713",
+  "slug": "krudy-gyula-az-utitars",
+  "title": {
+    "canonical": "Az útitárs",
+    "hu": "Az útitárs"
+  },
+  "author": {
+    "canonical": "Krúdy Gyula"
+  },
+  "aliases": [],
+  "author_dates": "1878-1933",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00763",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00763.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Szépirodalmi Kvk.",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00763.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00763.xml",
+      "size_bytes": 158621,
+      "checksum_sha256": "79f04d6e660aa37227856869d7c4f407bb9246c6b5d813e3cd238818d2f05767",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szépirodalmi Kvk., Budapest, 1959"
+    }
+  ]
+}

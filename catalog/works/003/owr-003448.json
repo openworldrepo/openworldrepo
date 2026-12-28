@@ -1,0 +1,47 @@
+{
+  "id": "owr-003448",
+  "slug": "louise-von-francois-judith-die-kluswirtin",
+  "title": {
+    "canonical": "Judith die Kluswirtin",
+    "de": "Judith die Kluswirtin"
+  },
+  "author": {
+    "canonical": "Louise von François"
+  },
+  "aliases": [],
+  "author_dates": "1817-1893",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU047",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU047.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Insel-Verlag",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU047.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU047.xml",
+      "size_bytes": 361972,
+      "checksum_sha256": "91b090690f54fa52ce54420cc55aa0c49c51cd54d03c27318ac29623355a7c81",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Insel-Verlag, Leipzig, 1918"
+    }
+  ]
+}

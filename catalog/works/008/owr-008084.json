@@ -1,0 +1,49 @@
+{
+  "id": "owr-008084",
+  "slug": "mykola-kulish-97",
+  "title": {
+    "canonical": "97",
+    "uk": "97",
+    "en": "97"
+  },
+  "author": {
+    "canonical": "Mykola Kulish",
+    "uk": "Микола Куліш"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.kulish-97",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/kulish-97.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/kulish-97.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/kulish-97.xml",
+      "size_bytes": 261257,
+      "checksum_sha256": "9a51d9d544b3ea7aafad372f28566c41f834d30be8c6aeb4b43f34aac2181938",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Куліш М. ”97”: [п’єса] / Микола Куліш. – [Вид. 5-те]. – Харків; Київ: Лім, 1934. – 112 с."
+    }
+  ]
+}

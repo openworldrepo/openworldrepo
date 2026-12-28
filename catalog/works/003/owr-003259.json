@@ -1,0 +1,55 @@
+{
+  "id": "owr-003259",
+  "slug": "new-testament-galathians-bohairic",
+  "title": {
+    "canonical": "Galathians (Bohairic)",
+    "en": "Galathians (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.09-galathians",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/09-galathians",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 263268,
+      "checksum_sha256": "7ccf805f28df36415f1f4cb2364db0835f2b226ad1078e42ce959a5ebf107c49",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "09_Galathians_01.xml",
+        "09_Galathians_02.xml",
+        "09_Galathians_03.xml",
+        "09_Galathians_04.xml",
+        "09_Galathians_05.xml",
+        "09_Galathians_06.xml"
+      ]
+    }
+  ]
+}

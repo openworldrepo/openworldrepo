@@ -1,0 +1,57 @@
+{
+  "id": "owr-002345",
+  "slug": "shang-yang-book-of-lord-shang",
+  "title": {
+    "canonical": "Book of Lord Shang",
+    "en": "Book of Lord Shang",
+    "lzh": "商子"
+  },
+  "author": {
+    "canonical": "Shang Yang"
+  },
+  "aliases": [
+    "Shangzi"
+  ],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3c0004",
+      "upstream_version": "c04b256",
+      "upstream_url": "https://github.com/kanripo/KR3c0004/tree/c04b256b3fa9be04bc82f1e4fe06d4c0ad9d7575",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3c0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3c0004/c04b256b3fa9be04bc82f1e4fe06d4c0ad9d7575",
+      "size_bytes": 69362,
+      "checksum_sha256": "4626b488275a65c97868b67d5fe9cb7f66945b76f61415d3973203606ec25705",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3c0004_001.txt",
+        "KR3c0004_002.txt",
+        "KR3c0004_003.txt",
+        "KR3c0004_004.txt",
+        "KR3c0004_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

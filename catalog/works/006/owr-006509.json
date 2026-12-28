@@ -1,0 +1,46 @@
+{
+  "id": "owr-006509",
+  "slug": "jean-francois-regnard-la-coquette-ou-l-academie-des-dames",
+  "title": {
+    "canonical": "La Coquette, ou L'Académie des Dames.",
+    "fr": "La Coquette, ou L'Académie des Dames."
+  },
+  "author": {
+    "canonical": "Jean-François Regnard"
+  },
+  "aliases": [],
+  "author_dates": "1655-1709",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.regnard-coquette",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-coquette.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/regnard-coquette.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-coquette.xml",
+      "size_bytes": 184447,
+      "checksum_sha256": "3e3b9a2f8aed898266d5077f4ac91572f9b45aadb8de3dc62fd417041c512558",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005518",
+  "slug": "prosper-jolyot-de-crebillon-electre",
+  "title": {
+    "canonical": "Electre",
+    "fr": "Electre"
+  },
+  "author": {
+    "canonical": "Prosper Jolyot de Crébillon"
+  },
+  "aliases": [],
+  "author_dates": "1674-1762",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.crebillon-electre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/crebillon-electre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/crebillon-electre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/crebillon-electre.xml",
+      "size_bytes": 188184,
+      "checksum_sha256": "9350ae65cfe350a8336444aad6dbb0d4af87cda0b4b2fcffba1f9e709a6acae1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-002797",
+  "slug": "titus-of-bostra-against-the-manichaeans",
+  "title": {
+    "canonical": "Against the Manichaeans",
+    "en": "Against the Manichaeans",
+    "syr": "ܡܐܡܪܐ ܕܛܛܘܣ ܕܠܘܩܒܠ ܡ̈ܢܝܢܝܐ"
+  },
+  "author": {
+    "canonical": "Titus of Bostra"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-388",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/388.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Paul de Lagarde",
+      "publisher": "Williams and Norgate",
+      "publication_year": "1859",
+      "volumes": null,
+      "path": "text/syriac/388.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/388.xml",
+      "size_bytes": 613737,
+      "checksum_sha256": "d370f686beaf61f0f88413d32e684f2326dde89426493d2e578f8ad25829a48b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Titi Bostreni contra Manichaeos libri quatuor syriace"
+    }
+  ]
+}

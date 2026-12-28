@@ -1,0 +1,47 @@
+{
+  "id": "owr-004807",
+  "slug": "pedro-calderon-de-la-barca-la-selva-confusa",
+  "title": {
+    "canonical": "La selva confusa",
+    "es": "La selva confusa"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-selva-confusa",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-selva-confusa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-selva-confusa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-selva-confusa.xml",
+      "size_bytes": 274911,
+      "checksum_sha256": "a0ed5b9b37149fb5b804d72c7fe32350ca12f324a6eb39e505389bab17da68d2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Erik Coenen, Kassel, Reichenberger, 2011."
+    }
+  ]
+}

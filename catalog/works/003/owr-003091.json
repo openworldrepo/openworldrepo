@@ -1,0 +1,50 @@
+{
+  "id": "owr-003091",
+  "slug": "old-testament-book-of-samuel-1-ethiopic-book-of-kings-1",
+  "title": {
+    "canonical": "Book of Samuel 1 = (Ethiopic) Book of Kings 1",
+    "en": "Book of Samuel 1 = (Ethiopic) Book of Kings 1",
+    "gez": "ነገሥት፡ ቀዳማዊ"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [
+    "Nagaśt qadāmāwi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT2697Sam",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2697Sam.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT2697Sam.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2697Sam.xml",
+      "size_bytes": 343778,
+      "checksum_sha256": "c70f186dedc39bc9069d4bb08dbcb17bfb879d3c210763f410226bdad2609724",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

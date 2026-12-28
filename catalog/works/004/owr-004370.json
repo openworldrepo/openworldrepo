@@ -1,0 +1,47 @@
+{
+  "id": "owr-004370",
+  "slug": "eduardo-lopez-bago-los-amores",
+  "title": {
+    "canonical": "Los amores",
+    "es": "Los amores"
+  },
+  "author": {
+    "canonical": "Eduardo López Bago"
+  },
+  "aliases": [],
+  "author_dates": "1853-1931",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA2018_LopezBago_LosAmores",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA2018_LopezBago_LosAmores.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Imp. de Gironés y Orduña",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA2018_LopezBago_LosAmores.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA2018_LopezBago_LosAmores.xml",
+      "size_bytes": 387630,
+      "checksum_sha256": "2d07ea9ab560b0af03c00e3926a614dc8e10a12d0c0b64c8b6950063e356f854",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imp. de Gironés y Orduña, Sevilla, 1876"
+    }
+  ]
+}

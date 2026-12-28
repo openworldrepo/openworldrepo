@@ -1,0 +1,48 @@
+{
+  "id": "owr-002340",
+  "slug": "wu-qi-wuzi",
+  "title": {
+    "canonical": "Wuzi",
+    "en": "Wuzi",
+    "lzh": "吳子"
+  },
+  "author": {
+    "canonical": "Wu Qi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0004",
+      "upstream_version": "bc2c60f",
+      "upstream_url": "https://github.com/kanripo/KR3b0004/blob/bc2c60f1f716af0f03923aa081f6a4233a2f93ce/KR3b0004_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3b0004/KR3b0004_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0004/bc2c60f1f716af0f03923aa081f6a4233a2f93ce/KR3b0004_000.txt",
+      "size_bytes": 16161,
+      "checksum_sha256": "614816090974959343b9342d94c620034ef69d421b97780abc666700a84b152d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

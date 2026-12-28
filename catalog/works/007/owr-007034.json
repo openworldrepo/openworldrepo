@@ -1,0 +1,49 @@
+{
+  "id": "owr-007034",
+  "slug": "johann-wolfgang-goethe-iphigenie-auf-tauris",
+  "title": {
+    "canonical": "Iphigenie auf Tauris",
+    "de": "Iphigenie auf Tauris",
+    "tr": "İphigenia Tauris’te",
+    "en": "Iphigenia in Tauris"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-iphigenie-auf-tauris",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-iphigenie-auf-tauris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-iphigenie-auf-tauris.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-iphigenie-auf-tauris.xml",
+      "size_bytes": 180171,
+      "checksum_sha256": "8d157fb7f0a3e38cef795034258650876c596f2e766b022ef5b0ac2ed2084d98",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Iphigenie auf Tauris. Ein Schauspiel. In: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band V: Dramatische Dichtungen. Dritter Band. Textkritisch durchgesehen und mit Anmerkungen versehen von Josef Kunz. Vierte Auflage. Hamburg: Wegner 1960, S. 7–67."
+    }
+  ]
+}

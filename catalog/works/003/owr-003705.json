@@ -1,0 +1,47 @@
+{
+  "id": "owr-003705",
+  "slug": "brody-sandor-az-ezust-kecske",
+  "title": {
+    "canonical": "Az ezüst kecske",
+    "hu": "Az ezüst kecske"
+  },
+  "author": {
+    "canonical": "Bródy Sándor"
+  },
+  "aliases": [],
+  "author_dates": "1863-1924",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00628",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00628.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1969",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00628.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00628.xml",
+      "size_bytes": 422346,
+      "checksum_sha256": "8e91595803eb8dbe4809b404b4f93fca8245bb05e5b54830732eca6946d7d17a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szépirodalmi Kvk., 1969"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005442",
+  "slug": "thomas-corneille-le-baron-d-albikrac",
+  "title": {
+    "canonical": "Le Baron d'Albikrac",
+    "fr": "Le Baron d'Albikrac"
+  },
+  "author": {
+    "canonical": "Thomas Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1625-1709",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillet-baron-d-albikrac",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-baron-d-albikrac.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillet-baron-d-albikrac.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-baron-d-albikrac.xml",
+      "size_bytes": 305064,
+      "checksum_sha256": "0d52ef7306e0e4fb58cfb068d95e88fef08e121b84b452ef3a16420046d9306a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

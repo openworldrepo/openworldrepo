@@ -1,0 +1,47 @@
+{
+  "id": "owr-007423",
+  "slug": "emanuel-schikaneder-die-zauberflote",
+  "title": {
+    "canonical": "Die Zauberflöte",
+    "de": "Die Zauberflöte"
+  },
+  "author": {
+    "canonical": "Emanuel Schikaneder"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schikaneder-die-zauberfloete",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schikaneder-die-zauberfloete.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schikaneder-die-zauberfloete.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schikaneder-die-zauberfloete.xml",
+      "size_bytes": 186201,
+      "checksum_sha256": "36c04fef5129348c8b9aff34a768b1bbca4b0d37b03a9c68fc35eb1f12f8cea0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Wolfgang Amadeus Mozart: Die Zauberflöte. Eine große Oper in zwei Aufzügen, von Emanuel Schikaneder, Wien: Ignaz Alberti, 1791."
+    }
+  ]
+}

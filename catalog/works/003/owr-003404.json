@@ -1,0 +1,47 @@
+{
+  "id": "owr-003404",
+  "slug": "otto-ruppius-der-pedlar",
+  "title": {
+    "canonical": "Der Pedlar",
+    "de": "Der Pedlar"
+  },
+  "author": {
+    "canonical": "Otto Ruppius"
+  },
+  "aliases": [],
+  "author_dates": "1819-1864",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU003",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU003.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Philipp Reclam jun.",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU003.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU003.xml",
+      "size_bytes": 584668,
+      "checksum_sha256": "80e5a17ec0d5a0017e71c1f3b44f68f21d455ba142f38533a32715b4365dc1f1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philipp Reclam jun., Leipzig, 1910"
+    }
+  ]
+}

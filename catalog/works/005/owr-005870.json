@@ -1,0 +1,46 @@
+{
+  "id": "owr-005870",
+  "slug": "pierre-giffart-le-manuscrit",
+  "title": {
+    "canonical": "Le Manuscrit",
+    "fr": "Le Manuscrit"
+  },
+  "author": {
+    "canonical": "Pierre Giffart"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.giffard-manuscrit",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/giffard-manuscrit.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/giffard-manuscrit.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/giffard-manuscrit.xml",
+      "size_bytes": 50334,
+      "checksum_sha256": "4b6801cbe6614537a08a179e2fa5aeff325a86ebf6fd85259071ef9891839c1a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

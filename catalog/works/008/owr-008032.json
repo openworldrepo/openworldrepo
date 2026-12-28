@@ -1,0 +1,46 @@
+{
+  "id": "owr-008032",
+  "slug": "august-strindberg-bandet",
+  "title": {
+    "canonical": "Bandet",
+    "sv": "Bandet"
+  },
+  "author": {
+    "canonical": "August Strindberg"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.strindberg-bandet",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-bandet.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/strindberg-bandet.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/strindberg-bandet.xml",
+      "size_bytes": 164252,
+      "checksum_sha256": "7f835336c9ce95e957b6ced06d0d0a66ae033aea6fd9617592f8738cc8aa96ff",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

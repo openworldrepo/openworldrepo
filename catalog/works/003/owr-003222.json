@@ -1,0 +1,46 @@
+{
+  "id": "owr-003222",
+  "slug": "pseudo-cyril-of-alexandria-homily-on-the-virgin-mary-budge-ed",
+  "title": {
+    "canonical": "Homily on the Virgin Mary (Budge ed.)",
+    "en": "Homily on the Virgin Mary (Budge ed.)"
+  },
+  "author": {
+    "canonical": "Pseudo-Cyril of Alexandria"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "pseudo.cyril.alexandria",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pseudo-cyril-alexandria/pseudo.cyril.alexandria_TEI/pscyril.alexandria.mary.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/pscyril.alexandria.mary.xml",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pseudo-cyril-alexandria/pseudo.cyril.alexandria_TEI/pscyril.alexandria.mary.xml",
+      "size_bytes": 181706,
+      "checksum_sha256": "3e2a9f5af4311d16dee18fe4fd3b0aa999fa55e4a7b131dc6d3e7cde8dca9c8b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

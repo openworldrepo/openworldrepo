@@ -1,0 +1,47 @@
+{
+  "id": "owr-003480",
+  "slug": "rainer-maria-rilke-die-aufzeichnungen-des-malte-laurids-brigge",
+  "title": {
+    "canonical": "Die Aufzeichnungen des Malte Laurids Brigge",
+    "de": "Die Aufzeichnungen des Malte Laurids Brigge"
+  },
+  "author": {
+    "canonical": "Rainer Maria Rilke"
+  },
+  "aliases": [],
+  "author_dates": "1875-1926",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU079",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU079.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Insel",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU079.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU079.xml",
+      "size_bytes": 446946,
+      "checksum_sha256": "ff8fa51feb55a9e133818eefd78ae796c342f1be0ee8c8ae479f56b7f5608f9d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Insel, Wiesbaden"
+    }
+  ]
+}

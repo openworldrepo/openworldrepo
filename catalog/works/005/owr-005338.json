@@ -1,0 +1,46 @@
+{
+  "id": "owr-005338",
+  "slug": "evariste-carrance-le-divorce",
+  "title": {
+    "canonical": "Le Divorce",
+    "fr": "Le Divorce"
+  },
+  "author": {
+    "canonical": "Évariste Carrance"
+  },
+  "aliases": [],
+  "author_dates": "1840-1916",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carrance-le-divorce",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carrance-le-divorce.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carrance-le-divorce.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carrance-le-divorce.xml",
+      "size_bytes": 10274,
+      "checksum_sha256": "efc88ca9f85571c3838d0c235f75a24688e14bfc3287d11fc3b1875206c349f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-002744",
+  "slug": "thomas-the-apocryphal-acts-of-the-apostles-acts-of-judas-thomas",
+  "title": {
+    "canonical": "The Apocryphal Acts of the Apostles: Acts of Judas Thomas",
+    "en": "The Apocryphal Acts of the Apostles: Acts of Judas Thomas",
+    "syr": "ܦܪ̈ܟܣܝܣ ܕܝܗܘܕܐ"
+  },
+  "author": {
+    "canonical": "Thomas"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-332",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/332.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Williams and Norgate",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/syriac/332.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/332.xml",
+      "size_bytes": 303119,
+      "checksum_sha256": "dfae8d6481c9151911ae2808c9a1745194f1191a30b52106eb3476e77ca9f3ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apocryphal Acts of the Apostles"
+    }
+  ]
+}

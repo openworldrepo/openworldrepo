@@ -1,0 +1,47 @@
+{
+  "id": "owr-007691",
+  "slug": "giovanni-oransi-rosina",
+  "title": {
+    "canonical": "Rosina",
+    "it": "Rosina"
+  },
+  "author": {
+    "canonical": "Giovanni Oransi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.oransi-rosina",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/oransi-rosina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/oransi-rosina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/oransi-rosina.xml",
+      "size_bytes": 221443,
+      "checksum_sha256": "97938423556781958fceaa4ff49ca22966e380b75519b98a82048680f957940b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Oransi, Giovanni: Rosina. Roma: Lazzari, 1652"
+    }
+  ]
+}

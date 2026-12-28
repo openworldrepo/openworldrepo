@@ -1,0 +1,48 @@
+{
+  "id": "owr-002524",
+  "slug": "narsai-the-homilies-of-mar-narsai-on-reproof-of-the-clergy",
+  "title": {
+    "canonical": "The Homilies of Mar Narsai: On Reproof of the Clergy",
+    "en": "The Homilies of Mar Narsai: On Reproof of the Clergy",
+    "syr": "ܥܲܠ ܡܲܟܿܣܵܢܘܼܬܼܵܐ ܕܟܼܵܗܢܹ̈ܐ"
+  },
+  "author": {
+    "canonical": "Narsai"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-106",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/106.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Alphonse Mingana",
+      "publisher": "Typis Fratrum Prædicatorum",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/106.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/106.xml",
+      "size_bytes": 58192,
+      "checksum_sha256": "c9b3b0abf8edb1728d220a7a9b4e22ed7b6519c431d7e62c543c979f68d8c3d1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Narsai doctoris Syri homiliæ et carmina"
+    }
+  ]
+}

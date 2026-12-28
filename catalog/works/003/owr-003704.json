@@ -1,0 +1,47 @@
+{
+  "id": "owr-003704",
+  "slug": "babits-mihaly-a-golyakalifa",
+  "title": {
+    "canonical": "A gólyakalifa",
+    "hu": "A gólyakalifa"
+  },
+  "author": {
+    "canonical": "Babits Mihály"
+  },
+  "aliases": [],
+  "author_dates": "1883-1941",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00600",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00600.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Interpopulart",
+      "publication_year": "1996",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00600.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00600.xml",
+      "size_bytes": 342132,
+      "checksum_sha256": "16451cd388a76070e55957f90b09bef2cc4538244308ca4c27a5e2bc665de962",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Interpopulart, Szentendre, 1996"
+    }
+  ]
+}

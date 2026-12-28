@@ -1,0 +1,46 @@
+{
+  "id": "owr-005747",
+  "slug": "euripide-electre-traduction-nouvelle-de-emile-pessonneaux",
+  "title": {
+    "canonical": "Electre Traduction Nouvelle de Emile Pessonneaux",
+    "fr": "Electre Traduction Nouvelle de Emile Pessonneaux"
+  },
+  "author": {
+    "canonical": "Euripide"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.euripide-electre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/euripide-electre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/euripide-electre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/euripide-electre.xml",
+      "size_bytes": 137294,
+      "checksum_sha256": "b7ae933ce7132fce2232f8d1e29cf115f4e43eeb0f0ed54d82c3d9f667f0e2c9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

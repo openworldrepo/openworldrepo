@@ -1,0 +1,47 @@
+{
+  "id": "owr-007384",
+  "slug": "robert-reinick-robert-schumann-genoveva",
+  "title": {
+    "canonical": "Genoveva",
+    "de": "Genoveva"
+  },
+  "author": {
+    "canonical": "Robert Reinick, Robert Schumann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.reinick-genoveva",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/reinick-genoveva.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/reinick-genoveva.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/reinick-genoveva.xml",
+      "size_bytes": 101820,
+      "checksum_sha256": "51abc87a53cef0a6f01bf6474418c85ff43a25b0943fa890ff86dab12f0c2950",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Robert Schumann: Genoveva. Oper in vier Akten nach Tieck und Hebbel, Berlin: Eduard Bloch, [1960]."
+    }
+  ]
+}

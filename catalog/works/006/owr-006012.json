@@ -1,0 +1,46 @@
+{
+  "id": "owr-006012",
+  "slug": "jean-de-la-chapelle-zaide",
+  "title": {
+    "canonical": "Zaïde",
+    "fr": "Zaïde"
+  },
+  "author": {
+    "canonical": "Jean de La Chapelle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-chapelle-zaide",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-chapelle-zaide.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-chapelle-zaide.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-chapelle-zaide.xml",
+      "size_bytes": 163255,
+      "checksum_sha256": "c65f0dd0c2ddeb7ee774ed7d3649b025490389bf609ec95cd1c29bb07f96cda2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

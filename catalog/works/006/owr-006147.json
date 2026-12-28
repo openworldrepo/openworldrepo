@@ -1,0 +1,46 @@
+{
+  "id": "owr-006147",
+  "slug": "pierre-de-marivaux-annibal",
+  "title": {
+    "canonical": "Annibal",
+    "fr": "Annibal"
+  },
+  "author": {
+    "canonical": "Pierre de Marivaux"
+  },
+  "aliases": [],
+  "author_dates": "1688-1763",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.marivaux-annibal",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-annibal.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/marivaux-annibal.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-annibal.xml",
+      "size_bytes": 167768,
+      "checksum_sha256": "f4bad03fef02993314908bfa01ef765c070361e667f76988d6880d7a9658e449",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

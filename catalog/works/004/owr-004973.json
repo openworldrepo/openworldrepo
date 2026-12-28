@@ -1,0 +1,46 @@
+{
+  "id": "owr-004973",
+  "slug": "francois-d-aure-genevieve-ou-l-innocence-reconnue-tragedie",
+  "title": {
+    "canonical": "Geneviève ou L'Innocence Reconnue Tragédie",
+    "fr": "Geneviève ou L'Innocence Reconnue Tragédie"
+  },
+  "author": {
+    "canonical": "François d'Aure"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.aure-genevieve-70",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/aure-genevieve-70.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/aure-genevieve-70.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/aure-genevieve-70.xml",
+      "size_bytes": 317138,
+      "checksum_sha256": "653b993ce4b8f566fbf10de6c2eb360faa170c12d0c1e0592810b5be9a95e4bd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007503",
+  "slug": "hermann-sudermann-der-bettler-von-syrakus",
+  "title": {
+    "canonical": "Der Bettler von Syrakus",
+    "de": "Der Bettler von Syrakus"
+  },
+  "author": {
+    "canonical": "Hermann Sudermann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sudermann-der-bettler-von-syrakus",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sudermann-der-bettler-von-syrakus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sudermann-der-bettler-von-syrakus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sudermann-der-bettler-von-syrakus.xml",
+      "size_bytes": 357855,
+      "checksum_sha256": "9aedeeec22e3adbf242a62c1d3af66244c7179cdfddd2f113b59cacab57c7575",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermann Sudermann: Der Bettler von Syrakus. 2.–5. Auflage, Stuttgart und Berlin: I.G. Cottasche Buchhandlung Nachfolge, 1911."
+    }
+  ]
+}

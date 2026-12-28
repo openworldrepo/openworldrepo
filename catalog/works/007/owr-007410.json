@@ -1,0 +1,47 @@
+{
+  "id": "owr-007410",
+  "slug": "paul-scheerbart-der-schornsteinfeger",
+  "title": {
+    "canonical": "Der Schornsteinfeger",
+    "de": "Der Schornsteinfeger"
+  },
+  "author": {
+    "canonical": "Paul Scheerbart"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.scheerbart-der-schornsteinfeger",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/scheerbart-der-schornsteinfeger.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/scheerbart-der-schornsteinfeger.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/scheerbart-der-schornsteinfeger.xml",
+      "size_bytes": 17947,
+      "checksum_sha256": "5ef0eb22e15b37e985afb281213dc18b03c1f632b8f5adf3d09dd294d4b5b52f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Scheerbart: Der Schornsteinfeger. Constantinopolitanische Offizierstragödie. Herausgegeben von Mechthild Rausch. Band 1: Revolutionäre Theater-Bibliothek. München: edition text + kritik 1977, S. 101–105."
+    }
+  ]
+}

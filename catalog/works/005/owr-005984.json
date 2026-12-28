@@ -1,0 +1,46 @@
+{
+  "id": "owr-005984",
+  "slug": "alfred-jarry-ubu-roi",
+  "title": {
+    "canonical": "Ubu Roi",
+    "fr": "Ubu Roi"
+  },
+  "author": {
+    "canonical": "Alfred Jarry"
+  },
+  "aliases": [],
+  "author_dates": "1873-1907",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.jarry-ubu-roi",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/jarry-ubu-roi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/jarry-ubu-roi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/jarry-ubu-roi.xml",
+      "size_bytes": 221204,
+      "checksum_sha256": "8dbacb9da0a65869436eb1e6c1ef5e85df9ac8c3b3c54e236dfc3cb86aadf4ed",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

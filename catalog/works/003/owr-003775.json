@@ -1,0 +1,47 @@
+{
+  "id": "owr-003775",
+  "slug": "tabori-robert-gorbe-hegyek-orszagaban-regeny",
+  "title": {
+    "canonical": "Görbe hegyek országában : Regény",
+    "hu": "Görbe hegyek országában : Regény"
+  },
+  "author": {
+    "canonical": "Tábori Róbert"
+  },
+  "aliases": [],
+  "author_dates": "1855-1906",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16328",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16328.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Singer-Wolfner",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/eltec/hun/HU16328.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16328.xml",
+      "size_bytes": 250895,
+      "checksum_sha256": "e1a92f9f7abf8db965d8095a6919ef3e3c1366251f35833440ebe00125e8f931",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Singer-Wolfner, Budapest, 1904"
+    }
+  ]
+}

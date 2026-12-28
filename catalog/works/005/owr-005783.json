@@ -1,0 +1,46 @@
+{
+  "id": "owr-005783",
+  "slug": "georges-feydeau-le-volontaire",
+  "title": {
+    "canonical": "Le Volontaire",
+    "fr": "Le Volontaire"
+  },
+  "author": {
+    "canonical": "Georges Feydeau"
+  },
+  "aliases": [],
+  "author_dates": "1862-1921",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.feydeau-le-volontaire",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/feydeau-le-volontaire.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/feydeau-le-volontaire.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/feydeau-le-volontaire.xml",
+      "size_bytes": 12226,
+      "checksum_sha256": "731094cbf7e19e2f994e7739fe5549cacbaf836d741f6986659ff9cfcbcc0943",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

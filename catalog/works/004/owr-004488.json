@@ -1,0 +1,51 @@
+{
+  "id": "owr-004488",
+  "slug": "svetolik-rankovic-village-teacher-a-novel",
+  "title": {
+    "canonical": "Village teacher: a novel",
+    "sr": "Сеоска учитељица : роман",
+    "en": "Village teacher: a novel"
+  },
+  "author": {
+    "canonical": "Svetolik Ranković",
+    "sr": "Светолик Ранковић"
+  },
+  "aliases": [
+    "Seoska učiteljica : roman"
+  ],
+  "author_dates": "1863-1899",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18993_SvetolikR_SeoskaUciteljica",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18993_SvetolikR_SeoskaUciteljica.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Задужбина Илије М. Коларца",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18993_SvetolikR_SeoskaUciteljica.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18993_SvetolikR_SeoskaUciteljica.xml",
+      "size_bytes": 599771,
+      "checksum_sha256": "de4e79c9837747b961879d12769acc9d97bc839fdaf96e3ac26d1421b4f73c43",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Задужбина Илије М. Коларца, Београд, 1899"
+    }
+  ]
+}

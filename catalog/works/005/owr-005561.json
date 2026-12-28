@@ -1,0 +1,46 @@
+{
+  "id": "owr-005561",
+  "slug": "dancourt-la-desolation-des-joueuses",
+  "title": {
+    "canonical": "La Désolation des Joueuses",
+    "fr": "La Désolation des Joueuses"
+  },
+  "author": {
+    "canonical": "Dancourt"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dancourt-desolation-des-joueuses",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-desolation-des-joueuses.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dancourt-desolation-des-joueuses.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-desolation-des-joueuses.xml",
+      "size_bytes": 106154,
+      "checksum_sha256": "f80b38916c0cd478c82a2ac429f578c9769c42b101859f219dcf4ac0f97c421f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

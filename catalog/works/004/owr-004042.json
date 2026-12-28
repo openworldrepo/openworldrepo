@@ -1,0 +1,47 @@
+{
+  "id": "owr-004042",
+  "slug": "raul-brandao-os-pobres",
+  "title": {
+    "canonical": "Os pobres",
+    "pt": "Os pobres"
+  },
+  "author": {
+    "canonical": "Raul Brandão"
+  },
+  "aliases": [],
+  "author_dates": "1867-1930",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0013_RauBra_Pobres",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0013_RauBra_Pobres.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/por/POR0013_RauBra_Pobres.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0013_RauBra_Pobres.xml",
+      "size_bytes": 242899,
+      "checksum_sha256": "dfcaa1df54f06fd1692fa289aefc7ab75290a5eaf40cb64b5e3cb5546b71f7b2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1906"
+    }
+  ]
+}

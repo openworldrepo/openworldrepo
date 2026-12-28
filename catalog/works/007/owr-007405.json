@@ -1,0 +1,47 @@
+{
+  "id": "owr-007405",
+  "slug": "paul-scheerbart-das-mirakel",
+  "title": {
+    "canonical": "Das Mirakel",
+    "de": "Das Mirakel"
+  },
+  "author": {
+    "canonical": "Paul Scheerbart"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.scheerbart-das-mirakel",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/scheerbart-das-mirakel.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/scheerbart-das-mirakel.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/scheerbart-das-mirakel.xml",
+      "size_bytes": 37418,
+      "checksum_sha256": "0bfa8be3087efc043ed9bf413e03e274db02e0d8bbfbed78a6a525871eac29bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Scheerbart: Das Mirakel. Eine dramatische Szene. Herausgegeben von Mechthild Rausch. Band 1: Revolutionäre Theater-Bibliothek. München: edition text + kritik 1977, S. 238–249."
+    }
+  ]
+}

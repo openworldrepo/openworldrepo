@@ -1,0 +1,47 @@
+{
+  "id": "owr-007652",
+  "slug": "kovacs-pal-notlen-ferj",
+  "title": {
+    "canonical": "Nőtlen férj",
+    "hu": "Nőtlen férj"
+  },
+  "author": {
+    "canonical": "Kovács Pál"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.kovacs-notlen-ferj",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/kovacs-notlen-ferj.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/kovacs-notlen-ferj.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/kovacs-notlen-ferj.xml",
+      "size_bytes": 67158,
+      "checksum_sha256": "728d283cd14f60ad5f26402ad0cfc77e6b60c5fcbc9311a6b9683203beb3a79c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Honderű Szépirodalmi és divatlap Kovács Pál Q197614 editor Petrichevich Horváth Lázár Buda Magyar Királyi Egyetem nyomdája"
+    }
+  ]
+}

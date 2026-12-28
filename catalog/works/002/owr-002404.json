@@ -1,0 +1,53 @@
+{
+  "id": "owr-002404",
+  "slug": "wenzi-wenzi",
+  "title": {
+    "canonical": "Wenzi",
+    "en": "Wenzi",
+    "lzh": "文子"
+  },
+  "author": {
+    "canonical": "Wenzi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0118",
+      "upstream_version": "be656ba",
+      "upstream_url": "https://github.com/kanripo/KR5c0118/tree/be656bae4653c98ba89b553b09096bab3302093f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR5c0118",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0118/be656bae4653c98ba89b553b09096bab3302093f",
+      "size_bytes": 134918,
+      "checksum_sha256": "c6e938880e61aea2be3750215afb84a7dba530c2819c1237e39b907269e64c0a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0118_000.txt",
+        "KR5c0118_001.txt",
+        "KR5c0118_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

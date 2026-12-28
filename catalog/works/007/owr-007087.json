@@ -1,0 +1,47 @@
+{
+  "id": "owr-007087",
+  "slug": "friedrich-wilhelm-gubitz-sappho",
+  "title": {
+    "canonical": "Sappho",
+    "de": "Sappho"
+  },
+  "author": {
+    "canonical": "Friedrich Wilhelm Gubitz"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gubitz-sappho",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gubitz-sappho.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gubitz-sappho.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gubitz-sappho.xml",
+      "size_bytes": 24500,
+      "checksum_sha256": "dc40015af898d9630bfce7c8a8d1228e502d2094d0a567bcc66b786f3132909d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "F. W. Gubitz: Sappho. Monodrama. In Musik gesetzt von B. A. Weber. Berlin: Maurer 1816. (S. 1–16.)"
+    }
+  ]
+}

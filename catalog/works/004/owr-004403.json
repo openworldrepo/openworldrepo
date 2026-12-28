@@ -1,0 +1,47 @@
+{
+  "id": "owr-004403",
+  "slug": "ramiro-blanco-el-cercado-ajeno",
+  "title": {
+    "canonical": "El cercado ajeno",
+    "es": "El cercado ajeno"
+  },
+  "author": {
+    "canonical": "Ramiro Blanco"
+  },
+  "aliases": [],
+  "author_dates": "1857-1913",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA3029_Blanco_Cercado",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA3029_Blanco_Cercado.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Diego Murcia",
+      "publication_year": "1882",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA3029_Blanco_Cercado.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA3029_Blanco_Cercado.xml",
+      "size_bytes": 288829,
+      "checksum_sha256": "42915f49afe55faf02734d6c176903fc4c0e427ad82e55eb6020cf1fa6c34101",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diego Murcia, Madrid, 1882"
+    }
+  ]
+}

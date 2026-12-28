@@ -1,0 +1,49 @@
+{
+  "id": "owr-003992",
+  "slug": "boleslaw-prus-lalka",
+  "title": {
+    "canonical": "Lalka",
+    "pl": "Lalka",
+    "tr": "Oyuncak Bebek",
+    "en": "The Doll"
+  },
+  "author": {
+    "canonical": "Bolesław Prus"
+  },
+  "aliases": [],
+  "author_dates": "1847-1912",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POL0063_prus_lalka",
+      "upstream_version": "95fe196",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-pol/blob/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0063_prus_lalka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": "Warszawa: Gebethner i Wolff",
+      "publication_year": "1890",
+      "volumes": null,
+      "path": "text/eltec/pol/POL0063_prus_lalka.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-pol/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0063_prus_lalka.xml",
+      "size_bytes": 1854525,
+      "checksum_sha256": "ec5a8dd3fb0266ef2ab63a25f17e60de6f204d38fb41662326cc1752903fd88f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Warszawa: Gebethner i Wolff, 1890"
+    }
+  ]
+}

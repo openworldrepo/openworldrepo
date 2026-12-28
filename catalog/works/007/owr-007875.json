@@ -1,0 +1,52 @@
+{
+  "id": "owr-007875",
+  "slug": "alexander-ostrovsky-stay-in-your-own-sled",
+  "title": {
+    "canonical": "Stay in Your Own Sled",
+    "ru": "Не в свои сани не садись",
+    "en": "Stay in Your Own Sled"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Ne v svoi sani ne sadis"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-ne-v-svoi-sani-ne-sadis",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-v-svoi-sani-ne-sadis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-ne-v-svoi-sani-ne-sadis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-v-svoi-sani-ne-sadis.xml",
+      "size_bytes": 219312,
+      "checksum_sha256": "893e4c7c82197852da5d3a62f4fed58bee643110724dc26dc0c833dad4bde81c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том I Пьесы 1847-1854 М., ГИХЛ, 1949 (lib.ru)"
+    }
+  ]
+}

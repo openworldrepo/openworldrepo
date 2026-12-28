@@ -1,0 +1,46 @@
+{
+  "id": "owr-005603",
+  "slug": "casimir-delavigne-une-famille-au-temps-de-luther",
+  "title": {
+    "canonical": "Une Famille au Temps de Luther",
+    "fr": "Une Famille au Temps de Luther"
+  },
+  "author": {
+    "canonical": "Casimir Delavigne"
+  },
+  "aliases": [],
+  "author_dates": "1793-1843",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.delavigne-famille-temps-luther",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/delavigne-famille-temps-luther.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/delavigne-famille-temps-luther.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/delavigne-famille-temps-luther.xml",
+      "size_bytes": 220836,
+      "checksum_sha256": "d2b96e73819eee9575488da734284214cb17f3c82b3d6a30f3b4816ce1c2ef4e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

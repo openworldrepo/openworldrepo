@@ -1,0 +1,51 @@
+{
+  "id": "owr-007924",
+  "slug": "nikolay-sudovshchikov-wonder-of-wonders-or-an-honest-secretary",
+  "title": {
+    "canonical": "Wonder of Wonders, or an Honest Secretary",
+    "ru": "Неслыханное диво, или честный секретарь",
+    "en": "Wonder of Wonders, or an Honest Secretary"
+  },
+  "author": {
+    "canonical": "Nikolay Sudovshchikov",
+    "ru": "Николай Родионович Судовщиков"
+  },
+  "aliases": [
+    "Neslykhannoe divo, ili chestnyy sekretar"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sudovshchikov-neslyhannoe-divo",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sudovshchikov-neslyhannoe-divo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sudovshchikov-neslyhannoe-divo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sudovshchikov-neslyhannoe-divo.xml",
+      "size_bytes": 241188,
+      "checksum_sha256": "3e3c70879f941c7c9c28aeba79fc9066a94244d2fbdad5986c41a427c9985d1d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Серия \"Библиотека поэта\". Большая серия. Второе издание. М.-Л., \"Советский писатель\", 1964"
+    }
+  ]
+}

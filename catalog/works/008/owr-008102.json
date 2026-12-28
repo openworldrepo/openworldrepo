@@ -1,0 +1,52 @@
+{
+  "id": "owr-008102",
+  "slug": "lesya-ukrainka-the-forest-song",
+  "title": {
+    "canonical": "The Forest Song",
+    "uk": "Лісова пісня",
+    "en": "The Forest Song",
+    "tr": "Orman Şarkısı"
+  },
+  "author": {
+    "canonical": "Lesya Ukrainka",
+    "uk": "Леся Українка"
+  },
+  "aliases": [
+    "Lisova pisnya"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.ukrainka-lisova-pisnia",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-lisova-pisnia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/ukrainka-lisova-pisnia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-lisova-pisnia.xml",
+      "size_bytes": 248242,
+      "checksum_sha256": "0a60e74b772edc7f8448588d26b66f0e6c060f6d0d7ebf12ddd3606f8c269032",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Українка Леся. Лісова пісня: Драма-феєрія в 3 діях // Зібрання творів: у 12 т. Київ: Наук. думка, 1976. Т. 5: Драматичні твори (1909–1911). С. 201–298."
+    }
+  ]
+}

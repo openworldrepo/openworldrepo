@@ -1,0 +1,51 @@
+{
+  "id": "owr-007828",
+  "slug": "ivan-krylov-the-americans",
+  "title": {
+    "canonical": "The Americans",
+    "ru": "Американцы",
+    "en": "The Americans"
+  },
+  "author": {
+    "canonical": "Ivan Krylov",
+    "ru": "Иван Андреевич Крылов"
+  },
+  "aliases": [
+    "Amerikantsy"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.krylov-amerikantsy",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/krylov-amerikantsy.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/krylov-amerikantsy.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/krylov-amerikantsy.xml",
+      "size_bytes": 145444,
+      "checksum_sha256": "4c673f218393531642813b5d00ac18eae42e23a3a12c6fa1c3959995199b79bf",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Крылов И. А. Полное собрание сочинений: в 3 томах / Редакция текста и примечания Н. Л. Бродского. — М.: Государственное издательство художественной литературы, 1946. — Т. II. [Драматургия]. — С. 632—686."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004153",
+  "slug": "bucura-dumbrava-pandurul-editia-viii-a",
+  "title": {
+    "canonical": "Pandurul. Ediția VIII-a",
+    "ro": "Pandurul. Ediția VIII-a"
+  },
+  "author": {
+    "canonical": "Bucura Dumbravă"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM024",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM024.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "„Cartea Românească”",
+      "publication_year": "1947",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM024.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM024.xml",
+      "size_bytes": 789575,
+      "checksum_sha256": "941e418931432134b0069a8f10c845fc026e14fd380d223085c39cfa3271e1fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "„Cartea Românească”, Bucharest, 1947"
+    }
+  ]
+}

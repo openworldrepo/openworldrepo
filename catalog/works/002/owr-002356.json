@@ -1,0 +1,55 @@
+{
+  "id": "owr-002356",
+  "slug": "zhao-shuang-arithmetical-classic-of-the-gnomon",
+  "title": {
+    "canonical": "Arithmetical Classic of the Gnomon",
+    "en": "Arithmetical Classic of the Gnomon",
+    "lzh": "周髀算經"
+  },
+  "author": {
+    "canonical": "Zhao Shuang"
+  },
+  "aliases": [
+    "Zhoubi Suanjing"
+  ],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0001",
+      "upstream_version": "07345ca",
+      "upstream_url": "https://github.com/kanripo/KR3f0001/tree/07345ca29114c762e9f887646d33e0be20b60984",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3f0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0001/07345ca29114c762e9f887646d33e0be20b60984",
+      "size_bytes": 130162,
+      "checksum_sha256": "9753691c5d4507e5f432d17e29ecd930b0c989033af1bea8c8964279be6ba91c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0001_000.txt",
+        "KR3f0001_001.txt",
+        "KR3f0001_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

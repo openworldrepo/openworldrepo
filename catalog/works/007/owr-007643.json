@@ -1,0 +1,47 @@
+{
+  "id": "owr-007643",
+  "slug": "hunyady-sandor-nyari-zapor",
+  "title": {
+    "canonical": "Nyári zápor",
+    "hu": "Nyári zápor"
+  },
+  "author": {
+    "canonical": "Hunyady Sándor"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.hunyady-nyari-zapor",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/hunyady-nyari-zapor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/hunyady-nyari-zapor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/hunyady-nyari-zapor.xml",
+      "size_bytes": 236678,
+      "checksum_sha256": "3dc1293dc8bec11f0fbefc46b844b2b6d3caf9a9159ebd3fe2df72f5e0fb42b5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Nyári zápor Vígjáték három felvonásban Hunyady Sándor Q1056533 1941 Budapest Hindy András"
+    }
+  ]
+}

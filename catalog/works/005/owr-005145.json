@@ -1,0 +1,46 @@
+{
+  "id": "owr-005145",
+  "slug": "emile-blemont-moliere-en-bonne-fortune",
+  "title": {
+    "canonical": "Molière en Bonne Fortune",
+    "fr": "Molière en Bonne Fortune"
+  },
+  "author": {
+    "canonical": "Émile Blémont"
+  },
+  "aliases": [],
+  "author_dates": "1839-1927",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.blemont-moliere-auteuil",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/blemont-moliere-auteuil.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/blemont-moliere-auteuil.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/blemont-moliere-auteuil.xml",
+      "size_bytes": 119267,
+      "checksum_sha256": "b9c7b0ac722d117dafd262758c4eb01a9de0570d06aaab4e28bb5c35fa8b9deb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007478",
+  "slug": "johann-gottfried-seume-miltiades",
+  "title": {
+    "canonical": "Miltiades",
+    "de": "Miltiades"
+  },
+  "author": {
+    "canonical": "Johann Gottfried Seume"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.seume-miltiades",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/seume-miltiades.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/seume-miltiades.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/seume-miltiades.xml",
+      "size_bytes": 157913,
+      "checksum_sha256": "f15dc17fd5ef505796e7c7915c29ffdc86c881ab90d3999ffb24d743ab194ee5",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Gottfried Seume: Miltiades. Ein Trauerspiel in fünf Aufzügen. In: Prosaische und poetische Werke von J. G. Seume. Sechster Theil. Berlin: Hempel [ 1879 ], S. 101–159."
+    }
+  ]
+}

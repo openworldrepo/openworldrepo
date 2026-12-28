@@ -1,0 +1,46 @@
+{
+  "id": "owr-003550",
+  "slug": "william-hale-white-mark-rutherford-s-deliverance",
+  "title": {
+    "canonical": "Mark Rutherford's Deliverance"
+  },
+  "author": {
+    "canonical": "William Hale. White"
+  },
+  "aliases": [],
+  "author_dates": "1831-1913",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18850_Rutherford",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18850_Rutherford.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Hodder and Stoughton",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18850_Rutherford.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18850_Rutherford.xml",
+      "size_bytes": 231942,
+      "checksum_sha256": "4d7ce6756b56525d0c93dfae123c0526e6a52509511bb5c9be689e4dec64130b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hodder and Stoughton, 1913"
+    }
+  ]
+}

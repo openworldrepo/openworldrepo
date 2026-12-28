@@ -1,0 +1,47 @@
+{
+  "id": "owr-004713",
+  "slug": "pedro-calderon-de-la-barca-el-diablo-mudo",
+  "title": {
+    "canonical": "El diablo mudo",
+    "es": "El diablo mudo"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-diablo-mudo-primera-version",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-diablo-mudo-primera-version.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-diablo-mudo-primera-version.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-diablo-mudo-primera-version.xml",
+      "size_bytes": 141927,
+      "checksum_sha256": "1f6319d6a477a17cd40c945b6c56e67490575230e105e283318ffd8ed3a3355c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Calderón de la Barca, Pedro, El diablo mudo, C. C. García Valdés, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 1999. 3-931887-59-5 Texto crítico preparado por C. C. García Valdés procedente de la edición indicada."
+    }
+  ]
+}

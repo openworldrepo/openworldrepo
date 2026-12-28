@@ -1,0 +1,48 @@
+{
+  "id": "owr-003518",
+  "slug": "charles-dickens-hard-times-for-these-times",
+  "title": {
+    "canonical": "Hard Times: For These Times",
+    "tr": "Zor Zamanlar",
+    "en": "Hard Times"
+  },
+  "author": {
+    "canonical": "Charles Dickens"
+  },
+  "aliases": [],
+  "author_dates": "1812-1870",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18540_Dickens",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18540_Dickens.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Chapman & Hall",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18540_Dickens.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18540_Dickens.xml",
+      "size_bytes": 658479,
+      "checksum_sha256": "5a0adec265693c7a4029fa4d1bbafe7f26c9197327f98e2de4f37a2af257b5ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Chapman & Hall, 1905"
+    }
+  ]
+}

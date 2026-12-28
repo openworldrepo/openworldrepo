@@ -1,0 +1,48 @@
+{
+  "id": "owr-002977",
+  "slug": "ephrem-the-syrian-hymns-on-nativity-nativity-21",
+  "title": {
+    "canonical": "Hymns on Nativity: Nativity 21",
+    "en": "Hymns on Nativity: Nativity 21"
+  },
+  "author": {
+    "canonical": "Ephrem the Syrian",
+    "tr": "Süryani Efrem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-569",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/569.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Secrétariat du CorpusSCO",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/syriac/569.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/569.xml",
+      "size_bytes": 21201,
+      "checksum_sha256": "ec31d015f0267539bd0238f4aaa3c195f3be46f24ebd1a82bbd70b0c8c5e55f3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Corpus Scriptorum Christianorum Orientalium"
+    }
+  ]
+}

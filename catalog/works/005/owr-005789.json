@@ -1,0 +1,46 @@
+{
+  "id": "owr-005789",
+  "slug": "georges-feydeau-la-petite-revoltee",
+  "title": {
+    "canonical": "La Petite Révoltée",
+    "fr": "La Petite Révoltée"
+  },
+  "author": {
+    "canonical": "Georges Feydeau"
+  },
+  "aliases": [],
+  "author_dates": "1862-1921",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.feydeau-petite-revoltee",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/feydeau-petite-revoltee.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/feydeau-petite-revoltee.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/feydeau-petite-revoltee.xml",
+      "size_bytes": 15024,
+      "checksum_sha256": "8e9dfef2fcc00bc18ed0d16d1cb6700466f26e5b8b6403124c2eb883dd76891d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

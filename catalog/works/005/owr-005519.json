@@ -1,0 +1,46 @@
+{
+  "id": "owr-005519",
+  "slug": "prosper-jolyot-de-crebillon-idomenee",
+  "title": {
+    "canonical": "Idoménée",
+    "fr": "Idoménée"
+  },
+  "author": {
+    "canonical": "Prosper Jolyot de Crébillon"
+  },
+  "aliases": [],
+  "author_dates": "1674-1762",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.crebillon-idomenee",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/crebillon-idomenee.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/crebillon-idomenee.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/crebillon-idomenee.xml",
+      "size_bytes": 177057,
+      "checksum_sha256": "f21360aa069bf514402ccf55ffe1aca2cad4acc69f8d7a5b61f4e5b13ba624a7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

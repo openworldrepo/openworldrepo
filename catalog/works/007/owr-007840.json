@@ -1,0 +1,51 @@
+{
+  "id": "owr-007840",
+  "slug": "mikhail-lermontov-a-strange-man",
+  "title": {
+    "canonical": "A Strange Man",
+    "ru": "Странный человек",
+    "en": "A Strange Man"
+  },
+  "author": {
+    "canonical": "Mikhail Lermontov",
+    "ru": "Михаил Юрьевич Лермонтов"
+  },
+  "aliases": [
+    "Strannyy chelovek"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.lermontov-strannyj-chelovek",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lermontov-strannyj-chelovek.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/lermontov-strannyj-chelovek.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lermontov-strannyj-chelovek.xml",
+      "size_bytes": 288331,
+      "checksum_sha256": "adbb391e0faf54dbe78b421ab91c3c588820061c853c46188f1897a56959d8ea",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Лермонтов М. Ю. Странный человек: Романтическая драма // Лермонтов М. Ю. Полное собрание сочинений: В 5 т. — М.; Л.: Academia, 1935—1937. Т. 4. Драмы и трагедии. — 1935. — С. 183—246."
+    }
+  ]
+}

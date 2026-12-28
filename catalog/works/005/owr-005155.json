@@ -1,0 +1,46 @@
+{
+  "id": "owr-005155",
+  "slug": "francois-de-boisrobert-la-belle-invisible",
+  "title": {
+    "canonical": "La Belle Invisible",
+    "fr": "La Belle Invisible"
+  },
+  "author": {
+    "canonical": "François de Boisrobert"
+  },
+  "aliases": [],
+  "author_dates": "1592-1662",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.boisrobert-belle-invisible",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boisrobert-belle-invisible.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/boisrobert-belle-invisible.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boisrobert-belle-invisible.xml",
+      "size_bytes": 214352,
+      "checksum_sha256": "a9a9a2285c0f3d2394bd262a8772511115c566060d94d514085f0045c0bbcd58",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

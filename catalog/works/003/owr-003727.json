@@ -1,0 +1,47 @@
+{
+  "id": "owr-003727",
+  "slug": "moricz-zsigmond-sararany",
+  "title": {
+    "canonical": "Sárarany",
+    "hu": "Sárarany"
+  },
+  "author": {
+    "canonical": "Móricz Zsigmond"
+  },
+  "aliases": [],
+  "author_dates": "1879-1942",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU05060",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU05060.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Szépirodalmi Kvk.,",
+      "publication_year": "1975",
+      "volumes": null,
+      "path": "text/eltec/hun/HU05060.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU05060.xml",
+      "size_bytes": 458792,
+      "checksum_sha256": "7d484fb66370c819b13f942f34b61fa0ec414beaef21c1cee53a0db12bb442e3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szépirodalmi Kvk.,, Budapest, 1975"
+    }
+  ]
+}

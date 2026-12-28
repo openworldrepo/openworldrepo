@@ -1,0 +1,47 @@
+{
+  "id": "owr-003722",
+  "slug": "kaffka-margit-szinek-es-evek",
+  "title": {
+    "canonical": "Színek és évek",
+    "hu": "Színek és évek"
+  },
+  "author": {
+    "canonical": "Kaffka Margit"
+  },
+  "aliases": [],
+  "author_dates": "1880-1918",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU02028",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU02028.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Osiris",
+      "publication_year": "1999",
+      "volumes": null,
+      "path": "text/eltec/hun/HU02028.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU02028.xml",
+      "size_bytes": 564663,
+      "checksum_sha256": "1998dc4c4bd71c0d1e0f5b08d44cb88e527783fc729df4c98bc2b54d49ad6c87",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Osiris, Budapest, 1999"
+    }
+  ]
+}

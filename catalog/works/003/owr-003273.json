@@ -1,0 +1,54 @@
+{
+  "id": "owr-003273",
+  "slug": "new-testament-i-john-bohairic",
+  "title": {
+    "canonical": "I John (Bohairic)",
+    "en": "I John (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.23-i-john",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/23-i-john",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 204268,
+      "checksum_sha256": "f4baa89a5423bd7a7c1e79b3648e9e7dd9463a931ca68b0f2aab14123a050532",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "23_I_John_01.xml",
+        "23_I_John_02.xml",
+        "23_I_John_03.xml",
+        "23_I_John_04.xml",
+        "23_I_John_05.xml"
+      ]
+    }
+  ]
+}

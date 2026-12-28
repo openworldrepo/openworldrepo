@@ -1,0 +1,46 @@
+{
+  "id": "owr-005906",
+  "slug": "charles-francois-racot-de-grandval-le-luxurieux",
+  "title": {
+    "canonical": "Le Luxurieux",
+    "fr": "Le Luxurieux"
+  },
+  "author": {
+    "canonical": "Charles-François Racot de Grandval"
+  },
+  "aliases": [],
+  "author_dates": "1710-1784",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.grandval-luxurieux",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/grandval-luxurieux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/grandval-luxurieux.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/grandval-luxurieux.xml",
+      "size_bytes": 60260,
+      "checksum_sha256": "0713ec4b203aa8963f7b7a0c8c06adc1b34b09190470cc534467482b156aa795",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

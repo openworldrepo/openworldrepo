@@ -1,0 +1,48 @@
+{
+  "id": "owr-002930",
+  "slug": "john-rufus-plerophoriae",
+  "title": {
+    "canonical": "Plerophoriae",
+    "en": "Plerophoriae",
+    "syr": "ܦܠܝܪ̈ܦܘܪܝܣ ܐܘܟܝܬ ܣܗ̈ܕܘܬܐ ܘܓܠܝ̈ܢܐ ܕܗܘܘ ܡܢ ܐܠܗܐ ܠܘܬ ܩܕܝ̈ܫܐ"
+  },
+  "author": {
+    "canonical": "John Rufus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-522",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/522.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Firmin-Didot",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/syriac/522.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/522.xml",
+      "size_bytes": 260972,
+      "checksum_sha256": "db44e42c1f6d682e8659330856586cb18b12c7b6aee93c92663e1770c4a0bc42",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Jean Rufus, Évêque de Maïouma: Plérophories"
+    }
+  ]
+}

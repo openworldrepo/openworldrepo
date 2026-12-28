@@ -1,0 +1,52 @@
+{
+  "id": "owr-007891",
+  "slug": "alexander-ostrovsky-drunk-at-a-foreign-feast",
+  "title": {
+    "canonical": "Drunk at a Foreign Feast",
+    "ru": "В чужом пиру похмелье",
+    "en": "Drunk at a Foreign Feast"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "V chuzhom piru pokhmele"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-v-chuzhom-piru-pohmelje",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-v-chuzhom-piru-pohmelje.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-v-chuzhom-piru-pohmelje.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-v-chuzhom-piru-pohmelje.xml",
+      "size_bytes": 145720,
+      "checksum_sha256": "31df73d0c5d4540adf2f4b0f13a8d1f40a8df24467476ee4d688a5dab40db338",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Москва, Изд-во \"Книжная палата\", 2001"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003419",
+  "slug": "adele-schopenhauer-anna",
+  "title": {
+    "canonical": "Anna",
+    "de": "Anna"
+  },
+  "author": {
+    "canonical": "Adele Schopenhauer"
+  },
+  "aliases": [],
+  "author_dates": "1797-1849",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU018",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU018.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "F. A. Brockhaus",
+      "publication_year": "1845",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU018.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU018.xml",
+      "size_bytes": 756098,
+      "checksum_sha256": "2079311424a58bc526f734c071ca8bcf65eafc93871b03561c35eb3d36e741c0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "F. A. Brockhaus, Leipzig, 1845"
+    }
+  ]
+}

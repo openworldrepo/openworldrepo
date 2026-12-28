@@ -1,0 +1,46 @@
+{
+  "id": "owr-005241",
+  "slug": "jean-galbert-de-campistron-alcibiade",
+  "title": {
+    "canonical": "Alcibiade",
+    "fr": "Alcibiade"
+  },
+  "author": {
+    "canonical": "Jean Galbert de Campistron"
+  },
+  "aliases": [],
+  "author_dates": "1656-1713",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.campistron-alcibiade",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/campistron-alcibiade.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/campistron-alcibiade.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/campistron-alcibiade.xml",
+      "size_bytes": 161452,
+      "checksum_sha256": "975fe762571bd1e387f2b624fa1da8e8fc8936624cb1648c23da4134538e1651",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

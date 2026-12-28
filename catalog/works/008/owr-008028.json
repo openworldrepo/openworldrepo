@@ -1,0 +1,46 @@
+{
+  "id": "owr-008028",
+  "slug": "gerda-meyerson-nils-larsson-den-nya-klassen",
+  "title": {
+    "canonical": "Den nya klassen",
+    "sv": "Den nya klassen"
+  },
+  "author": {
+    "canonical": "Gerda Meyerson, Nils Larsson"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.meyerson-den-nya-klassen",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/meyerson-den-nya-klassen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/meyerson-den-nya-klassen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/meyerson-den-nya-klassen.xml",
+      "size_bytes": 54960,
+      "checksum_sha256": "f3c94f309a07ce5acfebf072ac6dc39ec19923ef748e6f38ce0a041edecdf8ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

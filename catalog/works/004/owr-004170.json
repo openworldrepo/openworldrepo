@@ -1,0 +1,47 @@
+{
+  "id": "owr-004170",
+  "slug": "iacob-negruzzi-mihai-vereanu",
+  "title": {
+    "canonical": "MIHAI VEREANU",
+    "ro": "MIHAI VEREANU"
+  },
+  "author": {
+    "canonical": "IACOB NEGRUZZI"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM041",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM041.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA LIHRARIEI SOCEC; Comp.",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM041.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM041.xml",
+      "size_bytes": 386805,
+      "checksum_sha256": "c8a6e490c832be2c17fa8cebf1508d6b8d4d3ed95612867afca754575dd12c6c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA LIHRARIEI SOCEC; Comp., Bucharest, 1895"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-004632",
+  "slug": "osyp-nazaruk-knyaz-yaroslav-osmomysl-istorychna-povist",
+  "title": {
+    "canonical": "Knyaz Yaroslav Osmomysl. Istorychna povist",
+    "uk": "Князь Ярослав Осмомисл. Історична повість"
+  },
+  "author": {
+    "canonical": "Osyp Nazaruk",
+    "uk": "Осип Назарук"
+  },
+  "aliases": [],
+  "author_dates": "1883-1940",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "UKR19181_NazarukKniazYaroslavOsmomysl",
+      "upstream_version": "a8c3d71",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ukr/blob/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR19181_NazarukKniazYaroslavOsmomysl.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": "Друкарня Ставропигійського інституту",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/eltec/ukr/UKR19181_NazarukKniazYaroslavOsmomysl.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ukr/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR19181_NazarukKniazYaroslavOsmomysl.xml",
+      "size_bytes": 1224224,
+      "checksum_sha256": "1e4967c489248fc7acf8df6784a808a5208de05561fd9a3bf8421b12824d1f3a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Друкарня Ставропигійського інституту, Львів, 1918"
+    }
+  ]
+}

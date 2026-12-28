@@ -1,0 +1,46 @@
+{
+  "id": "owr-003579",
+  "slug": "flora-annie-steel-the-hosts-of-the-lord",
+  "title": {
+    "canonical": "The Hosts of the Lord"
+  },
+  "author": {
+    "canonical": "Flora Annie. Steel"
+  },
+  "aliases": [],
+  "author_dates": "1847-1929",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG19005_Steel",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19005_Steel.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: William Heinemann",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG19005_Steel.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19005_Steel.xml",
+      "size_bytes": 717479,
+      "checksum_sha256": "5ba9c1198c18251c550f1f44218a6ffe7730bce17de3c541db06fedaaa693125",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: William Heinemann, 1900"
+    }
+  ]
+}

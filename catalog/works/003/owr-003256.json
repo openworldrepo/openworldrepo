@@ -1,0 +1,65 @@
+{
+  "id": "owr-003256",
+  "slug": "new-testament-romans-bohairic",
+  "title": {
+    "canonical": "Romans (Bohairic)",
+    "en": "Romans (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.06-romans",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/06-romans",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 800300,
+      "checksum_sha256": "7a4a42d2a544fb8f46a78b21582533775858aa7f95a87976981ab8ba4d8d59e7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "06_Romans_01.xml",
+        "06_Romans_02.xml",
+        "06_Romans_03.xml",
+        "06_Romans_04.xml",
+        "06_Romans_05.xml",
+        "06_Romans_06.xml",
+        "06_Romans_07.xml",
+        "06_Romans_08.xml",
+        "06_Romans_09.xml",
+        "06_Romans_10.xml",
+        "06_Romans_11.xml",
+        "06_Romans_12.xml",
+        "06_Romans_13.xml",
+        "06_Romans_14.xml",
+        "06_Romans_15.xml",
+        "06_Romans_16.xml"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006967",
+  "slug": "marie-von-ebner-eschenbach-doctor-ritter",
+  "title": {
+    "canonical": "Doctor Ritter",
+    "de": "Doctor Ritter"
+  },
+  "author": {
+    "canonical": "Marie von Ebner-Eschenbach"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.ebner-eschenbach-doctor-ritter",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ebner-eschenbach-doctor-ritter.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/ebner-eschenbach-doctor-ritter.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ebner-eschenbach-doctor-ritter.xml",
+      "size_bytes": 63958,
+      "checksum_sha256": "7b4ed08bd2ec85c60df33ad17826760409536f12951de786189aad16dee928e3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Marie von Ebner-Eschenbach: Doctor Ritter. Dramatisches Gedicht in 1 Aufzuge. Wien: Reitmann 1869. (S. 1–28.)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004189",
+  "slug": "sofia-nadejde-patimi-roman-din-viata-romaneasca",
+  "title": {
+    "canonical": "Patimi. Roman din viața românească",
+    "ro": "Patimi. Roman din viața românească"
+  },
+  "author": {
+    "canonical": "Sofia Nadejde"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM060",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM060.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Librăriei C. Sfetea",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM060.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM060.xml",
+      "size_bytes": 938735,
+      "checksum_sha256": "cb42de87af4e49705b8a0a1050826a0e0fe11b0ffdc99d019d6757de5dd3479d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Librăriei C. Sfetea, Bucharest, 1903"
+    }
+  ]
+}

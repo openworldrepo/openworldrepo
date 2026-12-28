@@ -1,0 +1,47 @@
+{
+  "id": "owr-007453",
+  "slug": "arthur-schnitzler-der-einsame-weg",
+  "title": {
+    "canonical": "Der einsame Weg",
+    "de": "Der einsame Weg"
+  },
+  "author": {
+    "canonical": "Arthur Schnitzler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schnitzler-der-einsame-weg",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-der-einsame-weg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schnitzler-der-einsame-weg.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-der-einsame-weg.xml",
+      "size_bytes": 283188,
+      "checksum_sha256": "c46bfbf647e2662fe4c6d4a460c75d0e76f83a9f24ada369d0bc0f813a86e618",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arthur Schnitzler: Die Dramatischen Werke. Frankfurt a.M.: S. Fischer Verlag, 1962."
+    }
+  ]
+}

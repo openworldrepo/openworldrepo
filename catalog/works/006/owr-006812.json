@@ -1,0 +1,46 @@
+{
+  "id": "owr-006812",
+  "slug": "emile-zola-therese-raquin",
+  "title": {
+    "canonical": "Thérèse Raquin",
+    "fr": "Thérèse Raquin"
+  },
+  "author": {
+    "canonical": "Émile Zola"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.zola-therese-raquin",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/zola-therese-raquin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/zola-therese-raquin.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/zola-therese-raquin.xml",
+      "size_bytes": 314230,
+      "checksum_sha256": "239ecb379f1934790ab50f425dac7b9353ad065b3d7516af607a6fd022ce7b98",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

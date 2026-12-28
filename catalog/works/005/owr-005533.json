@@ -1,0 +1,46 @@
+{
+  "id": "owr-005533",
+  "slug": "charles-cros-le-maitre-d-armes",
+  "title": {
+    "canonical": "Le Maître d'Armes",
+    "fr": "Le Maître d'Armes"
+  },
+  "author": {
+    "canonical": "Charles Cros"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cros-maitre-d-armes",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-maitre-d-armes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cros-maitre-d-armes.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-maitre-d-armes.xml",
+      "size_bytes": 15194,
+      "checksum_sha256": "a7aab07f68b680ea72807899a4628664a03c3dafd822f52534011d419f8ec854",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

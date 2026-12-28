@@ -1,0 +1,47 @@
+{
+  "id": "owr-007118",
+  "slug": "gerhart-hauptmann-vor-sonnenaufgang",
+  "title": {
+    "canonical": "Vor Sonnenaufgang",
+    "de": "Vor Sonnenaufgang"
+  },
+  "author": {
+    "canonical": "Gerhart Hauptmann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hauptmann-vor-sonnenaufgang",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-vor-sonnenaufgang.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hauptmann-vor-sonnenaufgang.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-vor-sonnenaufgang.xml",
+      "size_bytes": 316526,
+      "checksum_sha256": "12d787e053872367c6fc1890b89c1d9ec90b6ce3ad432ee74cc17c4b33f7fbb9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gerhart Hauptmann: Vor Sonnenaufgang. Neunte Auflage. Berlin: S. Fischer Verlag 1902."
+    }
+  ]
+}

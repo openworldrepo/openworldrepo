@@ -1,0 +1,46 @@
+{
+  "id": "owr-006613",
+  "slug": "claude-louis-michel-de-sacy-la-noblesse",
+  "title": {
+    "canonical": "La Noblesse",
+    "fr": "La Noblesse"
+  },
+  "author": {
+    "canonical": "Claude-Louis-Michel de Sacy"
+  },
+  "aliases": [],
+  "author_dates": "1746-1794",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sacy-noblesse",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-noblesse.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sacy-noblesse.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-noblesse.xml",
+      "size_bytes": 13850,
+      "checksum_sha256": "b7e9a8a2362c29ea4488594125f28a4e6a744056c8d5dc314f1f4d26a7e8f72f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

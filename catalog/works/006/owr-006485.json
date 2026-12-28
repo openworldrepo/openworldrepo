@@ -1,0 +1,46 @@
+{
+  "id": "owr-006485",
+  "slug": "jean-racine-alexandre-le-grand-2",
+  "title": {
+    "canonical": "Alexandre le Grand",
+    "fr": "Alexandre le Grand"
+  },
+  "author": {
+    "canonical": "Jean Racine"
+  },
+  "aliases": [],
+  "author_dates": "1639-1699",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.racine-alexandre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-alexandre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/racine-alexandre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-alexandre.xml",
+      "size_bytes": 177270,
+      "checksum_sha256": "76e3be87e29a02afbe9cef32129f817d7c88d3e28ff9f7c22634b62aa741f4c7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

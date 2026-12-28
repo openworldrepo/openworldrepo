@@ -1,0 +1,46 @@
+{
+  "id": "owr-005796",
+  "slug": "albert-henri-fiot-l-amour-fantasque-ou-le-juge-de-soi-meme",
+  "title": {
+    "canonical": "L'Amour Fantasque ou Le Juge de Soi Même",
+    "fr": "L'Amour Fantasque ou Le Juge de Soi Même"
+  },
+  "author": {
+    "canonical": "Albert Henri Fiot"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.fiot-amour-fantasque",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/fiot-amour-fantasque.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/fiot-amour-fantasque.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/fiot-amour-fantasque.xml",
+      "size_bytes": 116346,
+      "checksum_sha256": "b54b6bc2bb5223fd9023d2b0bb35121638d5ac8da726f1feb195c5313188b185",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

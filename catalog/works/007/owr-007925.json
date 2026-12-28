@@ -1,0 +1,50 @@
+{
+  "id": "owr-007925",
+  "slug": "aleksandr-sukhovo-kobylin-the-case",
+  "title": {
+    "canonical": "The Case",
+    "ru": "Дело",
+    "en": "The Case"
+  },
+  "author": {
+    "canonical": "Aleksandr Sukhovo-Kobylin",
+    "ru": "Александр Васильевич Сухово-Кобылин"
+  },
+  "aliases": [
+    "Delo"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sukhovo-kobylin-delo",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sukhovo-kobylin-delo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sukhovo-kobylin-delo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sukhovo-kobylin-delo.xml",
+      "size_bytes": 444961,
+      "checksum_sha256": "d71fea283626e2dcb7dc8b494c69c487c2206826463290a5b6fe8d0cd241831b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

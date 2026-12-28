@@ -1,0 +1,47 @@
+{
+  "id": "owr-003144",
+  "slug": "new-testament-mal-kta-y-huda-huhu-la-ya-qob",
+  "title": {
+    "canonical": "Malʾǝkta Yǝhudā ǝḫuhu la-Yāʿǝqob",
+    "gez": "መልእክተ፡ ይሁዳ፡ እኁሁ፡ ለያዕቆብ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT3513Epistle",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3513Epistle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT3513Epistle.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3513Epistle.xml",
+      "size_bytes": 13383,
+      "checksum_sha256": "9d4ce8878c332696fb8d4246b83089108d0770f84948f76c984383be696350a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

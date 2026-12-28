@@ -1,0 +1,46 @@
+{
+  "id": "owr-006030",
+  "slug": "jean-francois-de-la-harpe-philoctete",
+  "title": {
+    "canonical": "Philoctète",
+    "fr": "Philoctète"
+  },
+  "author": {
+    "canonical": "Jean-François de La Harpe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-harpe-philoctete",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-harpe-philoctete.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-harpe-philoctete.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-harpe-philoctete.xml",
+      "size_bytes": 167202,
+      "checksum_sha256": "f9f118815ead9be20330828d5722da1d0fa4728b1ea301891a7e6c4b28fcb902",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

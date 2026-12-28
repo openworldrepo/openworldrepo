@@ -1,0 +1,47 @@
+{
+  "id": "owr-003246",
+  "slug": "shenoute-uncertain-canons",
+  "title": {
+    "canonical": "Uncertain Canons",
+    "en": "Uncertain Canons"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.uncertain.xr",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-uncertain-xr/shenoute.uncertain.xr_TEI/shenoute.uncertain.XR461-476.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.uncertain.XR461-476.xml",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-uncertain-xr/shenoute.uncertain.xr_TEI/shenoute.uncertain.XR461-476.xml",
+      "size_bytes": 188589,
+      "checksum_sha256": "429558b12ec3875101db460fa5df6c749a59c08a4abebf5349168d2731f5f33a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

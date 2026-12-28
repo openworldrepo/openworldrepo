@@ -1,0 +1,47 @@
+{
+  "id": "owr-003425",
+  "slug": "karl-gutzkow-der-zauberer-von-rom",
+  "title": {
+    "canonical": "Der Zauberer von Rom",
+    "de": "Der Zauberer von Rom"
+  },
+  "author": {
+    "canonical": "Karl Gutzkow"
+  },
+  "aliases": [],
+  "author_dates": "1811-1878",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU024",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU024.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "F. A. Brockhaus",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU024.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU024.xml",
+      "size_bytes": 6756678,
+      "checksum_sha256": "cc943a8a1d3f1d0896362e97b348920ce92dd71183138451f8c4a03fe756efa1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "F. A. Brockhaus, Leipzig, 1858–1861"
+    }
+  ]
+}

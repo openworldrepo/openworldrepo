@@ -1,0 +1,47 @@
+{
+  "id": "owr-007662",
+  "slug": "pekar-gyula-matyas-es-beatrix",
+  "title": {
+    "canonical": "Mátyás és Beatrix",
+    "hu": "Mátyás és Beatrix"
+  },
+  "author": {
+    "canonical": "Pekár Gyula"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.pekar-matyas-es-beatrix",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/pekar-matyas-es-beatrix.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/pekar-matyas-es-beatrix.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/pekar-matyas-es-beatrix.xml",
+      "size_bytes": 253440,
+      "checksum_sha256": "f6b9d07520c9281102b03f7070e7898294f3cffd02861df382747ba04cbddf6d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Mátyás és Beatrix Történeti dráma Pekár Gyula Q1232089 1904 Budapest Singer - Wolfner"
+    }
+  ]
+}

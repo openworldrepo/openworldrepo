@@ -1,0 +1,47 @@
+{
+  "id": "owr-003760",
+  "slug": "abonyi-lajos-magduska-oroksege-regeny",
+  "title": {
+    "canonical": "Magduska öröksége : Regény",
+    "hu": "Magduska öröksége : Regény"
+  },
+  "author": {
+    "canonical": "Abonyi Lajos"
+  },
+  "aliases": [],
+  "author_dates": "1833-1898",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU13802",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU13802.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Singer-Wolfner",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/eltec/hun/HU13802.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU13802.xml",
+      "size_bytes": 476568,
+      "checksum_sha256": "b0d62e5967e565190f0a389ff447e7f403ebdd522e784bae4f8e2133e4ba79df",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Singer-Wolfner, Budapest, 1903"
+    }
+  ]
+}

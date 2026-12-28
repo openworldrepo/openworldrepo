@@ -1,0 +1,46 @@
+{
+  "id": "owr-006430",
+  "slug": "raymond-poisson-la-hollande-malade-comedie-en-un-acte",
+  "title": {
+    "canonical": "La Hollande Malade, Comédie en un Acte",
+    "fr": "La Hollande Malade, Comédie en un Acte"
+  },
+  "author": {
+    "canonical": "Raymond Poisson"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.poisson-holande-malade",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/poisson-holande-malade.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/poisson-holande-malade.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/poisson-holande-malade.xml",
+      "size_bytes": 81127,
+      "checksum_sha256": "362c2374dde3613ef842a24757b1d943c1b4b6560098da0890a15a8756333cc2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

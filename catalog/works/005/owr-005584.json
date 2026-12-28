@@ -1,0 +1,46 @@
+{
+  "id": "owr-005584",
+  "slug": "dancourt-la-maison-de-campagne",
+  "title": {
+    "canonical": "La Maison de Campagne",
+    "fr": "La Maison de Campagne"
+  },
+  "author": {
+    "canonical": "Dancourt"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dancourt-maison-de-campagne",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-maison-de-campagne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dancourt-maison-de-campagne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-maison-de-campagne.xml",
+      "size_bytes": 134121,
+      "checksum_sha256": "f7ec544c06f832e476eb22aea8cc3e8722eb59e6e5e433967dbfef2c34079fae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

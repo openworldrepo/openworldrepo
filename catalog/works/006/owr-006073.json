@@ -1,0 +1,46 @@
+{
+  "id": "owr-006073",
+  "slug": "eustache-le-noble-entretien-de-scarron-et-de-moliere",
+  "title": {
+    "canonical": "Entretien de Scarron et de Molière",
+    "fr": "Entretien de Scarron et de Molière"
+  },
+  "author": {
+    "canonical": "Eustache Le Noble"
+  },
+  "aliases": [],
+  "author_dates": "1643-1711",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.le-noble-entretien-scarron-moliere",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/le-noble-entretien-scarron-moliere.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/le-noble-entretien-scarron-moliere.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/le-noble-entretien-scarron-moliere.xml",
+      "size_bytes": 50028,
+      "checksum_sha256": "ccbdeb98810fe3975858c2e8d8f290f698cdf6981f17fefbadb65bcdd5433230",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

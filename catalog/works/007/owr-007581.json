@@ -1,0 +1,47 @@
+{
+  "id": "owr-007581",
+  "slug": "christoph-martin-wieland-alceste",
+  "title": {
+    "canonical": "Alceste",
+    "de": "Alceste"
+  },
+  "author": {
+    "canonical": "Christoph Martin Wieland"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wieland-alceste",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wieland-alceste.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wieland-alceste.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wieland-alceste.xml",
+      "size_bytes": 84202,
+      "checksum_sha256": "f16983905351a870c4da1f73f52c6535e7d359c933996a917dd764b15ec7b6a0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christoph Martin Wieland: Alceste. Ein Singspiel in fünf Aufzügen, Leipzig: Weidmanns Erben und Reich, 1773."
+    }
+  ]
+}

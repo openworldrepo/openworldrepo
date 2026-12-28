@@ -1,0 +1,52 @@
+{
+  "id": "owr-007872",
+  "slug": "alexander-ostrovsky-not-of-this-world",
+  "title": {
+    "canonical": "Not of This World",
+    "ru": "Не от мира сего",
+    "en": "Not of This World"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Ne ot mira sego"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-ne-ot-mira-sego",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-ot-mira-sego.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-ne-ot-mira-sego.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-ot-mira-sego.xml",
+      "size_bytes": 212109,
+      "checksum_sha256": "10ac27524b335009c1c770d8e967dc1eb56502c830568b794411bf4a7ca0e1c6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том IX. Пьесы 1882-1885. М., ГИХЛ, 1951. Составитель тома В. А. Филиппов. Подготовка текста пьесы и комментарии к ней Р. П. Моториной."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005916",
+  "slug": "guyon-guerin-de-bouscal-don-quichotte-de-la-manche",
+  "title": {
+    "canonical": "Don Quichotte de la Manche",
+    "fr": "Don Quichotte de la Manche"
+  },
+  "author": {
+    "canonical": "Guyon Guérin de Bouscal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.guerin-de-bouscal-dom-quixote",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/guerin-de-bouscal-dom-quixote.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/guerin-de-bouscal-dom-quixote.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/guerin-de-bouscal-dom-quixote.xml",
+      "size_bytes": 241870,
+      "checksum_sha256": "f51e8a5eb130d40a942a1e3db3243f410ceaa4c368f90fb9cf9398131e259017",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

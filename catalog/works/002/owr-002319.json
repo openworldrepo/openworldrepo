@@ -1,0 +1,68 @@
+{
+  "id": "owr-002319",
+  "slug": "yuan-kang-lost-histories-of-yue",
+  "title": {
+    "canonical": "Lost Histories of Yue",
+    "en": "Lost Histories of Yue",
+    "lzh": "越絕書"
+  },
+  "author": {
+    "canonical": "Yuan Kang"
+  },
+  "aliases": [
+    "Yuejueshu"
+  ],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0002",
+      "upstream_version": "7ff0011",
+      "upstream_url": "https://github.com/kanripo/KR2i0002/tree/7ff00116efc063580c891610b4bedea82e8a6931",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR2i0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0002/7ff00116efc063580c891610b4bedea82e8a6931",
+      "size_bytes": 112835,
+      "checksum_sha256": "635f4d47046269e0ef1c93895c5a74d37e4a60cf47771c5fa3a5bc42bcd6dc02",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0002_000.txt",
+        "KR2i0002_001.txt",
+        "KR2i0002_002.txt",
+        "KR2i0002_003.txt",
+        "KR2i0002_004.txt",
+        "KR2i0002_005.txt",
+        "KR2i0002_006.txt",
+        "KR2i0002_007.txt",
+        "KR2i0002_008.txt",
+        "KR2i0002_009.txt",
+        "KR2i0002_010.txt",
+        "KR2i0002_011.txt",
+        "KR2i0002_012.txt",
+        "KR2i0002_013.txt",
+        "KR2i0002_014.txt",
+        "KR2i0002_015.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

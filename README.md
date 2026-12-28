@@ -2,7 +2,7 @@
 
 An open archive of the world's written heritage, from east to west and north to south, with a catalog that connects the archives that hold it. One work, one permanent ID, every known edition.
 
-This first release holds 2,270 works in 3,417 editions: Greek and Latin literature with English translations, and Sanskrit and early Hindi works. 3,282 editions are stored here in full; the other 135 are listed with a link. Every edition has a size and a SHA-256 checksum.
+8,122 works in 9,269 editions so far: Greek, Latin and Sanskrit literature, many works with an English translation; the Chinese classics; volumes of the Tibetan canon; Syriac, Coptic and Ethiopic works; and novels and plays of Europe in some twenty languages. 9,066 editions are stored here in full; the other 203 are listed with a link. Every edition has a size and a SHA-256 checksum.
 
 Other regions follow, one archive at a time. Works of the Islamic world have their own archive, [Open Islamic Repo](https://openislamicrepo.com), and are not copied here.
 
@@ -35,14 +35,14 @@ catalog/
   sources.json                   upstream archives and their licence status
   schema/                        JSON Schemas for both
 text/
-  perseus/  first1kgreek/        full texts, a folder for each author
-  sarit/
+  perseus/  first1kgreek/        full texts, a folder for each archive
+  sarit/    kanripo/  ...
 media/
   pdf/  images/  audio/  video/  ready, no files yet
 .github/                         release workflow and its script
 ```
 
-Texts keep the file names of their archive and are stored byte for byte, so they can be cited and compared. They take about 1 GB. To work on the catalog without downloading them:
+Texts keep the file names of their archive and are stored byte for byte, so they can be cited and compared. They take about 3 GB. To work on the catalog without downloading them:
 
 ```text
 git clone --filter=blob:none --sparse https://github.com/openworldrepo/openworldrepo
@@ -59,7 +59,7 @@ git sparse-checkout set catalog .github
 | `title`, `author` | `canonical` plus names by language code |
 | `author_dates` | Life dates as written in the author records of the Perseus Catalog, or `null` |
 | `author_century` | Century of the author or the work, approximate. Negative numbers are BCE; `null` means unknown or disputed. |
-| `category`, `region` | One value each from the lists in the schema. `region` is where the tradition of the work belongs. |
+| `category`, `region` | One value each from the lists in the schema. `region` is where the tradition of the work belongs: `mediterranean`, `near-east`, `africa`, `europe`, `central-asia`, `south-asia` or `east-asia`. |
 | `relations` | Links to other works: `commentary_on`, `abridgement_of`, `translation_of`, `selection_from`, `based_on` |
 | `generated` | `true` when the record was compiled in bulk and nobody has checked it one by one yet |
 | `sources` | Editions of the work |
@@ -73,7 +73,9 @@ Each entry in `sources` keeps the upstream ID, version and URL unchanged, and st
 | `edition_note` | The archive's own description of the edition |
 | `path` | Where the file is in this repository, `null` when it is only linked |
 | `external_url` | Its address at the archive, fixed to one version |
-| `size_bytes`, `checksum_sha256` | For checking a download |
+| `parts` | File names of an edition in several files, in order. `path` and `external_url` are then their folder. |
+| `format` | `TEI` (XML), `Mandoku` (Chinese texts of Kanripo) or `Esukhia` (Tibetan volumes). The last two are plain text with marks for pages and variants. |
+| `size_bytes`, `checksum_sha256` | For checking a download. Several files are joined in the order of `parts` with the bytes `0A 1E 0A` between them; both are those of the whole. |
 | `license` | Licence stated by the archive for that edition |
 | `commercial_use`, `redistribution` | `true`, `false` or `"unknown"` |
 
@@ -86,9 +88,16 @@ Categories, centuries and regions are estimates made for this catalog. An archiv
 | `perseus` | [Perseus Digital Library](https://www.perseus.tufts.edu), Greek and Latin | Active | CC BY-SA 4.0 |
 | `first1kgreek` | [First Thousand Years of Greek](https://opengreekandlatin.github.io/First1KGreek/) | Active | CC BY-SA 4.0, one text CC BY-SA 3.0 |
 | `sarit` | [SARIT](https://sarit.indology.info), Sanskrit and other Indic texts | Active | CC BY-SA 3.0, CC BY-SA 4.0 or MIT, as stated in each file |
+| `kanripo` | [Kanripo](https://www.kanripo.org), Chinese classics | Active | CC BY-SA 4.0 |
+| `esukhia` | [Esukhia: Derge Kangyur](https://github.com/Esukhia/derge-kangyur), Tibetan canon | Active | Public domain |
+| `syriac` | [Digital Syriac Corpus](https://syriaccorpus.org) | Active | CC BY 4.0 |
+| `betamasaheft` | [Beta maṣāḥǝft](https://betamasaheft.eu), Ethiopia and Eritrea | Active | CC BY-SA 4.0 |
+| `coptic` | [Coptic Scriptorium](https://copticscriptorium.org) | Active | CC BY 4.0 |
+| `eltec` | [ELTeC](https://www.distant-reading.net/eltec/), European novels of 1840 to 1920 | Active | CC BY 4.0 |
+| `dracor` | [DraCor](https://dracor.org), European plays | Active | Per file: CC0, CC BY, CC BY-SA or public domain. The French plays are CC BY-NC-SA 4.0, Shakespeare is CC BY-NC 3.0. |
 | `openworldrepo` | Editions prepared by this project | Planned | Per item |
 
-A file is stored here only when its archive allows redistribution. Texts taken from a printed edition of 1964 or later are only linked, because rights in the printed edition may still exist.
+A file is stored here only when its archive allows redistribution; archives without a licence statement are left out. Texts taken from a printed edition of 1964 or later are only linked, because rights in the printed edition may still exist.
 
 ## Contributing
 
@@ -108,6 +117,6 @@ python .github/scripts/catalog.py validate
 
 The catalog records and schemas are released under [CC BY 4.0](LICENSE).
 
-**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. Most are under CC BY-SA: credit is required, and adaptations must be shared under the same licence.
+**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. Most ask for credit, and those under CC BY-SA also ask that adaptations are shared under the same licence. 1,977 plays in French and English may not be used commercially; their `commercial_use` is `false`.
 
 If you hold the rights to a text here and object to it, open an [issue](https://github.com/openworldrepo/openworldrepo/issues).

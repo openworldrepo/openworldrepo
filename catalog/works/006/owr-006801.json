@@ -1,0 +1,46 @@
+{
+  "id": "owr-006801",
+  "slug": "voltaire-saul",
+  "title": {
+    "canonical": "Saül",
+    "fr": "Saül"
+  },
+  "author": {
+    "canonical": "Voltaire"
+  },
+  "aliases": [],
+  "author_dates": "1694-1778",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.voltaire-saul",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-saul.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/voltaire-saul.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-saul.xml",
+      "size_bytes": 107079,
+      "checksum_sha256": "9965fe515a4b251d7cb1a91a550e9c3234b8861028ff64fa93f49d56d372d7d6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

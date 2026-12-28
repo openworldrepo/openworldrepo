@@ -1,0 +1,49 @@
+{
+  "id": "owr-007809",
+  "slug": "dmitri-kedrin-rembrandt",
+  "title": {
+    "canonical": "Rembrandt",
+    "ru": "Рембрандт",
+    "en": "Rembrandt"
+  },
+  "author": {
+    "canonical": "Dmitri Kedrin",
+    "ru": "Дмитрий Борисович Кедрин"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.kedrin-rembrandt",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/kedrin-rembrandt.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/kedrin-rembrandt.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/kedrin-rembrandt.xml",
+      "size_bytes": 274146,
+      "checksum_sha256": "6aafc4d1ef6317bfc0ee9737ad4b1e3088b79a9e5ef33a67c0d788f4b1a70881",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "М., Правда, 1990"
+    }
+  ]
+}

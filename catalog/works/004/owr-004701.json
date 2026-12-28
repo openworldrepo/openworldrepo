@@ -1,0 +1,49 @@
+{
+  "id": "owr-004701",
+  "slug": "pedro-calderon-de-la-barca-el-alcalde-de-zalamea",
+  "title": {
+    "canonical": "El alcalde de Zalamea",
+    "es": "El alcalde de Zalamea",
+    "tr": "Zalamea Alkadı",
+    "en": "The Mayor of Zalamea"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-alcalde-de-zalamea",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-alcalde-de-zalamea.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-alcalde-de-zalamea.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-alcalde-de-zalamea.xml",
+      "size_bytes": 228717,
+      "checksum_sha256": "d9ff318eb3561b243096e44bb1a9f4a2795e7f50407c074e792e8aced0a405d8",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto base: Comedia famosa / El alcalde de Zalamea, en El mejor de los mejores libros que ha salido de comedias, Alcalá de Henares: María Fernández, 1651. Edición a cargo de Ignacio Arellano. Grupo de investigación GRISO. Proyecto TC/12."
+    }
+  ]
+}

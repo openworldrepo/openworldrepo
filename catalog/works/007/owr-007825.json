@@ -1,0 +1,51 @@
+{
+  "id": "owr-007825",
+  "slug": "yakov-knyazhnin-vadim-of-novgorod",
+  "title": {
+    "canonical": "Vadim of Novgorod",
+    "ru": "Вадим Новгородский",
+    "en": "Vadim of Novgorod"
+  },
+  "author": {
+    "canonical": "Yakov Knyazhnin",
+    "ru": "Яков Борисович Княжнин"
+  },
+  "aliases": [
+    "Vadim Novgorodskiy"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.knyazhnin-vadim-novgorodskij",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-vadim-novgorodskij.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/knyazhnin-vadim-novgorodskij.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-vadim-novgorodskij.xml",
+      "size_bytes": 167836,
+      "checksum_sha256": "868f539b1960040a8bc4763f63251bb17e1a1e216026436f6c9a597f4a3b882d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Я.Б. Княжнин. Вадим Новгородский // Княжнин Я.Б. Избранные произведения. Л.: Советский писатель, 1961. С. 249–304. (Библиотека поэта; Большая серия)."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007355",
+  "slug": "gottlieb-konrad-pfeffel-der-schatz",
+  "title": {
+    "canonical": "Der Schatz",
+    "de": "Der Schatz"
+  },
+  "author": {
+    "canonical": "Gottlieb Konrad Pfeffel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.pfeffel-der-schatz",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/pfeffel-der-schatz.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/pfeffel-der-schatz.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/pfeffel-der-schatz.xml",
+      "size_bytes": 43912,
+      "checksum_sha256": "85bc8a28ebe4292be9b465aec0ad6813239ca3112f4e7e9ece3da35bee88158b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gottlieb Konrad Pfeffel: Der Schatz. Ein Schäferspiel von einem Aufzuge. Franckfurt am Mayn: Garbe 1761. (S. 1–32.)"
+    }
+  ]
+}

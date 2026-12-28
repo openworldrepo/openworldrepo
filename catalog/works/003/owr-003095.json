@@ -1,0 +1,50 @@
+{
+  "id": "owr-003095",
+  "slug": "new-testament-gospel-of-matthew",
+  "title": {
+    "canonical": "Gospel of Matthew",
+    "en": "Gospel of Matthew",
+    "gez": "ብስራተ፡ ማቴዎስ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [
+    "Bǝsrāta Mātewos"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT2709Matthew",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2709Matthew.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT2709Matthew.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2709Matthew.xml",
+      "size_bytes": 355381,
+      "checksum_sha256": "017bf4aefa51768328c9b045abe203ad73096895daa9fb9c9534935a52304f1d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

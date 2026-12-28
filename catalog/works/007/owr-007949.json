@@ -1,0 +1,50 @@
+{
+  "id": "owr-007949",
+  "slug": "ivan-turgenev-the-bachelor",
+  "title": {
+    "canonical": "The Bachelor",
+    "ru": "Холостяк",
+    "en": "The Bachelor"
+  },
+  "author": {
+    "canonical": "Ivan Turgenev",
+    "ru": "Иван Сергеевич Тургенев"
+  },
+  "aliases": [
+    "Kholostyak"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.turgenev-holostjak",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-holostjak.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/turgenev-holostjak.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-holostjak.xml",
+      "size_bytes": 353945,
+      "checksum_sha256": "97d564a0375e052bbdea2c5c292bce4c0e8abf85d8572c8b45f6027d4dc6f726",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006700",
+  "slug": "antoine-baudeau-de-somaize-les-precieuses-ridicules",
+  "title": {
+    "canonical": "Les Précieuses Ridicules",
+    "fr": "Les Précieuses Ridicules"
+  },
+  "author": {
+    "canonical": "Antoine Baudeau de Somaize"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.somaize-precieuses-ridicules",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/somaize-precieuses-ridicules.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/somaize-precieuses-ridicules.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/somaize-precieuses-ridicules.xml",
+      "size_bytes": 174153,
+      "checksum_sha256": "9e35047c18f2b4fb27ad78892dbe85a119fc32c620e4252ab2f1d5a5162e811c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

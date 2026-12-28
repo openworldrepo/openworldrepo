@@ -1,0 +1,46 @@
+{
+  "id": "owr-006520",
+  "slug": "jean-francois-regnard-le-retour-imprevu",
+  "title": {
+    "canonical": "Le Retour Imprévu",
+    "fr": "Le Retour Imprévu"
+  },
+  "author": {
+    "canonical": "Jean-François Regnard"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.regnard-retour-imprevu",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-retour-imprevu.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/regnard-retour-imprevu.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-retour-imprevu.xml",
+      "size_bytes": 120424,
+      "checksum_sha256": "164b3d6445bbf675ad24ec99803a37096674a4f154d8a3d15357faa941e6ac92",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004204",
+  "slug": "dumitru-c-moruzi-moartea-lui-cain-roman-social",
+  "title": {
+    "canonical": "Moartea lui Cain. Roman social",
+    "ro": "Moartea lui Cain. Roman social"
+  },
+  "author": {
+    "canonical": "Dumitru C. Moruzi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM075",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM075.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Imprimeria Judeţului Neamţu",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM075.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM075.xml",
+      "size_bytes": 527546,
+      "checksum_sha256": "f6a4188ae00034731cb4d7c5708d0a2aa0c82538caa4a49cc38af4c226a0b74c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imprimeria Judeţului Neamţu, Piatra-N., 1914"
+    }
+  ]
+}

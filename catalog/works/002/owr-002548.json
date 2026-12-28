@@ -1,0 +1,49 @@
+{
+  "id": "owr-002548",
+  "slug": "new-testament-1-thessalonians-peshitta-version",
+  "title": {
+    "canonical": "1 Thessalonians (Peshitta Version)",
+    "en": "1 Thessalonians (Peshitta Version)",
+    "syr": "ܐܓܪܬܐ ܕܦܘܠܘܣ ܕܠܘܬ ܬܣܠ̈ܘܢܝܩܝܐ ܩܕܡܝܬܐ"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "scripture",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-131",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/131.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "G. H. Gwilliam; J. Pinkerton; John Gwynn",
+      "publisher": "British and Foreign Bible Society",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/131.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/131.xml",
+      "size_bytes": 33903,
+      "checksum_sha256": "b318eee1f335761624a18b66d4e90329247accf0afca93b3ae7f005434326051",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The New Testament in Syriac [ ܕܝܬܝܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ]"
+    }
+  ]
+}

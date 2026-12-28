@@ -1,0 +1,46 @@
+{
+  "id": "owr-006251",
+  "slug": "alexandre-guillaume-de-moissy-la-piece-de-vers-ou-le-dejeuner-des-academistes",
+  "title": {
+    "canonical": "La Pièce de vers ou Le Déjeuner des Académistes",
+    "fr": "La Pièce de vers ou Le Déjeuner des Académistes"
+  },
+  "author": {
+    "canonical": "Alexandre-Guillaume de Moissy"
+  },
+  "aliases": [],
+  "author_dates": "1712-1777",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moissy-piece-de-vers",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-piece-de-vers.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moissy-piece-de-vers.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-piece-de-vers.xml",
+      "size_bytes": 44307,
+      "checksum_sha256": "5119bbd366b930c7eadb9d60a9ead5ab8e440f00e8c6a4c1510cad514f2a2582",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

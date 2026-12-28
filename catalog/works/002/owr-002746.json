@@ -1,0 +1,49 @@
+{
+  "id": "owr-002746",
+  "slug": "anonymous-the-apocryphal-acts-of-the-apostles-history-of-john-the-son-of-zebedee",
+  "title": {
+    "canonical": "The Apocryphal Acts of the Apostles: History of John, the Son of Zebedee",
+    "en": "The Apocryphal Acts of the Apostles: History of John, the Son of Zebedee",
+    "syr": "ܬܫܥܝܬܐ ܕܝܘܚܢܢ ܒܪ ܙܒܕܝ ܫܠܝܚܐ ܘܐܘܢܓܠܣܛܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-334",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/334.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Williams and Norgate",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/syriac/334.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/334.xml",
+      "size_bytes": 116562,
+      "checksum_sha256": "794ecc357c1da2263d09e29c213eaee6ae451994a54601383cb32dfb7ca5ff08",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apocryphal Acts of the Apostles"
+    }
+  ]
+}

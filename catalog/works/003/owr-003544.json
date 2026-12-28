@@ -1,0 +1,46 @@
+{
+  "id": "owr-003544",
+  "slug": "william-hurrell-mallock-the-new-republic",
+  "title": {
+    "canonical": "The New Republic"
+  },
+  "author": {
+    "canonical": "William Hurrell Mallock"
+  },
+  "aliases": [],
+  "author_dates": "1849-1923",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18770_Mallock",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18770_Mallock.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Chatto and Windus",
+      "publication_year": "1877",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18770_Mallock.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18770_Mallock.xml",
+      "size_bytes": 613938,
+      "checksum_sha256": "2c1bfd161846cfd1cab383181e0c255925998f10b5ae5a378c7efaf7f2b89691",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Chatto and Windus, 1877"
+    }
+  ]
+}

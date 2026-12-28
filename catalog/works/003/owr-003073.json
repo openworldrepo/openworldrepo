@@ -1,0 +1,50 @@
+{
+  "id": "owr-003073",
+  "slug": "anonymous-book-of-the-funeral-ritual",
+  "title": {
+    "canonical": "Book of the Funeral Ritual",
+    "en": "Book of the Funeral Ritual",
+    "gez": "መጽሐፈ፡ ግንዘት"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "Maṣḥafa gǝnzat (general record)"
+  ],
+  "author_dates": null,
+  "author_century": 15,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT1931Mashaf",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1931Mashaf.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT1931Mashaf.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1931Mashaf.xml",
+      "size_bytes": 34597,
+      "checksum_sha256": "2410f7ab1964e97b666387b8eca6ec58977def6632332484cf83d3b7e026e1e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

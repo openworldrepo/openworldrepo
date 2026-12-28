@@ -1,0 +1,47 @@
+{
+  "id": "owr-007189",
+  "slug": "karl-immermann-die-bojaren",
+  "title": {
+    "canonical": "Die Bojaren",
+    "de": "Die Bojaren"
+  },
+  "author": {
+    "canonical": "Karl Immermann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.immermann-die-bojaren",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/immermann-die-bojaren.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/immermann-die-bojaren.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/immermann-die-bojaren.xml",
+      "size_bytes": 264482,
+      "checksum_sha256": "7e7d4d0a07d8e67eb4364107bce034fdc2adfc4f9934a901a977b6569d56aa81",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Karl Immermann: Werke. Herausgegeben von Benno von Wiese, Band 1–5, Frankfurt a.M., Wiesbaden: Athenäum, 1971–1977."
+    }
+  ]
+}

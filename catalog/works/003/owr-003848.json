@@ -1,0 +1,47 @@
+{
+  "id": "owr-003848",
+  "slug": "gabriele-d-annunzio-il-fuoco",
+  "title": {
+    "canonical": "Il fuoco",
+    "it": "Il fuoco"
+  },
+  "author": {
+    "canonical": "Gabriele D'Annunzio"
+  },
+  "aliases": [],
+  "author_dates": "1863-1938",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "IT19000_DAnnunzio_Il-fuoco",
+      "upstream_version": "100a485",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ita/blob/100a4851ed1a1092f082c0ecd109f621c8f62ed4/level1/IT19000_DAnnunzio_Il-fuoco.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": "Rizzoli libri",
+      "publication_year": "2009",
+      "volumes": null,
+      "path": "text/eltec/ita/IT19000_DAnnunzio_Il-fuoco.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ita/100a4851ed1a1092f082c0ecd109f621c8f62ed4/level1/IT19000_DAnnunzio_Il-fuoco.xml",
+      "size_bytes": 688501,
+      "checksum_sha256": "543677b6c9b5c706486dcd382495fa78896a7920e727c11a0804e1ecbfc1c3f1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Rizzoli libri, Milano, 2009"
+    }
+  ]
+}

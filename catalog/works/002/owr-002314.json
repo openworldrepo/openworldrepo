@@ -1,0 +1,65 @@
+{
+  "id": "owr-002314",
+  "slug": "anonymous-lost-book-of-zhou",
+  "title": {
+    "canonical": "Lost Book of Zhou",
+    "en": "Lost Book of Zhou",
+    "lzh": "逸周書"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "Yi Zhoushu"
+  ],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2d0001",
+      "upstream_version": "3777512",
+      "upstream_url": "https://github.com/kanripo/KR2d0001/tree/3777512ddcd7fdbc2c06d4b986ea5ac105e98836",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR2d0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2d0001/3777512ddcd7fdbc2c06d4b986ea5ac105e98836",
+      "size_bytes": 150216,
+      "checksum_sha256": "33a9bb1ae34face31ea94790b2d82b3b8988994717109383d86462bf6228bf41",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2d0001_000.txt",
+        "KR2d0001_001.txt",
+        "KR2d0001_002.txt",
+        "KR2d0001_003.txt",
+        "KR2d0001_004.txt",
+        "KR2d0001_005.txt",
+        "KR2d0001_006.txt",
+        "KR2d0001_007.txt",
+        "KR2d0001_008.txt",
+        "KR2d0001_009.txt",
+        "KR2d0001_010.txt",
+        "KR2d0001_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

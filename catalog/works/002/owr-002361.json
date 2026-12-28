@@ -1,0 +1,57 @@
+{
+  "id": "owr-002361",
+  "slug": "lu-yu-classic-of-tea",
+  "title": {
+    "canonical": "Classic of Tea",
+    "en": "Classic of Tea",
+    "lzh": "茶經",
+    "tr": "Çay Kitabı"
+  },
+  "author": {
+    "canonical": "Lu Yu"
+  },
+  "aliases": [
+    "Chajing"
+  ],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0019",
+      "upstream_version": "8470ac7",
+      "upstream_url": "https://github.com/kanripo/KR3i0019/tree/8470ac7df9293d72d4a0b05a9def6f4ca403be4d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3i0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0019/8470ac7df9293d72d4a0b05a9def6f4ca403be4d",
+      "size_bytes": 31536,
+      "checksum_sha256": "9341103b6ed01e4b08e74ca731c50e73a18e95473cf179a76def53433e3fb2a3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0019_000.txt",
+        "KR3i0019_001.txt",
+        "KR3i0019_002.txt",
+        "KR3i0019_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-002475",
+  "slug": "anonymous-chronicle-of-edessa",
+  "title": {
+    "canonical": "Chronicle of Edessa",
+    "en": "Chronicle of Edessa",
+    "tr": "Urfa Vakayinamesi"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-57",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/57.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Ignazio Guidi",
+      "publisher": "Typographeo Reipublicae",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/syriac/57.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/57.xml",
+      "size_bytes": 65085,
+      "checksum_sha256": "c1aafbe4da062f478284b08b3148beff58d44e4d3d95d96ca2af5640000230e1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Chronica Minora I"
+    }
+  ]
+}

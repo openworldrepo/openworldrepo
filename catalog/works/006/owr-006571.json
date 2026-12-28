@@ -1,0 +1,46 @@
+{
+  "id": "owr-006571",
+  "slug": "jean-de-rotrou-le-filandre",
+  "title": {
+    "canonical": "Le Filandre",
+    "fr": "Le Filandre"
+  },
+  "author": {
+    "canonical": "Jean de Rotrou"
+  },
+  "aliases": [],
+  "author_dates": "1609-1650",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rotrou-le-filandre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-le-filandre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rotrou-le-filandre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-le-filandre.xml",
+      "size_bytes": 217863,
+      "checksum_sha256": "642456026661a2d291ff0d61cb58d231f2bbe8a85ec5ce867e58f55d3e0a5dfc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

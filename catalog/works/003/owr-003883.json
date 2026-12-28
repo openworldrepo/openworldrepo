@@ -1,0 +1,47 @@
+{
+  "id": "owr-003883",
+  "slug": "arne-garborg-mannfolk",
+  "title": {
+    "canonical": "Mannfolk",
+    "no": "Mannfolk"
+  },
+  "author": {
+    "canonical": "Arne Garborg"
+  },
+  "aliases": [],
+  "author_dates": "1851-1924",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "no",
+  "languages": [
+    "no"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "NOR0013_Garborg_Mannfolk_tekst",
+      "upstream_version": "78bf7c1",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-nor/blob/78bf7c179d863908be2f932a89b0e793cb4d6f03/level1/NOR0013_Garborg_Mannfolk_tekst.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "no",
+      "editor": null,
+      "publisher": "Uncertain",
+      "publication_year": "1886",
+      "volumes": null,
+      "path": "text/eltec/nor/NOR0013_Garborg_Mannfolk_tekst.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-nor/78bf7c179d863908be2f932a89b0e793cb4d6f03/level1/NOR0013_Garborg_Mannfolk_tekst.xml",
+      "size_bytes": 357398,
+      "checksum_sha256": "3fb9601e106349dac115ef00fb8316208c5798c8ce8e1a8c9d808fa2de21e918",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Uncertain, Uncertain, 1886"
+    }
+  ]
+}

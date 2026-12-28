@@ -1,0 +1,47 @@
+{
+  "id": "owr-006868",
+  "slug": "ernst-barlach-der-blaue-boll",
+  "title": {
+    "canonical": "Der blaue Boll",
+    "de": "Der blaue Boll"
+  },
+  "author": {
+    "canonical": "Ernst Barlach"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.barlach-der-blaue-boll",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/barlach-der-blaue-boll.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/barlach-der-blaue-boll.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/barlach-der-blaue-boll.xml",
+      "size_bytes": 228274,
+      "checksum_sha256": "17a17bb6c3e4dc1b6e64ad4ed7864c394f5f9076099d9a7d7fba217eb4137e98",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst Barlach: Der blaue Boll. Drama. Berlin: Cassirer 1926. (S. 3–124.)"
+    }
+  ]
+}

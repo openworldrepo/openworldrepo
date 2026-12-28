@@ -1,0 +1,47 @@
+{
+  "id": "owr-007223",
+  "slug": "margareta-klopstock-der-tod-abels",
+  "title": {
+    "canonical": "Der Tod Abels",
+    "de": "Der Tod Abels"
+  },
+  "author": {
+    "canonical": "Margareta Klopstock"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.klopstock-der-tod-abels",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klopstock-der-tod-abels.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/klopstock-der-tod-abels.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klopstock-der-tod-abels.xml",
+      "size_bytes": 40176,
+      "checksum_sha256": "e4a1307a0fe74275db083c76367bcf16e43c37a82739a820a5ea74999357a87f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Margareta Klopstock: Der Tod Abels. Ein Trauerspiel. In: Klopstocks sämmtliche Werke. Eilfter Band. Hinterlaßne Schriften von Margareta Klopstock. Leipzig: Göschen 1823. (S. 147–176.)"
+    }
+  ]
+}

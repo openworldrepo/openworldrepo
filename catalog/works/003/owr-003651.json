@@ -1,0 +1,47 @@
+{
+  "id": "owr-003651",
+  "slug": "anna-de-noailles-la-nouvelle-esperance",
+  "title": {
+    "canonical": "La nouvelle espérance",
+    "fr": "La nouvelle espérance"
+  },
+  "author": {
+    "canonical": "Anna de Noailles"
+  },
+  "aliases": [],
+  "author_dates": "1876-1933",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA02901_Noailles",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02901_Noailles.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Calmann-Lévy",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA02901_Noailles.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02901_Noailles.xml",
+      "size_bytes": 354790,
+      "checksum_sha256": "a81b347baacfd9b8382a5315c46fcb44214d37dde62ca50f3c9096d2eff0a56b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Calmann-Lévy, Paris, 1903"
+    }
+  ]
+}

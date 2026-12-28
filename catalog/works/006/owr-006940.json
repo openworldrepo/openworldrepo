@@ -1,0 +1,47 @@
+{
+  "id": "owr-006940",
+  "slug": "johann-friedrich-von-cronegk-der-misstrauische",
+  "title": {
+    "canonical": "Der Mißtrauische",
+    "de": "Der Mißtrauische"
+  },
+  "author": {
+    "canonical": "Johann Friedrich von Cronegk"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.cronegk-der-misstrauische",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/cronegk-der-misstrauische.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/cronegk-der-misstrauische.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/cronegk-der-misstrauische.xml",
+      "size_bytes": 261074,
+      "checksum_sha256": "8dd757d550d13ad650c1c8dd94f53f90eea415b40d6de24d1c02058e0c30d740",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Friedrich von Cronegk: Der Misstrauische. Herausgegeben von Helmut Arntzen und Karl Pestalozzi, Berlin: Walter de Gruyter & Co., 1969."
+    }
+  ]
+}

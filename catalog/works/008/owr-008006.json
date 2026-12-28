@@ -1,0 +1,46 @@
+{
+  "id": "owr-008006",
+  "slug": "victoria-benedictsson-romeos-julia",
+  "title": {
+    "canonical": "Romeos Julia.",
+    "sv": "Romeos Julia."
+  },
+  "author": {
+    "canonical": "Victoria Benedictsson"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.benedictsson-romeos-julia",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/benedictsson-romeos-julia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/benedictsson-romeos-julia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/benedictsson-romeos-julia.xml",
+      "size_bytes": 86608,
+      "checksum_sha256": "03ebc093391ef5c6664589f70684caf1567b4169b2b9757f64d9274132734326",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005114",
+  "slug": "arnaud-berquin-le-conge",
+  "title": {
+    "canonical": "Le Congé",
+    "fr": "Le Congé"
+  },
+  "author": {
+    "canonical": "Arnaud Berquin"
+  },
+  "aliases": [],
+  "author_dates": "1747-1791",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.berquin-le-conge",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/berquin-le-conge.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/berquin-le-conge.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/berquin-le-conge.xml",
+      "size_bytes": 89277,
+      "checksum_sha256": "8e1d68d187d9e9cddda1a72e50763439d55d5286d7e9afc41270c67da0b437f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

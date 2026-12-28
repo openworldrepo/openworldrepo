@@ -1,0 +1,47 @@
+{
+  "id": "owr-003978",
+  "slug": "helena-mniszek-gehenna",
+  "title": {
+    "canonical": "Gehenna",
+    "pl": "Gehenna"
+  },
+  "author": {
+    "canonical": "Helena Mniszek"
+  },
+  "aliases": [],
+  "author_dates": "1878-1943",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POL0049_mniszek_gehenna",
+      "upstream_version": "95fe196",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-pol/blob/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0049_mniszek_gehenna.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": "Kijów: Idzikowski",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/eltec/pol/POL0049_mniszek_gehenna.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-pol/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0049_mniszek_gehenna.xml",
+      "size_bytes": 1274786,
+      "checksum_sha256": "a139c511a0c9bed24265d808b53789d3d9af55982926c1b002e3ea4600ff05ee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Kijów: Idzikowski, 1912"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003741",
+  "slug": "vadnai-karoly-a-kis-tunder-regeny",
+  "title": {
+    "canonical": "A kis tündér : Regény",
+    "hu": "A kis tündér : Regény"
+  },
+  "author": {
+    "canonical": "Vadnai Károly"
+  },
+  "aliases": [],
+  "author_dates": "1832-1902",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU07703",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07703.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Franklin-Társ.",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/eltec/hun/HU07703.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07703.xml",
+      "size_bytes": 537035,
+      "checksum_sha256": "39b2f39d6f9511e3076e597694f9543aeb4ead687aa0fbee566a6e1d842e4738",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franklin-Társ., Budapest, 1904"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-004989",
+  "slug": "balthasar-baro-celinde",
+  "title": {
+    "canonical": "Célinde",
+    "fr": "Célinde"
+  },
+  "author": {
+    "canonical": "Balthasar Baro"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.baro-celinde",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/baro-celinde.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/baro-celinde.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/baro-celinde.xml",
+      "size_bytes": 228354,
+      "checksum_sha256": "637d9ec639da793dfb6d16f59fec57e5e2049b4c5732b6d992454c0002d9f0c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

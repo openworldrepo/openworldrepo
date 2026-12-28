@@ -1,0 +1,46 @@
+{
+  "id": "owr-006698",
+  "slug": "charles-de-sivry-une-affaire-d-honneur",
+  "title": {
+    "canonical": "Une Affaire d'Honneur",
+    "fr": "Une Affaire d'Honneur"
+  },
+  "author": {
+    "canonical": "Charles de Sivry"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sivry-affaire-d-honneur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sivry-affaire-d-honneur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sivry-affaire-d-honneur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sivry-affaire-d-honneur.xml",
+      "size_bytes": 13319,
+      "checksum_sha256": "7229316e2541fe4258c0a46d5e8f24e897bc5a0b027c132f4fc09c80606d2fba",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007240",
+  "slug": "august-von-kotzebue-der-schutzgeist",
+  "title": {
+    "canonical": "Der Schutzgeist",
+    "de": "Der Schutzgeist"
+  },
+  "author": {
+    "canonical": "August von Kotzebue"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kotzebue-der-schutzgeist",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kotzebue-der-schutzgeist.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kotzebue-der-schutzgeist.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kotzebue-der-schutzgeist.xml",
+      "size_bytes": 343830,
+      "checksum_sha256": "b9c7b3ee24ce3723022ea975ea5557dcaae92766bf29707ce69d26ad65c9f525",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August von Kotzebue: Der Schutzgeist. Eine dramatische Legende in sechs Akten nebst einem Vorspiel. Leipzig: Kummer 1814. (S. 1–275.)"
+    }
+  ]
+}

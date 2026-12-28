@@ -1,0 +1,47 @@
+{
+  "id": "owr-007213",
+  "slug": "ewald-christian-von-kleist-seneka",
+  "title": {
+    "canonical": "Seneka",
+    "de": "Seneka"
+  },
+  "author": {
+    "canonical": "Ewald Christian von Kleist"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kleist-seneka",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-seneka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kleist-seneka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-seneka.xml",
+      "size_bytes": 45557,
+      "checksum_sha256": "e18d0b7bffd40021e370b115eed0ab13ce15bbc9e47a9a90f54c6e9147b5f9b2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ewald Christian von Kleist: Seneka[,] ein Traurspiel. In: Sämtliche Werke. Herausgegeben von Jürgen Stenzel. Stuttgart: Reclam 1971, S. 116–134."
+    }
+  ]
+}

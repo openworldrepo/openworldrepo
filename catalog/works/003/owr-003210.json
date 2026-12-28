@@ -1,0 +1,54 @@
+{
+  "id": "owr-003210",
+  "slug": "anonymous-literary-fragments",
+  "title": {
+    "canonical": "Literary Fragments",
+    "en": "Literary Fragments"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "lit.fragments",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/lit-fragments/lit.fragments_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/lit.fragments",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/lit-fragments/lit.fragments_TEI",
+      "size_bytes": 174750,
+      "checksum_sha256": "d49f6e0bee3f2d5a0af882afd29edc6dac5b00e565d97c696cb0d181bdfc62e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "Eve_Serpent_giron.xml",
+        "life.empdaughter.frg1_giron.xml",
+        "life.empdaughter.frg2_giron.xml",
+        "life.empdaughter.frg3_giron.xml",
+        "life.empdaughter.frg4_giron.xml"
+      ]
+    }
+  ]
+}

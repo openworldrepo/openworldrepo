@@ -1,0 +1,51 @@
+{
+  "id": "owr-007850",
+  "slug": "vladimir-mayakovsky-mystery-bouffe",
+  "title": {
+    "canonical": "Mystery-Bouffe",
+    "ru": "Мистерия-буфф",
+    "en": "Mystery-Bouffe"
+  },
+  "author": {
+    "canonical": "Vladimir Mayakovsky",
+    "ru": "Владимир Владимирович Маяковский"
+  },
+  "aliases": [
+    "Misteriya-buff"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.mayakovsky-misteriya-buff",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/mayakovsky-misteriya-buff.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/mayakovsky-misteriya-buff.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/mayakovsky-misteriya-buff.xml",
+      "size_bytes": 244087,
+      "checksum_sha256": "6145bf96df7ba2d706fd2588028f4fc33ccd7dd886fdaf734b5c2867c389a027",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Маяковский В. В. Полное собрание сочинений: В 13 т. / АН СССР. Ин-т мировой лит. им. А. М. Горького. — М.: Гос. изд-во худож. лит., 1955—1961. Т. 2. Стихотворения, поэма и пьесы 1917—1921 годов / Подгот. текста и примеч. Н. В. Реформатской. — 1956. — С. 243—355."
+    }
+  ]
+}

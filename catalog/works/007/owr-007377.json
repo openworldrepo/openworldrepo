@@ -1,0 +1,47 @@
+{
+  "id": "owr-007377",
+  "slug": "ernst-raupach-der-bettler",
+  "title": {
+    "canonical": "Der Bettler",
+    "de": "Der Bettler"
+  },
+  "author": {
+    "canonical": "Ernst Raupach"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.raupach-der-bettler",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/raupach-der-bettler.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/raupach-der-bettler.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/raupach-der-bettler.xml",
+      "size_bytes": 80471,
+      "checksum_sha256": "81735990113fee4a5570c9d69ec085479c7f31fcf2bba6ba2e41ea9eb6584e22",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst Raupach: Der Bettler. Schauspiel in einem Aufzuge. In: Almanach Dramatischer Spiele zur geselligen Unterhaltung auf dem Lande. Dreizigster Jahrgang. Hamburg: Hoffmann & Campe 1832, S. 69–120."
+    }
+  ]
+}

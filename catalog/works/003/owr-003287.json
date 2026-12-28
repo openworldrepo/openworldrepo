@@ -1,0 +1,54 @@
+{
+  "id": "owr-003287",
+  "slug": "old-testament-lamentationes-bohairic",
+  "title": {
+    "canonical": "Lamentationes (Bohairic)",
+    "en": "Lamentationes (Bohairic)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.ot.25-lamentationes",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.ot/25-lamentationes",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "size_bytes": 288121,
+      "checksum_sha256": "86f40d07fc8c247f09a84e519222e787a59e6615489624332cae18c48e58984b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "25_Lamentationes_01.xml",
+        "25_Lamentationes_02.xml",
+        "25_Lamentationes_03.xml",
+        "25_Lamentationes_04.xml",
+        "25_Lamentationes_05.xml"
+      ]
+    }
+  ]
+}

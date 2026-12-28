@@ -1,0 +1,47 @@
+{
+  "id": "owr-003638",
+  "slug": "julie-gouraud-le-petit-colporteur",
+  "title": {
+    "canonical": "Le petit colporteur",
+    "fr": "Le petit colporteur"
+  },
+  "author": {
+    "canonical": "Julie Gouraud"
+  },
+  "aliases": [],
+  "author_dates": "1810-1891",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA02202_Gouraud",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02202_Gouraud.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Hachette",
+      "publication_year": "1867",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA02202_Gouraud.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02202_Gouraud.xml",
+      "size_bytes": 280793,
+      "checksum_sha256": "72630e095410dd48113823fb43aa618468f9ec575fcfc97f29fa992a0edc26c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hachette, Paris, 1867"
+    }
+  ]
+}

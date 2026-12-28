@@ -1,0 +1,47 @@
+{
+  "id": "owr-007527",
+  "slug": "ernst-toller-masse-mensch",
+  "title": {
+    "canonical": "Masse Mensch",
+    "de": "Masse Mensch"
+  },
+  "author": {
+    "canonical": "Ernst Toller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.toller-masse-mensch",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/toller-masse-mensch.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/toller-masse-mensch.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/toller-masse-mensch.xml",
+      "size_bytes": 122191,
+      "checksum_sha256": "2a6a84f0893113ea10dd6e3136ac4e8afbd76e2cc452271697d3ef62fa9ea2aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst Toller: Masse Mensch. Ein Stück aus der sozialen Revolution des 20. Jahrhunderts. Stuttgart: Reclam 1979. (S. 1–52.)"
+    }
+  ]
+}

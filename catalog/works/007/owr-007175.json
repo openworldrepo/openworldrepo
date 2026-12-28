@@ -1,0 +1,47 @@
+{
+  "id": "owr-007175",
+  "slug": "odon-von-horvath-geschichten-aus-dem-wiener-wald",
+  "title": {
+    "canonical": "Geschichten aus dem Wiener Wald",
+    "de": "Geschichten aus dem Wiener Wald"
+  },
+  "author": {
+    "canonical": "Ödön von Horváth"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.horvath-geschichten-aus-dem-wiener-wald",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/horvath-geschichten-aus-dem-wiener-wald.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/horvath-geschichten-aus-dem-wiener-wald.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/horvath-geschichten-aus-dem-wiener-wald.xml",
+      "size_bytes": 315282,
+      "checksum_sha256": "8f976d6a35407b0e747545eb79d62c036a18951b206f4cbe0233ac63a34b2060",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ödön von Horváth: Geschichten aus dem Wiener Wald. Volksstück (Endfassung in drei Teilen, emendiert). In: Ödön von Horváth. Wiener Ausgabe sämtlicher Werke. Historisch-kritische Edition. Band 3. Hg. v. Erwin Gartner und Nicole Streitler-Kastberger. Berlin: de Gruyter 2015, S. 703–762."
+    }
+  ]
+}

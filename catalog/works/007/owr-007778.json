@@ -1,0 +1,52 @@
+{
+  "id": "owr-007778",
+  "slug": "anton-chekhov-a-tragedian-in-spite-of-himself-a-holiday-episode",
+  "title": {
+    "canonical": "A Tragedian in Spite of Himself (A Holiday Episode)",
+    "ru": "Трагик поневоле (Из дачной жизни)",
+    "en": "A Tragedian in Spite of Himself (A Holiday Episode)"
+  },
+  "author": {
+    "canonical": "Anton Chekhov",
+    "ru": "Антон Павлович Чехов",
+    "tr": "Anton Çehov"
+  },
+  "aliases": [
+    "Tragik ponevole (Iz dachnoy zhizni)"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.chekhov-tragik-ponevole",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-tragik-ponevole.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/chekhov-tragik-ponevole.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-tragik-ponevole.xml",
+      "size_bytes": 28021,
+      "checksum_sha256": "06956d5c6a76f6aab80d5645bf89a7b5589292d5359b0fc5c419d05ced9d9565",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. П. Чехов. Полное собрание сочинений и писем в 30-ти томах. Сочинения. Том 12. М., \"Наука\", 1986."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004733",
+  "slug": "pedro-calderon-de-la-barca-el-laberinto-del-mundo",
+  "title": {
+    "canonical": "El laberinto del mundo",
+    "es": "El laberinto del mundo"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-laberinto-del-mundo",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-laberinto-del-mundo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-laberinto-del-mundo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-laberinto-del-mundo.xml",
+      "size_bytes": 163467,
+      "checksum_sha256": "b6a36c5d5746ea81312238a3838beb2e1add2c33558afa70b5e9de8f93a1b49b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Juan Manuel Escudero Baztán, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 2015. 978-3-944244-36-5"
+    }
+  ]
+}

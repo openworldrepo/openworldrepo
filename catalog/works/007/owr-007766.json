@@ -1,0 +1,51 @@
+{
+  "id": "owr-007766",
+  "slug": "mikhail-bulgakov-zoya-s-apartment",
+  "title": {
+    "canonical": "Zoya's Apartment",
+    "ru": "Зойкина квартира",
+    "en": "Zoya's Apartment"
+  },
+  "author": {
+    "canonical": "Mikhail Bulgakov",
+    "ru": "Михаил Афанасьевич Булгаков"
+  },
+  "aliases": [
+    "Zoykina kvartira"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.bulgakov-zojkina-kvartira",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-zojkina-kvartira.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/bulgakov-zojkina-kvartira.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-zojkina-kvartira.xml",
+      "size_bytes": 368473,
+      "checksum_sha256": "71d499d48fbc65f81f099d4c4cdee44ded70dbeedb4acc1136bf6a7a24de4795",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "М. А. Булгаков, собрание сочинений в пяти томах, том третий. Москва, \"Художественная литература\", 1990"
+    }
+  ]
+}

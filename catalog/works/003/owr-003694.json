@@ -1,0 +1,47 @@
+{
+  "id": "owr-003694",
+  "slug": "claude-vignon-revoltee",
+  "title": {
+    "canonical": "Révoltée !",
+    "fr": "Révoltée !"
+  },
+  "author": {
+    "canonical": "Claude Vignon"
+  },
+  "aliases": [],
+  "author_dates": "1828-1888",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA06901_Vignon",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06901_Vignon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Calmann Lévy, Éditeur",
+      "publication_year": "1879",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA06901_Vignon.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06901_Vignon.xml",
+      "size_bytes": 596106,
+      "checksum_sha256": "bea1306bdbb7b368911546d1723d9f27992ba8a16aec9d56f4e99c8545d10d0e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Calmann Lévy, Éditeur, Paris, 1879"
+    }
+  ]
+}

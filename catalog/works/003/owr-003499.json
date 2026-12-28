@@ -1,0 +1,47 @@
+{
+  "id": "owr-003499",
+  "slug": "franziska-grafin-zu-reventlow-herrn-dames-aufzeichnungen",
+  "title": {
+    "canonical": "Herrn Dames Aufzeichnungen",
+    "de": "Herrn Dames Aufzeichnungen"
+  },
+  "author": {
+    "canonical": "Franziska Gräfin zu Reventlow"
+  },
+  "aliases": [],
+  "author_dates": "1871-1918",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU098",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU098.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Langen Müller",
+      "publication_year": "1976",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU098.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU098.xml",
+      "size_bytes": 278074,
+      "checksum_sha256": "8d4ae0bb24cd2f1d0f619ef534b27ce9935ac6a3fe58079e669cd9f47c242db4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Langen Müller, München, 1976"
+    }
+  ]
+}

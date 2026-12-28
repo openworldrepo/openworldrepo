@@ -1,0 +1,46 @@
+{
+  "id": "owr-003543",
+  "slug": "wilkie-collins-the-two-destinies-a-romance",
+  "title": {
+    "canonical": "The Two Destinies: A Romance"
+  },
+  "author": {
+    "canonical": "Wilkie Collins"
+  },
+  "aliases": [],
+  "author_dates": "1824-1889",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18760_Collins",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18760_Collins.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Chatto and Windus",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18760_Collins.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18760_Collins.xml",
+      "size_bytes": 787960,
+      "checksum_sha256": "476af869c3774799003906f400c63f94a4628d0b28f8166fae4055f52eb5026c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Chatto and Windus, 1876"
+    }
+  ]
+}

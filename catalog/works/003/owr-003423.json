@@ -1,0 +1,47 @@
+{
+  "id": "owr-003423",
+  "slug": "bettina-von-arnim-clemens-brentanos-fruhlingskranz",
+  "title": {
+    "canonical": "Clemens Brentanos Frühlingskranz",
+    "de": "Clemens Brentanos Frühlingskranz"
+  },
+  "author": {
+    "canonical": "Bettina von Arnim"
+  },
+  "aliases": [],
+  "author_dates": "1785-1859",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU022",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU022.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Bartmann",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU022.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU022.xml",
+      "size_bytes": 702708,
+      "checksum_sha256": "bf91f9d81f2ffdca66f4597630198da342b2a9b206a60f5ce000974afebc61d5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bartmann, Frechen, 1959"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003790",
+  "slug": "josika-julia-konrad",
+  "title": {
+    "canonical": "Konrád",
+    "hu": "Konrád"
+  },
+  "author": {
+    "canonical": "Jósika Júlia"
+  },
+  "aliases": [],
+  "author_dates": "1813-1893",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU17910",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17910.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Lauffer",
+      "publication_year": "1872",
+      "volumes": null,
+      "path": "text/eltec/hun/HU17910.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17910.xml",
+      "size_bytes": 117447,
+      "checksum_sha256": "92167b8a18f442bc5e683b818ff41f4d4f389518fa5eff4731607842bb87379c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lauffer, Pest, 1872"
+    }
+  ]
+}

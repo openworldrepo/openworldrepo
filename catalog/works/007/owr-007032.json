@@ -1,0 +1,47 @@
+{
+  "id": "owr-007032",
+  "slug": "johann-wolfgang-goethe-gotter-helden-und-wieland",
+  "title": {
+    "canonical": "Götter, Helden und Wieland",
+    "de": "Götter, Helden und Wieland"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-goetter-helden-und-wieland",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-goetter-helden-und-wieland.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-goetter-helden-und-wieland.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-goetter-helden-und-wieland.xml",
+      "size_bytes": 42981,
+      "checksum_sha256": "10efb4e4158de302f4a3928682169dbe3b67eeffe8c9d5daec35a8b0f2f0783d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Götter, Helden und Wieland. Eine Farce. In: Goethe. Berliner Ausgabe. Band 5. Berlin und Weimar: Aufbau-Verlag 1964, S. 182–195."
+    }
+  ]
+}

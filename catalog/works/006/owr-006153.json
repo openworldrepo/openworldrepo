@@ -1,0 +1,46 @@
+{
+  "id": "owr-006153",
+  "slug": "pierre-de-marivaux-la-double-inconstance",
+  "title": {
+    "canonical": "La Double Inconstance",
+    "fr": "La Double Inconstance"
+  },
+  "author": {
+    "canonical": "Pierre de Marivaux"
+  },
+  "aliases": [],
+  "author_dates": "1688-1763",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.marivaux-double-inconstance",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-double-inconstance.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/marivaux-double-inconstance.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-double-inconstance.xml",
+      "size_bytes": 268413,
+      "checksum_sha256": "eed97477d2c762db81d4b956b41d163cf0d2a4f4d463db7ab72f9ba8a555f098",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

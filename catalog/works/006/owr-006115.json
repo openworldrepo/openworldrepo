@@ -1,0 +1,46 @@
+{
+  "id": "owr-006115",
+  "slug": "gabriel-liquier-mon-futur",
+  "title": {
+    "canonical": "Mon Futur",
+    "fr": "Mon Futur"
+  },
+  "author": {
+    "canonical": "Gabriel Liquier"
+  },
+  "aliases": [],
+  "author_dates": "1843-1887",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.liquier-mon-futur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/liquier-mon-futur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/liquier-mon-futur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/liquier-mon-futur.xml",
+      "size_bytes": 9945,
+      "checksum_sha256": "38cc5501d1654e0ae1ac8ffbd527f46efec41420b660687f3d4c365a5d7e5f95",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005376",
+  "slug": "chevalier-le-cartel-de-guillot",
+  "title": {
+    "canonical": "Le Cartel de Guillot",
+    "fr": "Le Cartel de Guillot"
+  },
+  "author": {
+    "canonical": "Chevalier"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.chevalier-cartel-de-guillot",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chevalier-cartel-de-guillot.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/chevalier-cartel-de-guillot.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chevalier-cartel-de-guillot.xml",
+      "size_bytes": 76899,
+      "checksum_sha256": "0d1f432bc01427d2864646524067c40807428e71ea6de9a2ef0b27d9c2a7fac2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

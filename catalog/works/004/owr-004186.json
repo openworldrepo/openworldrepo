@@ -1,0 +1,47 @@
+{
+  "id": "owr-004186",
+  "slug": "radu-rosetti-pacatele-sulgeriului",
+  "title": {
+    "canonical": "Păcatele Sulgeriului",
+    "ro": "Păcatele Sulgeriului"
+  },
+  "author": {
+    "canonical": "Radu Rosetti"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM057",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM057.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Imprimeriile Independenţa",
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM057.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM057.xml",
+      "size_bytes": 445293,
+      "checksum_sha256": "d2ed1bc763cdcce1a54c14b6f1ae0ec156faa3cf2c1f5f48334ceccad94ddfab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imprimeriile Independenţa, Bucharest, 1912"
+    }
+  ]
+}

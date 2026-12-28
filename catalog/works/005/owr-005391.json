@@ -1,0 +1,46 @@
+{
+  "id": "owr-005391",
+  "slug": "charles-colle-les-accidents-ou-les-abbes-comedie",
+  "title": {
+    "canonical": "Les Accidents ou Les Abbés, Comédie.",
+    "fr": "Les Accidents ou Les Abbés, Comédie."
+  },
+  "author": {
+    "canonical": "Charles Collé"
+  },
+  "aliases": [],
+  "author_dates": "1709-1783",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.colle-accidents",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/colle-accidents.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/colle-accidents.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/colle-accidents.xml",
+      "size_bytes": 107532,
+      "checksum_sha256": "0545ef5fb10180ac6c1e18cd2c734a126fe508da473b212c79b954d7151708a1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

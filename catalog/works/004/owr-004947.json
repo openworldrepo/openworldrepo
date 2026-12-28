@@ -1,0 +1,46 @@
+{
+  "id": "owr-004947",
+  "slug": "dorvigny-la-comedie-a-l-impromptu",
+  "title": {
+    "canonical": "La Comédie à l'Impromptu",
+    "fr": "La Comédie à l'Impromptu"
+  },
+  "author": {
+    "canonical": "Dorvigny"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.archambault-comedie-a-l-impromptu",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/archambault-comedie-a-l-impromptu.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/archambault-comedie-a-l-impromptu.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/archambault-comedie-a-l-impromptu.xml",
+      "size_bytes": 101877,
+      "checksum_sha256": "37e67ba2d1aff22af129d4f5105d4c0a676589f977295853f3248e2756e8f629",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

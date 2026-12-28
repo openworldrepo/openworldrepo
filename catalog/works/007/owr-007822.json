@@ -1,0 +1,49 @@
+{
+  "id": "owr-007822",
+  "slug": "yakov-knyazhnin-olga",
+  "title": {
+    "canonical": "Olga",
+    "ru": "Ольга",
+    "en": "Olga"
+  },
+  "author": {
+    "canonical": "Yakov Knyazhnin",
+    "ru": "Яков Борисович Княжнин"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.knyazhnin-olga",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-olga.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/knyazhnin-olga.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-olga.xml",
+      "size_bytes": 193227,
+      "checksum_sha256": "0635c557697707b54fd0f7e1394f4a13e31322a2a1aaa667905006406388c085",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Княжнин Я.Б. Избранные произведения. Л.: Советский писатель, 1961. С. 117–182. (Библиотека поэта; Большая серия)."
+    }
+  ]
+}

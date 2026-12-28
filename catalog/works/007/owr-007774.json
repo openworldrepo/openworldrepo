@@ -1,0 +1,52 @@
+{
+  "id": "owr-007774",
+  "slug": "anton-chekhov-the-night-before-the-trial",
+  "title": {
+    "canonical": "The Night Before the Trial",
+    "ru": "Ночь перед судом",
+    "en": "The Night Before the Trial"
+  },
+  "author": {
+    "canonical": "Anton Chekhov",
+    "ru": "Антон Павлович Чехов",
+    "tr": "Anton Çehov"
+  },
+  "aliases": [
+    "Noch pered sudom"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.chekhov-noch-pered-sudom",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-noch-pered-sudom.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/chekhov-noch-pered-sudom.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-noch-pered-sudom.xml",
+      "size_bytes": 33733,
+      "checksum_sha256": "46cc6f1f0e7e8e56b3c98e6ae7530aad279b999522f9f08f11002bc990544b1f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. П. Чехов. Полное собрание сочинений и писем в 30-ти томах. Сочинения. Том 12. М., \"Наука\", 1986."
+    }
+  ]
+}

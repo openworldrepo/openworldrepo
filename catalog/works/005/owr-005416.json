@@ -1,0 +1,46 @@
+{
+  "id": "owr-005416",
+  "slug": "pierre-corneille-medee-1682",
+  "title": {
+    "canonical": "Médée (1682)",
+    "fr": "Médée (1682)"
+  },
+  "author": {
+    "canonical": "Pierre Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1606-1684",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillep-medee",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-medee.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillep-medee.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-medee.xml",
+      "size_bytes": 190037,
+      "checksum_sha256": "f4820f7abfd343c378429b227da3f76635cdbb642e75e9949cadbd382993f109",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

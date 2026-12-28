@@ -1,0 +1,46 @@
+{
+  "id": "owr-006736",
+  "slug": "jean-joseph-vade-l-impromptu-du-coeur",
+  "title": {
+    "canonical": "L'Impromptu du Coeur",
+    "fr": "L'Impromptu du Coeur"
+  },
+  "author": {
+    "canonical": "Jean-Joseph Vadé"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.vade-impromptu-du-coeur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vade-impromptu-du-coeur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/vade-impromptu-du-coeur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vade-impromptu-du-coeur.xml",
+      "size_bytes": 75041,
+      "checksum_sha256": "db9d866ea242ca3ece6f4831391b66771ff2e08eed0f4a227e6beddfd0cc4a5b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

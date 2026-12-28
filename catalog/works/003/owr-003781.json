@@ -1,0 +1,47 @@
+{
+  "id": "owr-003781",
+  "slug": "lovik-karoly-az-arany-polgar-regeny",
+  "title": {
+    "canonical": "Az arany polgár : Regény",
+    "hu": "Az arany polgár : Regény"
+  },
+  "author": {
+    "canonical": "Lovik Károly"
+  },
+  "aliases": [],
+  "author_dates": "1874-1915",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16600",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16600.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Légrády",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/hun/HU16600.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16600.xml",
+      "size_bytes": 275401,
+      "checksum_sha256": "b44919df3d71728f828403a679669c601d0ba520aa6b5193d98dea9e0f8d52dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Légrády, Budapest"
+    }
+  ]
+}

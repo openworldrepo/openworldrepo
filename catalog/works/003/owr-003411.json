@@ -1,0 +1,47 @@
+{
+  "id": "owr-003411",
+  "slug": "louise-aston-lydia",
+  "title": {
+    "canonical": "Lydia",
+    "de": "Lydia"
+  },
+  "author": {
+    "canonical": "Louise Aston"
+  },
+  "aliases": [],
+  "author_dates": "1814-1871",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU010",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU010.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Emil Baensch",
+      "publication_year": "1848",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU010.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU010.xml",
+      "size_bytes": 413402,
+      "checksum_sha256": "79f00c0ecdc0e854ea00be9f97511642f84e0ab8d979dfe979d21456aa29ce8c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Emil Baensch, Magdeburg, 1848"
+    }
+  ]
+}

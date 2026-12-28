@@ -1,0 +1,47 @@
+{
+  "id": "owr-003999",
+  "slug": "henryk-sienkiewicz-ogniem-i-mieczem",
+  "title": {
+    "canonical": "Ogniem i mieczem",
+    "pl": "Ogniem i mieczem"
+  },
+  "author": {
+    "canonical": "Henryk Sienkiewicz"
+  },
+  "aliases": [],
+  "author_dates": "1846-1916",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POL0070_sienkiewicz_ogniem-i-mieczem",
+      "upstream_version": "95fe196",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-pol/blob/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0070_sienkiewicz_ogniem-i-mieczem.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": "Warszawa: Słowo",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/eltec/pol/POL0070_sienkiewicz_ogniem-i-mieczem.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-pol/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0070_sienkiewicz_ogniem-i-mieczem.xml",
+      "size_bytes": 1745944,
+      "checksum_sha256": "5a81a0803aaa5ceb30ebe4467da8b1e8f761dcd44561551a6d733dc7d3302d37",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Warszawa: Słowo, 1884"
+    }
+  ]
+}

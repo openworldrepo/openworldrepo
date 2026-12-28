@@ -1,0 +1,50 @@
+{
+  "id": "owr-007942",
+  "slug": "aleksey-tolstoy-the-death-of-ivan-the-terrible",
+  "title": {
+    "canonical": "The Death of Ivan the Terrible",
+    "ru": "Смерть Иоанна Грозного",
+    "en": "The Death of Ivan the Terrible"
+  },
+  "author": {
+    "canonical": "Aleksey Tolstoy",
+    "ru": "Алексей Константинович Толстой"
+  },
+  "aliases": [
+    "Smert Ioanna Groznogo"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.tolstoy-smert-ioanna-groznogo",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-smert-ioanna-groznogo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/tolstoy-smert-ioanna-groznogo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-smert-ioanna-groznogo.xml",
+      "size_bytes": 376086,
+      "checksum_sha256": "655c8fd9149cb6b4f2b9d5d1147ea1ad7b47f8c55bb8ca8001508848eddb2fcc",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

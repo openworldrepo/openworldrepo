@@ -1,0 +1,47 @@
+{
+  "id": "owr-007551",
+  "slug": "frank-wedekind-der-marquis-von-keith",
+  "title": {
+    "canonical": "Der Marquis von Keith",
+    "de": "Der Marquis von Keith"
+  },
+  "author": {
+    "canonical": "Frank Wedekind"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wedekind-der-marquis-von-keith",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-der-marquis-von-keith.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wedekind-der-marquis-von-keith.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-der-marquis-von-keith.xml",
+      "size_bytes": 278872,
+      "checksum_sha256": "a7814c7f12f34a8f3f57af43128476a1c6e3fdbb423be2ae0d95d2e66b699df5",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Frank Wedekind: Werke in drei Bänden. Herausgegeben und eingeleitet von Manfred Hahn, Berlin und Weimar: Aufbau, 1969."
+    }
+  ]
+}

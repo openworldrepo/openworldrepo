@@ -1,0 +1,46 @@
+{
+  "id": "owr-006411",
+  "slug": "alexis-piron-l-ecole-des-peres",
+  "title": {
+    "canonical": "L'Ecole des Pères",
+    "fr": "L'Ecole des Pères"
+  },
+  "author": {
+    "canonical": "Alexis Piron"
+  },
+  "aliases": [],
+  "author_dates": "1689-1773",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.piron-ecole-peres",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/piron-ecole-peres.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/piron-ecole-peres.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/piron-ecole-peres.xml",
+      "size_bytes": 303466,
+      "checksum_sha256": "8b8743c42e89669d20d9de64d7e9c4176158a5555bffa7555018ce243e9c8b52",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

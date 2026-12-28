@@ -1,0 +1,54 @@
+{
+  "id": "owr-002322",
+  "slug": "faxian-record-of-the-buddhist-kingdoms",
+  "title": {
+    "canonical": "Record of the Buddhist Kingdoms",
+    "en": "Record of the Buddhist Kingdoms",
+    "lzh": "佛國記"
+  },
+  "author": {
+    "canonical": "Faxian"
+  },
+  "aliases": [
+    "Foguo Ji"
+  ],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0136",
+      "upstream_version": "6d44707",
+      "upstream_url": "https://github.com/kanripo/KR2k0136/tree/6d44707d8c74e33c59d1837d9b95a840a659bffc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR2k0136",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0136/6d44707d8c74e33c59d1837d9b95a840a659bffc",
+      "size_bytes": 49084,
+      "checksum_sha256": "617cca1300040deed35332f3baf7d831401ac48b749d9afcf796ffaea71d0ec6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0136_000.txt",
+        "KR2k0136_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

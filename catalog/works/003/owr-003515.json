@@ -1,0 +1,46 @@
+{
+  "id": "owr-003515",
+  "slug": "charles-kingsley-yeast-a-problem",
+  "title": {
+    "canonical": "Yeast: A Problem"
+  },
+  "author": {
+    "canonical": "Charles Kingsley"
+  },
+  "aliases": [],
+  "author_dates": "1819-1875",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18510_Kingsley",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18510_Kingsley.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: John W. Parker",
+      "publication_year": "1851",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18510_Kingsley.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18510_Kingsley.xml",
+      "size_bytes": 603971,
+      "checksum_sha256": "e2cfbb66991bece3578a46a9b9a1bdb3b5471acd696fe3976827dfd65835a8a7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: John W. Parker, 1851"
+    }
+  ]
+}

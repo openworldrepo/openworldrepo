@@ -1,0 +1,47 @@
+{
+  "id": "owr-004243",
+  "slug": "fran-jaklic-ljudska-osveta",
+  "title": {
+    "canonical": "Ljudska osveta",
+    "sl": "Ljudska osveta"
+  },
+  "author": {
+    "canonical": "Fran Jaklič"
+  },
+  "aliases": [],
+  "author_dates": "1868-1937",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00126",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00126.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00126.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00126.xml",
+      "size_bytes": 223250,
+      "checksum_sha256": "d55cf9f9d9bb9bd48da80b11a75233e6497a5a3b4a3fbc22e7f0419b55a2783f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1892"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006929",
+  "slug": "ferruccio-busoni-turandot",
+  "title": {
+    "canonical": "Turandot",
+    "de": "Turandot"
+  },
+  "author": {
+    "canonical": "Ferruccio Busoni"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.busoni-turandot",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/busoni-turandot.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/busoni-turandot.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/busoni-turandot.xml",
+      "size_bytes": 72535,
+      "checksum_sha256": "18395fdc2aafeeb651979dc933349dfd3f662573987a5c048063d904ba35b406",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ferruccio Busoni: Turandot. Eine chinesische Fabel nach Gozzi in zwei Akten, Wiesbaden: Breitkopf & Härtel, 1946."
+    }
+  ]
+}

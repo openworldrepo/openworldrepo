@@ -1,0 +1,47 @@
+{
+  "id": "owr-003789",
+  "slug": "josika-julia-az-elet-eselyei-regeny",
+  "title": {
+    "canonical": "Az élet esélyei: Regény",
+    "hu": "Az élet esélyei: Regény"
+  },
+  "author": {
+    "canonical": "Jósika Júlia"
+  },
+  "aliases": [],
+  "author_dates": "1813-1893",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU17873",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17873.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Lauffer",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/eltec/hun/HU17873.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17873.xml",
+      "size_bytes": 266448,
+      "checksum_sha256": "8632fc7e52f81c3e247f97089c81a5cb0bef08cbcd63e275e03d4ef98a1aee7f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lauffer, Pest, 1864"
+    }
+  ]
+}

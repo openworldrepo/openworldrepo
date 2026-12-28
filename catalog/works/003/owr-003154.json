@@ -1,0 +1,50 @@
+{
+  "id": "owr-003154",
+  "slug": "new-testament-epistle-to-the-hebrews",
+  "title": {
+    "canonical": "Epistle to the Hebrews",
+    "en": "Epistle to the Hebrews",
+    "gez": "መልእክተ፡ ጳውሎስ፡ ኀበ፡ ሰብአ፡ ዕብራውያን"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [
+    "Malʾǝkta Ṗāwlos ḫaba sabʾa ʿǝbrāwuyan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT3524Epistle",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3524Epistle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT3524Epistle.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3524Epistle.xml",
+      "size_bytes": 104669,
+      "checksum_sha256": "f51b0b47f9f7d3067161a2d1e6374ee829832155228754db57d32bb3e33165dc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

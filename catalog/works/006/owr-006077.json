@@ -1,0 +1,46 @@
+{
+  "id": "owr-006077",
+  "slug": "abbe-lebardin-au-clair-de-la-lune-historiette-en-un-acte-a-l-usage-des-colleges",
+  "title": {
+    "canonical": "Au Clair de la Lune Historiette en un Acte à l'Usage des Collèges, Petits-Séminaires, Sociétés de Persévérance, Etc. Prix : 75 Centimes.",
+    "fr": "Au Clair de la Lune Historiette en un Acte à l'Usage des Collèges, Petits-Séminaires, Sociétés de Persévérance, Etc. Prix : 75 Centimes."
+  },
+  "author": {
+    "canonical": "Abbé Lebardin"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.lebardin-au-clair-de-la-lune",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/lebardin-au-clair-de-la-lune.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/lebardin-au-clair-de-la-lune.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/lebardin-au-clair-de-la-lune.xml",
+      "size_bytes": 43597,
+      "checksum_sha256": "6b176f94d16f4c94666b9e85af18c4c09ad32d7486cc140e06073ba508f22c3d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

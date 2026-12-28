@@ -1,0 +1,46 @@
+{
+  "id": "owr-005588",
+  "slug": "dancourt-l-opera-de-village",
+  "title": {
+    "canonical": "L'Opéra de Village",
+    "fr": "L'Opéra de Village"
+  },
+  "author": {
+    "canonical": "Dancourt"
+  },
+  "aliases": [],
+  "author_dates": "1661-1725",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dancourt-opera-de-village",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-opera-de-village.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dancourt-opera-de-village.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-opera-de-village.xml",
+      "size_bytes": 85986,
+      "checksum_sha256": "355099825ad102a6cd6486dc7ea38b17451c799e1eef7157d868700e96223095",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

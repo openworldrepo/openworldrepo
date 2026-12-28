@@ -1,0 +1,47 @@
+{
+  "id": "owr-007404",
+  "slug": "paul-scheerbart-das-gift",
+  "title": {
+    "canonical": "Das Gift",
+    "de": "Das Gift"
+  },
+  "author": {
+    "canonical": "Paul Scheerbart"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.scheerbart-das-gift",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/scheerbart-das-gift.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/scheerbart-das-gift.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/scheerbart-das-gift.xml",
+      "size_bytes": 19134,
+      "checksum_sha256": "10c27d65dda1288e6c09c43add4f18feed019053e0d457f1469e213866a3b536",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Scheerbart: Das Gift. Eine Mondschein-Komödie. Herausgegeben von Mechthild Rausch. Band 1: Revolutionäre Theater-Bibliothek. München: edition text + kritik 1977, S. 209–214."
+    }
+  ]
+}

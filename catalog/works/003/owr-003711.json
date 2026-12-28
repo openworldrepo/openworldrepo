@@ -1,0 +1,47 @@
+{
+  "id": "owr-003711",
+  "slug": "kemeny-zsigmond-ozvegy-es-leanya",
+  "title": {
+    "canonical": "Özvegy és leánya",
+    "hu": "Özvegy és leánya"
+  },
+  "author": {
+    "canonical": "Kemény Zsigmond"
+  },
+  "aliases": [],
+  "author_dates": "1814-1875",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00730",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00730.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Európa",
+      "publication_year": "2000",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00730.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00730.xml",
+      "size_bytes": 847948,
+      "checksum_sha256": "647c010d0bf645cd24cfe2dedca2af0cd4b019175aadd9b8de376830b5f142bf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Európa, Budapest, 2000"
+    }
+  ]
+}

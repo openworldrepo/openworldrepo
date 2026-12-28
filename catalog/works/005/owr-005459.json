@@ -1,0 +1,46 @@
+{
+  "id": "owr-005459",
+  "slug": "thomas-corneille-les-illustres-ennemis",
+  "title": {
+    "canonical": "Les Illustres Ennemis",
+    "fr": "Les Illustres Ennemis"
+  },
+  "author": {
+    "canonical": "Thomas Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1625-1709",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillet-illustres-ennemis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-illustres-ennemis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillet-illustres-ennemis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-illustres-ennemis.xml",
+      "size_bytes": 262991,
+      "checksum_sha256": "332924cd9457a4642c947ab99bdf8727779fb3b2b04628a1657e383d895e7661",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

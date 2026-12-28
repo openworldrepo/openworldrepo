@@ -1,0 +1,47 @@
+{
+  "id": "owr-003714",
+  "slug": "mikes-kelemen-torokorszagi-levelek-valogatas",
+  "title": {
+    "canonical": "Törökországi levelek : Válogatás",
+    "hu": "Törökországi levelek : Válogatás"
+  },
+  "author": {
+    "canonical": "Mikes Kelemen"
+  },
+  "aliases": [],
+  "author_dates": "1690-1761",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00879",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00879.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Interpopulart",
+      "publication_year": "1995",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00879.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00879.xml",
+      "size_bytes": 101683,
+      "checksum_sha256": "03910c2074af0f3bfb41be98e5f0bda7c2ceab5b4ada6da28ead0bb9be6180e1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Interpopulart, Szentendre, 1995"
+    }
+  ]
+}

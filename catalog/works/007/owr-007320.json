@@ -1,0 +1,47 @@
+{
+  "id": "owr-007320",
+  "slug": "salomon-hermann-von-mosenthal-das-goldene-kreuz",
+  "title": {
+    "canonical": "Das goldene Kreuz",
+    "de": "Das goldene Kreuz"
+  },
+  "author": {
+    "canonical": "Salomon Hermann von Mosenthal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.mosenthal-das-goldene-kreuz",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/mosenthal-das-goldene-kreuz.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/mosenthal-das-goldene-kreuz.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/mosenthal-das-goldene-kreuz.xml",
+      "size_bytes": 135329,
+      "checksum_sha256": "61d2ea423e2fe45596c4dcba1308ff450d0d56bc3742ee3073d3aa8c6502cc46",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ignaz Brüll: Das goldene Kreuz. Oper in zwei Aufzügen, nach dem Französischen von H.S. von Mosenthal, hg. v. Georg Richard Kruse, Leipzig: Reclam, [o. J.]."
+    }
+  ]
+}

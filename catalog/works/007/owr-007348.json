@@ -1,0 +1,47 @@
+{
+  "id": "owr-007348",
+  "slug": "ernst-elias-niebergall-datterich",
+  "title": {
+    "canonical": "Datterich",
+    "de": "Datterich"
+  },
+  "author": {
+    "canonical": "Ernst Elias Niebergall"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.niebergall-datterich",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/niebergall-datterich.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/niebergall-datterich.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/niebergall-datterich.xml",
+      "size_bytes": 229188,
+      "checksum_sha256": "0a665598a31551f40809d2e22b5fc701aaebd609c06895d6d7f7570893413012",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst Elias Niebergall: Datterich. Herausgegeben von Volker Klotz, Berlin: Walter de Gruyter & Co., 1963."
+    }
+  ]
+}

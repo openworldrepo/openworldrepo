@@ -1,0 +1,65 @@
+{
+  "id": "owr-003257",
+  "slug": "new-testament-i-corinthians-bohairic",
+  "title": {
+    "canonical": "I Corinthians (Bohairic)",
+    "en": "I Corinthians (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.07-i-corinthians",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/07-i-corinthians",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 791508,
+      "checksum_sha256": "ee99c36fb51d8c998804d9df06d41b20909d513abc9a83d2c13e2b0c70238dd2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "07_I_Corinthians_01.xml",
+        "07_I_Corinthians_02.xml",
+        "07_I_Corinthians_03.xml",
+        "07_I_Corinthians_04.xml",
+        "07_I_Corinthians_05.xml",
+        "07_I_Corinthians_06.xml",
+        "07_I_Corinthians_07.xml",
+        "07_I_Corinthians_08.xml",
+        "07_I_Corinthians_09.xml",
+        "07_I_Corinthians_10.xml",
+        "07_I_Corinthians_11.xml",
+        "07_I_Corinthians_12.xml",
+        "07_I_Corinthians_13.xml",
+        "07_I_Corinthians_14.xml",
+        "07_I_Corinthians_15.xml",
+        "07_I_Corinthians_16.xml"
+      ]
+    }
+  ]
+}

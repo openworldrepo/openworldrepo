@@ -1,0 +1,47 @@
+{
+  "id": "owr-004024",
+  "slug": "narcyza-zmichowska-ksiazka-pamiatek",
+  "title": {
+    "canonical": "Książka pamiątek",
+    "pl": "Książka pamiątek"
+  },
+  "author": {
+    "canonical": "Narcyza Żmichowska"
+  },
+  "aliases": [],
+  "author_dates": "1819-1876",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POL0095_zmichowska_ksiazka-pamiatek",
+      "upstream_version": "95fe196",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-pol/blob/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0095_zmichowska_ksiazka-pamiatek.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": "s.n.",
+      "publication_year": "1848",
+      "volumes": null,
+      "path": "text/eltec/pol/POL0095_zmichowska_ksiazka-pamiatek.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-pol/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0095_zmichowska_ksiazka-pamiatek.xml",
+      "size_bytes": 483219,
+      "checksum_sha256": "51e7304e40a2a1e38a47e6ff7c69f2e3a52890bd861a57704a1d78e3c70cc67b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "s.n., 1848"
+    }
+  ]
+}

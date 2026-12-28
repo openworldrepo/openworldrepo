@@ -1,0 +1,46 @@
+{
+  "id": "owr-003502",
+  "slug": "frances-milton-trollope-the-life-and-adventures-of-michael-armstrong",
+  "title": {
+    "canonical": "The Life and Adventures of Michael Armstrong"
+  },
+  "author": {
+    "canonical": "Frances Milton Trollope"
+  },
+  "aliases": [],
+  "author_dates": "1780-1863",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18400_Trollope",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18400_Trollope.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Henry Colburn, Great Marlborough Street",
+      "publication_year": "1840",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18400_Trollope.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18400_Trollope.xml",
+      "size_bytes": 1241288,
+      "checksum_sha256": "0e89d04a44985280402ea5f8af0f796cac562f548d61bbeaf720923cd58243d5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Henry Colburn, Great Marlborough Street, 1840"
+    }
+  ]
+}

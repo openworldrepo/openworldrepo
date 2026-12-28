@@ -1,0 +1,46 @@
+{
+  "id": "owr-006630",
+  "slug": "germain-francois-poulain-de-saint-foix-la-cabale",
+  "title": {
+    "canonical": "La Cabale",
+    "fr": "La Cabale"
+  },
+  "author": {
+    "canonical": "Germain-François Poulain de Saint-Foix"
+  },
+  "aliases": [],
+  "author_dates": "1698-1776",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.saint-foix-cabale",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/saint-foix-cabale.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/saint-foix-cabale.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/saint-foix-cabale.xml",
+      "size_bytes": 86653,
+      "checksum_sha256": "fd1dc0de83e392f6c410e6e03e9e3d49438166956686dee7e93539f7d6b85deb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

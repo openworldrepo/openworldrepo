@@ -1,0 +1,47 @@
+{
+  "id": "owr-003650",
+  "slug": "octave-mirbeau-la-marechale",
+  "title": {
+    "canonical": "La Maréchale",
+    "fr": "La Maréchale"
+  },
+  "author": {
+    "canonical": "Octave Mirbeau"
+  },
+  "aliases": [],
+  "author_dates": "1848-1917",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA02802_Mirbeau",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02802_Mirbeau.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA02802_Mirbeau.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02802_Mirbeau.xml",
+      "size_bytes": 394882,
+      "checksum_sha256": "57c24cba4ed7cae37005ccdb800173b107d29f11892e0d0d6ac5a4636737f117",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1883"
+    }
+  ]
+}

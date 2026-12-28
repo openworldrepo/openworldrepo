@@ -1,0 +1,46 @@
+{
+  "id": "owr-004886",
+  "slug": "jean-aicard-smilis",
+  "title": {
+    "canonical": "Smilis",
+    "fr": "Smilis"
+  },
+  "author": {
+    "canonical": "Jean Aicard"
+  },
+  "aliases": [],
+  "author_dates": "1848-1921",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.aicard-smilis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/aicard-smilis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/aicard-smilis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/aicard-smilis.xml",
+      "size_bytes": 233949,
+      "checksum_sha256": "daaca8ef51000b0d8dd95f432be2872b9e6777072f79d2ca2a5cf9a8b9ca065c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005948",
+  "slug": "charles-jean-francois-henault-le-temple-des-chimeres",
+  "title": {
+    "canonical": "Le Temple des Chimères",
+    "fr": "Le Temple des Chimères"
+  },
+  "author": {
+    "canonical": "Charles-Jean-François Hénault"
+  },
+  "aliases": [],
+  "author_dates": "1685-1770",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.henault-temple-des-chimeres",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/henault-temple-des-chimeres.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/henault-temple-des-chimeres.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/henault-temple-des-chimeres.xml",
+      "size_bytes": 24063,
+      "checksum_sha256": "9067e87585c51092f938c2a3c9df2079fa5bacbba4928bf9fa8d3e6b73ddf622",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

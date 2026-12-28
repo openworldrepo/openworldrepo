@@ -1,0 +1,47 @@
+{
+  "id": "owr-007473",
+  "slug": "christoph-bernhard-schucking-elisabeth",
+  "title": {
+    "canonical": "Elisabeth",
+    "de": "Elisabeth"
+  },
+  "author": {
+    "canonical": "Christoph Bernhard Schücking"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schuecking-elisabeth",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schuecking-elisabeth.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schuecking-elisabeth.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schuecking-elisabeth.xml",
+      "size_bytes": 89806,
+      "checksum_sha256": "f7c634e8872c04c0782d9db9e3118ee2b9aab9ff7fda367d10181303a9c00be0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "C. B. Schücking: Elisabeth. Ein Trauerspiel in fünf Aufzügen. 1777. (S. 1–77.)"
+    }
+  ]
+}

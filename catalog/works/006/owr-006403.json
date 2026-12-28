@@ -1,0 +1,46 @@
+{
+  "id": "owr-006403",
+  "slug": "p-g-le-carnaval-du-baron-de-papaver",
+  "title": {
+    "canonical": "Le Carnaval du Baron de Papaver",
+    "fr": "Le Carnaval du Baron de Papaver"
+  },
+  "author": {
+    "canonical": "P. G."
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.pg-carnaval-du-baron",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pg-carnaval-du-baron.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/pg-carnaval-du-baron.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pg-carnaval-du-baron.xml",
+      "size_bytes": 47519,
+      "checksum_sha256": "fc58db6a2020a5dacc2f3dc41684e2a1c9cdfbb733a7910dfe9fc4403b95f5ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

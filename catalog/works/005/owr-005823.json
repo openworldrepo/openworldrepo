@@ -1,0 +1,46 @@
+{
+  "id": "owr-005823",
+  "slug": "charles-georges-thomas-garnier-brunon",
+  "title": {
+    "canonical": "Brunon",
+    "fr": "Brunon"
+  },
+  "author": {
+    "canonical": "Charles-Georges-Thomas Garnier"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.garniert-brunon",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/garniert-brunon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/garniert-brunon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/garniert-brunon.xml",
+      "size_bytes": 66192,
+      "checksum_sha256": "a8a1b8b8dd471d581d892db1afea6916f00d7c8a537f65bc0214dd9c2cef4d2e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

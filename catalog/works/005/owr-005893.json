@@ -1,0 +1,46 @@
+{
+  "id": "owr-005893",
+  "slug": "eugene-gonnet-juliette-ou-la-danseuse",
+  "title": {
+    "canonical": "Juliette ou La Danseuse",
+    "fr": "Juliette ou La Danseuse"
+  },
+  "author": {
+    "canonical": "Eugène Gonnet"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.gonnet-juliette-ou-la-danseuse",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gonnet-juliette-ou-la-danseuse.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/gonnet-juliette-ou-la-danseuse.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gonnet-juliette-ou-la-danseuse.xml",
+      "size_bytes": 32359,
+      "checksum_sha256": "2a820e330b06824994db0dc8aa5712616cd5af8042f4dd7f7a22b529f0ffe173",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

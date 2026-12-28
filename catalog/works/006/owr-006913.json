@@ -1,0 +1,47 @@
+{
+  "id": "owr-006913",
+  "slug": "joachim-wilhelm-von-brawe-der-freygeist",
+  "title": {
+    "canonical": "Der Freygeist",
+    "de": "Der Freygeist"
+  },
+  "author": {
+    "canonical": "Joachim Wilhelm von Brawe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.brawe-der-freygeist",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brawe-der-freygeist.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/brawe-der-freygeist.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brawe-der-freygeist.xml",
+      "size_bytes": 201801,
+      "checksum_sha256": "57adc8526f086753ff51494049d9d5cd5a6be549d015b1f1e2cc7a89a193a427",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Joachim Wilhelm von Brawe: Der Freygeist, ein Trauerspiel in Prosa und fünf Aufzügen. In: Trauerspiele des Herrn Joachim Wilhelm von Brawe. Berlin: Winter 1768, S. 109–248."
+    }
+  ]
+}

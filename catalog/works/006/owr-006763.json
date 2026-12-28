@@ -1,0 +1,46 @@
+{
+  "id": "owr-006763",
+  "slug": "claude-deschamps-de-villiers-le-festin-de-pierre",
+  "title": {
+    "canonical": "Le Festin de Pierre",
+    "fr": "Le Festin de Pierre"
+  },
+  "author": {
+    "canonical": "Claude Deschamps de Villiers"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.villiers-festin-de-pierre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/villiers-festin-de-pierre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/villiers-festin-de-pierre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/villiers-festin-de-pierre.xml",
+      "size_bytes": 245707,
+      "checksum_sha256": "80201195cd2a88cc0c68798fc01f9dbcd115929dee7cbc4ba2341bf1310ec80d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

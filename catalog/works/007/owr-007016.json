@@ -1,0 +1,47 @@
+{
+  "id": "owr-007016",
+  "slug": "reinhard-goering-seeschlacht",
+  "title": {
+    "canonical": "Seeschlacht",
+    "de": "Seeschlacht"
+  },
+  "author": {
+    "canonical": "Reinhard Goering"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goering-seeschlacht",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goering-seeschlacht.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goering-seeschlacht.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goering-seeschlacht.xml",
+      "size_bytes": 165136,
+      "checksum_sha256": "72439e0d8bf04c9e3c9ca49947aec17d2c114b1bceff52b38f50ad6d6377b15e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Reinhard Goering: Seeschlacht. Tragödie. Sechste bis neunte Auflage. Berlin: S. Fischer 1918. (S. 3–130.)"
+    }
+  ]
+}

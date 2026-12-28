@@ -1,0 +1,47 @@
+{
+  "id": "owr-007208",
+  "slug": "heinrich-von-kleist-die-hermannsschlacht",
+  "title": {
+    "canonical": "Die Hermannsschlacht",
+    "de": "Die Hermannsschlacht"
+  },
+  "author": {
+    "canonical": "Heinrich von Kleist"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kleist-die-hermannsschlacht",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-die-hermannsschlacht.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kleist-die-hermannsschlacht.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-die-hermannsschlacht.xml",
+      "size_bytes": 327751,
+      "checksum_sha256": "112e8bdd548eb7b7e1420cdc1476168f10d5a5e3f29b144799f1ee0ede2770d0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich von Kleist: Die Hermannsschlacht. Ein Drama. In: Werke und Briefe in vier Bänden. Herausgegeben von Siegfried Streller in Zusammenarbeit mit Peter Goldammer und Wolfgang Barthel, Anita Golz, Rudolf Loch. Band 2. Berlin und Weimar: Aufbau-Verlag 1978, S. 239–349."
+    }
+  ]
+}

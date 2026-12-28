@@ -1,0 +1,57 @@
+{
+  "id": "owr-002399",
+  "slug": "xin-qiji-song-lyrics-of-xin-qiji",
+  "title": {
+    "canonical": "Song Lyrics of Xin Qiji",
+    "en": "Song Lyrics of Xin Qiji",
+    "lzh": "稼軒詞"
+  },
+  "author": {
+    "canonical": "Xin Qiji"
+  },
+  "aliases": [
+    "Jiaxuan Ci"
+  ],
+  "author_dates": null,
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0040",
+      "upstream_version": "0acd286",
+      "upstream_url": "https://github.com/kanripo/KR4j0040/tree/0acd2865543ad0d224eda9c546026608152bea9f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR4j0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0040/0acd2865543ad0d224eda9c546026608152bea9f",
+      "size_bytes": 167020,
+      "checksum_sha256": "35b8beeea8817828c19d979523e2f54c6168eb0eb4b9db8de78075e005658ef3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0040_000.txt",
+        "KR4j0040_001.txt",
+        "KR4j0040_002.txt",
+        "KR4j0040_003.txt",
+        "KR4j0040_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-007950",
+  "slug": "ivan-turgenev-a-month-in-the-country",
+  "title": {
+    "canonical": "A Month in the Country",
+    "ru": "Месяц в деревне",
+    "en": "A Month in the Country"
+  },
+  "author": {
+    "canonical": "Ivan Turgenev",
+    "ru": "Иван Сергеевич Тургенев"
+  },
+  "aliases": [
+    "Mesyats v derevne"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.turgenev-mesjats-v-derevne",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-mesjats-v-derevne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/turgenev-mesjats-v-derevne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-mesjats-v-derevne.xml",
+      "size_bytes": 513160,
+      "checksum_sha256": "84a38c12d85fe8e83e39ed1a0ee572079bc09ede665115a1b061b17a8c664e8b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Тургенев И.С. Месяц в деревне // И.С. Тургенев. Полное собрание сочинений и писем в тридцати томах. М.: Наука, 1978. Т. 2. С. 285—398."
+    }
+  ]
+}

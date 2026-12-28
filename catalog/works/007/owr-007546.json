@@ -1,0 +1,47 @@
+{
+  "id": "owr-007546",
+  "slug": "richard-wagner-tristan-und-isolde",
+  "title": {
+    "canonical": "Tristan und Isolde",
+    "de": "Tristan und Isolde"
+  },
+  "author": {
+    "canonical": "Richard Wagner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wagner-tristan-und-isolde",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-tristan-und-isolde.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wagner-tristan-und-isolde.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-tristan-und-isolde.xml",
+      "size_bytes": 167517,
+      "checksum_sha256": "430716e8820311b1d21bd987f7a1c87bbe71802310482a12bf30c2957488f12e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Wagner: Die Musikdramen. Mit einem Vorwort von Joachim Kaiser, Hamburg: Hoffmann und Campe, 1971."
+    }
+  ]
+}

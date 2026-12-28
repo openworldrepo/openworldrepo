@@ -1,0 +1,46 @@
+{
+  "id": "owr-006339",
+  "slug": "alfred-de-musset-la-nuit-venitienne",
+  "title": {
+    "canonical": "La Nuit Vénitienne",
+    "fr": "La Nuit Vénitienne"
+  },
+  "author": {
+    "canonical": "Alfred de Musset"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.musset-nuit-venitienne",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/musset-nuit-venitienne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/musset-nuit-venitienne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/musset-nuit-venitienne.xml",
+      "size_bytes": 88245,
+      "checksum_sha256": "7f276d9efce4db7a9c4d53f6eb24cfc707b737de49514d6c151f630e6867a86f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

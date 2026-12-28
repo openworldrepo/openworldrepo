@@ -1,0 +1,47 @@
+{
+  "id": "owr-007590",
+  "slug": "anton-wildgans-armut",
+  "title": {
+    "canonical": "Armut",
+    "de": "Armut"
+  },
+  "author": {
+    "canonical": "Anton Wildgans"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wildgans-armut",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildgans-armut.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wildgans-armut.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildgans-armut.xml",
+      "size_bytes": 216471,
+      "checksum_sha256": "c65f767f43c71e77e4db9b93f6f877f15c84530af1d8d20ac217cea063904a17",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Dichtung aus Österreich. Anthologie in drei Bänden und einem Ergänzungsband, herausgegeben von Prof. Dr. Heinz Kindermann u.a., Wien und München: Österreichischer Bundesverlag für Unterricht, Wissenschaft und Kunst, 1966."
+    }
+  ]
+}

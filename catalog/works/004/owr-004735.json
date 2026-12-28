@@ -1,0 +1,47 @@
+{
+  "id": "owr-004735",
+  "slug": "pedro-calderon-de-la-barca-el-lirio-y-el-azucena",
+  "title": {
+    "canonical": "El lirio y el azucena",
+    "es": "El lirio y el azucena"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-lirio-y-la-azucena",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-lirio-y-la-azucena.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-lirio-y-la-azucena.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-lirio-y-la-azucena.xml",
+      "size_bytes": 168239,
+      "checksum_sha256": "bd9686e025822dd5a2f7d0ed3b71d5d6feda5844f17e410192a1c55210e7102c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de V. Roncero, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 2007. 978-3-937734-47-7"
+    }
+  ]
+}

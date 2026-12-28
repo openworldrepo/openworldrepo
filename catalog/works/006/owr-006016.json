@@ -1,0 +1,46 @@
+{
+  "id": "owr-006016",
+  "slug": "jean-de-la-fontaine-climene",
+  "title": {
+    "canonical": "Climène",
+    "fr": "Climène"
+  },
+  "author": {
+    "canonical": "Jean de La Fontaine"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-fontaine-climene",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-fontaine-climene.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-fontaine-climene.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-fontaine-climene.xml",
+      "size_bytes": 92656,
+      "checksum_sha256": "3f9ceea65e8d4ce2d1cc20cadd3cf92c1d46dd0d6b88b5f3467b01be14acbe08",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

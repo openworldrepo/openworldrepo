@@ -1,0 +1,46 @@
+{
+  "id": "owr-006757",
+  "slug": "p-ludow-vige-othello",
+  "title": {
+    "canonical": "Othello",
+    "fr": "Othello"
+  },
+  "author": {
+    "canonical": "P. Ludow Vigé"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.vige-othello",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vige-othello.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/vige-othello.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vige-othello.xml",
+      "size_bytes": 19311,
+      "checksum_sha256": "aff8011b8064cf929471a3137cb20edea16dbc5a545b825d06b9ad2a7ec9fd04",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

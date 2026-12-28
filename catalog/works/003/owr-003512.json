@@ -1,0 +1,46 @@
+{
+  "id": "owr-003512",
+  "slug": "elizabeth-cleghorn-gaskell-mary-barton-a-tale-of-manchester-life",
+  "title": {
+    "canonical": "Mary Barton: A Tale of Manchester Life"
+  },
+  "author": {
+    "canonical": "Elizabeth Cleghorn Gaskell"
+  },
+  "aliases": [],
+  "author_dates": "1810-1865",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18482_Gaskell",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18482_Gaskell.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Chapman and Hall",
+      "publication_year": "1848",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18482_Gaskell.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18482_Gaskell.xml",
+      "size_bytes": 963940,
+      "checksum_sha256": "ca56f3a914dcd922394ad0beb91ae6806013e65f1423672285b30feb6d15de4b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Chapman and Hall, 1848"
+    }
+  ]
+}

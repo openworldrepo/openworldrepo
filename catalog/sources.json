@@ -46,5 +46,89 @@
     "license_status": "per_item",
     "status": "active",
     "notes": "Each file states its own licence: CC BY-SA 3.0, CC BY-SA 4.0 or MIT."
+  },
+  {
+    "id": "kanripo",
+    "name": "Kanripo: Kanseki Repository",
+    "url": "https://www.kanripo.org",
+    "repository": "https://github.com/kanripo",
+    "version": null,
+    "content_type": "text",
+    "license": "CC-BY-SA-4.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Chinese classics, a repository for each. Licence as stated on the website of the archive. Only texts after old prints and public collections; its Buddhist texts are left out, because they come from an archive that does not allow commercial use."
+  },
+  {
+    "id": "esukhia",
+    "name": "Esukhia: Derge Kangyur",
+    "url": "https://github.com/Esukhia/derge-kangyur",
+    "repository": "https://github.com/Esukhia/derge-kangyur",
+    "version": "a582cf4",
+    "content_type": "text",
+    "license": "Public domain",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "The Tibetan Buddhist canon after the printing blocks of Derge. Public domain as stated in its README."
+  },
+  {
+    "id": "syriac",
+    "name": "Digital Syriac Corpus",
+    "url": "https://syriaccorpus.org",
+    "repository": "https://github.com/srophe/syriac-corpus",
+    "version": "833adc1",
+    "content_type": "text",
+    "license": "CC-BY-4.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Texts after prints of 1964 or later are only linked."
+  },
+  {
+    "id": "betamasaheft",
+    "name": "Beta maṣāḥǝft",
+    "url": "https://betamasaheft.eu",
+    "repository": "https://github.com/BetaMasaheft/Works",
+    "version": "9e0507e",
+    "content_type": "text",
+    "license": "CC-BY-SA-4.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Works of Ethiopia and Eritrea in Geʿez. Only records that hold a longer text."
+  },
+  {
+    "id": "coptic",
+    "name": "Coptic Scriptorium",
+    "url": "https://copticscriptorium.org",
+    "repository": "https://github.com/CopticScriptorium/corpora",
+    "version": "6fb5145",
+    "content_type": "text",
+    "license": null,
+    "license_status": "per_item",
+    "status": "active",
+    "notes": "Each file states its own licence: CC BY 4.0, CC BY-SA 3.0 or CC BY-SA 4.0. Files without a licence statement are left out."
+  },
+  {
+    "id": "eltec",
+    "name": "European Literary Text Collection (ELTeC)",
+    "url": "https://www.distant-reading.net/eltec/",
+    "repository": "https://github.com/COST-ELTeC",
+    "version": null,
+    "content_type": "text",
+    "license": "CC-BY-4.0",
+    "license_status": "verified",
+    "status": "active",
+    "notes": "Novels of 1840 to 1920, a repository for each language. The texts are in the public domain, the encoding is under CC BY 4.0."
+  },
+  {
+    "id": "dracor",
+    "name": "DraCor: Drama Corpora Project",
+    "url": "https://dracor.org",
+    "repository": "https://github.com/dracor-org",
+    "version": null,
+    "content_type": "text",
+    "license": null,
+    "license_status": "per_item",
+    "status": "active",
+    "notes": "Plays, a repository for each corpus. Each file states its own licence. The French corpus and Shakespeare do not allow commercial use. Plays without an open licence are left out."
   }
 ]

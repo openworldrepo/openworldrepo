@@ -1,0 +1,47 @@
+{
+  "id": "owr-007170",
+  "slug": "arno-holz-ignorabimus",
+  "title": {
+    "canonical": "Ignorabimus",
+    "de": "Ignorabimus"
+  },
+  "author": {
+    "canonical": "Arno Holz"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.holz-ignorabimus",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/holz-ignorabimus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/holz-ignorabimus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/holz-ignorabimus.xml",
+      "size_bytes": 1293648,
+      "checksum_sha256": "838417776c66234df630ff450b1f3ccc53abfc838731e2a561d1e16f441cae96",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arno Holz: Werke. Neuwied und Berlin: Luchterhand, 1961."
+    }
+  ]
+}

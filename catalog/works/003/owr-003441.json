@@ -1,0 +1,47 @@
+{
+  "id": "owr-003441",
+  "slug": "eugenie-marlitt-goldelse",
+  "title": {
+    "canonical": "Goldelse",
+    "de": "Goldelse"
+  },
+  "author": {
+    "canonical": "Eugenie Marlitt"
+  },
+  "aliases": [],
+  "author_dates": "1825-1887",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU040",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU040.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Verlag von Ernst Keil’s Nachfolger G.m.b.H.",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU040.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU040.xml",
+      "size_bytes": 810414,
+      "checksum_sha256": "7b81dc82fcaa2e9dc49a25820d09b4c1d07ee902610b689d88df831ae0a9738c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Verlag von Ernst Keil’s Nachfolger G.m.b.H., Leipzig, 1900"
+    }
+  ]
+}

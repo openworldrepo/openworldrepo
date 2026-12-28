@@ -1,0 +1,47 @@
+{
+  "id": "owr-003492",
+  "slug": "arthur-schnitzler-casanovas-heimfahrt",
+  "title": {
+    "canonical": "Casanovas Heimfahrt",
+    "de": "Casanovas Heimfahrt"
+  },
+  "author": {
+    "canonical": "Arthur Schnitzler"
+  },
+  "aliases": [],
+  "author_dates": "1862-1931",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU091",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU091.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "S. Fischer Verlag",
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU091.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU091.xml",
+      "size_bytes": 275429,
+      "checksum_sha256": "a5b06fcc68c594e1a18787b23f18369f2a400fe89fa07390e4a0eb8a81ea8f20",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Fischer Verlag, Frankfurt a.M., 1961"
+    }
+  ]
+}

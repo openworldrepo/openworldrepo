@@ -1,0 +1,47 @@
+{
+  "id": "owr-007679",
+  "slug": "mattias-maria-bartolommei-amore-opera-a-caso",
+  "title": {
+    "canonical": "Amore opera a caso",
+    "it": "Amore opera a caso"
+  },
+  "author": {
+    "canonical": "Mattias Maria Bartolommei"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.bartolommei-amore-opera-a-caso",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/bartolommei-amore-opera-a-caso.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/bartolommei-amore-opera-a-caso.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/bartolommei-amore-opera-a-caso.xml",
+      "size_bytes": 257502,
+      "checksum_sha256": "f5edf6e760cdfb65a5972f031f8fc47fb55a0e611c2c35f2cafd6d9a7e12b082",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bartolommei, Mattias Maria: Amore opera a caso. Firenze: All'Insegna della Stella, 1668"
+    }
+  ]
+}

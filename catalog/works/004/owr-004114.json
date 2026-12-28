@@ -1,0 +1,47 @@
+{
+  "id": "owr-004114",
+  "slug": "augusto-sarmento-providencia",
+  "title": {
+    "canonical": "Providência",
+    "pt": "Providência"
+  },
+  "author": {
+    "canonical": "Augusto Sarmento"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0085_AugSar_Providencia",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0085_AugSar_Providencia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Imprensa da universidade",
+      "publication_year": "1863",
+      "volumes": null,
+      "path": "text/eltec/por/POR0085_AugSar_Providencia.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0085_AugSar_Providencia.xml",
+      "size_bytes": 457620,
+      "checksum_sha256": "b308d82fd9832955c911fea67ff46552d7429c105a6da0802c16f3219c500436",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imprensa da universidade, Coimbra, 1863"
+    }
+  ]
+}

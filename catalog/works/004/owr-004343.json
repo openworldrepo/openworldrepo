@@ -1,0 +1,47 @@
+{
+  "id": "owr-004343",
+  "slug": "ramon-ortega-y-frias-cervantes-novela-original",
+  "title": {
+    "canonical": "Cervantes: Novela original",
+    "es": "Cervantes: Novela original"
+  },
+  "author": {
+    "canonical": "Ramón Ortega y Frías"
+  },
+  "aliases": [],
+  "author_dates": "1825-1883",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA1014_OrtegaYFrias_Cervantes",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1014_OrtegaYFrias_Cervantes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Mariano C. y Gómez",
+      "publication_year": "1859",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA1014_OrtegaYFrias_Cervantes.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1014_OrtegaYFrias_Cervantes.xml",
+      "size_bytes": 2027241,
+      "checksum_sha256": "5bf449df93f0687ba7accbeacc11fb84513812458ce93828c22f065f75d1110f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Mariano C. y Gómez, Madrid, 1859"
+    }
+  ]
+}

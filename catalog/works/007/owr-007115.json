@@ -1,0 +1,47 @@
+{
+  "id": "owr-007115",
+  "slug": "gerhart-hauptmann-die-ratten",
+  "title": {
+    "canonical": "Die Ratten",
+    "de": "Die Ratten"
+  },
+  "author": {
+    "canonical": "Gerhart Hauptmann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hauptmann-die-ratten",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-die-ratten.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hauptmann-die-ratten.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-die-ratten.xml",
+      "size_bytes": 332423,
+      "checksum_sha256": "b3b4a5a005f7cf3d2208a4ca494d796d1261a3d813d71c1e6b38057d5d7b7102",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gerhart Hauptmann: Sämtliche Werke. Hrsg. von Hans-Egon Hass. Band 3: Dramen. Berlin: Propyläen Verlag, 1971."
+    }
+  ]
+}

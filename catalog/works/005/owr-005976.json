@@ -1,0 +1,46 @@
+{
+  "id": "owr-005976",
+  "slug": "clovis-hugues-une-nuit-de-moliere",
+  "title": {
+    "canonical": "Une Nuit de Molière",
+    "fr": "Une Nuit de Molière"
+  },
+  "author": {
+    "canonical": "Clovis Hugues"
+  },
+  "aliases": [],
+  "author_dates": "1851-1907",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.hugues-nuit-moliere",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/hugues-nuit-moliere.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/hugues-nuit-moliere.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/hugues-nuit-moliere.xml",
+      "size_bytes": 39250,
+      "checksum_sha256": "ec8c6ea0a91c24567d79d97ecfae52e07a6a74c1a57426972c9a2d72c9a4b30d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

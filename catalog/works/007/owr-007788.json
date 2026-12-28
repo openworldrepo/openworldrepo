@@ -1,0 +1,51 @@
+{
+  "id": "owr-007788",
+  "slug": "denis-fonvizin-the-choice-of-a-tutor",
+  "title": {
+    "canonical": "The Choice of a Tutor",
+    "ru": "Выбор гувернера",
+    "en": "The Choice of a Tutor"
+  },
+  "author": {
+    "canonical": "Denis Fonvizin",
+    "ru": "Денис Иванович Фонвизин"
+  },
+  "aliases": [
+    "Vybor guvernera"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.fonvizin-vybor-guvernera",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/fonvizin-vybor-guvernera.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/fonvizin-vybor-guvernera.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/fonvizin-vybor-guvernera.xml",
+      "size_bytes": 61531,
+      "checksum_sha256": "5bcaf00556f926bece612656fae2d201d15731ebe9189b0e9b2dbf4922d8b7eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Д.И. Фонвизин. Собрание сочинений в двух томах. М.; Л.: Гос. Изд-во Художественной Литературы, 1959. Т. 1, с. 187—203."
+    }
+  ]
+}

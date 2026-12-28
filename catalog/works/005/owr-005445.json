@@ -1,0 +1,46 @@
+{
+  "id": "owr-005445",
+  "slug": "thomas-corneille-bradamante",
+  "title": {
+    "canonical": "Bradamante",
+    "fr": "Bradamante"
+  },
+  "author": {
+    "canonical": "Thomas Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1625-1709",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillet-bradamante",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-bradamante.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillet-bradamante.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillet-bradamante.xml",
+      "size_bytes": 153012,
+      "checksum_sha256": "cc44d679574523569c5a2329a591db1c7338e7bbc2fb79348d914cb28fcb7ad0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

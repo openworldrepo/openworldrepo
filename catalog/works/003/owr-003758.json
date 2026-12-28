@@ -1,0 +1,47 @@
+{
+  "id": "owr-003758",
+  "slug": "kover-ilma-ket-vilag-kozt-regeny",
+  "title": {
+    "canonical": "Két világ közt : Regény",
+    "hu": "Két világ közt : Regény"
+  },
+  "author": {
+    "canonical": "Kövér Ilma"
+  },
+  "aliases": [],
+  "author_dates": "1862-1928",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU13462",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU13462.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Singer-Wolfner",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/eltec/hun/HU13462.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU13462.xml",
+      "size_bytes": 331677,
+      "checksum_sha256": "89f9cfcadaa342137f122d1f7beac41d822ee527db067fd72ee20b19b77578fc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Singer-Wolfner, Budapest, 1897"
+    }
+  ]
+}

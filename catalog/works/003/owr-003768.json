@@ -1,0 +1,47 @@
+{
+  "id": "owr-003768",
+  "slug": "vertesi-arnold-elore-regeny",
+  "title": {
+    "canonical": "Előre : Regény",
+    "hu": "Előre : Regény"
+  },
+  "author": {
+    "canonical": "Vértesi Arnold"
+  },
+  "aliases": [],
+  "author_dates": "1836-1911",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU14689",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14689.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Athenaeum",
+      "publication_year": "1900",
+      "volumes": null,
+      "path": "text/eltec/hun/HU14689.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14689.xml",
+      "size_bytes": 268926,
+      "checksum_sha256": "a119558be23c3688e11de4371a991ff53f0fccdca436170925012566b7e923cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenaeum, Budapest, 1900"
+    }
+  ]
+}

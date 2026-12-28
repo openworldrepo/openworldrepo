@@ -1,0 +1,51 @@
+{
+  "id": "owr-007854",
+  "slug": "nikolay-nekrasov-lomonosov-s-youth",
+  "title": {
+    "canonical": "Lomonosov's Youth",
+    "ru": "Юность Ломоносова",
+    "en": "Lomonosov's Youth"
+  },
+  "author": {
+    "canonical": "Nikolay Nekrasov",
+    "ru": "Николай Алексеевич Некрасов"
+  },
+  "aliases": [
+    "Yunost Lomonosova"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.nekrasov-junost-lomonosova",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/nekrasov-junost-lomonosova.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/nekrasov-junost-lomonosova.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/nekrasov-junost-lomonosova.xml",
+      "size_bytes": 36992,
+      "checksum_sha256": "f570afcbedfc3fcfcca4e92b7e9748b186525e6603bb904c7ba5412155d371b4",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Н.А. Некрасов. Полное собрание сочинений и писем в пятнадцати томах Художественные произведения. Тома 1-10 Том шестой. Драматические произведения 1840-1859 гг. Л., \"Наука\", 1983"
+    }
+  ]
+}

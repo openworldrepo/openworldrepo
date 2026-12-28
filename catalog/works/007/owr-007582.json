@@ -1,0 +1,47 @@
+{
+  "id": "owr-007582",
+  "slug": "christoph-martin-wieland-gesprache-im-elysium",
+  "title": {
+    "canonical": "Gespräche im Elysium",
+    "de": "Gespräche im Elysium"
+  },
+  "author": {
+    "canonical": "Christoph Martin Wieland"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wieland-gespraeche-im-elysium",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wieland-gespraeche-im-elysium.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wieland-gespraeche-im-elysium.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wieland-gespraeche-im-elysium.xml",
+      "size_bytes": 75705,
+      "checksum_sha256": "0d3547d3147f1de664fd0a5d5ca200ee0c28efa7198f8aa4a00ee6e537c6a7a8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christoph Martin Wieland: Gespräche im Elysium. In: C. M. Wielands Sämmtliche Werke. Fünf und zwanzigster Band. Leipzig: Göschen 1796, S. 279–331."
+    }
+  ]
+}

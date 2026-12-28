@@ -1,0 +1,46 @@
+{
+  "id": "owr-006608",
+  "slug": "claude-louis-michel-de-sacy-la-meprise",
+  "title": {
+    "canonical": "La Méprise",
+    "fr": "La Méprise"
+  },
+  "author": {
+    "canonical": "Claude-Louis-Michel de Sacy"
+  },
+  "aliases": [],
+  "author_dates": "1746-1794",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sacy-meprise",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-meprise.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sacy-meprise.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-meprise.xml",
+      "size_bytes": 30703,
+      "checksum_sha256": "0553dd4d91cfc67e2989eb43a3ba2839ed0f5d8a8de9b6589eda04c8f95954cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

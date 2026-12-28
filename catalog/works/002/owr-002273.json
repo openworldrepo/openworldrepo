@@ -1,0 +1,74 @@
+{
+  "id": "owr-002273",
+  "slug": "anonymous-book-of-odes-mao-version",
+  "title": {
+    "canonical": "Book of Odes, Mao version",
+    "en": "Book of Odes, Mao version",
+    "lzh": "毛詩",
+    "tr": "Şiirler Kitabı (Şi Ching)"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "Maoshi"
+  ],
+  "author_dates": null,
+  "author_century": -6,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0002",
+      "upstream_version": "16b132c",
+      "upstream_url": "https://github.com/kanripo/KR1c0002/tree/16b132cb4a5b72e92137a48380fc35668a5c0faa",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR1c0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0002/16b132cb4a5b72e92137a48380fc35668a5c0faa",
+      "size_bytes": 657719,
+      "checksum_sha256": "7527ecac929fccb00fc3328dcf5ce602107ceb40767ecf006b22c9aed310e1c3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0002_001.txt",
+        "KR1c0002_002.txt",
+        "KR1c0002_003.txt",
+        "KR1c0002_004.txt",
+        "KR1c0002_005.txt",
+        "KR1c0002_006.txt",
+        "KR1c0002_007.txt",
+        "KR1c0002_008.txt",
+        "KR1c0002_009.txt",
+        "KR1c0002_010.txt",
+        "KR1c0002_011.txt",
+        "KR1c0002_012.txt",
+        "KR1c0002_013.txt",
+        "KR1c0002_014.txt",
+        "KR1c0002_015.txt",
+        "KR1c0002_016.txt",
+        "KR1c0002_017.txt",
+        "KR1c0002_018.txt",
+        "KR1c0002_019.txt",
+        "KR1c0002_020.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

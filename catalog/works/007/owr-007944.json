@@ -1,0 +1,50 @@
+{
+  "id": "owr-007944",
+  "slug": "aleksey-tolstoy-tsar-fyodor-ivanovitch",
+  "title": {
+    "canonical": "Tsar Fyodor Ivanovitch",
+    "ru": "Царь Фёдор Иоаннович",
+    "en": "Tsar Fyodor Ivanovitch"
+  },
+  "author": {
+    "canonical": "Aleksey Tolstoy",
+    "ru": "Алексей Константинович Толстой"
+  },
+  "aliases": [
+    "Tsar Fedor Ioannovich"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.tolstoy-tsar-fedor-ioannovich",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-tsar-fedor-ioannovich.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/tolstoy-tsar-fedor-ioannovich.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-tsar-fedor-ioannovich.xml",
+      "size_bytes": 376200,
+      "checksum_sha256": "d729e2b2a9fce77b971ec3c9a53ec7b5742fa7a572893d28696fad233b25e5ad",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

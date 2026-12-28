@@ -1,0 +1,51 @@
+{
+  "id": "owr-007947",
+  "slug": "sergei-tretyakov-gas-masks",
+  "title": {
+    "canonical": "Gas Masks",
+    "ru": "Противогазы",
+    "en": "Gas Masks"
+  },
+  "author": {
+    "canonical": "Sergei Tretyakov",
+    "ru": "Сергей Михайлович Третьяков"
+  },
+  "aliases": [
+    "Protivogazy"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.tretyakov-protivogazy",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tretyakov-protivogazy.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/tretyakov-protivogazy.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tretyakov-protivogazy.xml",
+      "size_bytes": 123154,
+      "checksum_sha256": "05fb51fde2fe8e47a720ddad2a439c8f7646077c01fab0c07ea4a45b43389411",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "С. Третьяков: Противогазы: Мелодрама в 3-х действиях. ЛЕФ: Журнал Левого фронта искусств. – Москва; Петроград: Государственное издательство, 1923. – № 4. – С. 89–108."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006731",
+  "slug": "francois-tristan-l-hermite-le-parasite",
+  "title": {
+    "canonical": "Le Parasite",
+    "fr": "Le Parasite"
+  },
+  "author": {
+    "canonical": "François Tristan l'Hermite"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.tristan-parasite",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/tristan-parasite.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/tristan-parasite.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/tristan-parasite.xml",
+      "size_bytes": 262674,
+      "checksum_sha256": "75586a4638be877e2d3a2eb1fc49c4aa07a835293870f5a8d82627769032b1e1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

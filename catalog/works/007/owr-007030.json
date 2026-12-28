@@ -1,0 +1,49 @@
+{
+  "id": "owr-007030",
+  "slug": "johann-wolfgang-goethe-faust",
+  "title": {
+    "canonical": "Faust",
+    "de": "Faust",
+    "tr": "Faust",
+    "en": "Faust, Part One"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-faust-eine-tragoedie",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-faust-eine-tragoedie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-faust-eine-tragoedie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-faust-eine-tragoedie.xml",
+      "size_bytes": 398727,
+      "checksum_sha256": "0ed7b258f4a4494c06f629be4d75595e1642f9ebf52a387e75b074313bf37f73",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Faust. Eine Tragödie. In: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band III: Dramatische Dichtungen. Erster Band. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz. Vierte Auflage. Hamburg: Wegner 1959, S. 7–145."
+    }
+  ]
+}

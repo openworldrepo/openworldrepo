@@ -1,0 +1,47 @@
+{
+  "id": "owr-004223",
+  "slug": "vasile-e-moldovan-dusmanie-roman",
+  "title": {
+    "canonical": "Dușmănie. Roman",
+    "ro": "Dușmănie. Roman"
+  },
+  "author": {
+    "canonical": "Vasile E. Moldovan"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM094",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM094.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Tipografia, societate pe acțiuni",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM094.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM094.xml",
+      "size_bytes": 112521,
+      "checksum_sha256": "2520b718dad6c03a21f5570c442157440515163ca2791fd7c86990048c7a6002",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tipografia, societate pe acțiuni, Sibiu, 1903"
+    }
+  ]
+}

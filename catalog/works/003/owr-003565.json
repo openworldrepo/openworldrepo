@@ -1,0 +1,46 @@
+{
+  "id": "owr-003565",
+  "slug": "mona-caird-the-daughters-of-danaus",
+  "title": {
+    "canonical": "The Daughters of Danaus"
+  },
+  "author": {
+    "canonical": "Mona Caird"
+  },
+  "aliases": [],
+  "author_dates": "1854-1932",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18941_Caird",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18941_Caird.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Bliss, Sands, and Foster",
+      "publication_year": "1894",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18941_Caird.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18941_Caird.xml",
+      "size_bytes": 1044544,
+      "checksum_sha256": "27c6ce68269a9e30d129478986872cc4e56dd526f5bd7cd31b0ee896233a7997",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bliss, Sands, and Foster, London, 1894"
+    }
+  ]
+}

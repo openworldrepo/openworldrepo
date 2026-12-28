@@ -1,0 +1,53 @@
+{
+  "id": "owr-007799",
+  "slug": "maxim-gorky-the-lower-depths",
+  "title": {
+    "canonical": "The Lower Depths",
+    "ru": "На дне",
+    "en": "The Lower Depths",
+    "tr": "Ayaktakımı Arasında"
+  },
+  "author": {
+    "canonical": "Maxim Gorky",
+    "ru": "Максим Горький",
+    "tr": "Maksim Gorki"
+  },
+  "aliases": [
+    "Na dne"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gorky-na-dne",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gorky-na-dne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gorky-na-dne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gorky-na-dne.xml",
+      "size_bytes": 315622,
+      "checksum_sha256": "bffcb312598b1b98761d25cafa965e3d3cd630b6cc811877d2f65e031d43f4d8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "М. Горький. Рассказы. Очерки. Воспоминания. Пьесы. \"Библиотека Всемирной литературы\", М.: Художественная литература, 1975."
+    }
+  ]
+}

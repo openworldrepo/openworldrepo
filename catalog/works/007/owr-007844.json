@@ -1,0 +1,51 @@
+{
+  "id": "owr-007844",
+  "slug": "vasily-maykov-agriope",
+  "title": {
+    "canonical": "Agriope",
+    "ru": "Агриопа",
+    "en": "Agriope"
+  },
+  "author": {
+    "canonical": "Vasily Maykov",
+    "ru": "Василий Иванович Майков"
+  },
+  "aliases": [
+    "Agriopa"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.majkov-agriopa",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/majkov-agriopa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/majkov-agriopa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/majkov-agriopa.xml",
+      "size_bytes": 159785,
+      "checksum_sha256": "8455b28f76829e32cf2a01584a0fcb2abe2a1bacff78dbe83647484af350c283",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "В.И. Майков. Избранные произведения. М.; Л.: Советский писатель, 1966. С. 331—382. (Библиотека поэта; Второе издание)."
+    }
+  ]
+}

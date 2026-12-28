@@ -1,0 +1,71 @@
+{
+  "id": "owr-003277",
+  "slug": "new-testament-revelation-bohairic",
+  "title": {
+    "canonical": "Revelation (Bohairic)",
+    "en": "Revelation (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.27-revelation",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/27-revelation",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 970475,
+      "checksum_sha256": "beb897cdacd1f9ff7581ba0d9ab7d1406b3f9ce73a8883f4964d6c572c7b4ac7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "27_Revelation_01.xml",
+        "27_Revelation_02.xml",
+        "27_Revelation_03.xml",
+        "27_Revelation_04.xml",
+        "27_Revelation_05.xml",
+        "27_Revelation_06.xml",
+        "27_Revelation_07.xml",
+        "27_Revelation_08.xml",
+        "27_Revelation_09.xml",
+        "27_Revelation_10.xml",
+        "27_Revelation_11.xml",
+        "27_Revelation_12.xml",
+        "27_Revelation_13.xml",
+        "27_Revelation_14.xml",
+        "27_Revelation_15.xml",
+        "27_Revelation_16.xml",
+        "27_Revelation_17.xml",
+        "27_Revelation_18.xml",
+        "27_Revelation_19.xml",
+        "27_Revelation_20.xml",
+        "27_Revelation_21.xml",
+        "27_Revelation_22.xml"
+      ]
+    }
+  ]
+}

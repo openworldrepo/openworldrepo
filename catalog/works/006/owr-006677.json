@@ -1,0 +1,46 @@
+{
+  "id": "owr-006677",
+  "slug": "georges-de-scudery-la-comedie-des-comediens",
+  "title": {
+    "canonical": "La Comédie des Comédiens",
+    "fr": "La Comédie des Comédiens"
+  },
+  "author": {
+    "canonical": "Georges de Scudery"
+  },
+  "aliases": [],
+  "author_dates": "1601-1667",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.scudery-comedie-des-comediens",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scudery-comedie-des-comediens.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/scudery-comedie-des-comediens.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scudery-comedie-des-comediens.xml",
+      "size_bytes": 55083,
+      "checksum_sha256": "97f3e16889613769812f5c41462d66def456a8b4d85ded23a2fef7c1f5b096e8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

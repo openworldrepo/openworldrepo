@@ -1,0 +1,46 @@
+{
+  "id": "owr-005735",
+  "slug": "jean-gilbert-durval-agarite",
+  "title": {
+    "canonical": "Agarite",
+    "fr": "Agarite"
+  },
+  "author": {
+    "canonical": "Jean-Gilbert Durval"
+  },
+  "aliases": [],
+  "author_dates": "2003-2004",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.durval-agarite",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/durval-agarite.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/durval-agarite.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/durval-agarite.xml",
+      "size_bytes": 215357,
+      "checksum_sha256": "57eab63ade5399afe55c919abdd0c0f2f4428a98f0fbc9e89826181c64672eab",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-002747",
+  "slug": "anonymous-the-apocryphal-acts-of-the-apostles-history-of-mar-matthew-and-mar",
+  "title": {
+    "canonical": "The Apocryphal Acts of the Apostles: History of Mar Matthew and Mar Andrew, Blessed Apostles",
+    "en": "The Apocryphal Acts of the Apostles: History of Mar Matthew and Mar Andrew, Blessed Apostles",
+    "syr": "ܬܫܥܝܬܗ ܕܡܪܝ ܡܬܝ ܘܕܡܪܝ ܐܢܕܪܐܝܣ ܫ̈ܠܝܚܐ ܛ̈ܘܒܢܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-335",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/335.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Williams and Norgate",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/syriac/335.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/335.xml",
+      "size_bytes": 54144,
+      "checksum_sha256": "43ed94ea84b1d4b10a624bd34251a99171e4781c7907783c61693ee2723d63d3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apocryphal Acts of the Apostles"
+    }
+  ]
+}

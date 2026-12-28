@@ -1,0 +1,48 @@
+{
+  "id": "owr-008121",
+  "slug": "people",
+  "title": {
+    "canonical": "People",
+    "yi": "מענטשן",
+    "en": "People"
+  },
+  "author": {
+    "canonical": "שלום עליכם"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "yi",
+  "languages": [
+    "yi"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "yidracor.sholem-aleichem-mentshn",
+      "upstream_version": "4b115fe",
+      "upstream_url": "https://github.com/dracor-org/yidracor/blob/4b115fe06346310562757da400b2e2377b86526e/tei/sholem-aleichem-mentshn.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "yi",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/yi/sholem-aleichem-mentshn.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/yidracor/4b115fe06346310562757da400b2e2377b86526e/tei/sholem-aleichem-mentshn.xml",
+      "size_bytes": 105166,
+      "checksum_sha256": "59b2ccfb2abcd85a49d01d2dc1b64216d74c6793daa317a54573e63b124af19e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "שלום עליכם אַלע װערק פֿון שלום עליכם, באַנד XIII IKUF 1952. (ז. 79-101.)"
+    }
+  ]
+}

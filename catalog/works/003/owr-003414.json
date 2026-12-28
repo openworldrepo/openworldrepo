@@ -1,0 +1,47 @@
+{
+  "id": "owr-003414",
+  "slug": "berthold-auerbach-barfussele",
+  "title": {
+    "canonical": "Barfüßele",
+    "de": "Barfüßele"
+  },
+  "author": {
+    "canonical": "Berthold Auerbach"
+  },
+  "aliases": [],
+  "author_dates": "1812-1882",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU013",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU013.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Cotta",
+      "publication_year": "1857",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU013.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU013.xml",
+      "size_bytes": 471299,
+      "checksum_sha256": "d68c084c9a7fe0fb1b03969bb5ea24439703081f148b2a3fe37a66e89812eef3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cotta, Stuttgart und Augsburg, 1857"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-007428",
+  "slug": "friedrich-schiller-die-rauber",
+  "title": {
+    "canonical": "Die Räuber",
+    "de": "Die Räuber",
+    "tr": "Haydutlar",
+    "en": "The Robbers"
+  },
+  "author": {
+    "canonical": "Friedrich Schiller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schiller-die-raeuber",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-die-raeuber.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schiller-die-raeuber.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-die-raeuber.xml",
+      "size_bytes": 430339,
+      "checksum_sha256": "2b9be142b7e901abb4e5829725bacb342fe9f6cdd348939e87bab46c12a8c528",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Schiller: Die Räuber. Ein Schauspiel. In: ders.: Sämtliche Werke. Auf Grund der Originaldrucke herausgegeben von Gerhard Fricke und Herbert G. Göpfert in Verbindung mit Herbert Stubenrauch. Erster Band: Gedichte. Dramen I. 3. Auflage. München: Hanser 1962, S. 481–618."
+    }
+  ]
+}

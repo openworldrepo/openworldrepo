@@ -1,0 +1,47 @@
+{
+  "id": "owr-007021",
+  "slug": "johann-wolfgang-goethe-der-triumph-der-empfindsamkeit",
+  "title": {
+    "canonical": "Der Triumph der Empfindsamkeit",
+    "de": "Der Triumph der Empfindsamkeit"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-der-triumph-der-empfindsamkeit",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-der-triumph-der-empfindsamkeit.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-der-triumph-der-empfindsamkeit.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-der-triumph-der-empfindsamkeit.xml",
+      "size_bytes": 140081,
+      "checksum_sha256": "aa7574b6275ddd03c53260d9b55b495924442f724b80caa803e95f96cef54be0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff."
+    }
+  ]
+}

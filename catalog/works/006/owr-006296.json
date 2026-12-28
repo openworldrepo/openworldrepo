@@ -1,0 +1,46 @@
+{
+  "id": "owr-006296",
+  "slug": "mongin-les-promenades-de-paris",
+  "title": {
+    "canonical": "Les Promenades de Paris",
+    "fr": "Les Promenades de Paris"
+  },
+  "author": {
+    "canonical": "Mongin"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mongin-promenades-de-paris",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mongin-promenades-de-paris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mongin-promenades-de-paris.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mongin-promenades-de-paris.xml",
+      "size_bytes": 183691,
+      "checksum_sha256": "8816ff4c4e51d066a17dae63641dcfacd8c6a70e6157c40eb7908fbc3ee5d10a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

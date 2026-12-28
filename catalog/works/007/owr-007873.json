@@ -1,0 +1,52 @@
+{
+  "id": "owr-007873",
+  "slug": "alexander-ostrovsky-incompatibility-of-temper",
+  "title": {
+    "canonical": "Incompatibility of Temper",
+    "ru": "Не сошлись характерами!",
+    "en": "Incompatibility of Temper"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Ne soshlis kharakterami!"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-ne-soshlis-harakterami",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-soshlis-harakterami.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-ne-soshlis-harakterami.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-ne-soshlis-harakterami.xml",
+      "size_bytes": 128184,
+      "checksum_sha256": "4d24133a8b6dc9a7b924626189b0e8d69181f79b7e1f8cd2087d8d006b849817",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том II Пьесы 1856-1861 М., ГИХЛ, 1950 (lib.ru)"
+    }
+  ]
+}

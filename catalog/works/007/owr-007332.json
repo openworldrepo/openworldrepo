@@ -1,0 +1,47 @@
+{
+  "id": "owr-007332",
+  "slug": "johann-nestroy-das-haus-der-temperamente",
+  "title": {
+    "canonical": "Das Haus der Temperamente",
+    "de": "Das Haus der Temperamente"
+  },
+  "author": {
+    "canonical": "Johann Nestroy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.nestroy-das-haus-der-temperamente",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-das-haus-der-temperamente.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/nestroy-das-haus-der-temperamente.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-das-haus-der-temperamente.xml",
+      "size_bytes": 470975,
+      "checksum_sha256": "ac46bb8eab07860fa6db1993ab0d1293779a769c924226bbde50e922fc8e9df1",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Nestroy: Gesammelte Werke. Ausgabe in sechs Bänden, Wien: Verlag von Anton Schroll & Co., 1962."
+    }
+  ]
+}

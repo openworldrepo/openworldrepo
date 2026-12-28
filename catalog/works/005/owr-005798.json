@@ -1,0 +1,46 @@
+{
+  "id": "owr-005798",
+  "slug": "jean-pierre-claris-de-florian-le-bon-menage",
+  "title": {
+    "canonical": "Le Bon Ménage",
+    "fr": "Le Bon Ménage"
+  },
+  "author": {
+    "canonical": "Jean Pierre Claris de Florian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.florian-bon-menage",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/florian-bon-menage.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/florian-bon-menage.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/florian-bon-menage.xml",
+      "size_bytes": 81649,
+      "checksum_sha256": "3442498706241ddb91b953fcfb95084fb610ad1fde40a56c1d7ad67dccf7ddee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

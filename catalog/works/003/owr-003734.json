@@ -1,0 +1,47 @@
+{
+  "id": "owr-003734",
+  "slug": "gardonyi-geza-a-lampas-regeny",
+  "title": {
+    "canonical": "A lámpás : Regény",
+    "hu": "A lámpás : Regény"
+  },
+  "author": {
+    "canonical": "Gárdonyi Géza"
+  },
+  "aliases": [],
+  "author_dates": "1863-1922",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU06982",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU06982.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Irod. és Műv. Kiadó",
+      "publication_year": "1957",
+      "volumes": null,
+      "path": "text/eltec/hun/HU06982.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU06982.xml",
+      "size_bytes": 137841,
+      "checksum_sha256": "b15116a20f91906c681c9e0cf7e66fd427bc8baeb87fa41335d87f77d0dd6546",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Irod. és Műv. Kiadó, Bukarest, 1957"
+    }
+  ]
+}

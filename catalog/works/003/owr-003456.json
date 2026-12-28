@@ -1,0 +1,47 @@
+{
+  "id": "owr-003456",
+  "slug": "hermann-bahr-die-gute-schule",
+  "title": {
+    "canonical": "Die gute Schule",
+    "de": "Die gute Schule"
+  },
+  "author": {
+    "canonical": "Hermann Bahr"
+  },
+  "aliases": [],
+  "author_dates": "1836-1934",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU055",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU055.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Fischer",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU055.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU055.xml",
+      "size_bytes": 421615,
+      "checksum_sha256": "5904c2db481def644f11fca9d1409e1d350d818f1fab3fbc9014d85146bab398",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Fischer, Berlin, 1898"
+    }
+  ]
+}

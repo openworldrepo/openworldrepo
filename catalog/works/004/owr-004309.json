@@ -1,0 +1,47 @@
+{
+  "id": "owr-004309",
+  "slug": "zofka-kveder-njeno-zivljenje",
+  "title": {
+    "canonical": "Njeno življenje",
+    "sl": "Njeno življenje"
+  },
+  "author": {
+    "canonical": "Zofka Kveder"
+  },
+  "aliases": [],
+  "author_dates": "1878-1926",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV10015",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10015.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV10015.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10015.xml",
+      "size_bytes": 389890,
+      "checksum_sha256": "70a293a41349e857789e051477348342aba4ef6dba3e77ba8f5e4bc3c1d6c9d8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1914"
+    }
+  ]
+}

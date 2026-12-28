@@ -1,0 +1,47 @@
+{
+  "id": "owr-007436",
+  "slug": "johann-friedrich-schink-der-neue-doktor-faust",
+  "title": {
+    "canonical": "Der neue Doktor Faust",
+    "de": "Der neue Doktor Faust"
+  },
+  "author": {
+    "canonical": "Johann Friedrich Schink"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schink-der-neue-doktor-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schink-der-neue-doktor-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schink-der-neue-doktor-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schink-der-neue-doktor-faust.xml",
+      "size_bytes": 68577,
+      "checksum_sha256": "36f660ef90456f5cb27f908418b9883674c033c2631a8a702b79f979fb3b37a2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Friedrich Schink: Der neue Doktor Faust, eine Plaisanterie mit Gesang, in zwei Aufzügen. In: Zum Behuf des Teutschen Teaters. Erster Beitrag. Graz: Widmanstätter 1782, S. 301–337."
+    }
+  ]
+}

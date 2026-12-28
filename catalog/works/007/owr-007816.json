@@ -1,0 +1,51 @@
+{
+  "id": "owr-007816",
+  "slug": "nikolai-khmelnitsky-castles-in-the-air",
+  "title": {
+    "canonical": "Castles in the Air",
+    "ru": "Воздушные замки",
+    "en": "Castles in the Air"
+  },
+  "author": {
+    "canonical": "Nikolai Khmelnitsky",
+    "ru": "Николай Иванович Хмельницкий"
+  },
+  "aliases": [
+    "Vozdushnye zamki"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.khmelnitsky-vozdushnye-zamki",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-vozdushnye-zamki.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/khmelnitsky-vozdushnye-zamki.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-vozdushnye-zamki.xml",
+      "size_bytes": 95986,
+      "checksum_sha256": "b70b821fbb7093293c024cee9cf36a3438b17ca3e5c0015ef178791d77b90e0e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Стихотворная комедия конца XVIII - начала XI в. Вступительная статья, подготовка текста и примечания М. О. Янковского Серия \"Библиотека поэта\". Большая серия. Второе издание. М.-Л., \"Советский писатель\", 1964"
+    }
+  ]
+}

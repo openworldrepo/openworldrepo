@@ -1,0 +1,47 @@
+{
+  "id": "owr-003757",
+  "slug": "beothy-laszlo-ket-leany-es-egy-legeny-regeny",
+  "title": {
+    "canonical": "Két leány és egy legény : Regény",
+    "hu": "Két leány és egy legény : Regény"
+  },
+  "author": {
+    "canonical": "Beöthy László"
+  },
+  "aliases": [],
+  "author_dates": "1826-1857",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU13445",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU13445.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Singer-Wolfner",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/eltec/hun/HU13445.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU13445.xml",
+      "size_bytes": 262105,
+      "checksum_sha256": "ba7230e4f52f00efad516f4861bb80d841692aa4d7af6c677ab5bc1843db5645",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Singer-Wolfner, Budapest, 1905"
+    }
+  ]
+}

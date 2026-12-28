@@ -1,0 +1,52 @@
+{
+  "id": "owr-007772",
+  "slug": "anton-chekhov-the-bear",
+  "title": {
+    "canonical": "The Bear",
+    "ru": "Медведь",
+    "en": "The Bear"
+  },
+  "author": {
+    "canonical": "Anton Chekhov",
+    "ru": "Антон Павлович Чехов",
+    "tr": "Anton Çehov"
+  },
+  "aliases": [
+    "Medved"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.chekhov-medved",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-medved.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/chekhov-medved.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/chekhov-medved.xml",
+      "size_bytes": 65845,
+      "checksum_sha256": "5488d782a4920fbc41eb3d266038398ebcddacf5b3edbe2066a3bb6c61a99f71",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. П. Чехов. Полное собрание сочинений и писем в 30-ти томах. Сочинения. Том 11. М., \"Наука\", 1986."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007053",
+  "slug": "christian-dietrich-grabbe-hannibal",
+  "title": {
+    "canonical": "Hannibal",
+    "de": "Hannibal"
+  },
+  "author": {
+    "canonical": "Christian Dietrich Grabbe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.grabbe-hannibal",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grabbe-hannibal.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/grabbe-hannibal.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grabbe-hannibal.xml",
+      "size_bytes": 242500,
+      "checksum_sha256": "1cd4f6932923f7cd684c9fffea7639c493df27a59b3f21c28944b54b89428dcf",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christian Dietrich Grabbe: Werke und Briefe. Historisch-kritische Gesamtausgabe in sechs Bänden. Herausgegeben von der Akademie der Wissenschaften in Göttingen, bearb. von Alfred Bergmann, Emsdetten (Westf.): Lechte, 1960–1970."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006939",
+  "slug": "johann-friedrich-von-cronegk-codrus",
+  "title": {
+    "canonical": "Codrus",
+    "de": "Codrus"
+  },
+  "author": {
+    "canonical": "Johann Friedrich von Cronegk"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.cronegk-codrus",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/cronegk-codrus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/cronegk-codrus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/cronegk-codrus.xml",
+      "size_bytes": 177233,
+      "checksum_sha256": "920567c89bc80a177c4a704ee17569fcace9f460ecfc0c2221ce1d35eaba0621",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Friedrich von Cronegk: Codrus. Ein Trauerspiel in fünf Aufzügen. In: Anhang zu dem ersten und zweyten Bande der Bibliothek der schönen Wissenschaften und freyen Künste. Leipzig: Dyk 1758, S. 1–96."
+    }
+  ]
+}

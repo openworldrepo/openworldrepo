@@ -1,0 +1,46 @@
+{
+  "id": "owr-006310",
+  "slug": "marc-rene-de-montalembert-la-statue",
+  "title": {
+    "canonical": "La Statue",
+    "fr": "La Statue"
+  },
+  "author": {
+    "canonical": "Marc-René de Montalembert"
+  },
+  "aliases": [],
+  "author_dates": "1714-1800",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.montalembert-statue",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/montalembert-statue.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/montalembert-statue.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/montalembert-statue.xml",
+      "size_bytes": 99166,
+      "checksum_sha256": "d64c50b23c5770f0bf76b5cc292830517a21703a26a32f92842df608d60d8fd5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

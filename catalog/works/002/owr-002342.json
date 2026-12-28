@@ -1,0 +1,56 @@
+{
+  "id": "owr-002342",
+  "slug": "wei-liao-wei-liaozi",
+  "title": {
+    "canonical": "Wei Liaozi",
+    "en": "Wei Liaozi",
+    "lzh": "尉繚子"
+  },
+  "author": {
+    "canonical": "Wei Liao"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0006",
+      "upstream_version": "c3718d7",
+      "upstream_url": "https://github.com/kanripo/KR3b0006/tree/c3718d79c91751ff90ef8cbf8d6821602eef4d9a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3b0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0006/c3718d79c91751ff90ef8cbf8d6821602eef4d9a",
+      "size_bytes": 35050,
+      "checksum_sha256": "0d73c36ab23d853501194df9eec8945a082cfa3871716cb182ea866a57151338",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0006_000.txt",
+        "KR3b0006_001.txt",
+        "KR3b0006_002.txt",
+        "KR3b0006_003.txt",
+        "KR3b0006_004.txt",
+        "KR3b0006_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004547",
+  "slug": "victoria-benedictsson-modern",
+  "title": {
+    "canonical": "Modern",
+    "sv": "Modern"
+  },
+  "author": {
+    "canonical": "Victoria Benedictsson"
+  },
+  "aliases": [],
+  "author_dates": "1850-1888",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SWE1621081_BenedictssonLundegard",
+      "upstream_version": "eef89d9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-swe/blob/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE1621081_BenedictssonLundegard.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": "Z. Hæggströms förlags-expedition, Stockholm 1888.",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/swe/SWE1621081_BenedictssonLundegard.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-swe/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE1621081_BenedictssonLundegard.xml",
+      "size_bytes": 401806,
+      "checksum_sha256": "3e94580545cb94856f52691fd717db5585b5b8933bd585f9547671e521be0490",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Z. Hæggströms förlags-expedition, Stockholm 1888., 1888."
+    }
+  ]
+}

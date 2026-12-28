@@ -1,0 +1,47 @@
+{
+  "id": "owr-006909",
+  "slug": "lily-braun-mutter-maria",
+  "title": {
+    "canonical": "Mutter Maria",
+    "de": "Mutter Maria"
+  },
+  "author": {
+    "canonical": "Lily Braun"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.braun-mutter-maria",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/braun-mutter-maria.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/braun-mutter-maria.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/braun-mutter-maria.xml",
+      "size_bytes": 227551,
+      "checksum_sha256": "a12f1137e96c55b938c553f326ac15ef54857c465e87cdce3789162af48bc60d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Lily Braun: Mutter Maria. Eine Tragödie in fünf Akten. In: dies.: Gesammelte Werke. Band 4. Berlin-Grunewald: Klemm [1923]."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004202",
+  "slug": "ioan-slavici-din-doua-lumi-naratiune",
+  "title": {
+    "canonical": "Din două lumi. Narațiune",
+    "ro": "Din două lumi. Narațiune"
+  },
+  "author": {
+    "canonical": "Ioan Slavici"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM073",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM073.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Librăriei SOCEC and Co, Societate Anonimă",
+      "publication_year": "1920",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM073.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM073.xml",
+      "size_bytes": 470994,
+      "checksum_sha256": "15936c4eab5d18e9740b22baa7d201af73612aaa44c88c4963faecb1ec0e6802",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Librăriei SOCEC and Co, Societate Anonimă, BUCUREȘTI, 1920"
+    }
+  ]
+}

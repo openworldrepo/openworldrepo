@@ -1,0 +1,47 @@
+{
+  "id": "owr-006872",
+  "slug": "michael-beer-der-paria",
+  "title": {
+    "canonical": "Der Paria",
+    "de": "Der Paria"
+  },
+  "author": {
+    "canonical": "Michael Beer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.beer-der-paria",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/beer-der-paria.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/beer-der-paria.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/beer-der-paria.xml",
+      "size_bytes": 88651,
+      "checksum_sha256": "0a619efeabf9aef26f5ff80b35be32416c136d7360f4b69f31fcbeaf993eb90e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Michael Beer: Sämmtliche Werke. Herausgegeben von Eduard von Schenk, Leipzig: F.A. Brockhaus, 1835."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007521",
+  "slug": "sophie-bernhardi-geb-tieck-fruhlingszauber",
+  "title": {
+    "canonical": "Frühlingszauber",
+    "de": "Frühlingszauber"
+  },
+  "author": {
+    "canonical": "Sophie Bernhardi geb. Tieck"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.tieck-fruehlingszauber",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-fruehlingszauber.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/tieck-fruehlingszauber.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-fruehlingszauber.xml",
+      "size_bytes": 130898,
+      "checksum_sha256": "4bc10ceacadc2b574b985b5f2fe56f1fc96b0cbc1df0b54091c194bbbeff4e71",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sophie Bernhardi, geb. Tieck: Frühlingszauber. In: Dramatische Fantasieen. Berlin: Realschulbuchhandlung 1804, S. 259–361."
+    }
+  ]
+}

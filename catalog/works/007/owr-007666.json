@@ -1,0 +1,47 @@
+{
+  "id": "owr-007666",
+  "slug": "szigligeti-ede-a-lelenc",
+  "title": {
+    "canonical": "A lelenc",
+    "hu": "A lelenc"
+  },
+  "author": {
+    "canonical": "Szigligeti Ede"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.szigligeti-a-lelenc",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szigligeti-a-lelenc.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/szigligeti-a-lelenc.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szigligeti-a-lelenc.xml",
+      "size_bytes": 209163,
+      "checksum_sha256": "41cbf255fbdbf8b69ce9b3f37c57048cc08226dd74c60b4ae50622fa5a37a0ee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Színművek / Szigligeti Ede Szigligeti Ede Q897099 editor Szalai Sándor 1960 Budapest Szépirodalmi Könyvkiadó"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007277",
+  "slug": "heinrich-wilhelm-lawatz-die-diamanten",
+  "title": {
+    "canonical": "Die Diamanten",
+    "de": "Die Diamanten"
+  },
+  "author": {
+    "canonical": "Heinrich Wilhelm Lawätz"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lawaetz-die-diamanten",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lawaetz-die-diamanten.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lawaetz-die-diamanten.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lawaetz-die-diamanten.xml",
+      "size_bytes": 130094,
+      "checksum_sha256": "83a2f68adfafb5f406e4dc1f1bb74dc398728c91d783249e3c944822e1246a08",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Wilhelm Lawätz: Die Diamanten. Ein Schauspiel in einem Aufzuge. (Wahre Geschichte.) In: Deutsche Schaubühne. Sechsten Jahrgangs Vierter Band. Nach der Ordnung 64ster Band. Augsburg 1794. (S. 1–78.)"
+    }
+  ]
+}

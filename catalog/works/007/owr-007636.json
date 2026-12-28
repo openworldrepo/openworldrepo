@@ -1,0 +1,47 @@
+{
+  "id": "owr-007636",
+  "slug": "hugo-karoly-bankar-es-baro",
+  "title": {
+    "canonical": "Bankár és báró",
+    "hu": "Bankár és báró"
+  },
+  "author": {
+    "canonical": "Hugó Károly"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.hugo-bankar-es-baro",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/hugo-bankar-es-baro.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/hugo-bankar-es-baro.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/hugo-bankar-es-baro.xml",
+      "size_bytes": 168373,
+      "checksum_sha256": "3632fe91c03557b135efbee9237ccbaae6ed897aedd7698a399cc3aba4a57dfa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Magyar drámaírók 19. század Hugó Károly Q1056273 1984 Budapest Szépirodalmi Könyvkiadó"
+    }
+  ]
+}

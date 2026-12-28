@@ -1,0 +1,46 @@
+{
+  "id": "owr-006566",
+  "slug": "jean-de-rotrou-l-hypocondriaque",
+  "title": {
+    "canonical": "L'Hypocondriaque",
+    "fr": "L'Hypocondriaque"
+  },
+  "author": {
+    "canonical": "Jean de Rotrou"
+  },
+  "aliases": [],
+  "author_dates": "1609-1650",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rotrou-l-hypocondriaque",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-l-hypocondriaque.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rotrou-l-hypocondriaque.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rotrou-l-hypocondriaque.xml",
+      "size_bytes": 241042,
+      "checksum_sha256": "a66dc16028a1101d808fdd5ed40fa0ca9d22ac3f8aa017a6a0d75a42454d7684",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

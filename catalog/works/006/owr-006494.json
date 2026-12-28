@@ -1,0 +1,46 @@
+{
+  "id": "owr-006494",
+  "slug": "jean-racine-mithridate",
+  "title": {
+    "canonical": "Mithridate",
+    "fr": "Mithridate"
+  },
+  "author": {
+    "canonical": "Jean Racine"
+  },
+  "aliases": [],
+  "author_dates": "1639-1699",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.racine-mithridate",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-mithridate.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/racine-mithridate.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-mithridate.xml",
+      "size_bytes": 190517,
+      "checksum_sha256": "242677296519229e706f21de1e32eae6c5833f2c5ddf1db7e35abccaa880b55a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

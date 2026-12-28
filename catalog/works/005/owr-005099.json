@@ -1,0 +1,46 @@
+{
+  "id": "owr-005099",
+  "slug": "tristan-bernard-le-cambrioleur-saynete",
+  "title": {
+    "canonical": "Le Cambrioleur, Saynète",
+    "fr": "Le Cambrioleur, Saynète"
+  },
+  "author": {
+    "canonical": "Tristan Bernard"
+  },
+  "aliases": [],
+  "author_dates": "1866-1947",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bernardt-le-cambrioleur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-le-cambrioleur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bernardt-le-cambrioleur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-le-cambrioleur.xml",
+      "size_bytes": 28046,
+      "checksum_sha256": "4c49e744338848a0f5a488225819b2fb16a7402ed05e64a1887ec6c962f9b7b6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

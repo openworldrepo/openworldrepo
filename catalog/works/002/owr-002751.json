@@ -1,0 +1,47 @@
+{
+  "id": "owr-002751",
+  "slug": "john-the-solitary-dialogue-on-the-soul",
+  "title": {
+    "canonical": "Dialogue on the Soul",
+    "en": "Dialogue on the Soul"
+  },
+  "author": {
+    "canonical": "John the Solitary"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-339",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/339.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Sven Dedering",
+      "publisher": "O. Harrassowitz",
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/syriac/339.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/339.xml",
+      "size_bytes": 236736,
+      "checksum_sha256": "b552a5fcf9202e0587bbb0614e768eb5e6d79596b8545914a9e2c2951a469c2a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johannes Von Lykopolis. Ein Dialog Über Die Seele Und Die Affekte Des Menschen"
+    }
+  ]
+}

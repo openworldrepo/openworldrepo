@@ -1,0 +1,46 @@
+{
+  "id": "owr-005699",
+  "slug": "charles-riviere-dufresny-le-faux-instinct",
+  "title": {
+    "canonical": "Le Faux Instinct",
+    "fr": "Le Faux Instinct"
+  },
+  "author": {
+    "canonical": "Charles Rivière Dufresny"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dufresny-faux-instinct",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dufresny-faux-instinct.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dufresny-faux-instinct.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dufresny-faux-instinct.xml",
+      "size_bytes": 130727,
+      "checksum_sha256": "ceafdc3772a09165a537d45053f9b8a4a26bedc0019c0b4513c1d7eeb67b3505",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

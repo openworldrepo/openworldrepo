@@ -1,0 +1,46 @@
+{
+  "id": "owr-005477",
+  "slug": "georges-courteline-a-l-atelier",
+  "title": {
+    "canonical": "A l'Atelier",
+    "fr": "A l'Atelier"
+  },
+  "author": {
+    "canonical": "Georges Courteline"
+  },
+  "aliases": [],
+  "author_dates": "1858-1929",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.courteline-atelier",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-atelier.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/courteline-atelier.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-atelier.xml",
+      "size_bytes": 25842,
+      "checksum_sha256": "2e4e94aaeee19ac5c08390b57f950dc279001d6c2ae9bab5b5033a58716e30fc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

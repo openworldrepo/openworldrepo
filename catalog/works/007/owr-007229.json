@@ -1,0 +1,47 @@
+{
+  "id": "owr-007229",
+  "slug": "theodor-korner-die-braut",
+  "title": {
+    "canonical": "Die Braut",
+    "de": "Die Braut"
+  },
+  "author": {
+    "canonical": "Theodor Körner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.koerner-die-braut",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koerner-die-braut.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/koerner-die-braut.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koerner-die-braut.xml",
+      "size_bytes": 55063,
+      "checksum_sha256": "2cdbc41bd0a0c8add463a68d958abc7a01d562895f468d650394bddb51e8f57c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theodor Körners sämtliche Werke in vier Teilen. Herausgegeben von Eugen Wildenow. Leipzig: Max Hesses Verlag [1903]. S. 415–429."
+    }
+  ]
+}

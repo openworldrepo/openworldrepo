@@ -1,0 +1,47 @@
+{
+  "id": "owr-003746",
+  "slug": "torok-gyula-a-zoldkoves-gyuru-regeny",
+  "title": {
+    "canonical": "A zöldköves gyűrű : Regény",
+    "hu": "A zöldköves gyűrű : Regény"
+  },
+  "author": {
+    "canonical": "Török Gyula"
+  },
+  "aliases": [],
+  "author_dates": "1888-1918",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU09105",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU09105.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Szépirod. Kiadó",
+      "publication_year": "1973",
+      "volumes": null,
+      "path": "text/eltec/hun/HU09105.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU09105.xml",
+      "size_bytes": 919532,
+      "checksum_sha256": "ea4db025854937090d064b3385de7e59d5c929365adb9ad7a673e9f806483857",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szépirod. Kiadó, Budapest, 1973"
+    }
+  ]
+}

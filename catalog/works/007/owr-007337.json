@@ -1,0 +1,47 @@
+{
+  "id": "owr-007337",
+  "slug": "johann-nestroy-der-zerrissene",
+  "title": {
+    "canonical": "Der Zerrissene",
+    "de": "Der Zerrissene"
+  },
+  "author": {
+    "canonical": "Johann Nestroy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.nestroy-der-zerrissene",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-der-zerrissene.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/nestroy-der-zerrissene.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-der-zerrissene.xml",
+      "size_bytes": 227850,
+      "checksum_sha256": "0db2738befe83373d7e5ad2828f105c461a7f564fd9970813e58bccbc6519aeb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Nestroy: Werke. Ausgewählt und mit einem Nachwort versehen von Oskar Maurus Fontana, München: Winkler, 1962."
+    }
+  ]
+}

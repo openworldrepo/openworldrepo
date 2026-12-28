@@ -1,0 +1,47 @@
+{
+  "id": "owr-004079",
+  "slug": "carlos-pinto-de-almeida-a-conquista-de-lisboa",
+  "title": {
+    "canonical": "A conquista de Lisboa",
+    "pt": "A conquista de Lisboa"
+  },
+  "author": {
+    "canonical": "Carlos Pinto de Almeida"
+  },
+  "aliases": [],
+  "author_dates": "1831-1899",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0050_CarPAlm_Lisboa",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0050_CarPAlm_Lisboa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Typ. do Panorama",
+      "publication_year": "1866",
+      "volumes": null,
+      "path": "text/eltec/por/POR0050_CarPAlm_Lisboa.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0050_CarPAlm_Lisboa.xml",
+      "size_bytes": 514832,
+      "checksum_sha256": "96a754de41657b043eb86356e30e46b14639cf7f823625d8c2334b3a38c786b5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Typ. do Panorama, Lisboa, 1866"
+    }
+  ]
+}

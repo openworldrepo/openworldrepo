@@ -1,0 +1,47 @@
+{
+  "id": "owr-007178",
+  "slug": "johann-albrecht-huber-die-torte",
+  "title": {
+    "canonical": "Die Torte",
+    "de": "Die Torte"
+  },
+  "author": {
+    "canonical": "Johann Albrecht Huber"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.huber-die-torte",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/huber-die-torte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/huber-die-torte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/huber-die-torte.xml",
+      "size_bytes": 26827,
+      "checksum_sha256": "46226935086de805032ff22bbf147daacf31a4098d52dc411c444516fbb46530",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Albrecht Huber: Die Torte. Ein Lustspiel für Kinder in einem Aufzuge. Frankfurt und Leipzig 1786. (S. 1–22.)"
+    }
+  ]
+}

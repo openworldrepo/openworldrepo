@@ -1,0 +1,46 @@
+{
+  "id": "owr-003571",
+  "slug": "lucas-malet-the-carissima",
+  "title": {
+    "canonical": "The Carissima"
+  },
+  "author": {
+    "canonical": "Lucas Malet"
+  },
+  "aliases": [],
+  "author_dates": "1852-1931",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18960_Malet",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18960_Malet.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Methuen & Co.",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18960_Malet.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18960_Malet.xml",
+      "size_bytes": 417693,
+      "checksum_sha256": "1772519d646e0768a18b80d124fc52e6f29478c838f17ebfc0ad26698060dbc7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Methuen & Co., London, 1896"
+    }
+  ]
+}

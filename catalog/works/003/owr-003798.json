@@ -1,0 +1,47 @@
+{
+  "id": "owr-003798",
+  "slug": "asboth-janos-almok-almodoja",
+  "title": {
+    "canonical": "Álmok álmodója",
+    "hu": "Álmok álmodója"
+  },
+  "author": {
+    "canonical": "Asbóth János"
+  },
+  "aliases": [],
+  "author_dates": "1845-1911",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU19000",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU19000.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1878",
+      "volumes": null,
+      "path": "text/eltec/hun/HU19000.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU19000.xml",
+      "size_bytes": 529153,
+      "checksum_sha256": "c491a965b6a6ff650cc7fea7281c35c585327a3fbece77c8a59ba589d6a250dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Budapest, 1878"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-002607",
+  "slug": "anonymous-the-book-of-steps-memra-7-on-the-commandments-of-the-upright",
+  "title": {
+    "canonical": "The Book of Steps: Memra 7: On the Commandments of the Upright",
+    "en": "The Book of Steps: Memra 7: On the Commandments of the Upright",
+    "syr": "ܡܺܐܡܪܳܐ ܕܫܰܒܥܳܐ ܕܥܰܠ ܦܽܘܩܕ̈ܳܢܶܐ ܕܟܺܐܢ̈ܶܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-194",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/194.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Robert Kitchen",
+      "publisher": "Gorgias Press",
+      "publication_year": "2009",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/194.xml",
+      "size_bytes": 53497,
+      "checksum_sha256": "38a0707b3b769a1617b3668c6ad265f4343b1bc241c2c62b9e43146bcb6aa155",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "The Syriac Book of Steps"
+    }
+  ]
+}

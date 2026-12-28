@@ -1,0 +1,47 @@
+{
+  "id": "owr-003424",
+  "slug": "adalbert-stifter-feldblumen",
+  "title": {
+    "canonical": "Feldblumen",
+    "de": "Feldblumen"
+  },
+  "author": {
+    "canonical": "Adalbert Stifter"
+  },
+  "aliases": [],
+  "author_dates": "1805-1868",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU023",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU023.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Insel",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU023.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU023.xml",
+      "size_bytes": 290381,
+      "checksum_sha256": "12fdca873c9dfeef2c3a1056b27577a17d82517d5e7dff2b7b464d4f12367e17",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Insel, Wiesbaden, 1959"
+    }
+  ]
+}

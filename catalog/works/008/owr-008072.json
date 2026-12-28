@@ -1,0 +1,51 @@
+{
+  "id": "owr-008072",
+  "slug": "ivan-franko-saint-nicholas-s-judgment",
+  "title": {
+    "canonical": "Saint Nicholas's Judgment",
+    "uk": "Суд святого Николая",
+    "en": "Saint Nicholas's Judgment"
+  },
+  "author": {
+    "canonical": "Ivan Franko",
+    "uk": "Іван Якович Франко"
+  },
+  "aliases": [
+    "Sud svyatoho Nykolaya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.franko-sud-sviatoho-nykolaia",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-sud-sviatoho-nykolaia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/franko-sud-sviatoho-nykolaia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-sud-sviatoho-nykolaia.xml",
+      "size_bytes": 32745,
+      "checksum_sha256": "9ee9510dce3f9dda8b5d50d9ef4972587f962357fb1da862dc580e7ef315db0e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Франко І.Я. Зібрання творів у 50-и томах. – К.: Наукова думка, 1979 р., т. 24, с. 346–358."
+    }
+  ]
+}

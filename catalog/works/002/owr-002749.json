@@ -1,0 +1,49 @@
+{
+  "id": "owr-002749",
+  "slug": "anonymous-the-apocryphal-acts-of-the-apostles-history-of-thecla-disciple-of-paul",
+  "title": {
+    "canonical": "The Apocryphal Acts of the Apostles: History of Thecla, Disciple of Paul the Apostle",
+    "en": "The Apocryphal Acts of the Apostles: History of Thecla, Disciple of Paul the Apostle",
+    "syr": "ܬܫܥܝܬܐ ܕܬܩܠܐ ܬܠܡܝܕܬܗ ܕܦܘܠܘܣ ܫܠܝܚܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-337",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/337.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Williams and Norgate",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/syriac/337.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/337.xml",
+      "size_bytes": 57839,
+      "checksum_sha256": "e3715af35f3f19edf22f800dd630852c4f603a1d7295d33c8389e90f8d81734f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apocryphal Acts of the Apostles"
+    }
+  ]
+}

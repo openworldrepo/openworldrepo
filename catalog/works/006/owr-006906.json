@@ -1,0 +1,47 @@
+{
+  "id": "owr-006906",
+  "slug": "johann-christian-brandes-ariadne-auf-naxos",
+  "title": {
+    "canonical": "Ariadne auf Naxos",
+    "de": "Ariadne auf Naxos"
+  },
+  "author": {
+    "canonical": "Johann Christian Brandes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.brandes-ariadne-auf-naxos",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brandes-ariadne-auf-naxos.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/brandes-ariadne-auf-naxos.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/brandes-ariadne-auf-naxos.xml",
+      "size_bytes": 26418,
+      "checksum_sha256": "d2680aba5c713441f814c98a6cf55ea731adf68fee4d424b041331c3cc63b6e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Georg Anton Benda: Ariadne auf Naxos. Ein Duodrama mit Musick, Gotha: [o. V.], 1775."
+    }
+  ]
+}

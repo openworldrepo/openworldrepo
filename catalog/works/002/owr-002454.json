@@ -1,0 +1,48 @@
+{
+  "id": "owr-002454",
+  "slug": "narsai-the-homilies-of-mar-narsai-on-stephen",
+  "title": {
+    "canonical": "The Homilies of Mar Narsai: On Stephen",
+    "en": "The Homilies of Mar Narsai: On Stephen",
+    "syr": "ܕܕܼܘܼܟܼܪܵܢܵܐ ܕܡܵܪܝ ܐܸܣܛܲܦܵܢܘܿܣ"
+  },
+  "author": {
+    "canonical": "Narsai"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-36",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/36.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Alphonse Mingana",
+      "publisher": "Typis Fratrum Prædicatorum",
+      "publication_year": "1905",
+      "volumes": null,
+      "path": "text/syriac/36.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/36.xml",
+      "size_bytes": 44890,
+      "checksum_sha256": "cda8053b7f1f29e71479be0cbfa37c9310946e4d7c5b95c7e60abecfe8a62796",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Narsai doctoris Syri homiliæ et carmina"
+    }
+  ]
+}

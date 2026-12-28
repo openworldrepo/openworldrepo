@@ -1,0 +1,52 @@
+{
+  "id": "owr-007862",
+  "slug": "alexander-ostrovsky-guilty-without-guilt",
+  "title": {
+    "canonical": "Guilty Without Guilt",
+    "ru": "Без вины виноватые",
+    "en": "Guilty Without Guilt"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Bez viny vinovatye"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-bez-viny-vinovatye",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-bez-viny-vinovatye.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-bez-viny-vinovatye.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-bez-viny-vinovatye.xml",
+      "size_bytes": 338614,
+      "checksum_sha256": "a46c819cb4d2f0eed0111a0099b02b571757480b670ba768b0ed061e00032f18",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Москва, Изд-во \"Книжная палата\", 2001"
+    }
+  ]
+}

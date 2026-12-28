@@ -1,0 +1,46 @@
+{
+  "id": "owr-006777",
+  "slug": "voltaire-l-enfant-prodigue",
+  "title": {
+    "canonical": "L'Enfant Prodigue",
+    "fr": "L'Enfant Prodigue"
+  },
+  "author": {
+    "canonical": "Voltaire"
+  },
+  "aliases": [],
+  "author_dates": "1694-1778",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.voltaire-enfant-prodigue",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-enfant-prodigue.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/voltaire-enfant-prodigue.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-enfant-prodigue.xml",
+      "size_bytes": 240574,
+      "checksum_sha256": "31b390b3581849f4cabce9394bd5c51cc589be2882920a800fe5a83f56895ae0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

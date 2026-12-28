@@ -1,0 +1,46 @@
+{
+  "id": "owr-005581",
+  "slug": "dancourt-nouveau-prologue-et-nouveaux-divertissements-2",
+  "title": {
+    "canonical": "Nouveau Prologue, et Nouveaux Divertissements",
+    "fr": "Nouveau Prologue, et Nouveaux Divertissements"
+  },
+  "author": {
+    "canonical": "Dancourt"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dancourt-inconnu",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-inconnu.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dancourt-inconnu.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dancourt-inconnu.xml",
+      "size_bytes": 140679,
+      "checksum_sha256": "ef2addb4d8d63821af16d637f8c00f8fcd5a5e8724ef2689b3cdae666b96c53a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007209",
+  "slug": "heinrich-von-kleist-penthesilea",
+  "title": {
+    "canonical": "Penthesilea",
+    "de": "Penthesilea"
+  },
+  "author": {
+    "canonical": "Heinrich von Kleist"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kleist-penthesilea",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-penthesilea.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kleist-penthesilea.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-penthesilea.xml",
+      "size_bytes": 349630,
+      "checksum_sha256": "ec468b6cd567ef440dc60afa521242e23524244361c9375dbfa6b434ddd23c56",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich von Kleist: Penthesilea. Ein Trauerspiel. In: Werke und Briefe in vier Bänden. Herausgegeben von Siegfried Streller in Zusammenarbeit mit Peter Goldammer und Wolfgang Barthel, Anita Golz, Rudolf Loch. Band 2. Berlin und Weimar: Aufbau-Verlag 1978, S. 5–120."
+    }
+  ]
+}

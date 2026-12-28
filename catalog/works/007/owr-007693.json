@@ -1,0 +1,47 @@
+{
+  "id": "owr-007693",
+  "slug": "leonardo-salviati-il-granchio",
+  "title": {
+    "canonical": "Il granchio",
+    "it": "Il granchio"
+  },
+  "author": {
+    "canonical": "Leonardo Salviati"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.salviati-granchio",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/salviati-granchio.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/salviati-granchio.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/salviati-granchio.xml",
+      "size_bytes": 243495,
+      "checksum_sha256": "bea614c7a87e7739cb4124e40c593a6cf011c57068404f16c3a59f40fe4d65eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Salviati, Leonardo: La Spina e il Granchio: commedie di Lionardo Salviati, Accademico Fiorentino, ridotte a corretta lezione colla scorta delle stampe del Torrentino e de’ Giunti e copiosamente postillate. Trieste: dalla sezione letterario-artistica del Lloyd austriaco, 1858"
+    }
+  ]
+}

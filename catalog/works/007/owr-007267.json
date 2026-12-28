@@ -1,0 +1,47 @@
+{
+  "id": "owr-007267",
+  "slug": "else-lasker-schuler-ichundich",
+  "title": {
+    "canonical": "IchundIch",
+    "de": "IchundIch"
+  },
+  "author": {
+    "canonical": "Else Lasker-Schüler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lasker-schueler-ichundich",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lasker-schueler-ichundich.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lasker-schueler-ichundich.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lasker-schueler-ichundich.xml",
+      "size_bytes": 162114,
+      "checksum_sha256": "c6e0ccb78a8e9b5a47642dd79d8d5504b83212d1968d77f1502071627eba3348",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Else Lasker-Schüler: IchundIch. Ein Schauspiel der Else-Lasker-Schüler in Aufzügen. Webedition von Karl Jürgen Skrodzki. kj-skrodzki.de, aktualisiert am 9. November 2020. (Bl. 1–61.)"
+    }
+  ]
+}

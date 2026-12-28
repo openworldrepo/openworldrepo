@@ -1,0 +1,46 @@
+{
+  "id": "owr-006439",
+  "slug": "eugene-de-pradel-moliere-et-mignard-a-avignon",
+  "title": {
+    "canonical": "Molière et Mignard à Avignon",
+    "fr": "Molière et Mignard à Avignon"
+  },
+  "author": {
+    "canonical": "Eugène de Pradel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.pradel-moliere-avignon",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pradel-moliere-avignon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/pradel-moliere-avignon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pradel-moliere-avignon.xml",
+      "size_bytes": 84651,
+      "checksum_sha256": "3097870a14144e9ebbf04696b3c56c5cd921611a5d289894ce093fd4dd537851",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

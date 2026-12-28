@@ -1,0 +1,51 @@
+{
+  "id": "owr-008100",
+  "slug": "lesya-ukrainka-the-stone-host",
+  "title": {
+    "canonical": "The Stone Host",
+    "uk": "Камінний господар",
+    "en": "The Stone Host"
+  },
+  "author": {
+    "canonical": "Lesya Ukrainka",
+    "uk": "Леся Українка"
+  },
+  "aliases": [
+    "Kaminnyi hospodar"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.ukrainka-kaminnyi-hospodar",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-kaminnyi-hospodar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/ukrainka-kaminnyi-hospodar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-kaminnyi-hospodar.xml",
+      "size_bytes": 227109,
+      "checksum_sha256": "67db1e789efc3c33dcd93020e9159b306e46637c7a6236e79bf1878c04422657",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Леся Українка. Зібрання творів у 12 тт. – К.: Наукова думка, 1977 р., т. 6, с. 71–162."
+    }
+  ]
+}

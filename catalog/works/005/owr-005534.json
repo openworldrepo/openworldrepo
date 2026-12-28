@@ -1,0 +1,46 @@
+{
+  "id": "owr-005534",
+  "slug": "charles-cros-l-obsession",
+  "title": {
+    "canonical": "L'Obsession",
+    "fr": "L'Obsession"
+  },
+  "author": {
+    "canonical": "Charles Cros"
+  },
+  "aliases": [],
+  "author_dates": "1842-1888",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cros-obsession",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-obsession.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cros-obsession.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-obsession.xml",
+      "size_bytes": 10004,
+      "checksum_sha256": "6fdddb754e6421061c4067c5d47659880854cb5c94c9faf1e7f9681dfcd4b7fb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

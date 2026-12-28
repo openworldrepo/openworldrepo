@@ -1,0 +1,47 @@
+{
+  "id": "owr-004716",
+  "slug": "pedro-calderon-de-la-barca-el-divino-jason",
+  "title": {
+    "canonical": "El divino Jasón",
+    "es": "El divino Jasón"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-divino-jason-attributed",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-divino-jason-attributed.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-divino-jason-attributed.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-divino-jason-attributed.xml",
+      "size_bytes": 83353,
+      "checksum_sha256": "0be74df66218a9197288bf296deb8c9acdd730774857050317cb59f5584c318c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Ignacio Arellano y Ángel L. Cilveti, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 1992. 3-928064-34-7"
+    }
+  ]
+}

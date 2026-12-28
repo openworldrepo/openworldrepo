@@ -1,0 +1,47 @@
+{
+  "id": "owr-004827",
+  "slug": "pedro-calderon-de-la-barca-las-visiones-de-la-muerte",
+  "title": {
+    "canonical": "Las visiones de la muerte",
+    "es": "Las visiones de la muerte"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.las-visiones-de-la-muerte",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/las-visiones-de-la-muerte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/las-visiones-de-la-muerte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/las-visiones-de-la-muerte.xml",
+      "size_bytes": 35758,
+      "checksum_sha256": "5baddace99915e79552718c892e6b03f9b35e5a50726f51edb38aa2d2f20b3ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de Entremeses, jácaras y mojigangas, Madrid, Castalia, 1983, 371-384. Edición, introducción y notas de Evangelina Rodríguez y Antonio Tordera"
+    }
+  ]
+}

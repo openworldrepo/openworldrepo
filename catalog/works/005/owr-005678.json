@@ -1,0 +1,46 @@
+{
+  "id": "owr-005678",
+  "slug": "pierre-du-ryer-clitophon",
+  "title": {
+    "canonical": "Clitophon",
+    "fr": "Clitophon"
+  },
+  "author": {
+    "canonical": "Pierre Du Ryer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.du-ryer-clitophon",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/du-ryer-clitophon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/du-ryer-clitophon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/du-ryer-clitophon.xml",
+      "size_bytes": 236851,
+      "checksum_sha256": "6c0b5eb16092522d1b29dd3f53aa0023965ea841cf580c4e3332d826f5ee6ba2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

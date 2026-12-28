@@ -1,0 +1,47 @@
+{
+  "id": "owr-006922",
+  "slug": "georg-buchner-leonce-und-lena",
+  "title": {
+    "canonical": "Leonce und Lena",
+    "de": "Leonce und Lena"
+  },
+  "author": {
+    "canonical": "Georg Büchner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.buechner-leonce-und-lena",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/buechner-leonce-und-lena.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/buechner-leonce-und-lena.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/buechner-leonce-und-lena.xml",
+      "size_bytes": 102736,
+      "checksum_sha256": "cfb27e851adda8d21c12091c5a9346e637d5c70404b5f03ff8445ed7a51c84b8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Georg Büchner: Werke und Briefe. Neue, durchgesehene Ausgabe. Herausgegeben von Fritz Bergemann, 13. Auflage, Frankfurt a.M.: Insel, 1979."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003670",
+  "slug": "henri-barbusse-le-feu",
+  "title": {
+    "canonical": "Le Feu",
+    "fr": "Le Feu"
+  },
+  "author": {
+    "canonical": "Henri Barbusse"
+  },
+  "aliases": [],
+  "author_dates": "1873-1935",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA04401_Barbusse",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04401_Barbusse.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA04401_Barbusse.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04401_Barbusse.xml",
+      "size_bytes": 722645,
+      "checksum_sha256": "a2d88c0184dbeb205912849557bab2d42d4b58bd9958603bd4c68941c60640e5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1916"
+    }
+  ]
+}

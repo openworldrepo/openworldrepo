@@ -1,0 +1,49 @@
+{
+  "id": "owr-002750",
+  "slug": "anonymous-the-apocryphal-acts-of-the-apostles-hymn-of-the-soul",
+  "title": {
+    "canonical": "The Apocryphal Acts of the Apostles: Hymn of the Soul",
+    "en": "The Apocryphal Acts of the Apostles: Hymn of the Soul",
+    "syr": "ܡܕܪܫܐ ܕܝܗܘܕܐ ܬܐܡܐ ܫܠܝܚܐ ܕܒܐܬܪܐ ܕܗ̈ܢܕܘܝܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-338",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/338.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "University Press",
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/syriac/338.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/338.xml",
+      "size_bytes": 20872,
+      "checksum_sha256": "e7134495f094bd211144ac78e1787960c00bdb3b76a5ca9a85f34dc667f2bd14",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The hymn of the soul, contained in the Syriac Acts of St. Thomas"
+    }
+  ]
+}

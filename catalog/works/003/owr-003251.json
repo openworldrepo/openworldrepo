@@ -1,0 +1,77 @@
+{
+  "id": "owr-003251",
+  "slug": "new-testament-matthew-bohairic",
+  "title": {
+    "canonical": "Matthew (Bohairic)",
+    "en": "Matthew (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.01-matthew",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/01-matthew",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 1986397,
+      "checksum_sha256": "2cc4ccdb65369a3576bb48c0e51342cb37ae2d1be1ba12ff3de3f8e2f45e80d6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "01_Matthew_01.xml",
+        "01_Matthew_02.xml",
+        "01_Matthew_03.xml",
+        "01_Matthew_04.xml",
+        "01_Matthew_05.xml",
+        "01_Matthew_06.xml",
+        "01_Matthew_07.xml",
+        "01_Matthew_08.xml",
+        "01_Matthew_09.xml",
+        "01_Matthew_10.xml",
+        "01_Matthew_11.xml",
+        "01_Matthew_12.xml",
+        "01_Matthew_13.xml",
+        "01_Matthew_14.xml",
+        "01_Matthew_15.xml",
+        "01_Matthew_16.xml",
+        "01_Matthew_17.xml",
+        "01_Matthew_18.xml",
+        "01_Matthew_19.xml",
+        "01_Matthew_20.xml",
+        "01_Matthew_21.xml",
+        "01_Matthew_22.xml",
+        "01_Matthew_23.xml",
+        "01_Matthew_24.xml",
+        "01_Matthew_25.xml",
+        "01_Matthew_26.xml",
+        "01_Matthew_27.xml",
+        "01_Matthew_28.xml"
+      ]
+    }
+  ]
+}

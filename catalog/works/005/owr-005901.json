@@ -1,0 +1,46 @@
+{
+  "id": "owr-005901",
+  "slug": "remy-de-gourmont-theodat",
+  "title": {
+    "canonical": "Théodat",
+    "fr": "Théodat"
+  },
+  "author": {
+    "canonical": "Remy de Gourmont"
+  },
+  "aliases": [],
+  "author_dates": "1858-1915",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.gourmont-theodat",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gourmont-theodat.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/gourmont-theodat.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gourmont-theodat.xml",
+      "size_bytes": 74532,
+      "checksum_sha256": "8b847f9b747cf38b0efba7d1d6ba2a1203c87c4118181094607f2747fa2edb40",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

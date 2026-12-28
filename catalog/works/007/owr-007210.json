@@ -1,0 +1,47 @@
+{
+  "id": "owr-007210",
+  "slug": "heinrich-von-kleist-prinz-friedrich-von-homburg",
+  "title": {
+    "canonical": "Prinz Friedrich von Homburg",
+    "de": "Prinz Friedrich von Homburg"
+  },
+  "author": {
+    "canonical": "Heinrich von Kleist"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kleist-prinz-friedrich-von-homburg",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-prinz-friedrich-von-homburg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kleist-prinz-friedrich-von-homburg.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-prinz-friedrich-von-homburg.xml",
+      "size_bytes": 270810,
+      "checksum_sha256": "2c5f8de3695b565f3993baa8d459e44dab1b32dd59a9a1f9bbbbbd79b5051cb3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich von Kleist: Prinz Friedrich von Homburg. Ein Schauspiel. In: Werke und Briefe in vier Bänden. Herausgegeben von Siegfried Streller in Zusammenarbeit mit Peter Goldammer und Wolfgang Barthel, Anita Golz, Rudolf Loch. Band 2. Berlin und Weimar: Aufbau-Verlag 1978, S. 351–441."
+    }
+  ]
+}

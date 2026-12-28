@@ -1,0 +1,46 @@
+{
+  "id": "owr-005978",
+  "slug": "eugene-hus-l-ingenu-ou-le-sauvage-du-canada",
+  "title": {
+    "canonical": "L'Ingénu, ou Le Sauvage du Canada",
+    "fr": "L'Ingénu, ou Le Sauvage du Canada"
+  },
+  "author": {
+    "canonical": "Eugène Hus"
+  },
+  "aliases": [],
+  "author_dates": "1758-1823",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.hus-ingenu",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/hus-ingenu.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/hus-ingenu.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/hus-ingenu.xml",
+      "size_bytes": 48449,
+      "checksum_sha256": "16d801bd399cb39155f11bc053faa655bfbdf05c6f2188e4b20ae3ec23e14d8a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

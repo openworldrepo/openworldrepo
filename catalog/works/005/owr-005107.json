@@ -1,0 +1,46 @@
+{
+  "id": "owr-005107",
+  "slug": "tristan-bernard-les-pieds-nickeles",
+  "title": {
+    "canonical": "Les Pieds Nickelés",
+    "fr": "Les Pieds Nickelés"
+  },
+  "author": {
+    "canonical": "Tristan Bernard"
+  },
+  "aliases": [],
+  "author_dates": "1866-1947",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bernardt-pieds-nickeles",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-pieds-nickeles.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bernardt-pieds-nickeles.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-pieds-nickeles.xml",
+      "size_bytes": 115544,
+      "checksum_sha256": "49dccdd5e8ba0d520980a0284177f1c3ae3d9c1b732ed504c2369ac478b56a7a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

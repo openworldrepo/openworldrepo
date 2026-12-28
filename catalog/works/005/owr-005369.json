@@ -1,0 +1,46 @@
+{
+  "id": "owr-005369",
+  "slug": "chazet-dupaty-arlequin-journaliste",
+  "title": {
+    "canonical": "Arlequin Journaliste",
+    "fr": "Arlequin Journaliste"
+  },
+  "author": {
+    "canonical": "Chazet, Dupaty"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.chazet-dupaty-arlequin-journaliste",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chazet-dupaty-arlequin-journaliste.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/chazet-dupaty-arlequin-journaliste.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chazet-dupaty-arlequin-journaliste.xml",
+      "size_bytes": 150408,
+      "checksum_sha256": "b5b09bce8c423975675c1135df2c1f3b4ac5d330a158c12c7aca0d857326dc61",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

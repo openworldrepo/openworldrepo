@@ -1,0 +1,50 @@
+{
+  "id": "owr-003215",
+  "slug": "pachomian-community-instructions",
+  "title": {
+    "canonical": "Instructions",
+    "en": "Instructions"
+  },
+  "author": {
+    "canonical": "Pachomian Community"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "pachomius.instructions",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pachomius-instructions/pachomius.instructions_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/pachomius.instructions",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pachomius-instructions/pachomius.instructions_TEI",
+      "size_bytes": 765542,
+      "checksum_sha256": "4261b9a553dcc3e64c4e611eac79f02cad521ffc739778188a19987981ad944c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "pachomius.instructions.01.xml",
+        "pachomius.instructions.02.xml"
+      ]
+    }
+  ]
+}

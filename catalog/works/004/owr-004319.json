@@ -1,0 +1,47 @@
+{
+  "id": "owr-004319",
+  "slug": "josip-stritar-gospod-mirodolski",
+  "title": {
+    "canonical": "Gospod Mirodolski",
+    "sl": "Gospod Mirodolski"
+  },
+  "author": {
+    "canonical": "Josip Stritar"
+  },
+  "aliases": [],
+  "author_dates": "1836-1923",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV10025",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10025.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV10025.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10025.xml",
+      "size_bytes": 356421,
+      "checksum_sha256": "cfd3811c2710007ed927b40912cd0e79c594ebe30340948dd13b91095cb16f62",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1876"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-006921",
+  "slug": "georg-buchner-dantons-tod",
+  "title": {
+    "canonical": "Dantons Tod",
+    "de": "Dantons Tod",
+    "tr": "Danton’un Ölümü",
+    "en": "Danton’s Death"
+  },
+  "author": {
+    "canonical": "Georg Büchner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.buechner-dantons-tod",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/buechner-dantons-tod.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/buechner-dantons-tod.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/buechner-dantons-tod.xml",
+      "size_bytes": 237253,
+      "checksum_sha256": "df0652d0b336d8e387592a23bd891571b7a2617ee5470001d7b573b7154016f5",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Georg Büchner: Werke und Briefe. Neue, durchgesehene Ausgabe. Herausgegeben von Fritz Bergemann, 13. Auflage, Frankfurt a.M.: Insel, 1979."
+    }
+  ]
+}

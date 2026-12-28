@@ -1,0 +1,47 @@
+{
+  "id": "owr-003664",
+  "slug": "madame-de-stolz-le-secret-de-laurent",
+  "title": {
+    "canonical": "Le Secret de Laurent",
+    "fr": "Le Secret de Laurent"
+  },
+  "author": {
+    "canonical": "Madame de Stolz"
+  },
+  "aliases": [],
+  "author_dates": "1820-1898",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA03903_Stolz",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03903_Stolz.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Hachette et Cie",
+      "publication_year": "1878",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA03903_Stolz.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03903_Stolz.xml",
+      "size_bytes": 309004,
+      "checksum_sha256": "87cfe8b34529ca16d0ef72fec1138a38a90061ec9281061c07eab8334b981ffc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hachette et Cie, Paris, 1878"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005180",
+  "slug": "henri-de-bornier-le-monde-renverse",
+  "title": {
+    "canonical": "Le Monde Renversé",
+    "fr": "Le Monde Renversé"
+  },
+  "author": {
+    "canonical": "Henri de Bornier"
+  },
+  "aliases": [],
+  "author_dates": "1825-1901",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bornier-le-monde-renverse",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bornier-le-monde-renverse.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bornier-le-monde-renverse.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bornier-le-monde-renverse.xml",
+      "size_bytes": 65018,
+      "checksum_sha256": "6dd2848d0edb76ca0842dd4e8a9cc9c016ac2b0816843a39d10029797f47930f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

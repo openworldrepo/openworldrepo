@@ -1,0 +1,46 @@
+{
+  "id": "owr-005412",
+  "slug": "pierre-corneille-heraclius-empereur-d-orient",
+  "title": {
+    "canonical": "Héraclius, Empereur d'Orient",
+    "fr": "Héraclius, Empereur d'Orient"
+  },
+  "author": {
+    "canonical": "Pierre Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1606-1684",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillep-heraclius",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-heraclius.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillep-heraclius.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-heraclius.xml",
+      "size_bytes": 237226,
+      "checksum_sha256": "bf2959b8b6ff49968f6f4ccbba6b05b4210f9ca9a23b18b7ceb83cf93244fb8b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

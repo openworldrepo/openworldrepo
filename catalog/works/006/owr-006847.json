@@ -1,0 +1,47 @@
+{
+  "id": "owr-006847",
+  "slug": "achim-von-arnim-jerusalem",
+  "title": {
+    "canonical": "Jerusalem",
+    "de": "Jerusalem"
+  },
+  "author": {
+    "canonical": "Achim von Arnim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.arnim-jerusalem",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/arnim-jerusalem.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/arnim-jerusalem.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/arnim-jerusalem.xml",
+      "size_bytes": 305139,
+      "checksum_sha256": "08e8a8e48c0b8c195189e010b72caa609853694046004a0249287b7de7487a1a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Achim von Arnim: Sämmtliche Werke. Berlin: Expedition des Arnimschen Verlags, 1846."
+    }
+  ]
+}

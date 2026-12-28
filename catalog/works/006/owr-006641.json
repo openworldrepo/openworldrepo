@@ -1,0 +1,46 @@
+{
+  "id": "owr-006641",
+  "slug": "saint-roman-dialogue",
+  "title": {
+    "canonical": "Dialogue",
+    "fr": "Dialogue"
+  },
+  "author": {
+    "canonical": "Saint Roman"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.saint-roman-dialogue",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/saint-roman-dialogue.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/saint-roman-dialogue.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/saint-roman-dialogue.xml",
+      "size_bytes": 24273,
+      "checksum_sha256": "a8a47ac09bed50a08797f54f03545bb6de6ffe9fe9f70dc38ec6295c2203e682",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

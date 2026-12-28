@@ -1,0 +1,46 @@
+{
+  "id": "owr-006690",
+  "slug": "joseph-alexandre-pierre-vicomte-de-segur-le-fou-par-amour",
+  "title": {
+    "canonical": "Le Fou par Amour",
+    "fr": "Le Fou par Amour"
+  },
+  "author": {
+    "canonical": "Joseph-Alexandre Pierre vicomte de Ségur"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.segur-fou",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/segur-fou.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/segur-fou.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/segur-fou.xml",
+      "size_bytes": 100532,
+      "checksum_sha256": "bdce1bbbbeb81f79e237f45651ce42ae66d610d1b8422c56138da9b15c5de51b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

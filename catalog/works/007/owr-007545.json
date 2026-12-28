@@ -1,0 +1,47 @@
+{
+  "id": "owr-007545",
+  "slug": "richard-wagner-tannhauser-und-der-sangerkrieg-auf-wartburg",
+  "title": {
+    "canonical": "Tannhäuser und Der Sängerkrieg auf Wartburg",
+    "de": "Tannhäuser und Der Sängerkrieg auf Wartburg"
+  },
+  "author": {
+    "canonical": "Richard Wagner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wagner-tannhaeuser",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-tannhaeuser.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wagner-tannhaeuser.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-tannhaeuser.xml",
+      "size_bytes": 100485,
+      "checksum_sha256": "5d48342e0c1de237263bf13d2039ad1c085c65342219154783113508b9609cf9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Wagner: Die Musikdramen. Mit einem Vorwort von Joachim Kaiser, Hamburg: Hoffmann und Campe, 1971."
+    }
+  ]
+}

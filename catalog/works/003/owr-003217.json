@@ -1,0 +1,50 @@
+{
+  "id": "owr-003217",
+  "slug": "proclus-of-constantinople-homilies",
+  "title": {
+    "canonical": "Homilies",
+    "en": "Homilies"
+  },
+  "author": {
+    "canonical": "Proclus of Constantinople"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "proclus.homilies",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/proclus-homilies/proclus.homilies_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/proclus.homilies",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/proclus-homilies/proclus.homilies_TEI",
+      "size_bytes": 315348,
+      "checksum_sha256": "c5f5ffb61f550342754d7bc80009d7407a5e69328220e4e5d7d9dce489aa94e4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "proclus.13.easter.xml",
+        "proclus.23.nativity.xml"
+      ]
+    }
+  ]
+}

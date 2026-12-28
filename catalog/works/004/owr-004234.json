@@ -1,0 +1,47 @@
+{
+  "id": "owr-004234",
+  "slug": "ivan-strukelj-spletke",
+  "title": {
+    "canonical": "Spletke",
+    "sl": "Spletke"
+  },
+  "author": {
+    "canonical": "Ivan Štrukelj"
+  },
+  "aliases": [],
+  "author_dates": "1869-1948",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00090",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00090.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1894",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00090.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00090.xml",
+      "size_bytes": 260462,
+      "checksum_sha256": "c3ed994067575baf65c6d3c9b16b21f5148316ffb3f6d602404e61611dfc1b64",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1894"
+    }
+  ]
+}

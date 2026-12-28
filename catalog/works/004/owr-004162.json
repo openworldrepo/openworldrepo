@@ -1,0 +1,48 @@
+{
+  "id": "owr-004162",
+  "slug": "anonymous-ruxanda-haiduciasa-nuvela-istorica-nationala",
+  "title": {
+    "canonical": "Ruxanda Haiduciasa. Nuvelă Istorică Națională",
+    "ro": "Ruxanda Haiduciasa. Nuvelă Istorică Națională"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM033",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM033.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Concurența",
+      "publication_year": "1920",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM033.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM033.xml",
+      "size_bytes": 106322,
+      "checksum_sha256": "a281143fcd5cb36d1ad61e06bbcbb38519e557efbc47e477ad745d77fbfc3d61",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Concurența, Bucharest, 1920"
+    }
+  ]
+}

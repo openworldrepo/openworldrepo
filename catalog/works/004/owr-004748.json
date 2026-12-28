@@ -1,0 +1,47 @@
+{
+  "id": "owr-004748",
+  "slug": "pedro-calderon-de-la-barca-el-pintor-de-su-deshonra",
+  "title": {
+    "canonical": "El pintor de su deshonra",
+    "es": "El pintor de su deshonra"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-pintor-de-su-deshonra-auto",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-pintor-de-su-deshonra-auto.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-pintor-de-su-deshonra-auto.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-pintor-de-su-deshonra-auto.xml",
+      "size_bytes": 149409,
+      "checksum_sha256": "f48b41c6d76f330ea14dfb5cf483e08be332452673b498f1e21de9e7b280dcdb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de A. K. G. Paterson, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 2011. 978-3-937734-77-4"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-003041",
+  "slug": "queen-helena-the-letters-of-papa-bar-aggai-letter-of-the-queen-helena-to-papa-bar",
+  "title": {
+    "canonical": "The Letters of Papa bar Aggai: Letter of the queen Helena to Papa bar Aggai",
+    "en": "The Letters of Papa bar Aggai: Letter of the queen Helena to Papa bar Aggai"
+  },
+  "author": {
+    "canonical": "Queen Helena"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "letters",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-687",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/687.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/syriac/687.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/687.xml",
+      "size_bytes": 16692,
+      "checksum_sha256": "81ff2a859957ba3492205ff8e69789621aa924d8d9215a798d6324684e2c813b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

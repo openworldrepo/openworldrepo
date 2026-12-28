@@ -1,0 +1,46 @@
+{
+  "id": "owr-004901",
+  "slug": "francois-andrieux-anaximandre-comedie",
+  "title": {
+    "canonical": "Anaximandre, Comédie.",
+    "fr": "Anaximandre, Comédie."
+  },
+  "author": {
+    "canonical": "François Andrieux"
+  },
+  "aliases": [],
+  "author_dates": "1759-1833",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.andrieux-anaximandre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/andrieux-anaximandre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/andrieux-anaximandre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/andrieux-anaximandre.xml",
+      "size_bytes": 85400,
+      "checksum_sha256": "ee2a0b4b5cab7289b26bc726788d30fdda72d3fbcfa3909efef72214750e7a53",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

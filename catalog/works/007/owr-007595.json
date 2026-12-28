@@ -1,0 +1,47 @@
+{
+  "id": "owr-007595",
+  "slug": "friedrich-wolf-professor-mamlock",
+  "title": {
+    "canonical": "Professor Mamlock",
+    "de": "Professor Mamlock"
+  },
+  "author": {
+    "canonical": "Friedrich Wolf"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wolf-professor-mamlock",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wolf-professor-mamlock.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wolf-professor-mamlock.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wolf-professor-mamlock.xml",
+      "size_bytes": 218176,
+      "checksum_sha256": "53acd8d394679ae79b19faddb0db331f79e4480beb19d483afcc38823cc225c8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Wolf: Professor Mamlock. Ein Schauspiel. In: Professor Mamlock. Cyankali. Dramen. Berlin: Aufbau Taschenbuch Verlag 2004. (S. 5–85.)"
+    }
+  ]
+}

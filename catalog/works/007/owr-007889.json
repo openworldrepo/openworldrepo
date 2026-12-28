@@ -1,0 +1,52 @@
+{
+  "id": "owr-007889",
+  "slug": "alexander-ostrovsky-unlucky-days",
+  "title": {
+    "canonical": "Unlucky Days",
+    "ru": "Тяжелые дни",
+    "en": "Unlucky Days"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Tyazhelye dni"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-tyazhelye-dni",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-tyazhelye-dni.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-tyazhelye-dni.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-tyazhelye-dni.xml",
+      "size_bytes": 183862,
+      "checksum_sha256": "94f5abb15ec3b36b375d8fe531fd91ae8b783da5ba1f48c955fbea1840e6f797",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Москва, Государственное изд-во Художественной Литературы, 1959, Собрание сочинений в десяти томах, т. 3"
+    }
+  ]
+}

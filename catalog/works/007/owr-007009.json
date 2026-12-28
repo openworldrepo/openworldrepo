@@ -1,0 +1,47 @@
+{
+  "id": "owr-007009",
+  "slug": "heinrich-wilhelm-von-gerstenberg-ugolino",
+  "title": {
+    "canonical": "Ugolino",
+    "de": "Ugolino"
+  },
+  "author": {
+    "canonical": "Heinrich Wilhelm von Gerstenberg"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gerstenberg-ugolino",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gerstenberg-ugolino.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gerstenberg-ugolino.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gerstenberg-ugolino.xml",
+      "size_bytes": 181628,
+      "checksum_sha256": "9d5c43e90a5e69d9088a2b7eaa61a08726aed1f9aefca1b39472a3d679a5a9fd",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Wilhelm von Gerstenberg: Ugolino. Eine Tragödie in fünf Aufzügen. In: Sturm und Drang. Dichtungen und theoretische Texte. Ausgewählt und mit einem Nachwort versehen von Heinz Nicolai. Band I. München: Winkler 1971, S. 121–170."
+    }
+  ]
+}

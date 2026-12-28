@@ -1,0 +1,47 @@
+{
+  "id": "owr-004214",
+  "slug": "olimpia-teodoru-un-proces-pierdut-roman-social",
+  "title": {
+    "canonical": "Un proces pierdut. Roman social",
+    "ro": "Un proces pierdut. Roman social"
+  },
+  "author": {
+    "canonical": "Olimpia Teodoru"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM085",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM085.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Socec",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM085.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM085.xml",
+      "size_bytes": 701747,
+      "checksum_sha256": "d69ba35840d85b96cdbcbfcc7e775f25e22438c6e5f1f93b64372d4b754ffab6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Socec, Bucharest, 1911"
+    }
+  ]
+}

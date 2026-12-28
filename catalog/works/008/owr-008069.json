@@ -1,0 +1,51 @@
+{
+  "id": "owr-008069",
+  "slug": "ivan-franko-the-last-kreutzer",
+  "title": {
+    "canonical": "The Last Kreutzer",
+    "uk": "Послідній крейцар",
+    "en": "The Last Kreutzer"
+  },
+  "author": {
+    "canonical": "Ivan Franko",
+    "uk": "Іван Якович Франко"
+  },
+  "aliases": [
+    "Poslidnii kreitsar"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.franko-poslidnii-kreitsar",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-poslidnii-kreitsar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/franko-poslidnii-kreitsar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-poslidnii-kreitsar.xml",
+      "size_bytes": 103943,
+      "checksum_sha256": "387b8a5c2708e356eddc2aea74100eae6df4128b089c2858e87740341a6676d6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Франко І.Я. Зібрання творів у 50-и томах. – К.: Наукова думка, 1979 р., т. 23, с. 49–77."
+    }
+  ]
+}

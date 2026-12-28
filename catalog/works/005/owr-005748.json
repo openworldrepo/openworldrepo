@@ -1,0 +1,46 @@
+{
+  "id": "owr-005748",
+  "slug": "euripide-helene-traduction-nouvelle-de-emile-pessonneaux",
+  "title": {
+    "canonical": "Hélène Traduction Nouvelle de Emile Pessonneaux",
+    "fr": "Hélène Traduction Nouvelle de Emile Pessonneaux"
+  },
+  "author": {
+    "canonical": "Euripide"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.euripide-helene",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/euripide-helene.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/euripide-helene.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/euripide-helene.xml",
+      "size_bytes": 178107,
+      "checksum_sha256": "752f9bc4530b3889c6b0d4f90491da7d03736991978ffff7aba54251440c0a2c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

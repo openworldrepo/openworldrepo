@@ -1,0 +1,47 @@
+{
+  "id": "owr-004120",
+  "slug": "arnaldo-gama-el-rei-dinheiro",
+  "title": {
+    "canonical": "El-rei dinheiro",
+    "pt": "El-rei dinheiro"
+  },
+  "author": {
+    "canonical": "Arnaldo Gama"
+  },
+  "aliases": [],
+  "author_dates": "1828-1869",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0091_ArnGam_Dinheiro",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0091_ArnGam_Dinheiro.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Jacinto A. Pinto da Silva",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/eltec/por/POR0091_ArnGam_Dinheiro.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0091_ArnGam_Dinheiro.xml",
+      "size_bytes": 550872,
+      "checksum_sha256": "83e715d29f8240e1658fc2ed2a90dd9a65dd54e9a1a8f6be17ea815da3df5713",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Jacinto A. Pinto da Silva, Porto, 1876"
+    }
+  ]
+}

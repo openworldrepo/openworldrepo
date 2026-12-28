@@ -1,0 +1,47 @@
+{
+  "id": "owr-003735",
+  "slug": "cholnoky-viktor-kaleidoszkop",
+  "title": {
+    "canonical": "Kaleidoszkop",
+    "hu": "Kaleidoszkop"
+  },
+  "author": {
+    "canonical": "Cholnoky Viktor"
+  },
+  "aliases": [],
+  "author_dates": "1868-1912",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU07119",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07119.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Az \"Élet\" Irodalmi és Nyomda Részvénytársaság",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/eltec/hun/HU07119.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07119.xml",
+      "size_bytes": 494285,
+      "checksum_sha256": "91853d9b9ea2b7c0d57b6dad6aea242532e78c887bad48dde45f7e4aa666597a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Az \"Élet\" Irodalmi és Nyomda Részvénytársaság, Budapest, 1914"
+    }
+  ]
+}

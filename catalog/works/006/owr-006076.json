@@ -1,0 +1,46 @@
+{
+  "id": "owr-006076",
+  "slug": "roland-le-vayer-de-boutigny-le-grand-selim-ou-le-couronnement-tragique",
+  "title": {
+    "canonical": "Le Grand Sélim ou Le Couronnement Tragique",
+    "fr": "Le Grand Sélim ou Le Couronnement Tragique"
+  },
+  "author": {
+    "canonical": "Roland Le Vayer de Boutigny"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.le-vayer-grand-selim",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/le-vayer-grand-selim.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/le-vayer-grand-selim.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/le-vayer-grand-selim.xml",
+      "size_bytes": 210736,
+      "checksum_sha256": "ec5376f917da52f2d79f792109197528e86580872b71c9ecba701cff100a7ddc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

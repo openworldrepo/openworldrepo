@@ -1,0 +1,48 @@
+{
+  "id": "owr-002907",
+  "slug": "rabbula-of-edessa-rabbula-corpus-homily-of-rabbula-delivered-in-constantinople",
+  "title": {
+    "canonical": "Rabbula Corpus: Homily of Rabbula delivered in Constantinople",
+    "en": "Rabbula Corpus: Homily of Rabbula delivered in Constantinople",
+    "syr": "ܬܘܪܓܡܐ ܕܡܠܠ ܡܪܝ ܪܒܘܠܐ ܐܦܣܩܘܦܐ ܕܐܘܪܗܝ ܒܥܕܬܐ ܕܩܘܣܛܢܛܝܢܦܘܠܝܣ ܩܕܡ ܥܡܐ ܟܠܗ"
+  },
+  "author": {
+    "canonical": "Rabbula of Edessa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-499",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/499.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Julian Joseph Overbeck",
+      "publisher": "Clarendoniano",
+      "publication_year": "1865",
+      "volumes": null,
+      "path": "text/syriac/499.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/499.xml",
+      "size_bytes": 17673,
+      "checksum_sha256": "b4ecd4d7353c4cc75ff00cfbb9b3a0857a602ba7143bc7fc555fadbdbee3646f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Ephraemi Syri, Rabulae episcopi Edesseni, Balaei aliorumque Opera selecta e codicibus syriacis manuscriptis in museo Britannico et bibliotheca Bodleiana asservatis primus"
+    }
+  ]
+}

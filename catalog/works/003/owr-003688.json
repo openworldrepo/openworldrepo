@@ -1,0 +1,47 @@
+{
+  "id": "owr-003688",
+  "slug": "xavier-de-montepin-la-porteuse-de-pain",
+  "title": {
+    "canonical": "La porteuse de pain",
+    "fr": "La porteuse de pain"
+  },
+  "author": {
+    "canonical": "Xavier de Montépin"
+  },
+  "aliases": [],
+  "author_dates": "1839-1915",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA06301_Montepin",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06301_Montepin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "H. Geoffroy",
+      "publication_year": "1903-1905",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA06301_Montepin.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06301_Montepin.xml",
+      "size_bytes": 979553,
+      "checksum_sha256": "feeb69350e9d71c827745cd0b969e30b06fdfd8ebd3d1c837bbdbc72cd5fcc8e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "H. Geoffroy, Paris, 1903-1905"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-002716",
+  "slug": "ephrem-the-syrian-hymns-on-nisibis-nisibis-50",
+  "title": {
+    "canonical": "Hymns on Nisibis: Nisibis 50",
+    "en": "Hymns on Nisibis: Nisibis 50"
+  },
+  "author": {
+    "canonical": "Ephrem the Syrian",
+    "tr": "Süryani Efrem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-304",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/304.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Secrétariat du CorpusSCO",
+      "publication_year": "1963",
+      "volumes": null,
+      "path": "text/syriac/304.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/304.xml",
+      "size_bytes": 14096,
+      "checksum_sha256": "1a2d3d907f382d2552999ba79decf76ed24d26de40320ad0c6975322ccfe4b17",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Corpus Scriptorum Christianorum Orientalium"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004665",
+  "slug": "emile-weber-yo-yo",
+  "title": {
+    "canonical": "Yo-Yo!",
+    "gsw": "Yo-Yo!"
+  },
+  "author": {
+    "canonical": "Emile Weber"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.weber-yo-yo",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/weber-yo-yo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/weber-yo-yo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/weber-yo-yo.xml",
+      "size_bytes": 70002,
+      "checksum_sha256": "7653a2728161c830d167316d1be2cace56bd0798e008d656d1ba2866ab2c8bbc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Emile Weber Yo-Yo! E Geduldspiel in einem Akt Imprimerie de la Bourse, Strasbourg"
+    }
+  ]
+}

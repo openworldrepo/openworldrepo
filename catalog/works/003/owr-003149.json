@@ -1,0 +1,47 @@
+{
+  "id": "owr-003149",
+  "slug": "new-testament-mal-kta-pawlos-haba-sab-a-efeson",
+  "title": {
+    "canonical": "Malʾǝkta Ṗāwlos ḫaba sabʾa ʾEfeson",
+    "gez": "መልእክተ፡ ጳውሎስ፡ ኀበ፡ ሰብአ፡ ኤፌሶን"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT3519Epistle",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3519Epistle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT3519Epistle.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/3001-4000/LIT3519Epistle.xml",
+      "size_bytes": 51363,
+      "checksum_sha256": "3b9f4d927a16c03744577f7402240cc8d1efc57e99d4d055ed4ef1d87b39365f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

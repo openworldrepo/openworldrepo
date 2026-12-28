@@ -1,0 +1,47 @@
+{
+  "id": "owr-007556",
+  "slug": "frank-wedekind-fritz-schwigerling-oder-der-liebestrank",
+  "title": {
+    "canonical": "Fritz Schwigerling oder Der Liebestrank",
+    "de": "Fritz Schwigerling oder Der Liebestrank"
+  },
+  "author": {
+    "canonical": "Frank Wedekind"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wedekind-fritz-schwigerling",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-fritz-schwigerling.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wedekind-fritz-schwigerling.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-fritz-schwigerling.xml",
+      "size_bytes": 222336,
+      "checksum_sha256": "4ee8eed189b329b281a82faaeab75be11c589a70d1cc68f092d3319385e3d91b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Frank Wedekind: Werke in drei Bänden. Herausgegeben und eingeleitet von Manfred Hahn, Berlin und Weimar: Aufbau, 1969."
+    }
+  ]
+}

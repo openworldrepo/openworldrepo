@@ -1,0 +1,54 @@
+{
+  "id": "owr-003204",
+  "slug": "anonymous-life-of-hilaria-bn-132-1-ff-19-20-giron",
+  "title": {
+    "canonical": "Life of Hilaria BN 132.1 ff. 19-20 (Giron)",
+    "en": "Life of Hilaria BN 132.1 ff. 19-20 (Giron)"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "life.hilaria",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/life-hilaria/life.hilaria_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/life.hilaria",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/life-hilaria/life.hilaria_TEI",
+      "size_bytes": 169226,
+      "checksum_sha256": "40f20b6a45f3f6a6c751ce1a1b8a68ed361755bc483a44e236ee02327eb5e6e4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "life.hilaria.bnf78frg.xml",
+        "life.hilaria.bnf132frg1.xml",
+        "life.hilaria.bnf132frg2.xml",
+        "life.hilaria.leidenfrg.xml",
+        "life.hilaria.rylandsfrg.xml"
+      ]
+    }
+  ]
+}

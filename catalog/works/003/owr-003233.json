@@ -1,0 +1,54 @@
+{
+  "id": "owr-003233",
+  "slug": "shenoute-my-heart-is-crushed",
+  "title": {
+    "canonical": "My Heart Is Crushed",
+    "en": "My Heart Is Crushed"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.crushed",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-crushed/shenoute.crushed_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.crushed",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-crushed/shenoute.crushed_TEI",
+      "size_bytes": 245595,
+      "checksum_sha256": "9a50270d4c672f4361f1cdd2b3c9d16dbd1885cc26aac932add4cbec0286e081",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "shenoute.crushed.FL83-86.xml",
+        "shenoute.crushed.FL95-96.xml",
+        "shenoute.crushed.FL105-106.xml",
+        "shenoute.crushed.FL125-132.xml",
+        "shenoute.crushed.FL133-140.xml"
+      ]
+    }
+  ]
+}

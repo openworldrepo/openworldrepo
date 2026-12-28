@@ -1,0 +1,46 @@
+{
+  "id": "owr-005914",
+  "slug": "paul-philippe-gudin-de-la-brenellerie-lothaire-et-valrade",
+  "title": {
+    "canonical": "Lothaire et Valrade",
+    "fr": "Lothaire et Valrade"
+  },
+  "author": {
+    "canonical": "Paul-Philippe Gudin de la Brenellerie"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.gudin-lothaire",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gudin-lothaire.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/gudin-lothaire.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/gudin-lothaire.xml",
+      "size_bytes": 216554,
+      "checksum_sha256": "7bf147ae6ce5d2f3fe39e8dfd0251c358ae6d32c4720b27091d07ec26c09f29a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

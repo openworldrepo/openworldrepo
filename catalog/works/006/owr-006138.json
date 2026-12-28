@@ -1,0 +1,46 @@
+{
+  "id": "owr-006138",
+  "slug": "andre-mareschal-la-genereuse-allemande",
+  "title": {
+    "canonical": "La Généreuse Allemande",
+    "fr": "La Généreuse Allemande"
+  },
+  "author": {
+    "canonical": "André Mareschal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mareschala-genereuse-allemande-2",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mareschala-genereuse-allemande-2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mareschala-genereuse-allemande-2.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mareschala-genereuse-allemande-2.xml",
+      "size_bytes": 309762,
+      "checksum_sha256": "dd25fa5103fde8c1e91b64858ecb1ef319a91dad1504b065ebbf8f37eb8fbfa2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

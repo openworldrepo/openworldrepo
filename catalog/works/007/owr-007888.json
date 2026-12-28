@@ -1,0 +1,52 @@
+{
+  "id": "owr-007888",
+  "slug": "alexander-ostrovsky-hard-earned-bread",
+  "title": {
+    "canonical": "Hard-earned Bread",
+    "ru": "Трудовой хлеб",
+    "en": "Hard-earned Bread"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Trudovoy khleb"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-trudovoj-hleb",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-trudovoj-hleb.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-trudovoj-hleb.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-trudovoj-hleb.xml",
+      "size_bytes": 246747,
+      "checksum_sha256": "6adbd0861b10620fbf3c890bf859a688de81189658a1dc59e54a51a9378ac590",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Москва, Государственное изд-во Художественной Литературы, 1960, Собрание сочинений в десяти томах, т. 7"
+    }
+  ]
+}

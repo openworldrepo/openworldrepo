@@ -1,0 +1,47 @@
+{
+  "id": "owr-006851",
+  "slug": "ferdinand-avenarius-faust",
+  "title": {
+    "canonical": "Faust",
+    "de": "Faust"
+  },
+  "author": {
+    "canonical": "Ferdinand Avenarius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.avenarius-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/avenarius-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/avenarius-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/avenarius-faust.xml",
+      "size_bytes": 325220,
+      "checksum_sha256": "b86414c1f5c494060bc23f674d7c8d6a8d909993d599ce730fca3af586df17ca",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Avenarius, Ferdinand: Faust. Ein Spiel. 3. Tausend, München: D. W. Callwey, 1919."
+    }
+  ]
+}

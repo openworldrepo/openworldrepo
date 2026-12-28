@@ -1,0 +1,47 @@
+{
+  "id": "owr-006931",
+  "slug": "helmina-von-chezy-der-neue-narziss",
+  "title": {
+    "canonical": "Der neue Narziß",
+    "de": "Der neue Narziß"
+  },
+  "author": {
+    "canonical": "Helmina von Chézy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.chezy-der-neue-narziss",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/chezy-der-neue-narziss.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/chezy-der-neue-narziss.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/chezy-der-neue-narziss.xml",
+      "size_bytes": 64640,
+      "checksum_sha256": "aceddaebfd450a6fcdf498d7694d9b706f74a692f6c532ec67864c51f1c1551f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Helmina von Chézy: Der neue Narziß. Lustspiel in einem Aufzug. In: Orphea Taschenbuch für 1824. Erster Jahrgang. Leipzig: Fleischer [ 1824 ], S. 335–367."
+    }
+  ]
+}

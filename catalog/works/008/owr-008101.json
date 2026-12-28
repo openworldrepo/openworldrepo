@@ -1,0 +1,51 @@
+{
+  "id": "owr-008101",
+  "slug": "lesya-ukrainka-cassandra",
+  "title": {
+    "canonical": "Cassandra",
+    "uk": "Кассандра",
+    "en": "Cassandra"
+  },
+  "author": {
+    "canonical": "Lesya Ukrainka",
+    "uk": "Леся Українка"
+  },
+  "aliases": [
+    "Kassandra"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.ukrainka-kassandra",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-kassandra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/ukrainka-kassandra.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-kassandra.xml",
+      "size_bytes": 244216,
+      "checksum_sha256": "7947246a5d9e32dc0f6e3187d8718627dfe9d5bb605ff5ecbdb4712279da8d31",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Леся Українка. Зібрання творів у 12 тт. – К.: Наукова думка, 1975 р., т. 4, с. 9–99."
+    }
+  ]
+}

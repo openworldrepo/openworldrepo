@@ -1,0 +1,47 @@
+{
+  "id": "owr-007607",
+  "slug": "babits-mihaly-laodameia",
+  "title": {
+    "canonical": "Laodameia",
+    "hu": "Laodameia"
+  },
+  "author": {
+    "canonical": "Babits Mihály"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.babits-laodameia",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/babits-laodameia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/babits-laodameia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/babits-laodameia.xml",
+      "size_bytes": 68159,
+      "checksum_sha256": "21cbc268c84312e8ec3d13fa4119714082d9bd8a64f19947ad675aded180d9e6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Laodameia Drámai költemény két részben Babits Mihály Q332482 1910 Budapest Nyugat"
+    }
+  ]
+}

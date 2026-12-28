@@ -1,0 +1,58 @@
+{
+  "id": "owr-002408",
+  "slug": "kangyur-perfection-of-wisdom-in-eighteen-thousand-lines",
+  "title": {
+    "canonical": "Perfection of Wisdom in Eighteen Thousand Lines",
+    "en": "Perfection of Wisdom in Eighteen Thousand Lines",
+    "bo": "ཁྲི་བརྒྱད"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "khri brgyad",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "khri-brgyad",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 3,
+      "path": "text/esukhia/derge-kangyur/khri-brgyad",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 8298291,
+      "checksum_sha256": "03b0115743683e447f0c6d436205437eedcc990daa817be86605aa3236df117a",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "029_ཁྲི་བརྒྱད།_ཀ.txt",
+        "030_ཁྲི་བརྒྱད།_ཁ.txt",
+        "031_ཁྲི་བརྒྱད།_ག.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

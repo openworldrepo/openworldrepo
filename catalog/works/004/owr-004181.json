@@ -1,0 +1,47 @@
+{
+  "id": "owr-004181",
+  "slug": "duiliu-zamfirescu-tanase-scatiu-roman",
+  "title": {
+    "canonical": "TĂNASE SCATIU. Roman",
+    "ro": "TĂNASE SCATIU. Roman"
+  },
+  "author": {
+    "canonical": "Duiliu Zamfirescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM052",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM052.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "TIPOGRAFIA «CRONICA» THOMA BASILESCU.",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM052.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM052.xml",
+      "size_bytes": 199704,
+      "checksum_sha256": "4e59cae9edd6490be69fdda09996374a181cbb2dafa7f613cf9e520d12e47e58",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "TIPOGRAFIA «CRONICA» THOMA BASILESCU., Bucharest, 1907"
+    }
+  ]
+}

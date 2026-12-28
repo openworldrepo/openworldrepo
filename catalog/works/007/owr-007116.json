@@ -1,0 +1,47 @@
+{
+  "id": "owr-007116",
+  "slug": "gerhart-hauptmann-florian-geyer",
+  "title": {
+    "canonical": "Florian Geyer",
+    "de": "Florian Geyer"
+  },
+  "author": {
+    "canonical": "Gerhart Hauptmann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hauptmann-florian-geyer",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-florian-geyer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hauptmann-florian-geyer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hauptmann-florian-geyer.xml",
+      "size_bytes": 444354,
+      "checksum_sha256": "46944ffbe9d613d65777e0f847f55c7d1c91a3cc935e48b046412ac83ce52bdb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gerhart Hauptmann: Sämtliche Werke. Hrsg. von Hans-Egon Hass. Band 1: Dramen. Berlin: Propyläen Verlag, 1965."
+    }
+  ]
+}

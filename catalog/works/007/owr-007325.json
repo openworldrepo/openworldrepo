@@ -1,0 +1,47 @@
+{
+  "id": "owr-007325",
+  "slug": "erich-muhsam-judas",
+  "title": {
+    "canonical": "Judas",
+    "de": "Judas"
+  },
+  "author": {
+    "canonical": "Erich Mühsam"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.muehsam-judas",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/muehsam-judas.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/muehsam-judas.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/muehsam-judas.xml",
+      "size_bytes": 409699,
+      "checksum_sha256": "e3ac63ff0ca0a4102ab00e7d35e8b9306a9402cd14f24e1c294a87f172c8788d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Erich Mühsam: Ausgewählte Werke, Bd.1: Gedichte. Prosa. Stücke, Bd. 2: Publizistik. Unpolitische Erinnerungen, Berlin: Volk und Welt, 1978."
+    }
+  ]
+}

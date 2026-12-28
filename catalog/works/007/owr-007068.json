@@ -1,0 +1,47 @@
+{
+  "id": "owr-007068",
+  "slug": "franz-grillparzer-libussa",
+  "title": {
+    "canonical": "Libussa",
+    "de": "Libussa"
+  },
+  "author": {
+    "canonical": "Franz Grillparzer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.grillparzer-libussa",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grillparzer-libussa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/grillparzer-libussa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grillparzer-libussa.xml",
+      "size_bytes": 289255,
+      "checksum_sha256": "a13ee44335437322d565fc6d41c8fc4a3d6e04ed3724f696e0cb5be9b19c8fa5",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franz Grillparzer: Sämtliche Werke. Ausgewählte Briefe, Gespräche, Berichte. Herausgegeben von Peter Frank und Karl Pörnbacher, München: Hanser, [1960–1965]."
+    }
+  ]
+}

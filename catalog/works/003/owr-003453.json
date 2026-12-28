@@ -1,0 +1,47 @@
+{
+  "id": "owr-003453",
+  "slug": "johanna-spyri-heidis-lehr-und-wanderjahre",
+  "title": {
+    "canonical": "Heidis Lehr- und Wanderjahre",
+    "de": "Heidis Lehr- und Wanderjahre"
+  },
+  "author": {
+    "canonical": "Johanna Spyri"
+  },
+  "aliases": [],
+  "author_dates": "1827-1901",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU052",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU052.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Diogenes",
+      "publication_year": "1978",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU052.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU052.xml",
+      "size_bytes": 385944,
+      "checksum_sha256": "c92030cb8949276c85030b40c93f2d4a9a3e31866d329446d93ff43e5a6bfcbf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Diogenes, Zürich, 1978"
+    }
+  ]
+}

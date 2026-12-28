@@ -1,0 +1,47 @@
+{
+  "id": "owr-007017",
+  "slug": "johann-wolfgang-goethe-clavigo",
+  "title": {
+    "canonical": "Clavigo",
+    "de": "Clavigo"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-clavigo",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-clavigo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-clavigo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-clavigo.xml",
+      "size_bytes": 148639,
+      "checksum_sha256": "dc228383f8478f51f15aab3d35aea126bb1d3a46cbab1d063640215a1c1ea36e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Clavigo. Ein Trauerspiel. In: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band IV: Dramatische Dichtungen. Zweiter Band. Textkritisch durchgesehen und mit Anmerkungen versehen von Wolfgang Kayser. Vierte Auflage. Hamburg: Wegner 1960, S. 260–306."
+    }
+  ]
+}

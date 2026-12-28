@@ -1,0 +1,46 @@
+{
+  "id": "owr-005737",
+  "slug": "pirouette-le-chapeau-bleu",
+  "title": {
+    "canonical": "Le Chapeau Bleu",
+    "fr": "Le Chapeau Bleu"
+  },
+  "author": {
+    "canonical": "Pirouette"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.duvaucuel-chapeau-bleu",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/duvaucuel-chapeau-bleu.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/duvaucuel-chapeau-bleu.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/duvaucuel-chapeau-bleu.xml",
+      "size_bytes": 51544,
+      "checksum_sha256": "e5bfcc328835def2409bdce9105de0f8f4d8a39cde35384f79733b992dcef4fb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

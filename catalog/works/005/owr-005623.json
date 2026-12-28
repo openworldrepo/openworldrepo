@@ -1,0 +1,46 @@
+{
+  "id": "owr-005623",
+  "slug": "claude-francois-desportes-la-veuve-coquette",
+  "title": {
+    "canonical": "La Veuve Coquette",
+    "fr": "La Veuve Coquette"
+  },
+  "author": {
+    "canonical": "Claude-François Desportes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.desportes-veuve-coquette",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desportes-veuve-coquette.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/desportes-veuve-coquette.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desportes-veuve-coquette.xml",
+      "size_bytes": 79675,
+      "checksum_sha256": "7bae2655a000c0fe5ba51db93146843001aec4b0da79e86bc16b4f3853ea02e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

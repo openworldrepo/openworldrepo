@@ -1,0 +1,46 @@
+{
+  "id": "owr-006078",
+  "slug": "abbe-auguste-theodore-vincent-lebeau-de-schosne-l-assemblee",
+  "title": {
+    "canonical": "L'Assemblée",
+    "fr": "L'Assemblée"
+  },
+  "author": {
+    "canonical": "Abbé Auguste-Théodore-Vincent Lebeau de Schosne"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.lebeau-de-schosne-assemblee",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/lebeau-de-schosne-assemblee.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/lebeau-de-schosne-assemblee.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/lebeau-de-schosne-assemblee.xml",
+      "size_bytes": 95809,
+      "checksum_sha256": "5da0dbbed3d459a89c28f98171eadaf361320a2fdbc6bba4933d95987ed033aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

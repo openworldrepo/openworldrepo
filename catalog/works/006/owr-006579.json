@@ -1,0 +1,46 @@
+{
+  "id": "owr-006579",
+  "slug": "jean-jacques-rousseau-les-muses-galantes",
+  "title": {
+    "canonical": "Les Muses Galantes",
+    "fr": "Les Muses Galantes"
+  },
+  "author": {
+    "canonical": "Jean-Jacques Rousseau"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rousseau-muses-galantes",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rousseau-muses-galantes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rousseau-muses-galantes.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rousseau-muses-galantes.xml",
+      "size_bytes": 71438,
+      "checksum_sha256": "1c9e2a095d7336bb8e288c3bc8eef1c25669fff99a7eabbc6f8a97c5cd48dea0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

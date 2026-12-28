@@ -1,0 +1,47 @@
+{
+  "id": "owr-007587",
+  "slug": "ernst-von-wildenbruch-die-haubenlerche",
+  "title": {
+    "canonical": "Die Haubenlerche",
+    "de": "Die Haubenlerche"
+  },
+  "author": {
+    "canonical": "Ernst von Wildenbruch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wildenbruch-die-haubenlerche",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildenbruch-die-haubenlerche.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wildenbruch-die-haubenlerche.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildenbruch-die-haubenlerche.xml",
+      "size_bytes": 403679,
+      "checksum_sha256": "8520eb71b686fd633b62fcb47b0d30d00e13a7289e96feb93e93a39e4a88bb13",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst von Wildenbruch: Gesammelte Werke. Herausgegeben von Berthold Litzmann, Berlin: G. Grotesche Verlagsbuchhandlung, 1911–1918."
+    }
+  ]
+}

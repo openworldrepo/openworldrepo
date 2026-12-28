@@ -1,0 +1,51 @@
+{
+  "id": "owr-008071",
+  "slug": "ivan-franko-slavoj-and-khrudosh",
+  "title": {
+    "canonical": "Slavoj and Khrudosh",
+    "uk": "Славой і Хрудош",
+    "en": "Slavoj and Khrudosh"
+  },
+  "author": {
+    "canonical": "Ivan Franko",
+    "uk": "Іван Якович Франко"
+  },
+  "aliases": [
+    "Slavoi i Khrudosh"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.franko-slavoi-i-khrudosh",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-slavoi-i-khrudosh.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/franko-slavoi-i-khrudosh.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/franko-slavoi-i-khrudosh.xml",
+      "size_bytes": 342697,
+      "checksum_sha256": "7fa26b37272734b615d89cff255a91e21c9dffd276ee94eef2750d55f0dd2280",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Франко І.Я. Зібрання творів у 50-и томах. – К.: Наукова думка, 1979 р., т. 23, с. 254–360."
+    }
+  ]
+}

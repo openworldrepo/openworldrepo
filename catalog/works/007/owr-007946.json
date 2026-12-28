@@ -1,0 +1,53 @@
+{
+  "id": "owr-007946",
+  "slug": "leo-tolstoy-the-living-corpse",
+  "title": {
+    "canonical": "The Living Corpse",
+    "ru": "Живой труп",
+    "en": "The Living Corpse",
+    "tr": "Yaşayan Ölü"
+  },
+  "author": {
+    "canonical": "Leo Tolstoy",
+    "ru": "Лев Николаевич Толстой",
+    "tr": "Lev Tolstoy"
+  },
+  "aliases": [
+    "Zhivoy trup"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.tolstoy-zhivoy-trup",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-zhivoy-trup.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/tolstoy-zhivoy-trup.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/tolstoy-zhivoy-trup.xml",
+      "size_bytes": 280949,
+      "checksum_sha256": "d7142801a30b31d0314045107fb08f9563514c9b9b18ad896382177a378b19c9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Л.Н. Толстой. Собрание сочинений в 22 тт. М.: Художественная литература, 1982. Т. 11. С. 274—334."
+    }
+  ]
+}

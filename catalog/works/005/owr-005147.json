@@ -1,0 +1,46 @@
+{
+  "id": "owr-005147",
+  "slug": "emile-blemont-la-petite-rosange",
+  "title": {
+    "canonical": "La Petite Rosange",
+    "fr": "La Petite Rosange"
+  },
+  "author": {
+    "canonical": "Émile Blémont"
+  },
+  "aliases": [],
+  "author_dates": "1839-1927",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.blemont-petite-rosange",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/blemont-petite-rosange.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/blemont-petite-rosange.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/blemont-petite-rosange.xml",
+      "size_bytes": 97312,
+      "checksum_sha256": "a83b46a274d3131a7c2c3e78abb4dfbebca3e07aadc3f46297d03b9d63d88f15",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

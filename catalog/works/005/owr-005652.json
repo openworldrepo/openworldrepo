@@ -1,0 +1,46 @@
+{
+  "id": "owr-005652",
+  "slug": "dorimond-la-comedie-de-la-comedie",
+  "title": {
+    "canonical": "La Comédie de la Comédie",
+    "fr": "La Comédie de la Comédie"
+  },
+  "author": {
+    "canonical": "Dorimond"
+  },
+  "aliases": [],
+  "author_dates": "2013-2014",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dorimond-comedie-de-la-comedie",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorimond-comedie-de-la-comedie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dorimond-comedie-de-la-comedie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorimond-comedie-de-la-comedie.xml",
+      "size_bytes": 38324,
+      "checksum_sha256": "8b35f38dbeb87fcb954e81b675b42080e03eac7db5cc7d0a600dd7922db99ad3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

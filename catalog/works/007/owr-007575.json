@@ -1,0 +1,47 @@
+{
+  "id": "owr-007575",
+  "slug": "adelheid-wette-hansel-und-gretel",
+  "title": {
+    "canonical": "Hänsel und Gretel",
+    "de": "Hänsel und Gretel"
+  },
+  "author": {
+    "canonical": "Adelheid Wette"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wette-haensel-und-gretel",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wette-haensel-und-gretel.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wette-haensel-und-gretel.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wette-haensel-und-gretel.xml",
+      "size_bytes": 93447,
+      "checksum_sha256": "7a6f65112bf34db17e5973895020ab4bb2b56ccca313d57d5d27d32e6af17870",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Engelbert Humperdinck: Hänsel und Gretel. Märchenspiel in drei Bildern, von Adelheid Wette, hg. v. Wolfram Humperdinck, Stuttgart: Reclam, 1981."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006424",
+  "slug": "antoine-alexandre-henri-poinsinet-de-sivry-le-cercle-ou-la-soiree-a-la-mode",
+  "title": {
+    "canonical": "Le Cercle, ou La Soirée A la Mode",
+    "fr": "Le Cercle, ou La Soirée A la Mode"
+  },
+  "author": {
+    "canonical": "Antoine-Alexandre-Henri Poinsinet de Sivry"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.poinsinet-cercle",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/poinsinet-cercle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/poinsinet-cercle.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/poinsinet-cercle.xml",
+      "size_bytes": 135547,
+      "checksum_sha256": "08b62fecc45d2e8883ebfbe8a76c078183c3318e46e33ccbe98ce778b584830c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

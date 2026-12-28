@@ -1,0 +1,47 @@
+{
+  "id": "owr-007657",
+  "slug": "madach-imre-mozes",
+  "title": {
+    "canonical": "Mózes",
+    "hu": "Mózes"
+  },
+  "author": {
+    "canonical": "Madách Imre"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.madach-mozes",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/madach-mozes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/madach-mozes.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/madach-mozes.xml",
+      "size_bytes": 247099,
+      "checksum_sha256": "4efba1bfdfd9c4b7532eda0616676adb9d3a1c1a3c2a5c6d815b0570db375c3b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Mózes Tragédia öt felvonásban Madách Imre Q366331 editor dr. Bene Kálmán 1984 Szeged Madách Irodalmi Társaság"
+    }
+  ]
+}

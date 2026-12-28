@@ -1,0 +1,46 @@
+{
+  "id": "owr-006507",
+  "slug": "jean-francois-regnard-le-bal",
+  "title": {
+    "canonical": "Le Bal",
+    "fr": "Le Bal"
+  },
+  "author": {
+    "canonical": "Jean-François Regnard"
+  },
+  "aliases": [],
+  "author_dates": "1655-1709",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.regnard-bal",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-bal.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/regnard-bal.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-bal.xml",
+      "size_bytes": 117428,
+      "checksum_sha256": "9e0b021d9e03802f430834302278728b3315810a0fbe7b3f464b8f7cb7735115",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

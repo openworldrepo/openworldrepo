@@ -1,0 +1,51 @@
+{
+  "id": "owr-007956",
+  "slug": "ivan-turgenev-breakfast-at-the-marshal-s",
+  "title": {
+    "canonical": "Breakfast at the Marshal's",
+    "ru": "Завтрак у предводителя",
+    "en": "Breakfast at the Marshal's"
+  },
+  "author": {
+    "canonical": "Ivan Turgenev",
+    "ru": "Иван Сергеевич Тургенев"
+  },
+  "aliases": [
+    "Zavtrak u predvoditelya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.turgenev-zavtrak-u-predvoditelja",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-zavtrak-u-predvoditelja.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/turgenev-zavtrak-u-predvoditelja.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-zavtrak-u-predvoditelja.xml",
+      "size_bytes": 134170,
+      "checksum_sha256": "e6aad7aca475bd349afbce9ddbfedd99572d61f779e522e66545ec56b0261ba7",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Собрание сочинений в десяти томах. 1961 г."
+    }
+  ]
+}

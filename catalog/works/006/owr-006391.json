@@ -1,0 +1,46 @@
+{
+  "id": "owr-006391",
+  "slug": "francoise-pascal-l-endymion",
+  "title": {
+    "canonical": "L'Endymion",
+    "fr": "L'Endymion"
+  },
+  "author": {
+    "canonical": "Françoise Pascal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.pascal-endymion",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pascal-endymion.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/pascal-endymion.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pascal-endymion.xml",
+      "size_bytes": 182543,
+      "checksum_sha256": "96011e488caded95309bf609cdbdc46e3e6f88777d7d63b2cc6606e04bf4f6aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

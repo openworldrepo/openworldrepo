@@ -1,0 +1,47 @@
+{
+  "id": "owr-004073",
+  "slug": "maria-amalia-vaz-de-carvalho-alice",
+  "title": {
+    "canonical": "Alice",
+    "pt": "Alice"
+  },
+  "author": {
+    "canonical": "Maria Amália Vaz de Carvalho"
+  },
+  "aliases": [],
+  "author_dates": "1847-1921",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0044_MAVC_Alice",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0044_MAVC_Alice.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Livraria Editora de Mattos Moreira & Ca.",
+      "publication_year": "1877",
+      "volumes": null,
+      "path": "text/eltec/por/POR0044_MAVC_Alice.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0044_MAVC_Alice.xml",
+      "size_bytes": 97151,
+      "checksum_sha256": "74a4b4c8c92f25647605e42850e817831af882c9c4b8b6509ff7f79628a42347",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Livraria Editora de Mattos Moreira & Ca., Lisboa, 1877"
+    }
+  ]
+}

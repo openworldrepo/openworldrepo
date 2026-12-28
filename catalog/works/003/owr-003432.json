@@ -1,0 +1,47 @@
+{
+  "id": "owr-003432",
+  "slug": "wilhelm-raabe-der-schudderump",
+  "title": {
+    "canonical": "Der Schüdderump",
+    "de": "Der Schüdderump"
+  },
+  "author": {
+    "canonical": "Wilhelm Raabe"
+  },
+  "aliases": [],
+  "author_dates": "1831-1910",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU031",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU031.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Aufbau",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU031.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU031.xml",
+      "size_bytes": 907242,
+      "checksum_sha256": "57b3f901da079e4de3049dbf9ba243b74b9d6f3ce09dc7770395ab8f18d71636",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aufbau, Berlin, 1964–1966"
+    }
+  ]
+}

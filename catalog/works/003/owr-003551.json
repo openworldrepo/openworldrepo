@@ -1,0 +1,46 @@
+{
+  "id": "owr-003551",
+  "slug": "thomas-hardy-the-mayor-of-casterbridge-the-life-and-death-of-a-man-of-character",
+  "title": {
+    "canonical": "The Mayor of Casterbridge: The Life and Death of a Man of Character"
+  },
+  "author": {
+    "canonical": "Thomas. Hardy"
+  },
+  "aliases": [],
+  "author_dates": "1840-1928",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18860_Hardy",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18860_Hardy.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Smith, Elder",
+      "publication_year": "1886",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18860_Hardy.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18860_Hardy.xml",
+      "size_bytes": 724199,
+      "checksum_sha256": "3889fdbd7b5f9cbc6ac565646284fd00fa65899ad82ceb6c472f25aa5ed91477",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Smith, Elder, 1886"
+    }
+  ]
+}

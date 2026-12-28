@@ -1,0 +1,47 @@
+{
+  "id": "owr-006980",
+  "slug": "gerrit-engelke-wala",
+  "title": {
+    "canonical": "Wala",
+    "de": "Wala"
+  },
+  "author": {
+    "canonical": "Gerrit Engelke"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.engelke-wala",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/engelke-wala.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/engelke-wala.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/engelke-wala.xml",
+      "size_bytes": 35860,
+      "checksum_sha256": "cf7ce76c0f222202b3c3542ab9e7811967db29463065e26969389193ee73bd62",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gerrit Engelke: Wala. In: Das Gesamtwerk. Herausgegeben von Dr. Hermann Blome. [ Frankfurt am Main ]: Büchergilde Gutenberg 1961, S. 293–305."
+    }
+  ]
+}

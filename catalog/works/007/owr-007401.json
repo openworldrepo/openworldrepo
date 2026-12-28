@@ -1,0 +1,47 @@
+{
+  "id": "owr-007401",
+  "slug": "adolph-von-schaden-die-moderne-sappho",
+  "title": {
+    "canonical": "Die moderne Sappho",
+    "de": "Die moderne Sappho"
+  },
+  "author": {
+    "canonical": "Adolph von Schaden"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schaden-die-moderne-sappho",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schaden-die-moderne-sappho.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schaden-die-moderne-sappho.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schaden-die-moderne-sappho.xml",
+      "size_bytes": 265299,
+      "checksum_sha256": "ca0c0863345f5a710988fc6cf0c7f934426945212f94ac1f6a3be14d34d5fb75",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Adolph von Schaden: Die moderne Sappho, ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale. Leipzig 1819. (S. 1–136.)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-003560",
+  "slug": "george-gissing-new-grub-street-a-novel",
+  "title": {
+    "canonical": "New Grub Street: A Novel"
+  },
+  "author": {
+    "canonical": "George. Gissing"
+  },
+  "aliases": [],
+  "author_dates": "1857-1903",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18911_Gissing",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18911_Gissing.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Smith, Elder",
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18911_Gissing.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18911_Gissing.xml",
+      "size_bytes": 1166343,
+      "checksum_sha256": "f5bb9c91a1183cfd9a38870321686459da6a9e0178fd758ee06781b392e4ddb4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Smith, Elder, 1891"
+    }
+  ]
+}

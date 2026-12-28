@@ -1,0 +1,46 @@
+{
+  "id": "owr-003574",
+  "slug": "william-morris-the-water-of-the-wondrous-isles",
+  "title": {
+    "canonical": "The water of the wondrous isles"
+  },
+  "author": {
+    "canonical": "William Morris"
+  },
+  "aliases": [],
+  "author_dates": "1834-1896",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18972_Morris",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18972_Morris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Longmans, Green & co.",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18972_Morris.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18972_Morris.xml",
+      "size_bytes": 829197,
+      "checksum_sha256": "3cf54d54b06d3c5e90cfcad35d20f5ff46239f73e23a63d943ee9afd8ff7637b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Longmans, Green & co., 1914"
+    }
+  ]
+}

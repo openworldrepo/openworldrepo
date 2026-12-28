@@ -1,0 +1,51 @@
+{
+  "id": "owr-004504",
+  "slug": "pera-s-taletov-money-a-novel-from-belgrade-life",
+  "title": {
+    "canonical": "Money: a novel from Belgrade life",
+    "sr": "Новац : роман из београдског живота",
+    "en": "Money: a novel from Belgrade life"
+  },
+  "author": {
+    "canonical": "Pera S. Taletov",
+    "sr": "Пера С. Талетов"
+  },
+  "aliases": [
+    "Novac : roman iz beogradskog života"
+  ],
+  "author_dates": "1875-1955",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP19060_PeraT_Novac",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19060_PeraT_Novac.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Штампарско умјетнички завод Пахера и Кисића",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP19060_PeraT_Novac.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19060_PeraT_Novac.xml",
+      "size_bytes": 806929,
+      "checksum_sha256": "5b25c072be9edb6862dafca4aff52da573ee6c357799aec78224400b8ebaba00",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Штампарско умјетнички завод Пахера и Кисића, Мостар, 1906"
+    }
+  ]
+}

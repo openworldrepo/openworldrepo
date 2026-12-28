@@ -1,0 +1,47 @@
+{
+  "id": "owr-007617",
+  "slug": "bessenyei-gyorgy-hunyadi-laszlo-tragediaja",
+  "title": {
+    "canonical": "Hunyadi László tragédiája.",
+    "hu": "Hunyadi László tragédiája."
+  },
+  "author": {
+    "canonical": "Bessenyei György"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.bessenyei-hunyadi-laszlo-tragediaja",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/bessenyei-hunyadi-laszlo-tragediaja.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/bessenyei-hunyadi-laszlo-tragediaja.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/bessenyei-hunyadi-laszlo-tragediaja.xml",
+      "size_bytes": 105624,
+      "checksum_sha256": "12c70de5fdd1759e692d3aee7ea67702f76eb57d791e9ad415c2381b9df9d019",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hunyadi László tragédiája Besenyei György Bécs"
+    }
+  ]
+}

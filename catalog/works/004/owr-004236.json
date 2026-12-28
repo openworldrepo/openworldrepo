@@ -1,0 +1,47 @@
+{
+  "id": "owr-004236",
+  "slug": "anton-bartel-pomladanski-vetrovi",
+  "title": {
+    "canonical": "Pomladanski vetrovi",
+    "sl": "Pomladanski vetrovi"
+  },
+  "author": {
+    "canonical": "Anton Bartel"
+  },
+  "aliases": [],
+  "author_dates": "1853-1938",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00094",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00094.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00094.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00094.xml",
+      "size_bytes": 439989,
+      "checksum_sha256": "92cc9e95e8c60d8aed379ef680a2c35de8307956fe3f58a1495df012a95fbe99",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1881"
+    }
+  ]
+}

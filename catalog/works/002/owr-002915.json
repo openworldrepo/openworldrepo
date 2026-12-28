@@ -1,0 +1,49 @@
+{
+  "id": "owr-002915",
+  "slug": "anonymous-cause-of-all-causes-book-2",
+  "title": {
+    "canonical": "Cause of all Causes: Book 2",
+    "en": "Cause of all Causes: Book 2",
+    "syr": "ܡܐܡܪܐ ܕܬܪܝܢ ܕܥܠ ܝܕܥܬܐ ܕܫܪܪܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-507",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/507.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "C. Kayser",
+      "publisher": "J.C. Hinrichs’sche Buchhandlung",
+      "publication_year": "1889",
+      "volumes": null,
+      "path": "text/syriac/507.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/507.xml",
+      "size_bytes": 135579,
+      "checksum_sha256": "46ca5f50e926f4146db655c3bde82f0ead5c15d528d641fec7d7ffcf4f48e7f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Das Buch von der Erkenntniss der Wahrheit oder der Ursache aller Ursachen"
+    }
+  ]
+}

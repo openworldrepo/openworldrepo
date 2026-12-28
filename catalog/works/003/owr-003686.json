@@ -1,0 +1,47 @@
+{
+  "id": "owr-003686",
+  "slug": "jules-sandeau-mademoiselle-de-la-seigliere",
+  "title": {
+    "canonical": "Mademoiselle de la Seiglière",
+    "fr": "Mademoiselle de la Seiglière"
+  },
+  "author": {
+    "canonical": "Jules Sandeau"
+  },
+  "aliases": [],
+  "author_dates": "1811-1883",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA06101_Sandeau",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06101_Sandeau.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Michel-Lévy frères",
+      "publication_year": "1847",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA06101_Sandeau.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA06101_Sandeau.xml",
+      "size_bytes": 367535,
+      "checksum_sha256": "9bcb0843693df9aa64ba6290d92e528ca2d4fb4c654b8c4df53e45c454b26ce6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Michel-Lévy frères, Paris, 1847"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007656",
+  "slug": "madach-imre-ferfi-es-no",
+  "title": {
+    "canonical": "Férfi és nő",
+    "hu": "Férfi és nő"
+  },
+  "author": {
+    "canonical": "Madách Imre"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.madach-ferfi-es-no",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/madach-ferfi-es-no.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/madach-ferfi-es-no.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/madach-ferfi-es-no.xml",
+      "size_bytes": 149245,
+      "checksum_sha256": "ccbe4f8e3fa8e5f88f827a618d3ffaf3a80f04ccb3f5afbfc81cd915c56026c4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Reformkori drámák Madách Imre Q366331 2006 ISBN 963-9386-35-9 Szeged Madách Irodalmi Társaság"
+    }
+  ]
+}

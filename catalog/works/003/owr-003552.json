@@ -1,0 +1,46 @@
+{
+  "id": "owr-003552",
+  "slug": "william-francis-barry-the-new-antigone-a-romance",
+  "title": {
+    "canonical": "The New Antigone: A Romance"
+  },
+  "author": {
+    "canonical": "William Francis Barry"
+  },
+  "aliases": [],
+  "author_dates": "1849-1930",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18870_Barry",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18870_Barry.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Macmillan",
+      "publication_year": "1887",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18870_Barry.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18870_Barry.xml",
+      "size_bytes": 1321065,
+      "checksum_sha256": "c5e4f8ba013a3d3b673be6c3f8a6f2d5d0dbf591900af5e561e66c7b039d347a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Macmillan, 1887"
+    }
+  ]
+}

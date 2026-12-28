@@ -1,0 +1,47 @@
+{
+  "id": "owr-007274",
+  "slug": "heinrich-lautensack-die-pfarrhauskomodie",
+  "title": {
+    "canonical": "Die Pfarrhauskomödie",
+    "de": "Die Pfarrhauskomödie"
+  },
+  "author": {
+    "canonical": "Heinrich Lautensack"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lautensack-die-pfarrhauskomoedie",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lautensack-die-pfarrhauskomoedie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lautensack-die-pfarrhauskomoedie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lautensack-die-pfarrhauskomoedie.xml",
+      "size_bytes": 143044,
+      "checksum_sha256": "812a06f707fd4adb5b1d2c5335afd8461cc403d778334ba062afb73d25882920",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Lautensack: Das verstörte Fest. Gesammelte Werke. Herausgegeben von Wilhelm Lukas Kristl, München: Carl Hanser Verlag, 1966."
+    }
+  ]
+}

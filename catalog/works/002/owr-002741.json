@@ -1,0 +1,48 @@
+{
+  "id": "owr-002741",
+  "slug": "ephrem-the-syrian-hymns-on-nisibis-nisibis-75",
+  "title": {
+    "canonical": "Hymns on Nisibis: Nisibis 75",
+    "en": "Hymns on Nisibis: Nisibis 75"
+  },
+  "author": {
+    "canonical": "Ephrem the Syrian",
+    "tr": "Süryani Efrem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-329",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/329.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Secrétariat du CorpusSCO",
+      "publication_year": "1963",
+      "volumes": null,
+      "path": "text/syriac/329.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/329.xml",
+      "size_bytes": 18101,
+      "checksum_sha256": "79e81d3af7e5accd102e9c7e7979baaa2defafe97922065d1bf31613aaacb15b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Corpus Scriptorum Christianorum Orientalium"
+    }
+  ]
+}

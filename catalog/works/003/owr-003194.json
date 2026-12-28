@@ -1,0 +1,52 @@
+{
+  "id": "owr-003194",
+  "slug": "anonymous-book-of-bartholomew-budge-ed-book-of-the-resurrection-of-jesus-christ",
+  "title": {
+    "canonical": "Book of Bartholomew (Budge ed. Book of the Resurrection of Jesus Christ)",
+    "en": "Book of Bartholomew (Budge ed. Book of the Resurrection of Jesus Christ)"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "book.bartholomew",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/book-bartholomew/book.bartholomew_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/book.bartholomew",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/book-bartholomew/book.bartholomew_TEI",
+      "size_bytes": 771739,
+      "checksum_sha256": "8d8f4c217339c580738152859e4a336aa542188adc162238df427d811f738249",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "book.bartholomew_part1.xml",
+        "book.bartholomew_part2.xml",
+        "book.bartholomew_part3.xml"
+      ]
+    }
+  ]
+}

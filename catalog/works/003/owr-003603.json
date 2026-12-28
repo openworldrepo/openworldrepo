@@ -1,0 +1,47 @@
+{
+  "id": "owr-003603",
+  "slug": "juliette-adam-paienne",
+  "title": {
+    "canonical": "Païenne",
+    "fr": "Païenne"
+  },
+  "author": {
+    "canonical": "Juliette Adam"
+  },
+  "aliases": [],
+  "author_dates": "1836-1936",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00102_Adam",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00102_Adam.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Paul Ollendirf, Éditeur, 28 Rue de Richelieu",
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00102_Adam.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00102_Adam.xml",
+      "size_bytes": 187939,
+      "checksum_sha256": "acd08ccf1bbca33cd43bcef25b17e835730975e3b36a0c0e2ddb8356e3a23e5a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Ollendirf, Éditeur, 28 Rue de Richelieu, Paris, 1883"
+    }
+  ]
+}

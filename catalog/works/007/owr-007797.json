@@ -1,0 +1,53 @@
+{
+  "id": "owr-007797",
+  "slug": "nikolai-gogol-marriage",
+  "title": {
+    "canonical": "Marriage",
+    "ru": "Женитьба",
+    "en": "Marriage",
+    "tr": "Evlenme"
+  },
+  "author": {
+    "canonical": "Nikolai Gogol",
+    "ru": "Николай Васильевич Гоголь",
+    "tr": "Nikolay Gogol"
+  },
+  "aliases": [
+    "Zhenitba"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gogol-zhenitba",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-zhenitba.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gogol-zhenitba.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-zhenitba.xml",
+      "size_bytes": 241540,
+      "checksum_sha256": "7c35f7ebc5ea1f4673181ccf4518ba2863f731e1b419cb1dff4fb38d38092c66",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Н. В. Гоголь. Собрание сочинений в девяти томах. Т. 4. М.: \"Русская книга\", 1994."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "owr-003234",
+  "slug": "shenoute-the-lord-thundered-dirt",
+  "title": {
+    "canonical": "The Lord Thundered: Dirt",
+    "en": "The Lord Thundered: Dirt"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.dirt",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-dirt/shenoute.dirt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.dirt",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-dirt/shenoute.dirt_TEI",
+      "size_bytes": 347647,
+      "checksum_sha256": "6334603f6b1f80f8bc7feec4c3d6ced453bc70b35bd8344255d55ed308c954fc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "shenoute.dirt.GF113-120.xml",
+        "shenoute.dirt.GF121-128.xml",
+        "shenoute.dirt.GL71-74.xml",
+        "shenoute.dirt.GL75-76.xml",
+        "shenoute.dirt.XJ95-97_par_GL73-74.xml",
+        "shenoute.dirt.XJ97-98_par_GL75-76.xml"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-007789",
+  "slug": "fyodor-glinka-velzen-or-holland-liberated",
+  "title": {
+    "canonical": "Velzen, or Holland Liberated",
+    "ru": "Вельзен, или освобожденная Голландия",
+    "en": "Velzen, or Holland Liberated"
+  },
+  "author": {
+    "canonical": "Fyodor Glinka",
+    "ru": "Фёдор Николаевич Глинка"
+  },
+  "aliases": [
+    "Velzen, ili osvobozhdennaya Gollandiya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.glinka-velzen",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/glinka-velzen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/glinka-velzen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/glinka-velzen.xml",
+      "size_bytes": 165847,
+      "checksum_sha256": "959c3663936a796dfaceaa7a9c347cb6248ec2baa8742f8640def955c48d04ce",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ф. Н. Глинка. Избранные произведения. Библиотека поэзии. Большая серия. Второе издание. Л., \"Советский писатель\", 1957"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "owr-007890",
+  "slug": "alexander-ostrovsky-a-young-man-s-morning",
+  "title": {
+    "canonical": "A Young Man's Morning",
+    "ru": "Утро молодого человека",
+    "en": "A Young Man's Morning"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Utro molodogo cheloveka"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-utro-molodogo-cheloveka",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-utro-molodogo-cheloveka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-utro-molodogo-cheloveka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-utro-molodogo-cheloveka.xml",
+      "size_bytes": 64449,
+      "checksum_sha256": "05efae04408414d8aaf7fbdf6bd3b012bfc3d05e68549f9daf235140f5ca0e2d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том I. Пьесы 1847-1854. М., ГИХЛ, 1949."
+    }
+  ]
+}

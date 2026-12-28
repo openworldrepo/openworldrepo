@@ -1,0 +1,47 @@
+{
+  "id": "owr-003434",
+  "slug": "louise-von-francois-die-geschichte-meines-urgrossvaters",
+  "title": {
+    "canonical": "Die Geschichte meines Urgroßvaters",
+    "de": "Die Geschichte meines Urgroßvaters"
+  },
+  "author": {
+    "canonical": "Louise von François"
+  },
+  "aliases": [],
+  "author_dates": "1817-1893",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU033",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU033.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Insel-Verlag",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU033.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU033.xml",
+      "size_bytes": 259473,
+      "checksum_sha256": "da11fe616243b104fe9c49461f970f0ecaa17a9798adef342073930f00bb46c9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Insel-Verlag, Leipzig, 1918"
+    }
+  ]
+}

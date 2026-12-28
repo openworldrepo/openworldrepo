@@ -1,0 +1,47 @@
+{
+  "id": "owr-003715",
+  "slug": "mikszath-kalman-a-beszelo-kontos",
+  "title": {
+    "canonical": "A beszélő köntös",
+    "hu": "A beszélő köntös"
+  },
+  "author": {
+    "canonical": "Mikszáth Kálmán"
+  },
+  "aliases": [],
+  "author_dates": "1847-1910",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00898",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00898.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Arcanum",
+      "publication_year": "1998",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00898.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00898.xml",
+      "size_bytes": 216983,
+      "checksum_sha256": "5ffe23c09811ba8b60053de99b4110384992c6076b067ef5570af4e3c73f1dc0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arcanum, Budapest, 1998"
+    }
+  ]
+}

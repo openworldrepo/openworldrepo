@@ -1,0 +1,47 @@
+{
+  "id": "owr-007475",
+  "slug": "robert-schumann-der-dichterling",
+  "title": {
+    "canonical": "Der Dichterling",
+    "de": "Der Dichterling"
+  },
+  "author": {
+    "canonical": "Robert Schumann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schumann-der-dichterling",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schumann-der-dichterling.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schumann-der-dichterling.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schumann-der-dichterling.xml",
+      "size_bytes": 7666,
+      "checksum_sha256": "37c651a89e5868b6e3aa1b22a697765937e6d71e8fddc82627c43e23ffa38c45",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Robert Schumann: Der Dichterling. Posse in einem Aufzuge. [Fragment.] Entstanden in Zwickau, 1825. Manuskript, Robert-Schumann-Haus Zwickau. Signatur: 4871,III,a,5,a/b/c-A3. Transkribiert von Anna Busch und Frank Fischer auf Grundlage des Digitalisats der SLUB. (S. 1–5.)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007391",
+  "slug": "rainer-maria-rilke-ohne-gegenwart",
+  "title": {
+    "canonical": "Ohne Gegenwart",
+    "de": "Ohne Gegenwart"
+  },
+  "author": {
+    "canonical": "Rainer Maria Rilke"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.rilke-ohne-gegenwart",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/rilke-ohne-gegenwart.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/rilke-ohne-gegenwart.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/rilke-ohne-gegenwart.xml",
+      "size_bytes": 102669,
+      "checksum_sha256": "d1583c5b317a9ca871ccae1d1302d3f10193e38a0cd4159b26d65055cd5f5e01",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Rainer Maria Rilke: Sämtliche Werke. Herausgegeben vom Rilke-Archiv in Verbindung mit Ruth Sieber-Rilke, besorgt von Ernst Zinn, Band 1–6, Wiesbaden und Frankfurt a.M.: Insel, 1955–1966."
+    }
+  ]
+}

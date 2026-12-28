@@ -1,0 +1,46 @@
+{
+  "id": "owr-005656",
+  "slug": "dorneval-le-jugement-de-paris",
+  "title": {
+    "canonical": "Le Jugement de Pâris",
+    "fr": "Le Jugement de Pâris"
+  },
+  "author": {
+    "canonical": "Dorneval"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dorneval-jugement-de-paris",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorneval-jugement-de-paris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dorneval-jugement-de-paris.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dorneval-jugement-de-paris.xml",
+      "size_bytes": 59216,
+      "checksum_sha256": "ee0b6a55143d383e9205e5ffde92479f0acc72bc8e402daeec2e02a0e042aa43",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

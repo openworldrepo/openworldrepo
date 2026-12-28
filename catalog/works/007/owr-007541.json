@@ -1,0 +1,47 @@
+{
+  "id": "owr-007541",
+  "slug": "richard-wagner-gotterdammerung",
+  "title": {
+    "canonical": "Götterdämmerung",
+    "de": "Götterdämmerung"
+  },
+  "author": {
+    "canonical": "Richard Wagner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wagner-goetterdaemmerung",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-goetterdaemmerung.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wagner-goetterdaemmerung.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-goetterdaemmerung.xml",
+      "size_bytes": 189366,
+      "checksum_sha256": "43eda39264facb35df0fe1454ca30e8e67e6d321df3c41f057c7393700ec6c1b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Wagner: Die Musikdramen. Mit einem Vorwort von Joachim Kaiser, Hamburg: Hoffmann und Campe, 1971."
+    }
+  ]
+}

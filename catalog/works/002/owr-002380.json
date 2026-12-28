@@ -1,0 +1,63 @@
+{
+  "id": "owr-002380",
+  "slug": "zhang-hua-records-of-diverse-matters",
+  "title": {
+    "canonical": "Records of Diverse Matters",
+    "en": "Records of Diverse Matters",
+    "lzh": "博物志"
+  },
+  "author": {
+    "canonical": "Zhang Hua"
+  },
+  "aliases": [
+    "Bowuzhi"
+  ],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0123",
+      "upstream_version": "56dade9",
+      "upstream_url": "https://github.com/kanripo/KR3l0123/tree/56dade949bb60b0d9d7422a5909f567995e5f3f7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3l0123",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0123/56dade949bb60b0d9d7422a5909f567995e5f3f7",
+      "size_bytes": 63399,
+      "checksum_sha256": "08d7baba1efe854991f405cba48aab038adb9c3cdc95b9ff301e9384e17a774b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0123_000.txt",
+        "KR3l0123_001.txt",
+        "KR3l0123_002.txt",
+        "KR3l0123_003.txt",
+        "KR3l0123_004.txt",
+        "KR3l0123_005.txt",
+        "KR3l0123_006.txt",
+        "KR3l0123_007.txt",
+        "KR3l0123_008.txt",
+        "KR3l0123_009.txt",
+        "KR3l0123_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

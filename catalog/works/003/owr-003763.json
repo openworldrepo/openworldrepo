@@ -1,0 +1,47 @@
+{
+  "id": "owr-003763",
+  "slug": "pekar-gyula-lavina-regeny",
+  "title": {
+    "canonical": "Lavina : Regény",
+    "hu": "Lavina : Regény"
+  },
+  "author": {
+    "canonical": "Pekár Gyula"
+  },
+  "aliases": [],
+  "author_dates": "1867-1937",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU14261",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14261.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Singer-Wolfner",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/eltec/hun/HU14261.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14261.xml",
+      "size_bytes": 214491,
+      "checksum_sha256": "b769373cde269dff22d31e83a69870d200f662c853f467d1a8b0ee0a0bc81a64",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Singer-Wolfner, Budapest, 1895"
+    }
+  ]
+}

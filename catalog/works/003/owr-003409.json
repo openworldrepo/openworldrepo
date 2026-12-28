@@ -1,0 +1,47 @@
+{
+  "id": "owr-003409",
+  "slug": "berthold-auerbach-der-lautenbacher",
+  "title": {
+    "canonical": "Der Lautenbacher",
+    "de": "Der Lautenbacher"
+  },
+  "author": {
+    "canonical": "Berthold Auerbach"
+  },
+  "aliases": [],
+  "author_dates": "1812-1882",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU008",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU008.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Cotta",
+      "publication_year": "1863",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU008.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU008.xml",
+      "size_bytes": 205026,
+      "checksum_sha256": "0e05a943e05dd185438d820cb2cf6e3da051a79958c1c0cb1d89f46f58069214",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Cotta, Stuttgart, 1863"
+    }
+  ]
+}

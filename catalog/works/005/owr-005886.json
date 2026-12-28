@@ -1,0 +1,46 @@
+{
+  "id": "owr-005886",
+  "slug": "jean-giraudoux-henri-sauguet-pavel-fedorovic-ondine",
+  "title": {
+    "canonical": "Ondine",
+    "fr": "Ondine"
+  },
+  "author": {
+    "canonical": "Jean Giraudoux, Henri Sauguet, Pavel Fedorovič Čeliŝev, Ira Belline"
+  },
+  "aliases": [],
+  "author_dates": "1882-1944",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.giraudoux-ondine",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/giraudoux-ondine.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/giraudoux-ondine.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/giraudoux-ondine.xml",
+      "size_bytes": 422376,
+      "checksum_sha256": "0bdaefc9a6f73cee1493dcfbe89952994d2b16c753ae89890e6b26fca71712a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

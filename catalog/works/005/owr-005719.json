@@ -1,0 +1,46 @@
+{
+  "id": "owr-005719",
+  "slug": "dumaniant-le-francais-en-huronie-2",
+  "title": {
+    "canonical": "Le Français en Huronie",
+    "fr": "Le Français en Huronie"
+  },
+  "author": {
+    "canonical": "Dumaniant"
+  },
+  "aliases": [],
+  "author_dates": "1752-1828",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.dumaniant-francais-en-huronie",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dumaniant-francais-en-huronie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/dumaniant-francais-en-huronie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/dumaniant-francais-en-huronie.xml",
+      "size_bytes": 90380,
+      "checksum_sha256": "15b9d27d5f2fbed74925715e5afb79858a83afa1a0607549f73441409a0bdab2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

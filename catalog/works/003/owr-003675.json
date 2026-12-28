@@ -1,0 +1,47 @@
+{
+  "id": "owr-003675",
+  "slug": "alexandre-dumas-reine-margot",
+  "title": {
+    "canonical": "Reine Margot",
+    "fr": "Reine Margot"
+  },
+  "author": {
+    "canonical": "Alexandre Dumas"
+  },
+  "aliases": [],
+  "author_dates": "1802-1870",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA04901_Dumas",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04901_Dumas.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Garnier Freres",
+      "publication_year": "1845",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA04901_Dumas.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA04901_Dumas.xml",
+      "size_bytes": 1258683,
+      "checksum_sha256": "b59ad0eb416732dcf4944f33cee54064a69f646f7ca4170916bbc45be009739d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Garnier Freres, Paris, 1845"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003728",
+  "slug": "ambrus-zoltan-midas-kiraly",
+  "title": {
+    "canonical": "Midas király",
+    "hu": "Midas király"
+  },
+  "author": {
+    "canonical": "Ambrus Zoltán"
+  },
+  "aliases": [],
+  "author_dates": "1861-1932",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU05286",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU05286.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Szépirodalmi K.",
+      "publication_year": "1967",
+      "volumes": null,
+      "path": "text/eltec/hun/HU05286.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU05286.xml",
+      "size_bytes": 1374256,
+      "checksum_sha256": "bc1e3535a25cd17f40ef5547b353eac57bb94a79ac91ec97c57c5cdc90082047",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szépirodalmi K., Budapest, 1967"
+    }
+  ]
+}

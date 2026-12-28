@@ -1,0 +1,51 @@
+{
+  "id": "owr-004481",
+  "slug": "jasa-tomic-nazarenes-a-novel",
+  "title": {
+    "canonical": "Nazarenes: a novel",
+    "sr": "Назарени : роман",
+    "en": "Nazarenes: a novel"
+  },
+  "author": {
+    "canonical": "Jaša Tomić",
+    "sr": "Јаша Томић"
+  },
+  "aliases": [
+    "Nazareni : roman"
+  ],
+  "author_dates": "1856-1922",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18966_JasaT_Nazareni",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18966_JasaT_Nazareni.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Српска штампарија дра Светозара Милетића",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18966_JasaT_Nazareni.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18966_JasaT_Nazareni.xml",
+      "size_bytes": 733231,
+      "checksum_sha256": "ddb66aacea8ecc4326bb56b1104b2cbb2ad71db4ecb0024ab66e2266569cbf74",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Српска штампарија дра Светозара Милетића, У Новом Саду, 1896"
+    }
+  ]
+}

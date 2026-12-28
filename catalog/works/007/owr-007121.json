@@ -1,0 +1,47 @@
+{
+  "id": "owr-007121",
+  "slug": "friedrich-hebbel-der-diamant",
+  "title": {
+    "canonical": "Der Diamant",
+    "de": "Der Diamant"
+  },
+  "author": {
+    "canonical": "Friedrich Hebbel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hebbel-der-diamant",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-der-diamant.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hebbel-der-diamant.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-der-diamant.xml",
+      "size_bytes": 248407,
+      "checksum_sha256": "736bf74e884d0099098e107b959d8c55accd03d83524d60eb629ac2217279c7a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Hebbel: Werke. Herausgegeben von Gerhard Fricke, Werner Keller und Karl Pörnbacher, Band 1–5, München: Hanser, 1963."
+    }
+  ]
+}

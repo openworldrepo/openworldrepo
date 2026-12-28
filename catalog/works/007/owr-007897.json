@@ -1,0 +1,51 @@
+{
+  "id": "owr-007897",
+  "slug": "yevgeny-petrov-the-island-of-peace",
+  "title": {
+    "canonical": "The Island of Peace",
+    "ru": "Остров мира",
+    "en": "The Island of Peace"
+  },
+  "author": {
+    "canonical": "Yevgeny Petrov",
+    "ru": "Евгений Петрович Петров"
+  },
+  "aliases": [
+    "Ostrov mira"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.petrov-ostrov-mira",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/petrov-ostrov-mira.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/petrov-ostrov-mira.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/petrov-ostrov-mira.xml",
+      "size_bytes": 273714,
+      "checksum_sha256": "2980231f5155c255b36131db2b39aeadbcf3b4b802e1d3d6235fea1b6d53c594",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "\"Илья Ильф и Евгений Петров. Собрание сочинений в 5 томах. Том 5.\": Художественная литература; Москва; 1961"
+    }
+  ]
+}

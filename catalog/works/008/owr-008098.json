@@ -1,0 +1,51 @@
+{
+  "id": "owr-008098",
+  "slug": "lesya-ukrainka-the-noblewoman",
+  "title": {
+    "canonical": "The Noblewoman",
+    "uk": "Бояриня",
+    "en": "The Noblewoman"
+  },
+  "author": {
+    "canonical": "Lesya Ukrainka",
+    "uk": "Леся Українка"
+  },
+  "aliases": [
+    "Boyarynya"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.ukrainka-boiarynia",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-boiarynia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/ukrainka-boiarynia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/ukrainka-boiarynia.xml",
+      "size_bytes": 148587,
+      "checksum_sha256": "61c7c9572108f2cafa96b1c35d6b878cc06edfc2302b336d2c78094d6ed6e8f8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Леся Українка. Бояриня: драматична поема. – К.: Молодь, 1991 р. – 96 с."
+    }
+  ]
+}

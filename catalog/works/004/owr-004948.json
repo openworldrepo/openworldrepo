@@ -1,0 +1,46 @@
+{
+  "id": "owr-004948",
+  "slug": "louis-francois-archambault-les-etrennes-de-l-amitie-de-l-amour-et-de-la-nature",
+  "title": {
+    "canonical": "Les Etrennes de l'Amitié, de l'Amour et de la Nature",
+    "fr": "Les Etrennes de l'Amitié, de l'Amour et de la Nature"
+  },
+  "author": {
+    "canonical": "Louis-François Archambault"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.archambault-etrennes",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/archambault-etrennes.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/archambault-etrennes.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/archambault-etrennes.xml",
+      "size_bytes": 101701,
+      "checksum_sha256": "ed6dc2072c42d2ecebb2d45f01f3f755bbeb03e60d891de75f219bfe36f1e05a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

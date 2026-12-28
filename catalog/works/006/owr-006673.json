@@ -1,0 +1,46 @@
+{
+  "id": "owr-006673",
+  "slug": "eugene-scribe-potemkin",
+  "title": {
+    "canonical": "Potemkin",
+    "fr": "Potemkin"
+  },
+  "author": {
+    "canonical": "Eugène Scribe"
+  },
+  "aliases": [],
+  "author_dates": "1791-1861",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.scribe-potemkin",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scribe-potemkin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/scribe-potemkin.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scribe-potemkin.xml",
+      "size_bytes": 113453,
+      "checksum_sha256": "fed25b282d83631c5caaf62a0a2d0b096a4ee674b1b7db8867834ef46e9f81b0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

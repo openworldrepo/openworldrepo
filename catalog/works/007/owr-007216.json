@@ -1,0 +1,47 @@
+{
+  "id": "owr-007216",
+  "slug": "august-klingemann-faust",
+  "title": {
+    "canonical": "Faust",
+    "de": "Faust"
+  },
+  "author": {
+    "canonical": "August Klingemann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.klingemann-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klingemann-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/klingemann-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klingemann-faust.xml",
+      "size_bytes": 309938,
+      "checksum_sha256": "708cf76d575828977bcc3aec2f894228e94b44c9c0aa7a2fcda389ff44baf5a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Klingemann, August: Faust. Ein Trauerspiel in fünf Acten. Leipzig und Altenburg: F. A. Brockhaus 1815 [Nachdruck Wildberg: Belser Wissenschaftlicher Dienst, 1996]."
+    }
+  ]
+}

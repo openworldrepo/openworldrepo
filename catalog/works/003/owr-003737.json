@@ -1,0 +1,47 @@
+{
+  "id": "owr-003737",
+  "slug": "kuthy-lajos-hazai-rejtelmek-regeny",
+  "title": {
+    "canonical": "Hazai rejtelmek : Regény",
+    "hu": "Hazai rejtelmek : Regény"
+  },
+  "author": {
+    "canonical": "Kuthy Lajos"
+  },
+  "aliases": [],
+  "author_dates": "1813-1864",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU07552",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07552.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Franklin-Társ.",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/hun/HU07552.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07552.xml",
+      "size_bytes": 1905816,
+      "checksum_sha256": "c3ffdebe579e062e462310eee4b527e7867b1d6dabe52ffb9a3f165387f57a44",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franklin-Társ., Budapest, 1906"
+    }
+  ]
+}

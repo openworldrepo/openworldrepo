@@ -1,0 +1,47 @@
+{
+  "id": "owr-007265",
+  "slug": "adolph-l-arronge-mein-leopold",
+  "title": {
+    "canonical": "Mein Leopold",
+    "de": "Mein Leopold"
+  },
+  "author": {
+    "canonical": "Adolph L'Arronge"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.larronge-mein-leopold",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/larronge-mein-leopold.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/larronge-mein-leopold.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/larronge-mein-leopold.xml",
+      "size_bytes": 318124,
+      "checksum_sha256": "24f2ed3f4eea6c37fad44f1090b9c97636db611cab6e27be76cbcc9821b147f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Adolph L'Arronge: Mein Leopold. Volksstück in 3 Akten. In: Gesamt-Ausgabe der dramatischen Werke von Adolph L'Arronge. I. Band. Berlin: Stilke 1908, S. 1–88."
+    }
+  ]
+}

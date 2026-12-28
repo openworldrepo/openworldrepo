@@ -1,0 +1,47 @@
+{
+  "id": "owr-006977",
+  "slug": "johann-jakob-engel-der-diamant",
+  "title": {
+    "canonical": "Der Diamant",
+    "de": "Der Diamant"
+  },
+  "author": {
+    "canonical": "Johann Jakob Engel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.engel-der-diamant",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/engel-der-diamant.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/engel-der-diamant.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/engel-der-diamant.xml",
+      "size_bytes": 89447,
+      "checksum_sha256": "aeda7c61bcccf468b6262cc79acb6220b3239c48a1fd44dbaee5b411ed26cf0a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Jakob Engel: Der Diamant. Ein Lustspiel in einem Aufzuge, nach dem Französischen des Collé. Leipzig: Dyck 1773. (S. 1–52.)"
+    }
+  ]
+}

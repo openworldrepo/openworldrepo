@@ -1,0 +1,46 @@
+{
+  "id": "owr-006312",
+  "slug": "antoine-de-montchrestien-la-carthaginoise",
+  "title": {
+    "canonical": "La Carthaginoise",
+    "fr": "La Carthaginoise"
+  },
+  "author": {
+    "canonical": "Antoine de Montchrestien"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.montchretien-carthaginoise",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/montchretien-carthaginoise.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/montchretien-carthaginoise.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/montchretien-carthaginoise.xml",
+      "size_bytes": 193482,
+      "checksum_sha256": "25c1201a236fe6c182f402b8af09cea22cb9a441e7f3a48c72abb1bafd2ddfa0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

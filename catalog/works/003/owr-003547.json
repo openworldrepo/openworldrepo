@@ -1,0 +1,46 @@
+{
+  "id": "owr-003547",
+  "slug": "rhoda-broughton-belinda-a-novel",
+  "title": {
+    "canonical": "Belinda: A Novel"
+  },
+  "author": {
+    "canonical": "Rhoda Broughton"
+  },
+  "aliases": [],
+  "author_dates": "1840-1920",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18830_Broughton",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18830_Broughton.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Bentley",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18830_Broughton.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18830_Broughton.xml",
+      "size_bytes": 883278,
+      "checksum_sha256": "91cb4ca3204fd6c2241718dc9aa67e14aea4e9a8c90d28798fe8cd40024fbb84",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Bentley, 1884"
+    }
+  ]
+}

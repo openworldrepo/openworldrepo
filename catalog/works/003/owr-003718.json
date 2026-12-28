@@ -1,0 +1,47 @@
+{
+  "id": "owr-003718",
+  "slug": "mora-ferenc-rab-ember-fiai",
+  "title": {
+    "canonical": "Rab ember fiai",
+    "hu": "Rab ember fiai"
+  },
+  "author": {
+    "canonical": "Móra Ferenc"
+  },
+  "aliases": [],
+  "author_dates": "1879-1934",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00977",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00977.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Móra",
+      "publication_year": "1974",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00977.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00977.xml",
+      "size_bytes": 220029,
+      "checksum_sha256": "1eb425a0eeb5e8d2809e754dc523f0f0c1895cf55037ba44713fa52678a215af",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Móra, Budapest, 1974"
+    }
+  ]
+}

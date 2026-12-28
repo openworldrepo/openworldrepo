@@ -1,0 +1,47 @@
+{
+  "id": "owr-004279",
+  "slug": "miroslav-malovrh-kralj-matjaz",
+  "title": {
+    "canonical": "Kralj Matjaž",
+    "sl": "Kralj Matjaž"
+  },
+  "author": {
+    "canonical": "Miroslav Malovrh"
+  },
+  "aliases": [],
+  "author_dates": "1861-1922",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00455",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00455.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00455.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00455.xml",
+      "size_bytes": 415111,
+      "checksum_sha256": "f4b0cf7c9e205e553e3d8bde7b764a957c9c512d343d34959bed4c53f0d441cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1904"
+    }
+  ]
+}

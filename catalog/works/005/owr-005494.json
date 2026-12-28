@@ -1,0 +1,46 @@
+{
+  "id": "owr-005494",
+  "slug": "georges-courteline-le-buis",
+  "title": {
+    "canonical": "Le Buis",
+    "fr": "Le Buis"
+  },
+  "author": {
+    "canonical": "Georges Courteline"
+  },
+  "aliases": [],
+  "author_dates": "1858-1929",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.courteline-le-buis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-le-buis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/courteline-le-buis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/courteline-le-buis.xml",
+      "size_bytes": 8601,
+      "checksum_sha256": "43706afa4e34e2db0f2e34594dfbd35f986d169d59e21341cc7219aba6b39375",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

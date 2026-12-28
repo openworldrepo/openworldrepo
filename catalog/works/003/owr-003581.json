@@ -1,0 +1,46 @@
+{
+  "id": "owr-003581",
+  "slug": "jerome-k-jerome-the-observations-of-henry",
+  "title": {
+    "canonical": "The Observations of Henry"
+  },
+  "author": {
+    "canonical": "Jerome K. Jerome"
+  },
+  "aliases": [],
+  "author_dates": "1859-1927",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG19011_Jerome",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19011_Jerome.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "New York: Dodd, Mead and Company",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG19011_Jerome.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19011_Jerome.xml",
+      "size_bytes": 144557,
+      "checksum_sha256": "143f5e26ab9c46ccbaf30179dc0daa9d115adc6a9fe40f357394e73fe41d8c6e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "New York: Dodd, Mead and Company, 1901"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004822",
+  "slug": "pedro-calderon-de-la-barca-las-cadenas-del-demonio",
+  "title": {
+    "canonical": "Las cadenas del demonio",
+    "es": "Las cadenas del demonio"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.las-cadenas-del-demonio",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/las-cadenas-del-demonio.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/las-cadenas-del-demonio.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/las-cadenas-del-demonio.xml",
+      "size_bytes": 211762,
+      "checksum_sha256": "ffbdcf5fc4d3092890b58b0c7be1bda890e8b0f88731f2a81b934bd2af6df536",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto basado en COMEDIAS DE DON PEDRO CALDERÓN DE LA BARCA, Juan Jorge Keil (Leipzig, 1830), IV. Fue editado en forma electrónica por David Hildner y luego pasado al HTML para ser presentado en esta colección por Vern Williamsen en 2000."
+    }
+  ]
+}

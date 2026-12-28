@@ -1,0 +1,47 @@
+{
+  "id": "owr-007557",
+  "slug": "frank-wedekind-fruhlings-erwachen",
+  "title": {
+    "canonical": "Frühlings Erwachen",
+    "de": "Frühlings Erwachen"
+  },
+  "author": {
+    "canonical": "Frank Wedekind"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wedekind-fruehlings-erwachen",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-fruehlings-erwachen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wedekind-fruehlings-erwachen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-fruehlings-erwachen.xml",
+      "size_bytes": 224846,
+      "checksum_sha256": "c9fb359a52f93841cb76f69cb66f74e034c357f523ead433922c917500092efe",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Frank Wedekind: Werke in drei Bänden. Herausgegeben und eingeleitet von Manfred Hahn, Berlin und Weimar: Aufbau, 1969."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-003241",
+  "slug": "shenoute-because-of-you-too-o-prince-of-evil",
+  "title": {
+    "canonical": "Because of You Too O Prince of Evil",
+    "en": "Because of You Too O Prince of Evil"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.prince",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-prince/shenoute.prince_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.prince",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-prince/shenoute.prince_TEI",
+      "size_bytes": 259820,
+      "checksum_sha256": "30b9ea5169bf4a79c489963ca437d480c1af9c6790b6b0a508f419a6f7cabe21",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "shenoute.prince.XH185-194.xml",
+        "shenoute.prince.XH195-204.xml"
+      ]
+    }
+  ]
+}

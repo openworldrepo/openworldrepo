@@ -1,0 +1,46 @@
+{
+  "id": "owr-006249",
+  "slug": "alexandre-guillaume-de-moissy-le-petit-paysan-hardi",
+  "title": {
+    "canonical": "Le Petit Paysan Hardi.",
+    "fr": "Le Petit Paysan Hardi."
+  },
+  "author": {
+    "canonical": "Alexandre-Guillaume de Moissy"
+  },
+  "aliases": [],
+  "author_dates": "1712-1777",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moissy-petit-paysan",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-petit-paysan.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moissy-petit-paysan.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-petit-paysan.xml",
+      "size_bytes": 51055,
+      "checksum_sha256": "af808bce9977e9aa0ea27c488ab2aeb41aac8bdcc951185bd00b7d526ba2f9a9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

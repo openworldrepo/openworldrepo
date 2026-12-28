@@ -1,0 +1,47 @@
+{
+  "id": "owr-006877",
+  "slug": "roderich-benedix-die-lugnerin",
+  "title": {
+    "canonical": "Die Lügnerin",
+    "de": "Die Lügnerin"
+  },
+  "author": {
+    "canonical": "Roderich Benedix"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.benedix-die-luegnerin",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/benedix-die-luegnerin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/benedix-die-luegnerin.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/benedix-die-luegnerin.xml",
+      "size_bytes": 88379,
+      "checksum_sha256": "296bd698544feb0cdfc7039b11ac378c794390b0085c70920391fbf542f7f24b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Roderich Benedix: Haustheater. Zweite vermehrte Auflage, Leipzig: Verlagsbuchhandlung von J.J. Weber, 1865."
+    }
+  ]
+}

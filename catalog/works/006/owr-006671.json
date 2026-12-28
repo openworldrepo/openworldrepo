@@ -1,0 +1,46 @@
+{
+  "id": "owr-006671",
+  "slug": "eugene-scribe-germain-delavigne-les-dervis",
+  "title": {
+    "canonical": "Les Dervis",
+    "fr": "Les Dervis"
+  },
+  "author": {
+    "canonical": "Eugène Scribe, Germain Delavigne"
+  },
+  "aliases": [],
+  "author_dates": "1791-1861",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.scribe-les-dervis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scribe-les-dervis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/scribe-les-dervis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scribe-les-dervis.xml",
+      "size_bytes": 115319,
+      "checksum_sha256": "6d4f134e0400c688db0738cc96d474ad5d750e83984d35b8df7710fdf914f035",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

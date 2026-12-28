@@ -1,0 +1,46 @@
+{
+  "id": "owr-007707",
+  "slug": "adam-kazimierz-czartoryski-kawa",
+  "title": {
+    "canonical": "Kawa",
+    "pl": "Kawa"
+  },
+  "author": {
+    "canonical": "Adam Kazimierz Czartoryski"
+  },
+  "aliases": [],
+  "author_dates": "1734-1823",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "poldracor.czartoryski-kawa",
+      "upstream_version": "24ea7d8",
+      "upstream_url": "https://github.com/dracor-org/poldracor/blob/24ea7d846968af62d54043c5eb431da07f64b426/tei/czartoryski-kawa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/pol/czartoryski-kawa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/poldracor/24ea7d846968af62d54043c5eb431da07f64b426/tei/czartoryski-kawa.xml",
+      "size_bytes": 75397,
+      "checksum_sha256": "889d88c5b2b1cea5b5134edb572c8ae91dca271ce5ebd052709cdc3aec1bcae3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

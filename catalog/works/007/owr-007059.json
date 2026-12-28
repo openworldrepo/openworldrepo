@@ -1,0 +1,47 @@
+{
+  "id": "owr-007059",
+  "slug": "franz-grillparzer-der-gastfreund",
+  "title": {
+    "canonical": "Der Gastfreund",
+    "de": "Der Gastfreund"
+  },
+  "author": {
+    "canonical": "Franz Grillparzer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.grillparzer-der-gastfreund",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grillparzer-der-gastfreund.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/grillparzer-der-gastfreund.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grillparzer-der-gastfreund.xml",
+      "size_bytes": 63548,
+      "checksum_sha256": "d4c905314da6b48069780fa11d4a736592d1f14c5b31a26ac025fa4e04707658",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franz Grillparzer: Der Gastfreund. Trauerspiel in einem Aufzuge. In: Franz Grillparzer. Sämtliche Werke, ausgewählte Briefe, Gespräche, Berichte. Herausgegeben von Peter Frank und Karl Pörnbacher. Erster Band: Gedichte – Epigramme – Dramen I. München: Hanser 1960, S. 795–815."
+    }
+  ]
+}

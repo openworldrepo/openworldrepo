@@ -1,0 +1,47 @@
+{
+  "id": "owr-003680",
+  "slug": "jules-lermina-l-effrayante-aventure",
+  "title": {
+    "canonical": "L'effrayante aventure",
+    "fr": "L'effrayante aventure"
+  },
+  "author": {
+    "canonical": "Jules Lermina"
+  },
+  "aliases": [],
+  "author_dates": "1839-1915",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA05501_Lermina",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05501_Lermina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "J. Tallandier",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA05501_Lermina.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05501_Lermina.xml",
+      "size_bytes": 316285,
+      "checksum_sha256": "0218d71615591bc9e5ab9cc1bd06b07fc924823708199c8a8e9bbf10197c77ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "J. Tallandier, Paris, 1913"
+    }
+  ]
+}

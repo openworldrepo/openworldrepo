@@ -1,0 +1,47 @@
+{
+  "id": "owr-004800",
+  "slug": "pedro-calderon-de-la-barca-la-piel-de-gedeon",
+  "title": {
+    "canonical": "La piel de Gedeón",
+    "es": "La piel de Gedeón"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-piel-de-gedeon",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-piel-de-gedeon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-piel-de-gedeon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-piel-de-gedeon.xml",
+      "size_bytes": 157016,
+      "checksum_sha256": "902dc5ae5709bb1ecbe9808390ea79e2bec10891c736bc7619ecb3caedc4c128",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto crítico preparado por Ana Armendáriz procedente de la edición Calderón de la Barca, Pedro, La piel de Gedeón, Ana Armendáriz, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 1998. 3-931887-45-6."
+    }
+  ]
+}

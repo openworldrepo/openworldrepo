@@ -1,0 +1,47 @@
+{
+  "id": "owr-006951",
+  "slug": "agathe-doerk-der-sohn",
+  "title": {
+    "canonical": "Der Sohn",
+    "de": "Der Sohn"
+  },
+  "author": {
+    "canonical": "Agathe Doerk"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.doerk-der-sohn",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/doerk-der-sohn.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/doerk-der-sohn.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/doerk-der-sohn.xml",
+      "size_bytes": 16578,
+      "checksum_sha256": "b34e05cc1690e7616f3cf03f50e02f2b86ce078fde0dca803c343a367e5435ea",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Agathe Doerk: Der Sohn. In: Nachtwache und Anderes. Leipzig: Xenien-Verlag 1916, S. 45–53."
+    }
+  ]
+}

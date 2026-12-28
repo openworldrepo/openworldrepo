@@ -1,0 +1,49 @@
+{
+  "id": "owr-003623",
+  "slug": "gustave-flaubert-madame-bovary",
+  "title": {
+    "canonical": "Madame Bovary",
+    "fr": "Madame Bovary",
+    "tr": "Madame Bovary",
+    "en": "Madame Bovary"
+  },
+  "author": {
+    "canonical": "Gustave Flaubert"
+  },
+  "aliases": [],
+  "author_dates": "1821-1880",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA01302_Flaubert",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01302_Flaubert.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Michel Lévy frères",
+      "publication_year": "1857",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA01302_Flaubert.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01302_Flaubert.xml",
+      "size_bytes": 763809,
+      "checksum_sha256": "7ff4840d8000e09c0d8416199b9eaa180385485ed25fd25ff984e8ab61a46c84",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Michel Lévy frères, Paris, 1857"
+    }
+  ]
+}

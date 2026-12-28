@@ -1,0 +1,46 @@
+{
+  "id": "owr-003582",
+  "slug": "edith-nesbit-the-red-house",
+  "title": {
+    "canonical": "The Red House"
+  },
+  "author": {
+    "canonical": "Edith Nesbit"
+  },
+  "aliases": [],
+  "author_dates": "1858-1924",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG19020_Nesbit",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19020_Nesbit.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Harper & Brothers",
+      "publication_year": "1902",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG19020_Nesbit.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19020_Nesbit.xml",
+      "size_bytes": 374363,
+      "checksum_sha256": "78976fb247e5de9aaf3b113b4ec29e26cd15eb1557e4b736530720564dffef13",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Harper & Brothers, London and New York, 1902"
+    }
+  ]
+}

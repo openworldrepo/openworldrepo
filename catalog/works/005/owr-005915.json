@@ -1,0 +1,46 @@
+{
+  "id": "owr-005915",
+  "slug": "guyon-guerin-de-bouscal-don-quichotte-de-la-manche-suite",
+  "title": {
+    "canonical": "Don Quichotte de la Manche [suite]",
+    "fr": "Don Quichotte de la Manche [suite]"
+  },
+  "author": {
+    "canonical": "Guyon Guérin de Bouscal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.guerin-de-bouscal-dom-quixote-2",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/guerin-de-bouscal-dom-quixote-2.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/guerin-de-bouscal-dom-quixote-2.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/guerin-de-bouscal-dom-quixote-2.xml",
+      "size_bytes": 270482,
+      "checksum_sha256": "b7d3c9a8efcb1ae080dfceead101cb34a5bdecac7b5ad47341d278999095db55",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

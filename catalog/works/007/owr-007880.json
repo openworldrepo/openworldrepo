@@ -1,0 +1,52 @@
+{
+  "id": "owr-007880",
+  "slug": "alexander-ostrovsky-a-holiday-dream-before-dinner",
+  "title": {
+    "canonical": "A Holiday Dream Before Dinner",
+    "ru": "Праздничный сон — до обеда",
+    "en": "A Holiday Dream Before Dinner"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Prazdnichnyy son — do obeda"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-prazdnichnyj-son-do-obeda",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-prazdnichnyj-son-do-obeda.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-prazdnichnyj-son-do-obeda.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-prazdnichnyj-son-do-obeda.xml",
+      "size_bytes": 141696,
+      "checksum_sha256": "dc131f987207aa09807ef68636c8ce89a7849692ee5f71dafe8801c43d7e07c1",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Москва, Изд-во \"Книжная палата\", 2001"
+    }
+  ]
+}

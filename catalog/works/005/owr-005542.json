@@ -1,0 +1,46 @@
+{
+  "id": "owr-005542",
+  "slug": "michel-de-cubieres-palmezeaux-la-mort-de-moliere",
+  "title": {
+    "canonical": "La Mort de Molière",
+    "fr": "La Mort de Molière"
+  },
+  "author": {
+    "canonical": "Michel de Cubières-Palmézeaux"
+  },
+  "aliases": [],
+  "author_dates": "1752-1820",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cubieres-palmezeaux-mort-de-moliere-3a",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cubieres-palmezeaux-mort-de-moliere-3a.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cubieres-palmezeaux-mort-de-moliere-3a.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cubieres-palmezeaux-mort-de-moliere-3a.xml",
+      "size_bytes": 179267,
+      "checksum_sha256": "2e57232e1fb0fd7b48df7b9c5e8b216295378d1d3f2998f10934e11282cdf29c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

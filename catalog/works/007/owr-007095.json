@@ -1,0 +1,47 @@
+{
+  "id": "owr-007095",
+  "slug": "karl-gutzkow-zopf-und-schwert",
+  "title": {
+    "canonical": "Zopf und Schwert",
+    "de": "Zopf und Schwert"
+  },
+  "author": {
+    "canonical": "Karl Gutzkow"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gutzkow-zopf-und-schwert",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gutzkow-zopf-und-schwert.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gutzkow-zopf-und-schwert.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gutzkow-zopf-und-schwert.xml",
+      "size_bytes": 310979,
+      "checksum_sha256": "2069f6784b117f165fe776093eaedcb298b0cb7b7e50ea3de341cb54f8774b26",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gutzkows Werke. Auswahl in zwölf Teilen. Herausgegeben und mit einem Lebensbild versehen von Reinhold Gensel, Berlin, Leipzig, Wien, Stuttgart: Bong, [1912]."
+    }
+  ]
+}

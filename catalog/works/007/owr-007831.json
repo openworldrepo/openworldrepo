@@ -1,0 +1,51 @@
+{
+  "id": "owr-007831",
+  "slug": "ivan-krylov-the-pie",
+  "title": {
+    "canonical": "The Pie",
+    "ru": "Пирог",
+    "en": "The Pie"
+  },
+  "author": {
+    "canonical": "Ivan Krylov",
+    "ru": "Иван Андреевич Крылов"
+  },
+  "aliases": [
+    "Pirog"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.krylov-pirog",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/krylov-pirog.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/krylov-pirog.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/krylov-pirog.xml",
+      "size_bytes": 109566,
+      "checksum_sha256": "c1370fc61bd1ebd150aca5e1d0293549d451fafecc340546eb89782048ca950e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Крылов И.А. Пирог // И.А. Крылов. Полное собрание сочинений. М.: Гос. изд-во худож. лит., 1945—1946. Т. 2, с. 377—416."
+    }
+  ]
+}

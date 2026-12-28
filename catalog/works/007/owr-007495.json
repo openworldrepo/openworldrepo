@@ -1,0 +1,47 @@
+{
+  "id": "owr-007495",
+  "slug": "carl-sternheim-der-snob",
+  "title": {
+    "canonical": "Der Snob",
+    "de": "Der Snob"
+  },
+  "author": {
+    "canonical": "Carl Sternheim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sternheim-der-snob",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sternheim-der-snob.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sternheim-der-snob.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sternheim-der-snob.xml",
+      "size_bytes": 166217,
+      "checksum_sha256": "9ccfee80d558e8645f34ddd351244283867d8c20b209b8134753fe5742d5fed0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Carl Sternheim: Der Snob. Komödie in drei Aufzügen. Leipzig: Insel-Verlag 1914."
+    }
+  ]
+}

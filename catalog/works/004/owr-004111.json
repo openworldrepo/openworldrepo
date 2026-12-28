@@ -1,0 +1,47 @@
+{
+  "id": "owr-004111",
+  "slug": "julio-cesar-machado-a-vida-em-lisboa",
+  "title": {
+    "canonical": "A vida em Lisboa",
+    "pt": "A vida em Lisboa"
+  },
+  "author": {
+    "canonical": "Júlio César Machado"
+  },
+  "aliases": [],
+  "author_dates": "1835-1890",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0082_JulCMac_Lisboa",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0082_JulCMac_Lisboa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Parceria António Maria Pereira",
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/eltec/por/POR0082_JulCMac_Lisboa.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0082_JulCMac_Lisboa.xml",
+      "size_bytes": 514097,
+      "checksum_sha256": "0c5e6c28097ec8d62324c883ca0cb18cde4cee2abe24b901f3f810bb7579c545",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Parceria António Maria Pereira, Lisboa, 1901"
+    }
+  ]
+}

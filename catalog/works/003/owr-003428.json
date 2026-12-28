@@ -1,0 +1,47 @@
+{
+  "id": "owr-003428",
+  "slug": "marie-von-ebner-eschenbach-bozena",
+  "title": {
+    "canonical": "Bozena",
+    "de": "Bozena"
+  },
+  "author": {
+    "canonical": "Marie von Ebner-Eschenbach"
+  },
+  "aliases": [],
+  "author_dates": "1830-1916",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU027",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU027.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Winkler",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU027.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU027.xml",
+      "size_bytes": 512105,
+      "checksum_sha256": "aa32ffd2460210cee6d0d6e9614b47ddaa923eb280859e3b2418bb5ff61c6e23",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Winkler, München, 1956–1958"
+    }
+  ]
+}

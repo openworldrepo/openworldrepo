@@ -1,0 +1,47 @@
+{
+  "id": "owr-007305",
+  "slug": "otto-ludwig-die-makkabaer",
+  "title": {
+    "canonical": "Die Makkabäer",
+    "de": "Die Makkabäer"
+  },
+  "author": {
+    "canonical": "Otto Ludwig"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.ludwig-die-makkabaeer",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ludwig-die-makkabaeer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/ludwig-die-makkabaeer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ludwig-die-makkabaeer.xml",
+      "size_bytes": 289115,
+      "checksum_sha256": "1ab46974c8f1c81f2c3d3741e1d4125ec5e74d372275f85be57b637ad5e78cae",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Ludwig: Werke. Herausgegeben von Dr. Viktor Schweizer, Leipzig und Wien: Bibliographisches Institut, [1898]."
+    }
+  ]
+}

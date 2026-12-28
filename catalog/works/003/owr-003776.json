@@ -1,0 +1,47 @@
+{
+  "id": "owr-003776",
+  "slug": "eotvos-karoly-a-bakony",
+  "title": {
+    "canonical": "A Bakony",
+    "hu": "A Bakony"
+  },
+  "author": {
+    "canonical": "Eötvös Károly"
+  },
+  "aliases": [],
+  "author_dates": "1842-1916",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16344",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16344.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Révai",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/eltec/hun/HU16344.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16344.xml",
+      "size_bytes": 1154253,
+      "checksum_sha256": "5b49b86b1da58815a4c54e755715ba22099658ef60109cadc36e7868710532e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Révai, Budapest, 1909"
+    }
+  ]
+}

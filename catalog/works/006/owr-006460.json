@@ -1,0 +1,46 @@
+{
+  "id": "owr-006460",
+  "slug": "philippe-quinault-amadis",
+  "title": {
+    "canonical": "Amadis",
+    "fr": "Amadis"
+  },
+  "author": {
+    "canonical": "Philippe Quinault"
+  },
+  "aliases": [],
+  "author_dates": "1635-1688",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.quinault-amadis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-amadis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/quinault-amadis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-amadis.xml",
+      "size_bytes": 88578,
+      "checksum_sha256": "6e4a0ee3e253cfca21cf308b5d04b83a4728ad40d38a62a046a2f37e6081c6b2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

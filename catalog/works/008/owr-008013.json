@@ -1,0 +1,46 @@
+{
+  "id": "owr-008013",
+  "slug": "lydia-kullgren-karlek",
+  "title": {
+    "canonical": "Kärlek",
+    "sv": "Kärlek"
+  },
+  "author": {
+    "canonical": "Lydia Kullgren"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.kullgren-karlek",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/kullgren-karlek.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/kullgren-karlek.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/kullgren-karlek.xml",
+      "size_bytes": 240378,
+      "checksum_sha256": "9734316a727d3d7d5d6505de334867876fd59287595ba597d9c76a71f95f162c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

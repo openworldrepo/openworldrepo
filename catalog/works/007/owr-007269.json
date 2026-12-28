@@ -1,0 +1,47 @@
+{
+  "id": "owr-007269",
+  "slug": "heinrich-laube-die-karlsschuler",
+  "title": {
+    "canonical": "Die Karlsschüler",
+    "de": "Die Karlsschüler"
+  },
+  "author": {
+    "canonical": "Heinrich Laube"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.laube-die-karlsschueler",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/laube-die-karlsschueler.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/laube-die-karlsschueler.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/laube-die-karlsschueler.xml",
+      "size_bytes": 492859,
+      "checksum_sha256": "cbe115cf052625fa1cc7abbbab96db5133a1c177b5ef0d62765af4c603e4ee54",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Laube: Gesammelte Werke in fünfzig Bänden. Unter Mitwirkung von Albert Hänel herausgegeben von Heinrich Hubert Houben, Leipzig: Max Hesses Verlag, 1908–09."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-004598",
+  "slug": "yurii-fedkovych-farmazony",
+  "title": {
+    "canonical": "Farmazony",
+    "uk": "Фармазони"
+  },
+  "author": {
+    "canonical": "Yurii Fedkovych",
+    "uk": "Юрій Федькович"
+  },
+  "aliases": [],
+  "author_dates": "1834-1888",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "UKR18731_FedkovychFarmazony",
+      "upstream_version": "a8c3d71",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ukr/blob/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18731_FedkovychFarmazony.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": "Друкарня товариства імені Шевченка",
+      "publication_year": "1873",
+      "volumes": null,
+      "path": "text/eltec/ukr/UKR18731_FedkovychFarmazony.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ukr/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18731_FedkovychFarmazony.xml",
+      "size_bytes": 151957,
+      "checksum_sha256": "9709a952ec6d2d132031c368f988c9906ed52912b65635138fddc340861b16c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Друкарня товариства імені Шевченка, Львів, 1873"
+    }
+  ]
+}

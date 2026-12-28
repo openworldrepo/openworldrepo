@@ -1,0 +1,51 @@
+{
+  "id": "owr-007813",
+  "slug": "velimir-khlebnikov-snowhite",
+  "title": {
+    "canonical": "Snowhite",
+    "ru": "Снежимочка",
+    "en": "Snowhite"
+  },
+  "author": {
+    "canonical": "Velimir Khlebnikov",
+    "ru": "Велимир Хлебников"
+  },
+  "aliases": [
+    "Snezhimochka"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.khlebnikov-snezhimochka",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khlebnikov-snezhimochka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/khlebnikov-snezhimochka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khlebnikov-snezhimochka.xml",
+      "size_bytes": 59967,
+      "checksum_sha256": "49125898b8f6cf6e4f466946e56ed073d09c821ab79e68f81f7262a9506e6013",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Хлебников В. Снежимочка: Рождественская сказка. – Хлебников В. Творения. – М.: Сов. писатель, 1987. – С. 381–390."
+    }
+  ]
+}

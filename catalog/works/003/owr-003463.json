@@ -1,0 +1,47 @@
+{
+  "id": "owr-003463",
+  "slug": "wilhelm-von-polenz-der-buttnerbauer",
+  "title": {
+    "canonical": "Der Büttnerbauer",
+    "de": "Der Büttnerbauer"
+  },
+  "author": {
+    "canonical": "Wilhelm von Polenz"
+  },
+  "aliases": [],
+  "author_dates": "1861-1903",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU062",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU062.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "F. Fontane & Co,",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU062.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU062.xml",
+      "size_bytes": 980170,
+      "checksum_sha256": "52e8d04cc54c942e391f9f95c4ecfd1bc4598a57bd3e83085fb73be21a925181",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "F. Fontane & Co,, Berlin"
+    }
+  ]
+}

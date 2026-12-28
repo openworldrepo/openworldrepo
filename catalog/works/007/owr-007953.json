@@ -1,0 +1,51 @@
+{
+  "id": "owr-007953",
+  "slug": "ivan-turgenev-a-provincial-lady",
+  "title": {
+    "canonical": "A Provincial Lady",
+    "ru": "Провинциалка",
+    "en": "A Provincial Lady"
+  },
+  "author": {
+    "canonical": "Ivan Turgenev",
+    "ru": "Иван Сергеевич Тургенев"
+  },
+  "aliases": [
+    "Provintsialka"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.turgenev-provintsialka",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-provintsialka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/turgenev-provintsialka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-provintsialka.xml",
+      "size_bytes": 176972,
+      "checksum_sha256": "984c8942413e0d1c00a43f9868be4552841b30920fda8bd19082bdeb59270ae2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Тургенев И. С. Собрание сочинений. В 12-ти томах. - М.: \"Художественная литература\", 1976-1979. Т. 10"
+    }
+  ]
+}

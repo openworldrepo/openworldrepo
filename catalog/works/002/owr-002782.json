@@ -1,0 +1,47 @@
+{
+  "id": "owr-002782",
+  "slug": "gregorius-bar-hebraeus-ecclesiastical-history",
+  "title": {
+    "canonical": "Ecclesiastical History",
+    "en": "Ecclesiastical History"
+  },
+  "author": {
+    "canonical": "Gregorius bar Hebraeus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 13,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-373",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/373.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Jean Baptiste Abbeloos; Thomas Joseph Lamy",
+      "publisher": "Peeters",
+      "publication_year": "1872-1877",
+      "volumes": null,
+      "path": "text/syriac/373.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/373.xml",
+      "size_bytes": 1152119,
+      "checksum_sha256": "aeee0ff7beff6401e3a5090cc247bb6f55942d7140da21a6be4ef958bb6059b5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gregorii Barhebræi"
+    }
+  ]
+}

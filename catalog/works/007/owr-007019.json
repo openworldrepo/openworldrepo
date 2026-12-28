@@ -1,0 +1,47 @@
+{
+  "id": "owr-007019",
+  "slug": "johann-wolfgang-goethe-der-burgergeneral",
+  "title": {
+    "canonical": "Der Bürgergeneral",
+    "de": "Der Bürgergeneral"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-der-buergergeneral",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-der-buergergeneral.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-der-buergergeneral.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-der-buergergeneral.xml",
+      "size_bytes": 145624,
+      "checksum_sha256": "f940db1208201553ac180bf7a11f4841f4428a57279d4983ddce05cd5c4271f3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Der Bürgergeneral. Ein Lustspiel in einem Aufzuge. In: Goethe. Berliner Ausgabe. Band 6. Berlin und Weimar: Aufbau-Verlag 1964, S. 118–157."
+    }
+  ]
+}

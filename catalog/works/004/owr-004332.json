@@ -1,0 +1,47 @@
+{
+  "id": "owr-004332",
+  "slug": "teresa-arroriz-y-bosch-el-testamento-de-don-juan-i",
+  "title": {
+    "canonical": "El testamento de Don Juan I",
+    "es": "El testamento de Don Juan I"
+  },
+  "author": {
+    "canonical": "Teresa Arróriz y Bosch"
+  },
+  "aliases": [],
+  "author_dates": "1827-1890",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA1003_ArnoizYBosch_ElTestamento",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1003_ArnoizYBosch_ElTestamento.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Establecimiento Tipográfico militar",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA1003_ArnoizYBosch_ElTestamento.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1003_ArnoizYBosch_ElTestamento.xml",
+      "size_bytes": 857770,
+      "checksum_sha256": "dfa380542cd913118bd1b0b686b95eca6ee3e05556589779c488658f80bfceee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Establecimiento Tipográfico militar, Madrid, 1855"
+    }
+  ]
+}

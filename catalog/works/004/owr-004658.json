@@ -1,0 +1,47 @@
+{
+  "id": "owr-004658",
+  "slug": "jean-riff-s-paradies",
+  "title": {
+    "canonical": "s' Paradies",
+    "gsw": "s' Paradies"
+  },
+  "author": {
+    "canonical": "Jean Riff"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.riff-s-paradies",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/riff-s-paradies.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/riff-s-paradies.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/riff-s-paradies.xml",
+      "size_bytes": 42643,
+      "checksum_sha256": "c318dc1745b9534ab26b9c8df353012f2466d3676edfbbbae8a92751de66ffb0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Jean Riff s' Paradies E luschdigs Schwänkele in aam Uffzug von Jean Riff Verlag von E. Finck, Alsatica-Verlag, Strasbourg"
+    }
+  ]
+}

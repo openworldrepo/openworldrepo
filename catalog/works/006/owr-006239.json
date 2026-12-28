@@ -1,0 +1,46 @@
+{
+  "id": "owr-006239",
+  "slug": "alexandre-guillaume-de-moissy-les-deux-medecines",
+  "title": {
+    "canonical": "Les Deux Médecines",
+    "fr": "Les Deux Médecines"
+  },
+  "author": {
+    "canonical": "Alexandre-Guillaume de Moissy"
+  },
+  "aliases": [],
+  "author_dates": "1712-1777",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moissy-deux-medecines",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-deux-medecines.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moissy-deux-medecines.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-deux-medecines.xml",
+      "size_bytes": 35935,
+      "checksum_sha256": "678bf2264b408a5da86c272eae13e6bcc590918f0f601a22a2fef8b1a4d1c7d1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

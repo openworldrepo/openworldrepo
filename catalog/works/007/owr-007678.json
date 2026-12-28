@@ -1,0 +1,47 @@
+{
+  "id": "owr-007678",
+  "slug": "niccolo-amenta-la-somiglianza",
+  "title": {
+    "canonical": "La somiglianza",
+    "it": "La somiglianza"
+  },
+  "author": {
+    "canonical": "Niccolò Amenta"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.amenta-somiglianza",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/amenta-somiglianza.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/amenta-somiglianza.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/amenta-somiglianza.xml",
+      "size_bytes": 442159,
+      "checksum_sha256": "1edb9561587545254ffbf239c3b80269c8aa7245a9fc0ca37b4b502a434e0f39",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Amenta, Niccolò: La somiglianza. Venezia: Prodotti, 1706"
+    }
+  ]
+}

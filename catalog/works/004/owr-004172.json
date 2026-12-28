@@ -1,0 +1,47 @@
+{
+  "id": "owr-004172",
+  "slug": "ioan-dumitrescu-radu-buzesku",
+  "title": {
+    "canonical": "Radu Buzesku",
+    "ro": "Radu Buzesku"
+  },
+  "author": {
+    "canonical": "Ioan Dumitrescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM043",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM043.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Librarul Editor George Ioanid",
+      "publication_year": "1858",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM043.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM043.xml",
+      "size_bytes": 352390,
+      "checksum_sha256": "d50fb4f25f2fe06b912ca43669484ffabebfc3f489aa78c029175c53c01d98a0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Librarul Editor George Ioanid, Bucuresti, 1858"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-007805",
+  "slug": "nikolay-gumilyov-don-juan-in-egypt",
+  "title": {
+    "canonical": "Don Juan in Egypt",
+    "ru": "Дон-Жуан в Египте",
+    "en": "Don Juan in Egypt"
+  },
+  "author": {
+    "canonical": "Nikolay Gumilyov",
+    "ru": "Николай Степанович Гумилёв"
+  },
+  "aliases": [
+    "Don-Zhuan v Egipte"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gumilyov-don-zhuan-v-egipte",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gumilyov-don-zhuan-v-egipte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gumilyov-don-zhuan-v-egipte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gumilyov-don-zhuan-v-egipte.xml",
+      "size_bytes": 33006,
+      "checksum_sha256": "e9a03a62067fcf48d1aac97b90747b1afa6f0102e70e9a1e1fe7a921e4f49c33",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Николай Гумилёв. Стихотворения и поэмы. — Л.: Советский писатель, 1988. — С. 199—210 — («Библиотека поэта», большая серия)."
+    }
+  ]
+}

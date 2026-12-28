@@ -1,0 +1,48 @@
+{
+  "id": "owr-002905",
+  "slug": "rabbula-of-edessa-rabbula-corpus-letter-from-cyril-to-rabbula",
+  "title": {
+    "canonical": "Rabbula Corpus: Letter from Cyril to Rabbula",
+    "en": "Rabbula Corpus: Letter from Cyril to Rabbula",
+    "syr": "ܐܓܪܬܐ ܕܛܘܒܢܐ ܩܘܪܝܠܘܣ ܕܠܘܬ ܡܪܝ ܪܒܘܠܐ"
+  },
+  "author": {
+    "canonical": "Rabbula of Edessa"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "letters",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-497",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/497.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Julian Joseph Overbeck",
+      "publisher": "Clarendoniano",
+      "publication_year": "1865",
+      "volumes": null,
+      "path": "text/syriac/497.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/497.xml",
+      "size_bytes": 14825,
+      "checksum_sha256": "646e404c224dd899a7f1501be23c7c827c88dac80f9c8625245bdb144cdc626b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Ephraemi Syri, Rabulae episcopi Edesseni, Balaei aliorumque Opera selecta e codicibus syriacis manuscriptis in museo Britannico et bibliotheca Bodleiana asservatis primus"
+    }
+  ]
+}

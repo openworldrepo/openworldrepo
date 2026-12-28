@@ -1,0 +1,46 @@
+{
+  "id": "owr-005153",
+  "slug": "nicolas-boileau-les-heros-de-roman",
+  "title": {
+    "canonical": "Les Héros de Roman",
+    "fr": "Les Héros de Roman"
+  },
+  "author": {
+    "canonical": "Nicolas Boileau"
+  },
+  "aliases": [],
+  "author_dates": "1636-1711",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.boileau-heros-de-roman",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boileau-heros-de-roman.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/boileau-heros-de-roman.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boileau-heros-de-roman.xml",
+      "size_bytes": 108404,
+      "checksum_sha256": "33a88febbf9da7f19ff95cd7b260ee08b744500425e9897f74527d232d48e322",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

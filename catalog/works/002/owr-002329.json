@@ -1,0 +1,55 @@
+{
+  "id": "owr-002329",
+  "slug": "lu-jia-new-discourses",
+  "title": {
+    "canonical": "New Discourses",
+    "en": "New Discourses",
+    "lzh": "新語"
+  },
+  "author": {
+    "canonical": "Lu Jia"
+  },
+  "aliases": [
+    "Xinyu"
+  ],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0004",
+      "upstream_version": "c14f350",
+      "upstream_url": "https://github.com/kanripo/KR3a0004/tree/c14f35097f045e18d73adeca5a3c46e6fe7671a8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3a0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0004/c14f35097f045e18d73adeca5a3c46e6fe7671a8",
+      "size_bytes": 38600,
+      "checksum_sha256": "98193840829be32cd13e543f3cc61ae4e82fdd7513f780e137841b03499fd7df",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0004_000.txt",
+        "KR3a0004_001.txt",
+        "KR3a0004_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

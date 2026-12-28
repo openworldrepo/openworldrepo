@@ -1,0 +1,46 @@
+{
+  "id": "owr-003506",
+  "slug": "benjamin-disraeli-sybil-or-the-two-nations",
+  "title": {
+    "canonical": "Sybil, Or the Two Nations"
+  },
+  "author": {
+    "canonical": "Benjamin Disraeli"
+  },
+  "aliases": [],
+  "author_dates": "1804-1881",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18450_Disraeli",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18450_Disraeli.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Henry Colburn",
+      "publication_year": "1845",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18450_Disraeli.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18450_Disraeli.xml",
+      "size_bytes": 1029306,
+      "checksum_sha256": "9a36eb66217c2fc0e49002f7724ce5b3cb54d2e73facb5b49c35583222ec50ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Henry Colburn, 1845"
+    }
+  ]
+}

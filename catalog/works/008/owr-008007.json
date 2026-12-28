@@ -1,0 +1,46 @@
+{
+  "id": "owr-008007",
+  "slug": "fredrika-bremer-konstnarns-fortviflan",
+  "title": {
+    "canonical": "Konstnärns förtviflan",
+    "sv": "Konstnärns förtviflan"
+  },
+  "author": {
+    "canonical": "Fredrika Bremer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.bremer-konstnarns-fortviflan",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/bremer-konstnarns-fortviflan.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/bremer-konstnarns-fortviflan.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/bremer-konstnarns-fortviflan.xml",
+      "size_bytes": 22931,
+      "checksum_sha256": "52aba4b35b4f625d132c18aa4b1b200d79269e3ce60341c5ea1bba773cda6594",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

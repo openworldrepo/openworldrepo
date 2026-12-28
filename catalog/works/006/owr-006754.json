@@ -1,0 +1,46 @@
+{
+  "id": "owr-006754",
+  "slug": "theophile-de-viau-la-tragedie-de-pasiphae",
+  "title": {
+    "canonical": "La Tragédie de Pasiphaé",
+    "fr": "La Tragédie de Pasiphaé"
+  },
+  "author": {
+    "canonical": "Théophile de Viau"
+  },
+  "aliases": [],
+  "author_dates": "1590-1626",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.viau-pasiphae",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/viau-pasiphae.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/viau-pasiphae.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/viau-pasiphae.xml",
+      "size_bytes": 166799,
+      "checksum_sha256": "e453a321e197b17af2ace523cc57e16728901610cc279bc028f66f1fc704e960",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

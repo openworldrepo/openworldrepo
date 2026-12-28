@@ -1,0 +1,46 @@
+{
+  "id": "owr-006320",
+  "slug": "felix-mousset-zut",
+  "title": {
+    "canonical": "Zut !!!",
+    "fr": "Zut !!!"
+  },
+  "author": {
+    "canonical": "Félix Mousset"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mousset-zut",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mousset-zut.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mousset-zut.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mousset-zut.xml",
+      "size_bytes": 14718,
+      "checksum_sha256": "a772ecb975deb6b933cfffedfd8347ad5afb0110989b79e74f84362973f62c1d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

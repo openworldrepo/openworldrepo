@@ -1,0 +1,47 @@
+{
+  "id": "owr-006917",
+  "slug": "karl-theodor-breithaupt-der-renegat",
+  "title": {
+    "canonical": "Der Renegat",
+    "de": "Der Renegat"
+  },
+  "author": {
+    "canonical": "Karl Theodor Breithaupt"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.breithaupt-der-renegat",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/breithaupt-der-renegat.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/breithaupt-der-renegat.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/breithaupt-der-renegat.xml",
+      "size_bytes": 136867,
+      "checksum_sha256": "27f237b7d87cb6708de9019659edcd6ab33ef009fb2ea4eec0f939840002fc76",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "[ Karl Theodor Breithaupt:] Der Renegat[,] ein bürgerliches Trauerspiel in fünf Aufzügen. Wien: Krauß 1764. (S. 1–80.)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-008119",
+  "slug": "the-doctor",
+  "title": {
+    "canonical": "The Doctor",
+    "yi": "אַ דאָקטער",
+    "en": "The Doctor"
+  },
+  "author": {
+    "canonical": "שלום עליכם"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "yi",
+  "languages": [
+    "yi"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "yidracor.sholem-aleichem-a-dokter",
+      "upstream_version": "4b115fe",
+      "upstream_url": "https://github.com/dracor-org/yidracor/blob/4b115fe06346310562757da400b2e2377b86526e/tei/sholem-aleichem-a-dokter.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "yi",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/yi/sholem-aleichem-a-dokter.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/yidracor/4b115fe06346310562757da400b2e2377b86526e/tei/sholem-aleichem-a-dokter.xml",
+      "size_bytes": 53071,
+      "checksum_sha256": "c3b818003b6b6f4a2ab60cc836bf34134ca8f8decb743504d7b01a5505fbbaed",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "שלום עליכם אַלע װערק פֿון שלום עליכם, באַנד XIII IKUF 1952. (ז. 69-79.)"
+    }
+  ]
+}

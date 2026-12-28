@@ -1,0 +1,46 @@
+{
+  "id": "owr-003556",
+  "slug": "edith-nesbit-the-prophet-s-mantle",
+  "title": {
+    "canonical": "The Prophet's Mantle"
+  },
+  "author": {
+    "canonical": "Edith Nesbit"
+  },
+  "aliases": [],
+  "author_dates": "1858-1924",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18890_Nesbit",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18890_Nesbit.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: H. J. Drane",
+      "publication_year": "1889",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18890_Nesbit.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18890_Nesbit.xml",
+      "size_bytes": 598783,
+      "checksum_sha256": "3d0cfcded4fcab09b915ded0f1366454c4ce2beb0be1d1b92c4423d6d3b02adf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: H. J. Drane, 1889"
+    }
+  ]
+}

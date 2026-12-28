@@ -1,0 +1,46 @@
+{
+  "id": "owr-006080",
+  "slug": "theodore-leclercq-la-folle",
+  "title": {
+    "canonical": "La Folle",
+    "fr": "La Folle"
+  },
+  "author": {
+    "canonical": "Théodore Leclercq"
+  },
+  "aliases": [],
+  "author_dates": "1777-1851",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.leclercq-folle",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/leclercq-folle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/leclercq-folle.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/leclercq-folle.xml",
+      "size_bytes": 91792,
+      "checksum_sha256": "f728764ea349927cd21174fcc390e469ca62a1c45a7375cbe3d822df1b008bcb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

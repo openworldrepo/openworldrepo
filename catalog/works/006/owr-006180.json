@@ -1,0 +1,46 @@
+{
+  "id": "owr-006180",
+  "slug": "pierre-de-marivaux-le-triomphe-de-plutus",
+  "title": {
+    "canonical": "Le Triomphe de Plutus",
+    "fr": "Le Triomphe de Plutus"
+  },
+  "author": {
+    "canonical": "Pierre de Marivaux"
+  },
+  "aliases": [],
+  "author_dates": "1688-1763",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.marivaux-triomphe-plutus",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-triomphe-plutus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/marivaux-triomphe-plutus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/marivaux-triomphe-plutus.xml",
+      "size_bytes": 103768,
+      "checksum_sha256": "17e0c3423cb3a59726ae398fb3076ee344fc2ffede9b1faab00e907497df12e2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

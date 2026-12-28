@@ -1,0 +1,47 @@
+{
+  "id": "owr-004322",
+  "slug": "josip-vosnjak-pobratimi",
+  "title": {
+    "canonical": "Pobratimi",
+    "sl": "Pobratimi"
+  },
+  "author": {
+    "canonical": "Josip Vošnjak"
+  },
+  "aliases": [],
+  "author_dates": "1834-1911",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV10028",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10028.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1889",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV10028.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10028.xml",
+      "size_bytes": 382744,
+      "checksum_sha256": "554628fc092874017928b38e7402ea925c219332511c06edd4b4e78a2766735e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1889"
+    }
+  ]
+}

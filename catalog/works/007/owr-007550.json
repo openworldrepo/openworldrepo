@@ -1,0 +1,47 @@
+{
+  "id": "owr-007550",
+  "slug": "frank-wedekind-der-kammersanger",
+  "title": {
+    "canonical": "Der Kammersänger",
+    "de": "Der Kammersänger"
+  },
+  "author": {
+    "canonical": "Frank Wedekind"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wedekind-der-kammersaenger",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-der-kammersaenger.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wedekind-der-kammersaenger.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wedekind-der-kammersaenger.xml",
+      "size_bytes": 111784,
+      "checksum_sha256": "96b28b932a6677543b616c60b61397a68d31d8e0b8ddafe3d8c3d15f86f86339",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Frank Wedekind: Werke in drei Bänden. Herausgegeben und eingeleitet von Manfred Hahn, Berlin und Weimar: Aufbau, 1969."
+    }
+  ]
+}

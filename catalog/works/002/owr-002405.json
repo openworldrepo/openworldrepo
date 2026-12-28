@@ -1,0 +1,68 @@
+{
+  "id": "owr-002405",
+  "slug": "kangyur-vinaya",
+  "title": {
+    "canonical": "Vinaya",
+    "en": "Vinaya",
+    "bo": "འདུལ་བ"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "’dul ba",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "dul-ba",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 13,
+      "path": "text/esukhia/derge-kangyur/dul-ba",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 36164706,
+      "checksum_sha256": "52e8e6627d2f38e1c19255e26aa78cc50bbd3cf1a09f85a4842d4287b919bcc0",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "001_འདུལ་བ།_ཀ.txt",
+        "002_འདུལ་བ།_ཁ.txt",
+        "003_འདུལ་བ།_ག.txt",
+        "004_འདུལ་བ།_ང.txt",
+        "005_འདུལ་བ།_ཅ.txt",
+        "006_འདུལ་བ།_ཆ.txt",
+        "007_འདུལ་བ།_ཇ.txt",
+        "008_འདུལ་བ།_ཉ.txt",
+        "009_འདུལ་བ།_ཏ.txt",
+        "010_འདུལ་བ།_ཐ.txt",
+        "011_འདུལ་བ།_ད.txt",
+        "012_འདུལ་བ།_ན.txt",
+        "013_འདུལ་བ།_པ.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

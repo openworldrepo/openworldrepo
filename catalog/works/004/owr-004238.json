@@ -1,0 +1,47 @@
+{
+  "id": "owr-004238",
+  "slug": "anton-koder-marjetica",
+  "title": {
+    "canonical": "Marjetica",
+    "sl": "Marjetica"
+  },
+  "author": {
+    "canonical": "Anton Koder"
+  },
+  "aliases": [],
+  "author_dates": "1851-1918",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00099",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00099.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1877",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00099.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00099.xml",
+      "size_bytes": 408827,
+      "checksum_sha256": "fd4207bef346f5b532bc30ad9fd26e642b08f4c18ac3ec5f9db7c8b4dba53c74",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1877"
+    }
+  ]
+}

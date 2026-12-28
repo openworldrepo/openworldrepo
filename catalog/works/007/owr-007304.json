@@ -1,0 +1,47 @@
+{
+  "id": "owr-007304",
+  "slug": "otto-ludwig-der-erbforster",
+  "title": {
+    "canonical": "Der Erbförster",
+    "de": "Der Erbförster"
+  },
+  "author": {
+    "canonical": "Otto Ludwig"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.ludwig-der-erbfoerster",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ludwig-der-erbfoerster.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/ludwig-der-erbfoerster.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/ludwig-der-erbfoerster.xml",
+      "size_bytes": 307806,
+      "checksum_sha256": "50069926002e5a200bdb7f7188f99cbd8ff1651511e86aa00254e7252ec4dcfc",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Ludwig: Werke. Herausgegeben von Dr. Viktor Schweizer, Leipzig und Wien: Bibliographisches Institut, [1898]."
+    }
+  ]
+}

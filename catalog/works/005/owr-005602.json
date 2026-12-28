@@ -1,0 +1,46 @@
+{
+  "id": "owr-005602",
+  "slug": "casimir-delavigne-les-comediens",
+  "title": {
+    "canonical": "Les Comédiens",
+    "fr": "Les Comédiens"
+  },
+  "author": {
+    "canonical": "Casimir Delavigne"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.delavigne-comediens",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/delavigne-comediens.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/delavigne-comediens.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/delavigne-comediens.xml",
+      "size_bytes": 274129,
+      "checksum_sha256": "eeebec931a256f0cb25c0c3dadce4cf889dface54a0e0228f500836412c296d1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

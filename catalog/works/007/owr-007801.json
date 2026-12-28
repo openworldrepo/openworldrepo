@@ -1,0 +1,53 @@
+{
+  "id": "owr-007801",
+  "slug": "alexander-griboyedov-woe-from-wit",
+  "title": {
+    "canonical": "Woe from Wit",
+    "ru": "Горе от ума",
+    "en": "Woe from Wit",
+    "tr": "Akıldan Bela"
+  },
+  "author": {
+    "canonical": "Alexander Griboyedov",
+    "ru": "Александр Сергеевич Грибоедов",
+    "tr": "Aleksandr Griboyedov"
+  },
+  "aliases": [
+    "Gore ot uma"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.griboyedov-gore-ot-uma",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/griboyedov-gore-ot-uma.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/griboyedov-gore-ot-uma.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/griboyedov-gore-ot-uma.xml",
+      "size_bytes": 319059,
+      "checksum_sha256": "d086333ed63ec010e164993a7b00621f58cf08f64e0d3cae9f71fcaf707b2523",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Грибоедов. Горе от ума. А. Сухово-Кобылин. Пьесы. А. Островский. Пьесы. \"Библиотека Всемирной литературы\", М.: Художественная литература, 1974. С. 35–136."
+    }
+  ]
+}

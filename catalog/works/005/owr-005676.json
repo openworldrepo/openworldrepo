@@ -1,0 +1,46 @@
+{
+  "id": "owr-005676",
+  "slug": "pierre-du-ryer-clarigene",
+  "title": {
+    "canonical": "Clarigène",
+    "fr": "Clarigène"
+  },
+  "author": {
+    "canonical": "Pierre Du Ryer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.du-ryer-clarigene",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/du-ryer-clarigene.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/du-ryer-clarigene.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/du-ryer-clarigene.xml",
+      "size_bytes": 182932,
+      "checksum_sha256": "8c34c54d6d8bc355000d54992529e2570bf49e41f08882cc07d2fba7d4b28507",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

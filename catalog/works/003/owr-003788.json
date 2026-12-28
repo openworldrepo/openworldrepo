@@ -1,0 +1,47 @@
+{
+  "id": "owr-003788",
+  "slug": "lux-terka-amire-szulettunk-regeny",
+  "title": {
+    "canonical": "Amire születtünk : Regény",
+    "hu": "Amire születtünk : Regény"
+  },
+  "author": {
+    "canonical": "Lux Terka"
+  },
+  "aliases": [],
+  "author_dates": "1873-1938",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU17694",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17694.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Légrády",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/hun/HU17694.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17694.xml",
+      "size_bytes": 308899,
+      "checksum_sha256": "ba0eadd7d6706210b45202a7abdd803378dcc229c2a5b7ff281d30e544ca6634",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Légrády, Budapest, 1906"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-008089",
+  "slug": "mykhailo-starytskyi-the-black-sea-cossacks",
+  "title": {
+    "canonical": "The Black Sea Cossacks",
+    "uk": "Чорноморці",
+    "en": "The Black Sea Cossacks"
+  },
+  "author": {
+    "canonical": "Mykhailo Starytskyi",
+    "uk": "Михайло Старицький"
+  },
+  "aliases": [
+    "Chornomortsi"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.starytskyi-chornomortsi",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/starytskyi-chornomortsi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/starytskyi-chornomortsi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/starytskyi-chornomortsi.xml",
+      "size_bytes": 185986,
+      "checksum_sha256": "9ceff6676b7c718c66387ed0c8c59cdbd62646bedf57cca6df3cee0581c32624",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Старицький М. Твори у 8 тт. – К.: Державне видавництво художньої літератури, 1964 р., т. 2, с. 5–52."
+    }
+  ]
+}

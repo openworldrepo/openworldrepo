@@ -1,0 +1,47 @@
+{
+  "id": "owr-007458",
+  "slug": "arthur-schnitzler-die-letzten-masken",
+  "title": {
+    "canonical": "Die letzten Masken",
+    "de": "Die letzten Masken"
+  },
+  "author": {
+    "canonical": "Arthur Schnitzler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schnitzler-die-letzten-masken",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-die-letzten-masken.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schnitzler-die-letzten-masken.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-die-letzten-masken.xml",
+      "size_bytes": 62339,
+      "checksum_sha256": "aab11f81bf9d93bc36f8e5a3a92e4bca37a153390c74d197dfe852d780e4b4fc",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arthur Schnitzler: Die Dramatischen Werke. Frankfurt a.M.: S. Fischer Verlag, 1962."
+    }
+  ]
+}

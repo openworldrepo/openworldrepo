@@ -1,0 +1,47 @@
+{
+  "id": "owr-004760",
+  "slug": "pedro-calderon-de-la-barca-el-secreto-a-voces",
+  "title": {
+    "canonical": "El secreto a voces",
+    "es": "El secreto a voces"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-secreto-a-voces",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-secreto-a-voces.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-secreto-a-voces.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-secreto-a-voces.xml",
+      "size_bytes": 310326,
+      "checksum_sha256": "b95ed30caa22549a8f7a645cb6c9beb0c2866064d3a1b085ff004728bc92be40",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, Comedias. El secreto a voces. Edición de José María Viña Liste. Sexta Parte de comedias. Dirección de Luis Iglesias Feijoo. Madrid: Fundación José Antonio de Castro, 2010."
+    }
+  ]
+}

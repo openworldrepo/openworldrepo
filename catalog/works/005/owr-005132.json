@@ -1,0 +1,46 @@
+{
+  "id": "owr-005132",
+  "slug": "jean-charles-francois-bideau-de-montigny-semiramis",
+  "title": {
+    "canonical": "Sémiramis",
+    "fr": "Sémiramis"
+  },
+  "author": {
+    "canonical": "Jean Charles François Bideau de Montigny"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bideau-de-montigny-semiramis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bideau-de-montigny-semiramis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bideau-de-montigny-semiramis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bideau-de-montigny-semiramis.xml",
+      "size_bytes": 53445,
+      "checksum_sha256": "649f7285e9d660cb832ce971f0347aafa4e1f541319e5ad27eb7b64169f14186",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

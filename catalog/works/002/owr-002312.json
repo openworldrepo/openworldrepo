@@ -1,0 +1,56 @@
+{
+  "id": "owr-002312",
+  "slug": "anonymous-bamboo-annals",
+  "title": {
+    "canonical": "Bamboo Annals",
+    "en": "Bamboo Annals",
+    "lzh": "竹書紀年"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "Zhushu Jinian"
+  ],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0001",
+      "upstream_version": "12e4906",
+      "upstream_url": "https://github.com/kanripo/KR2b0001/tree/12e490643839c4f72e0eb444fc2237622c133314",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR2b0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0001/12e490643839c4f72e0eb444fc2237622c133314",
+      "size_bytes": 58131,
+      "checksum_sha256": "377a7758efa95b1271b466eb7259678beb432e2a67fb147b1512ead894d5c720",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0001_000.txt",
+        "KR2b0001_001.txt",
+        "KR2b0001_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

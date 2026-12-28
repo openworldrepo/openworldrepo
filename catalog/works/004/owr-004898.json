@@ -1,0 +1,46 @@
+{
+  "id": "owr-004898",
+  "slug": "camille-allary-les-lilas-blancs",
+  "title": {
+    "canonical": "Les Lilas Blancs",
+    "fr": "Les Lilas Blancs"
+  },
+  "author": {
+    "canonical": "Camille Allary"
+  },
+  "aliases": [],
+  "author_dates": "1852-1889",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.allary-les-lilas-blancs",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/allary-les-lilas-blancs.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/allary-les-lilas-blancs.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/allary-les-lilas-blancs.xml",
+      "size_bytes": 39581,
+      "checksum_sha256": "d9329bbf9ede040cd411a33e136394336d54a1ed98c0c2c326e0dece97a518af",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

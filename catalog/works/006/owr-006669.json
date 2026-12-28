@@ -1,0 +1,46 @@
+{
+  "id": "owr-006669",
+  "slug": "eugene-scribe-la-conversion",
+  "title": {
+    "canonical": "La Conversion",
+    "fr": "La Conversion"
+  },
+  "author": {
+    "canonical": "Eugène Scribe"
+  },
+  "aliases": [],
+  "author_dates": "1791-1861",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.scribe-conversion",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scribe-conversion.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/scribe-conversion.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/scribe-conversion.xml",
+      "size_bytes": 83462,
+      "checksum_sha256": "978b5dd815483df6fca3e1fbaac26edd2ecea99957ebd40c125c0dcb672ff680",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

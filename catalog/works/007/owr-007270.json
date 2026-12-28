@@ -1,0 +1,47 @@
+{
+  "id": "owr-007270",
+  "slug": "heinrich-laube-gottsched-und-gellert",
+  "title": {
+    "canonical": "Gottsched und Gellert",
+    "de": "Gottsched und Gellert"
+  },
+  "author": {
+    "canonical": "Heinrich Laube"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.laube-gottsched-und-gellert",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/laube-gottsched-und-gellert.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/laube-gottsched-und-gellert.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/laube-gottsched-und-gellert.xml",
+      "size_bytes": 492861,
+      "checksum_sha256": "18d792d39f85571c87a5a42bcf8244b46e0bc30226981109fc49a915b04ab493",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Laube: Gesammelte Werke in fünfzig Bänden. Unter Mitwirkung von Albert Hänel herausgegeben von Heinrich Hubert Houben, Leipzig: Max Hesses Verlag, 1908–09."
+    }
+  ]
+}

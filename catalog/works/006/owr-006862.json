@@ -1,0 +1,47 @@
+{
+  "id": "owr-006862",
+  "slug": "adolf-bauerle-die-burger-in-wien",
+  "title": {
+    "canonical": "Die Bürger in Wien",
+    "de": "Die Bürger in Wien"
+  },
+  "author": {
+    "canonical": "Adolf Bäuerle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.baeuerle-die-buerger-in-wien",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/baeuerle-die-buerger-in-wien.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/baeuerle-die-buerger-in-wien.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/baeuerle-die-buerger-in-wien.xml",
+      "size_bytes": 191258,
+      "checksum_sha256": "8976d40b87f5bfb9a843041a573bf7a632b037fe9ca4dceac041d5d18e1d6a9a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Das Wiener Volkstheater in seinen schönsten Stücken. Herausgegeben und eingeleitet von Gerhard Helbig, Leipzig: Dieterich’sche Verlagsbuchhandlung, 1960."
+    }
+  ]
+}

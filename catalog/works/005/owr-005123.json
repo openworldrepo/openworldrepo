@@ -1,0 +1,46 @@
+{
+  "id": "owr-005123",
+  "slug": "pierre-francois-biancolelli-l-ecole-galante",
+  "title": {
+    "canonical": "L'Ecole Galante",
+    "fr": "L'Ecole Galante"
+  },
+  "author": {
+    "canonical": "Pierre-François Biancolelli"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.biancolelli-ecole-galante",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/biancolelli-ecole-galante.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/biancolelli-ecole-galante.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/biancolelli-ecole-galante.xml",
+      "size_bytes": 178189,
+      "checksum_sha256": "d22a690cb80d5487493a8cf539e5f1f21cdde5b378fd6b5e3302e54cf7a3f720",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

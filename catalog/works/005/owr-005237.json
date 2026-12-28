@@ -1,0 +1,46 @@
+{
+  "id": "owr-005237",
+  "slug": "jean-galbert-de-campistron-achille-et-polixene",
+  "title": {
+    "canonical": "Achille et Polixène",
+    "fr": "Achille et Polixène"
+  },
+  "author": {
+    "canonical": "Jean Galbert de Campistron"
+  },
+  "aliases": [],
+  "author_dates": "1656-1713",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.campistron-achille",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/campistron-achille.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/campistron-achille.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/campistron-achille.xml",
+      "size_bytes": 103082,
+      "checksum_sha256": "7f31d6901ab7018675de4dc0928ba345d834fb5a4e10126bc99ab2c6b3e57ca9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

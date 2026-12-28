@@ -1,0 +1,51 @@
+{
+  "id": "owr-007938",
+  "slug": "alexander-sumarokov-sinav-and-truvor",
+  "title": {
+    "canonical": "Sinav and Truvor",
+    "ru": "Синав и Трувор",
+    "en": "Sinav and Truvor"
+  },
+  "author": {
+    "canonical": "Alexander Sumarokov",
+    "ru": "Александр Петрович Сумароков"
+  },
+  "aliases": [
+    "Sinav i Truvor"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sumarokov-sinav-i-truvor",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-sinav-i-truvor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sumarokov-sinav-i-truvor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-sinav-i-truvor.xml",
+      "size_bytes": 152298,
+      "checksum_sha256": "2e75c779784935af57d200d0706749a12fdd1de94371bb9825aab7a760cc753f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. П. Сумароков. Драматические произведения. Л., \"Искусство\", 1990"
+    }
+  ]
+}

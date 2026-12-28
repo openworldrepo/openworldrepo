@@ -1,0 +1,52 @@
+{
+  "id": "owr-007866",
+  "slug": "alexander-ostrovsky-an-ardent-heart",
+  "title": {
+    "canonical": "An Ardent Heart",
+    "ru": "Горячее сердце",
+    "en": "An Ardent Heart"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Goryachee serdtse"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-goryachee-serdce",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-goryachee-serdce.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-goryachee-serdce.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-goryachee-serdce.xml",
+      "size_bytes": 386757,
+      "checksum_sha256": "62011d79f8feaf460d773023394bfb14cc4ed04e7140c3b79428716efefdbf5e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том V. Пьесы 1867-1870 М., ГИХЛ, 1950"
+    }
+  ]
+}

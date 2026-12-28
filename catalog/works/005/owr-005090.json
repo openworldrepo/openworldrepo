@@ -1,0 +1,46 @@
+{
+  "id": "owr-005090",
+  "slug": "tristan-bernard-daisy-piece-en-un-acte",
+  "title": {
+    "canonical": "Daisy, Pièce en un Acte",
+    "fr": "Daisy, Pièce en un Acte"
+  },
+  "author": {
+    "canonical": "Tristan Bernard"
+  },
+  "aliases": [],
+  "author_dates": "1866-1947",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bernardt-daisy",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-daisy.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bernardt-daisy.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-daisy.xml",
+      "size_bytes": 74425,
+      "checksum_sha256": "2d394941f93eee58578a4d4211646bfa623585ae10591c0bda3ab0de948d0041",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

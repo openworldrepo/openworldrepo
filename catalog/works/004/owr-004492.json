@@ -1,0 +1,51 @@
+{
+  "id": "owr-004492",
+  "slug": "todor-lj-popovic-gila-a-novella-from-rural-life",
+  "title": {
+    "canonical": "Gila: a novella from rural life",
+    "sr": "Гила : новела из сеоског живота",
+    "en": "Gila: a novella from rural life"
+  },
+  "author": {
+    "canonical": "Todor Lj. Popović",
+    "sr": "Тодор Љ. Поповић"
+  },
+  "aliases": [
+    "Gila : novela iz seoskog života"
+  ],
+  "author_dates": "1870-1957",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP19010_TodorP_Gila",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19010_TodorP_Gila.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Српска књижевна задруга",
+      "publication_year": "1935",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP19010_TodorP_Gila.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19010_TodorP_Gila.xml",
+      "size_bytes": 342595,
+      "checksum_sha256": "9594799c1c7c898e65df8152dab5b95583857b5abe9efb3322383657ffeb2ef5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Српска књижевна задруга, Београд, 1935"
+    }
+  ]
+}

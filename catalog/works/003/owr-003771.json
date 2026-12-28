@@ -1,0 +1,47 @@
+{
+  "id": "owr-003771",
+  "slug": "malonyay-dezso-az-utolso-regeny-harom-kotetben",
+  "title": {
+    "canonical": "Az utolsó: Regény három kötetben",
+    "hu": "Az utolsó: Regény három kötetben"
+  },
+  "author": {
+    "canonical": "Malonyay Dezső"
+  },
+  "aliases": [],
+  "author_dates": "1866-1916",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16123",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16123.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Athenaeum",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/hun/HU16123.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16123.xml",
+      "size_bytes": 761539,
+      "checksum_sha256": "21f3236977bd5913a8b3fea7168d43de7d6f3a903ab1a57d362e3f63733d8394",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenaeum, Budapest, 1896"
+    }
+  ]
+}

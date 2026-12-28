@@ -1,0 +1,49 @@
+{
+  "id": "owr-004818",
+  "slug": "pedro-calderon-de-la-barca-la-vida-es-sueno",
+  "title": {
+    "canonical": "La vida es sueño",
+    "es": "La vida es sueño",
+    "tr": "Hayat Bir Rüyadır",
+    "en": "Life Is a Dream"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-vida-es-sueno",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-vida-es-sueno.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-vida-es-sueno.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-vida-es-sueno.xml",
+      "size_bytes": 232541,
+      "checksum_sha256": "21a7f577c934815e8586f56f0a514b816997c4297d6e646afbcc576b4ac90e7c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Evangelina Rodríguez Cuadros, Madrid, Espasa-Calpe, 1997, 18ª ed."
+    }
+  ]
+}

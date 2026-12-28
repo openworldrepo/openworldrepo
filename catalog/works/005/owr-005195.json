@@ -1,0 +1,46 @@
+{
+  "id": "owr-005195",
+  "slug": "edme-boursault-les-mots-a-la-mode",
+  "title": {
+    "canonical": "Les Mots à la Mode",
+    "fr": "Les Mots à la Mode"
+  },
+  "author": {
+    "canonical": "Edme Boursault"
+  },
+  "aliases": [],
+  "author_dates": "1638-1701",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.boursault-mots-a-la-mode",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boursault-mots-a-la-mode.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/boursault-mots-a-la-mode.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boursault-mots-a-la-mode.xml",
+      "size_bytes": 134217,
+      "checksum_sha256": "712c22aaade43fb41cc6cbc78ed14476fb598bf353a0a7e6aeecbbce175b35c3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006270",
+  "slug": "moliere-l-ecole-des-maris",
+  "title": {
+    "canonical": "L'Ecole des Maris",
+    "fr": "L'Ecole des Maris"
+  },
+  "author": {
+    "canonical": "Molière"
+  },
+  "aliases": [],
+  "author_dates": "1622-1673",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moliere-ecole-des-maris",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-ecole-des-maris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moliere-ecole-des-maris.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moliere-ecole-des-maris.xml",
+      "size_bytes": 167239,
+      "checksum_sha256": "eeb9d611ce1933a0f80f2de785c4f721b9509fe5c757219e6b57d4814d09f31f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003501",
+  "slug": "marie-von-ebner-eschenbach-agave",
+  "title": {
+    "canonical": "Agave",
+    "de": "Agave"
+  },
+  "author": {
+    "canonical": "Marie von Ebner-Eschenbach"
+  },
+  "aliases": [],
+  "author_dates": "1830-1916",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU100",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU100.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Winkler",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU100.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU100.xml",
+      "size_bytes": 340871,
+      "checksum_sha256": "1a4bef9e6b9f7414279d344427e0ebc89e10ae7fa728043583f502feb26b95dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Winkler, München"
+    }
+  ]
+}

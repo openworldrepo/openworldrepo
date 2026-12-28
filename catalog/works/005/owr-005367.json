@@ -1,0 +1,46 @@
+{
+  "id": "owr-005367",
+  "slug": "chauvin-ruses-et-trucs",
+  "title": {
+    "canonical": "Ruses et Trucs",
+    "fr": "Ruses et Trucs"
+  },
+  "author": {
+    "canonical": "Chauvin"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.chauvin-ruses-et-trucs",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chauvin-ruses-et-trucs.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/chauvin-ruses-et-trucs.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chauvin-ruses-et-trucs.xml",
+      "size_bytes": 20299,
+      "checksum_sha256": "8f029e1c664684c39b3ae1375c2a90ec1b889c1bfb8e4bad5a72f72a9a7ff0cf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

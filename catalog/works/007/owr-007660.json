@@ -1,0 +1,47 @@
+{
+  "id": "owr-007660",
+  "slug": "nagy-ignac-tisztujitas",
+  "title": {
+    "canonical": "Tisztújítás",
+    "hu": "Tisztújítás"
+  },
+  "author": {
+    "canonical": "Nagy Ignác"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.nagy-tisztujitas",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/nagy-tisztujitas.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/nagy-tisztujitas.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/nagy-tisztujitas.xml",
+      "size_bytes": 246319,
+      "checksum_sha256": "e135e8b019927d98d0fb7b6dd00dab9daf66d840f5028e21878cf771fd88aeef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Magyar drámaírók: 19. század Nagy Ignác Q793620 Budapest Szépirodalmi Könyvkiadó 1984"
+    }
+  ]
+}

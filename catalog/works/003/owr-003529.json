@@ -1,0 +1,46 @@
+{
+  "id": "owr-003529",
+  "slug": "hesba-stretton-fern-s-hollow",
+  "title": {
+    "canonical": "Fern's Hollow"
+  },
+  "author": {
+    "canonical": "Hesba. Stretton"
+  },
+  "aliases": [],
+  "author_dates": "1832-1911",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18641_Stretton",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18641_Stretton.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "London: Religious Tract Society",
+      "publication_year": "1864",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18641_Stretton.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18641_Stretton.xml",
+      "size_bytes": 320260,
+      "checksum_sha256": "ff17bee687b51b2172ea348aaaf524751578ea51db561b6583b704409ca7617b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "London: Religious Tract Society, 1864"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005026",
+  "slug": "rene-bary-de-la-raillerie",
+  "title": {
+    "canonical": "De la Raillerie",
+    "fr": "De la Raillerie"
+  },
+  "author": {
+    "canonical": "René Bary"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bary-de-la-raillerie",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-de-la-raillerie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bary-de-la-raillerie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bary-de-la-raillerie.xml",
+      "size_bytes": 11546,
+      "checksum_sha256": "e28735d994e7eb3765d2dd439fa7365f5c55d82165b62fa85bda8e4b2ea8586a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

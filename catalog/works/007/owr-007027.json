@@ -1,0 +1,47 @@
+{
+  "id": "owr-007027",
+  "slug": "johann-wolfgang-goethe-egmont",
+  "title": {
+    "canonical": "Egmont",
+    "de": "Egmont"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-egmont",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-egmont.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-egmont.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-egmont.xml",
+      "size_bytes": 277072,
+      "checksum_sha256": "8af1bc6506480a6fe763a378e2d9af26f3d329e667355bebce3503a592e3124f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Egmont. Ein Trauerspiel in fünf Aufzügen. In: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band IV: Dramatische Dichtungen. Zweiter Band. Textkritisch durchgesehen und mit Anmerkungen versehen von Wolfgang Kayser. Vierte Auflage. Hamburg: Wegner 1960, S. 370–454."
+    }
+  ]
+}

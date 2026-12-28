@@ -1,0 +1,46 @@
+{
+  "id": "owr-005530",
+  "slug": "charles-cros-autrefois",
+  "title": {
+    "canonical": "Autrefois",
+    "fr": "Autrefois"
+  },
+  "author": {
+    "canonical": "Charles Cros"
+  },
+  "aliases": [],
+  "author_dates": "1842-1888",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cros-autrefois",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-autrefois.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cros-autrefois.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-autrefois.xml",
+      "size_bytes": 9670,
+      "checksum_sha256": "9337823fbba23c66fc9aa3556860dceb7eccea228a44d165b683f80ba4a7813f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

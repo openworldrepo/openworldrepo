@@ -1,0 +1,46 @@
+{
+  "id": "owr-008024",
+  "slug": "wilma-lindhe-modrar",
+  "title": {
+    "canonical": "Mödrar",
+    "sv": "Mödrar"
+  },
+  "author": {
+    "canonical": "Wilma Lindhé"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.lindhe-modrar",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/lindhe-modrar.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/lindhe-modrar.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/lindhe-modrar.xml",
+      "size_bytes": 308327,
+      "checksum_sha256": "da826288d371367af2d343a83b1798aaff140fef417a4c9f2563910b2ae29489",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

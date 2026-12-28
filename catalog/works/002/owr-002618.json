@@ -1,0 +1,49 @@
+{
+  "id": "owr-002618",
+  "slug": "anonymous-the-book-of-steps-memra-18-on-the-tears-of-prayer",
+  "title": {
+    "canonical": "The Book of Steps: Memra 18: On the Tears of Prayer",
+    "en": "The Book of Steps: Memra 18: On the Tears of Prayer",
+    "syr": "ܡܺܐܡܪܳܐ ܕܰܬܡܳܢܬܰܥܣܰܪ ܕܥܰܠ ܕܶܡ̈ܥܶܐ ܕܰܨܠܽܘܬܳܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-205",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/205.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Robert Kitchen; Martien Parmentier",
+      "publisher": "Gorgias Press",
+      "publication_year": "2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/205.xml",
+      "size_bytes": 21450,
+      "checksum_sha256": "2841b3406c27d55895b4cc1fb4a81c7d4f48e83f6da931f22ed1b3fa9394f387",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "The Syriac Book of Steps"
+    }
+  ]
+}

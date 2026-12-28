@@ -1,0 +1,47 @@
+{
+  "id": "owr-007603",
+  "slug": "stefan-zweig-jeremias",
+  "title": {
+    "canonical": "Jeremias",
+    "de": "Jeremias"
+  },
+  "author": {
+    "canonical": "Stefan Zweig"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.zweig-jeremias",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/zweig-jeremias.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/zweig-jeremias.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/zweig-jeremias.xml",
+      "size_bytes": 634470,
+      "checksum_sha256": "71a637f1bd1db2e1df590f7b38e823bab85e73075d43e4cda74e497054c85a9d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Stefan Zweig: Jeremias. Eine dramatische Dichtung in neun Bildern. Leipzig: Insel-Verlag 1918. (S. 3–216.)"
+    }
+  ]
+}

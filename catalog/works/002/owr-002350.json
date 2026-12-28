@@ -1,0 +1,55 @@
+{
+  "id": "owr-002350",
+  "slug": "hua-shou-classic-of-difficult-issues-with-commentary",
+  "title": {
+    "canonical": "Classic of Difficult Issues, with commentary",
+    "en": "Classic of Difficult Issues, with commentary",
+    "lzh": "難經本義"
+  },
+  "author": {
+    "canonical": "Hua Shou"
+  },
+  "aliases": [
+    "Nanjing Benyi"
+  ],
+  "author_dates": null,
+  "author_century": 14,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0004",
+      "upstream_version": "3868a3b",
+      "upstream_url": "https://github.com/kanripo/KR3e0004/tree/3868a3b1db3274e93e8f92d97829045bfb1f9e09",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3e0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0004/3868a3b1db3274e93e8f92d97829045bfb1f9e09",
+      "size_bytes": 150393,
+      "checksum_sha256": "cce6eff3579558733db6128f9579d4b005daf427ebb6eb52a8f0de85b9db9cca",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0004_000.txt",
+        "KR3e0004_001.txt",
+        "KR3e0004_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003161",
+  "slug": "anonymous-chronicle-of-amda-s-yon",
+  "title": {
+    "canonical": "Chronicle of ʿAmda Ṣǝyon",
+    "en": "Chronicle of ʿAmda Ṣǝyon"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 15,
+  "category": "history",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT4275ChronAmdS",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/4001-5000/LIT4275ChronAmdS.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT4275ChronAmdS.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/4001-5000/LIT4275ChronAmdS.xml",
+      "size_bytes": 301942,
+      "checksum_sha256": "03a5d253baa4a26a10c5f414f5c78255d92990e8fbb93ca1ef56d8c6768296f8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

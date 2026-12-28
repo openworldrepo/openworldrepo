@@ -1,0 +1,47 @@
+{
+  "id": "owr-004333",
+  "slug": "braulio-foz-vida-de-pedro-saputo",
+  "title": {
+    "canonical": "Vida de Pedro Saputo",
+    "es": "Vida de Pedro Saputo"
+  },
+  "author": {
+    "canonical": "Braulio Foz"
+  },
+  "aliases": [],
+  "author_dates": "1791-1865",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA1004_Foz_VidaDePedroSaputo",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1004_Foz_VidaDePedroSaputo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Imprenta Gallifa",
+      "publication_year": "1844",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA1004_Foz_VidaDePedroSaputo.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1004_Foz_VidaDePedroSaputo.xml",
+      "size_bytes": 559468,
+      "checksum_sha256": "9278c10ec0ec802c689483e56191d94281c1431d02f8f76f72202e926c46f4ed",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imprenta Gallifa, Zaragoza, 1844"
+    }
+  ]
+}

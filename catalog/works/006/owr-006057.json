@@ -1,0 +1,46 @@
+{
+  "id": "owr-006057",
+  "slug": "jules-laforgue-nuit-de-noces",
+  "title": {
+    "canonical": "Nuit de Noces",
+    "fr": "Nuit de Noces"
+  },
+  "author": {
+    "canonical": "Jules Laforgue"
+  },
+  "aliases": [],
+  "author_dates": "1860-1887",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.laforgue-nuit-de-noces",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/laforgue-nuit-de-noces.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/laforgue-nuit-de-noces.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/laforgue-nuit-de-noces.xml",
+      "size_bytes": 22508,
+      "checksum_sha256": "347ac3492dde4f4e4fe1646f1fa28bdb4131a9e5780c826eb151086b25de04ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

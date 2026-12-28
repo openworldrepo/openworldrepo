@@ -1,0 +1,46 @@
+{
+  "id": "owr-005799",
+  "slug": "jean-pierre-claris-de-florian-le-bon-pere",
+  "title": {
+    "canonical": "Le Bon Père",
+    "fr": "Le Bon Père"
+  },
+  "author": {
+    "canonical": "Jean Pierre Claris de Florian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.florian-bon-pere",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/florian-bon-pere.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/florian-bon-pere.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/florian-bon-pere.xml",
+      "size_bytes": 95509,
+      "checksum_sha256": "5dfb6098e0badaf4b0284e85c78fc2d9592f26415e6a173b6625eb72d30d5b2e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

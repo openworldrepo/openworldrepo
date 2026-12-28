@@ -1,0 +1,47 @@
+{
+  "id": "owr-004579",
+  "slug": "martin-koch-arbetare",
+  "title": {
+    "canonical": "Arbetare",
+    "sv": "Arbetare"
+  },
+  "author": {
+    "canonical": "Martin Koch"
+  },
+  "aliases": [],
+  "author_dates": "1882-1940",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SWE53736_Koch",
+      "upstream_version": "eef89d9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-swe/blob/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE53736_Koch.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": "Albert Bonniers förlag, Stockholm 1912.",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/swe/SWE53736_Koch.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-swe/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE53736_Koch.xml",
+      "size_bytes": 588272,
+      "checksum_sha256": "312451aa679af6832c7a68f6f493d594fd0ea912d08e9e850cd07545307633be",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Albert Bonniers förlag, Stockholm 1912., 1912."
+    }
+  ]
+}

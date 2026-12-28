@@ -1,0 +1,47 @@
+{
+  "id": "owr-004812",
+  "slug": "pedro-calderon-de-la-barca-la-siembra-del-senor-los-obreros-del-senor",
+  "title": {
+    "canonical": "La siembra del Señor (Los obreros del señor)",
+    "es": "La siembra del Señor (Los obreros del señor)"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-siembra-del-senor",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-siembra-del-senor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-siembra-del-senor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-siembra-del-senor.xml",
+      "size_bytes": 124125,
+      "checksum_sha256": "0b90290f457bb9829a3d2f919a8ce8dec3e2a11da2de0bd48a5a9c08e12b082b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Mariela Insúa y Carlos Mata Induráin, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2013. 978-3-944244-12-9."
+    }
+  ]
+}

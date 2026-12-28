@@ -1,0 +1,51 @@
+{
+  "id": "owr-007783",
+  "slug": "catherine-ii-oh-time",
+  "title": {
+    "canonical": "Oh, Time!",
+    "ru": "О время!",
+    "en": "Oh, Time!"
+  },
+  "author": {
+    "canonical": "Catherine II",
+    "ru": "Екатерина II"
+  },
+  "aliases": [
+    "O vremya!"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ekaterina-vtoraja-o-vremja",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ekaterina-vtoraja-o-vremja.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ekaterina-vtoraja-o-vremja.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ekaterina-vtoraja-o-vremja.xml",
+      "size_bytes": 139472,
+      "checksum_sha256": "ed23e4d4bbc4da050ed44cd1472674d096c8e80e245814402e96a1d6f7b02157",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Сочинения императрицы Екатерины II. Произведения литературные. Под редакцией Apс. И. Введенского. С.-Петербург. Издание А. Ф. Маркса. 1893."
+    }
+  ]
+}

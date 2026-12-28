@@ -1,0 +1,46 @@
+{
+  "id": "owr-006185",
+  "slug": "pierre-matthieu-la-magicienne-etrangere",
+  "title": {
+    "canonical": "La Magicienne Etrangère",
+    "fr": "La Magicienne Etrangère"
+  },
+  "author": {
+    "canonical": "Pierre Matthieu"
+  },
+  "aliases": [],
+  "author_dates": "1563-1621",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mathieu-magicienne-etrangere",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mathieu-magicienne-etrangere.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mathieu-magicienne-etrangere.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mathieu-magicienne-etrangere.xml",
+      "size_bytes": 95809,
+      "checksum_sha256": "d67da4358fff19cba1e178e4698e211ed327c214a7a1b116cb6e4d08e752b3b2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

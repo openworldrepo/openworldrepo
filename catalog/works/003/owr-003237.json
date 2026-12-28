@@ -1,0 +1,51 @@
+{
+  "id": "owr-003237",
+  "slug": "shenoute-this-great-house",
+  "title": {
+    "canonical": "This Great House",
+    "en": "This Great House"
+  },
+  "author": {
+    "canonical": "Shenoute",
+    "tr": "Şenute"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "shenoute.house",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-house/shenoute.house_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/shenoute.house",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/shenoute-house/shenoute.house_TEI",
+      "size_bytes": 116808,
+      "checksum_sha256": "5b1ffa6eb0d06ffbc18135e115ba10fbfde02957e8c923e300f3c99ac3151535",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "shenoute.house.XGfrg1.xml",
+        "shenoute.house.XU418-23.xml"
+      ]
+    }
+  ]
+}

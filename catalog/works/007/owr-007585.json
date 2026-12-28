@@ -1,0 +1,47 @@
+{
+  "id": "owr-007585",
+  "slug": "adolf-von-wilbrandt-der-meister-von-palmyra",
+  "title": {
+    "canonical": "Der Meister von Palmyra",
+    "de": "Der Meister von Palmyra"
+  },
+  "author": {
+    "canonical": "Adolf von Wilbrandt"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wilbrandt-der-meister-von-palmyra",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wilbrandt-der-meister-von-palmyra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wilbrandt-der-meister-von-palmyra.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wilbrandt-der-meister-von-palmyra.xml",
+      "size_bytes": 360930,
+      "checksum_sha256": "f18c97d9da06324b39ce6ce877e43f949e9fa5a33bc36e1ff53a460ee71f8bdc",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Adolf Wilbrandt: Der Meister von Palmyra. Sechste Auflage, Stuttgart: Verlag der J.G. Cotta’schen Buchhandlung Nachfolger, 1896."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007513",
+  "slug": "ludwig-thoma-moral",
+  "title": {
+    "canonical": "Moral",
+    "de": "Moral"
+  },
+  "author": {
+    "canonical": "Ludwig Thoma"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.thoma-moral",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/thoma-moral.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/thoma-moral.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/thoma-moral.xml",
+      "size_bytes": 268996,
+      "checksum_sha256": "9b994426e2d46658a81d94cc1769a9e47bd1d23af842c2450bbc37a708a59859",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ludwig Thoma: Gesammelte Werke in sechs Bänden. Erweiterte Neuausgabe. Textredaktion: Albrecht Knaus, München: Piper, 1968."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006944",
+  "slug": "richard-dehmel-die-menschenfreunde",
+  "title": {
+    "canonical": "Die Menschenfreunde",
+    "de": "Die Menschenfreunde"
+  },
+  "author": {
+    "canonical": "Richard Dehmel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.dehmel-die-menschenfreunde",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dehmel-die-menschenfreunde.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/dehmel-die-menschenfreunde.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dehmel-die-menschenfreunde.xml",
+      "size_bytes": 171016,
+      "checksum_sha256": "b52a6446b0e8d981addfb1e399f945fbb7907d9b70c72e5e9c0af58248d9d0ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Dehmel: Die Menschenfreunde. Verbesserte Ausgabe, drittes und viertes Tausend, Berlin: S. Fischer Verlag, 1918."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004738",
+  "slug": "pedro-calderon-de-la-barca-el-magico-prodigioso",
+  "title": {
+    "canonical": "El mágico prodigioso",
+    "es": "El mágico prodigioso"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-magico-prodigioso",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-magico-prodigioso.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-magico-prodigioso.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-magico-prodigioso.xml",
+      "size_bytes": 252832,
+      "checksum_sha256": "b7a5dbfb881963a9ff772639a409a990c164f8b9697727e8710c3f303f249cb3",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la Sexta parte de Comedias de don Pedro Calderón de la Barca que nuevamente corregidas por sus originales publica don Juan de Vera Tassis y Villarroel, Madrid: Por Francisco Sanz, 1683. Localización: Base de Datos Teatro Español del Siglo de Oro (TESO). Autorizada por Eva"
+    }
+  ]
+}

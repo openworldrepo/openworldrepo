@@ -1,0 +1,47 @@
+{
+  "id": "owr-007629",
+  "slug": "csiky-gergely-szep-leanyok",
+  "title": {
+    "canonical": "Szép leányok",
+    "hu": "Szép leányok"
+  },
+  "author": {
+    "canonical": "Csiky Gergely"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.csiky-szep-leanyok",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csiky-szep-leanyok.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/csiky-szep-leanyok.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csiky-szep-leanyok.xml",
+      "size_bytes": 266489,
+      "checksum_sha256": "7ee942cfdc961b447248f7227a4b2f2c4d581d4b97a6e4df9c87c9b6f42d7322",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Szép leányok Színmű három felvonásban Csiky Gergely Q166952 1997 Budapest Unikornis"
+    }
+  ]
+}

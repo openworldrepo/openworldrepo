@@ -1,0 +1,54 @@
+{
+  "id": "owr-002398",
+  "slug": "su-shi-song-lyrics-of-su-shi",
+  "title": {
+    "canonical": "Song Lyrics of Su Shi",
+    "en": "Song Lyrics of Su Shi",
+    "lzh": "東坡詞"
+  },
+  "author": {
+    "canonical": "Su Shi"
+  },
+  "aliases": [
+    "Dongpo Ci"
+  ],
+  "author_dates": null,
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0005",
+      "upstream_version": "f08a2c9",
+      "upstream_url": "https://github.com/kanripo/KR4j0005/tree/f08a2c9e20ca90ea7f84330a912249823eaaac54",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR4j0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0005/f08a2c9e20ca90ea7f84330a912249823eaaac54",
+      "size_bytes": 88857,
+      "checksum_sha256": "4cbcce7ffbd60adbb9cf5f97a48a5a5b1daf64b723c54f3d29745906ffb1c473",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0005_000.txt",
+        "KR4j0005_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

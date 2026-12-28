@@ -1,0 +1,47 @@
+{
+  "id": "owr-004211",
+  "slug": "elena-bacaloglu-in-lupta",
+  "title": {
+    "canonical": "În luptă",
+    "ro": "În luptă"
+  },
+  "author": {
+    "canonical": "Elena Bacaloglu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM082",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM082.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Tipografia \"Gutenberg\" Josph Gobl",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM082.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM082.xml",
+      "size_bytes": 512825,
+      "checksum_sha256": "6b5210fff6e8be7e7b2860272d40d2066a63a2f253be0cd30405a348978c4a73",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tipografia \"Gutenberg\" Josph Gobl, Bucureşti, 1906"
+    }
+  ]
+}

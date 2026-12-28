@@ -1,0 +1,46 @@
+{
+  "id": "owr-006467",
+  "slug": "philippe-quinault-la-comedie-sans-comedie",
+  "title": {
+    "canonical": "La Comédie sans Comédie",
+    "fr": "La Comédie sans Comédie"
+  },
+  "author": {
+    "canonical": "Philippe Quinault"
+  },
+  "aliases": [],
+  "author_dates": "1635-1688",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.quinault-comedie-sans-comedie",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-comedie-sans-comedie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/quinault-comedie-sans-comedie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/quinault-comedie-sans-comedie.xml",
+      "size_bytes": 264256,
+      "checksum_sha256": "6ca8364a2d21330559111b703136d8aff5b92ff31e7661c342dbe160160d28aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

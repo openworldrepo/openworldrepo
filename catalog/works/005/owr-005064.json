@@ -1,0 +1,46 @@
+{
+  "id": "owr-005064",
+  "slug": "henry-becque-une-execution",
+  "title": {
+    "canonical": "Une Exécution",
+    "fr": "Une Exécution"
+  },
+  "author": {
+    "canonical": "Henry Becque"
+  },
+  "aliases": [],
+  "author_dates": "1837-1899",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.becque-execution",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/becque-execution.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/becque-execution.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/becque-execution.xml",
+      "size_bytes": 30185,
+      "checksum_sha256": "cc72e4f60ea60a9518bdd11d997695af78a3a3384671527366b57b829cc75455",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

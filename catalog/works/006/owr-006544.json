@@ -1,0 +1,48 @@
+{
+  "id": "owr-006544",
+  "slug": "edmond-rostand-cyrano-de-bergerac",
+  "title": {
+    "canonical": "Cyrano de Bergerac",
+    "fr": "Cyrano de Bergerac",
+    "tr": "Cyrano de Bergerac",
+    "en": "Cyrano de Bergerac"
+  },
+  "author": {
+    "canonical": "Edmond Rostand"
+  },
+  "aliases": [],
+  "author_dates": "1868-1918",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rostand-cyrano",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rostand-cyrano.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rostand-cyrano.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rostand-cyrano.xml",
+      "size_bytes": 662309,
+      "checksum_sha256": "a1fcb29a8d32e48706495f2062de6fc9b81870e8087ec61bbd4ffe0427b7ab38",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

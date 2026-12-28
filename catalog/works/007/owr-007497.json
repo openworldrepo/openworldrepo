@@ -1,0 +1,47 @@
+{
+  "id": "owr-007497",
+  "slug": "august-stramm-erwachen",
+  "title": {
+    "canonical": "Erwachen",
+    "de": "Erwachen"
+  },
+  "author": {
+    "canonical": "August Stramm"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.stramm-erwachen",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/stramm-erwachen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/stramm-erwachen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/stramm-erwachen.xml",
+      "size_bytes": 65229,
+      "checksum_sha256": "7dcf9b3d3c7e04f512409c709094381d3ff55d166914b791ee5754bf3ceb7f28",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August Stramm: Erwachen. In: Das Werk. Herausgegeben von René Radrizzani. Wiesbaden: Limes 1963, S. 183–203."
+    }
+  ]
+}

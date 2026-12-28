@@ -1,0 +1,47 @@
+{
+  "id": "owr-006986",
+  "slug": "hermann-essig-uberteufel",
+  "title": {
+    "canonical": "Überteufel",
+    "de": "Überteufel"
+  },
+  "author": {
+    "canonical": "Hermann Essig"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.essig-ueberteufel",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/essig-ueberteufel.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/essig-ueberteufel.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/essig-ueberteufel.xml",
+      "size_bytes": 358009,
+      "checksum_sha256": "dd9b5681b25a60bb8a9309fb3ed800df085cb64c226e40b49548c2f3523aa319",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermann Essig: Überteufel, Berlin: Verlag Der Sturm, 1912."
+    }
+  ]
+}

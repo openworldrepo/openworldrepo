@@ -1,0 +1,46 @@
+{
+  "id": "owr-005260",
+  "slug": "adolphe-carcassonne-les-heures",
+  "title": {
+    "canonical": "Les Heures",
+    "fr": "Les Heures"
+  },
+  "author": {
+    "canonical": "Adolphe Carcassonne"
+  },
+  "aliases": [],
+  "author_dates": "1826-1891",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carcassonne-les-heures",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carcassonne-les-heures.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carcassonne-les-heures.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carcassonne-les-heures.xml",
+      "size_bytes": 27309,
+      "checksum_sha256": "69e371de43ff63bebd5c4f2265820e5350f459afb3eeae0c8cd60981bd9da4d2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

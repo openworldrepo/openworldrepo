@@ -1,0 +1,47 @@
+{
+  "id": "owr-004779",
+  "slug": "pedro-calderon-de-la-barca-la-banda-y-la-flor",
+  "title": {
+    "canonical": "La banda y la flor",
+    "es": "La banda y la flor"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-banda-y-la-flor",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-banda-y-la-flor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-banda-y-la-flor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-banda-y-la-flor.xml",
+      "size_bytes": 240681,
+      "checksum_sha256": "ab639741cab590f33c6eeb0aff9260340de4d9cdd6876d4ad0452b95361ccef7",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, La banda y la flor. Edición crítica de Jéssica Castro Rivas. Biblioteca Áurea Hispánica. Dirección de Ignacio Arellano. Universidad de Navarra / Iberoamericana / Vervuert, 2016. 105, Comedias completas de Calderón 14 https://doi.org/10.31819/9783954878697"
+    }
+  ]
+}

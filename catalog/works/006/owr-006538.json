@@ -1,0 +1,46 @@
+{
+  "id": "owr-006538",
+  "slug": "jean-antoine-romagnesi-la-rancune",
+  "title": {
+    "canonical": "La Rancune",
+    "fr": "La Rancune"
+  },
+  "author": {
+    "canonical": "Jean-Antoine Romagnesi"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.romagnesi-rancune",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/romagnesi-rancune.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/romagnesi-rancune.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/romagnesi-rancune.xml",
+      "size_bytes": 89989,
+      "checksum_sha256": "6a5b08b8d0942505eedeb8113dc336b2bfbebd355d830b637b71407c444ce792",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

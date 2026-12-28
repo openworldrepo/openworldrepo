@@ -1,0 +1,47 @@
+{
+  "id": "owr-003433",
+  "slug": "conrad-ferdinand-meyer-jurg-jenatsch",
+  "title": {
+    "canonical": "Jürg Jenatsch",
+    "de": "Jürg Jenatsch"
+  },
+  "author": {
+    "canonical": "Conrad Ferdinand Meyer"
+  },
+  "aliases": [],
+  "author_dates": "1825-1898",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU032",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU032.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Winkler",
+      "publication_year": "1968",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU032.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU032.xml",
+      "size_bytes": 625610,
+      "checksum_sha256": "abd5a78ee99c5d5aca1184d5422f2dc1c734a994a652125f5d9c05ab3f96b606",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Winkler, München, 1968"
+    }
+  ]
+}

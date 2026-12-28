@@ -1,0 +1,47 @@
+{
+  "id": "owr-004240",
+  "slug": "fran-detela-pegam-in-lambergar",
+  "title": {
+    "canonical": "Pegam in Lambergar",
+    "sl": "Pegam in Lambergar"
+  },
+  "author": {
+    "canonical": "Fran Detela"
+  },
+  "aliases": [],
+  "author_dates": "1850-1926",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00111",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00111.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1891",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00111.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00111.xml",
+      "size_bytes": 416828,
+      "checksum_sha256": "b2e9297134c357e6a952405f53f82ec9a1ba4c4e994a9f62a1de877d47c0aebe",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1891"
+    }
+  ]
+}

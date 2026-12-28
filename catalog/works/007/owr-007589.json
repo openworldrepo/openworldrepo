@@ -1,0 +1,47 @@
+{
+  "id": "owr-007589",
+  "slug": "ernst-von-wildenbruch-die-quitzows",
+  "title": {
+    "canonical": "Die Quitzows",
+    "de": "Die Quitzows"
+  },
+  "author": {
+    "canonical": "Ernst von Wildenbruch"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wildenbruch-die-quitzows",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildenbruch-die-quitzows.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wildenbruch-die-quitzows.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wildenbruch-die-quitzows.xml",
+      "size_bytes": 440839,
+      "checksum_sha256": "f8fb4f3731dc90845e635aab1519affb5bec323bb6107fa189b2ea4f560851a6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst von Wildenbruch: Gesammelte Werke. Herausgegeben von Berthold Litzmann, Berlin: G. Grotesche Verlagsbuchhandlung, 1911–1918."
+    }
+  ]
+}

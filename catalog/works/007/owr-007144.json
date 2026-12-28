@@ -1,0 +1,47 @@
+{
+  "id": "owr-007144",
+  "slug": "georg-heym-atalanta-oder-die-angst",
+  "title": {
+    "canonical": "Atalanta oder Die Angst",
+    "de": "Atalanta oder Die Angst"
+  },
+  "author": {
+    "canonical": "Georg Heym"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.heym-atalanta-oder-die-angst",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heym-atalanta-oder-die-angst.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/heym-atalanta-oder-die-angst.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heym-atalanta-oder-die-angst.xml",
+      "size_bytes": 85786,
+      "checksum_sha256": "68b9d61ef596e80964c9b2b145b594da4341b61fce55b40aa42eebe897023349",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Georg Heym: Dichtungen und Schriften. Gesamtausgabe, herausgegeben von Karl Ludwig Schneider, Darmstadt: Wissenschaftliche Buchgesellschaft, 1962."
+    }
+  ]
+}

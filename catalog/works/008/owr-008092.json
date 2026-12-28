@@ -1,0 +1,51 @@
+{
+  "id": "owr-008092",
+  "slug": "mykhailo-starytskyi-the-drowned-woman-or-the-rusalka-night",
+  "title": {
+    "canonical": "The Drowned Woman, or, the Rusalka Night",
+    "uk": "Утоплена, або Русалчина ніч",
+    "en": "The Drowned Woman, or, the Rusalka Night"
+  },
+  "author": {
+    "canonical": "Mykhailo Starytskyi",
+    "uk": "Михайло Старицький"
+  },
+  "aliases": [
+    "Utoplena, abo Rusalchyna nich"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "udracor.starytskyi-utoplena-abo-rusalchyna-nich",
+      "upstream_version": "2f67579",
+      "upstream_url": "https://github.com/dracor-org/udracor/blob/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/starytskyi-utoplena-abo-rusalchyna-nich.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/u/starytskyi-utoplena-abo-rusalchyna-nich.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/udracor/2f67579dbf57dbcc0c9b6c201026dfc3a54323d4/tei/starytskyi-utoplena-abo-rusalchyna-nich.xml",
+      "size_bytes": 213300,
+      "checksum_sha256": "97de7c7dc202d69a98658a4f38f75f4d930b60d4c850afa58db2a345155ef4b9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Старицький М. Твори у 8 тт. – К.: Державне видавництво художньої літератури, 1964 р., т. 2, с. 237–297."
+    }
+  ]
+}

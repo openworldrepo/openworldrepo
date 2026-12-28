@@ -1,0 +1,46 @@
+{
+  "id": "owr-005614",
+  "slug": "antoinette-du-ligier-de-la-garde-deshoulieres-genseric",
+  "title": {
+    "canonical": "Genseric",
+    "fr": "Genseric"
+  },
+  "author": {
+    "canonical": "Antoinette du Ligier de la Garde Deshoulières"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.deshoulieres-genseric",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/deshoulieres-genseric.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/deshoulieres-genseric.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/deshoulieres-genseric.xml",
+      "size_bytes": 180807,
+      "checksum_sha256": "eb870fd89104c7627d3ac5486b9904fd01530819d68a037b8196bbf5c71ff8f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

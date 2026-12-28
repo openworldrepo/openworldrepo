@@ -1,0 +1,47 @@
+{
+  "id": "owr-003801",
+  "slug": "nagy-ignac-torzkepek",
+  "title": {
+    "canonical": "Torzképek",
+    "hu": "Torzképek"
+  },
+  "author": {
+    "canonical": "Nagy Ignác"
+  },
+  "aliases": [],
+  "author_dates": "1810-1854",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU19040",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU19040.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Hartleben",
+      "publication_year": "1844",
+      "volumes": null,
+      "path": "text/eltec/hun/HU19040.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU19040.xml",
+      "size_bytes": 1464777,
+      "checksum_sha256": "14736b59843072d73ff56c7cd675a684e8aa6b3758d2a1a01cf526353dff7882",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hartleben, Budapest, 1844"
+    }
+  ]
+}

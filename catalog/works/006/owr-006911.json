@@ -1,0 +1,47 @@
+{
+  "id": "owr-006911",
+  "slug": "karl-johann-braun-von-braunthal-faust",
+  "title": {
+    "canonical": "Faust",
+    "de": "Faust"
+  },
+  "author": {
+    "canonical": "Karl Johann Braun von Braunthal"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.braun-von-braunthal-faust",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/braun-von-braunthal-faust.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/braun-von-braunthal-faust.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/braun-von-braunthal-faust.xml",
+      "size_bytes": 264267,
+      "checksum_sha256": "ddda29c4d9c25605d096b20dccab58ae624b7227f75ea113d28bbd989d4b7ba1",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Braun von Braunthal, [Karl Johann]: Faust. Eine Tragödie, Leipzig: F.A. Brockhaus, 1835."
+    }
+  ]
+}

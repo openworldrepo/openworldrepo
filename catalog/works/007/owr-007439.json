@@ -1,0 +1,47 @@
+{
+  "id": "owr-007439",
+  "slug": "friedrich-schlegel-alarcos",
+  "title": {
+    "canonical": "Alarcos",
+    "de": "Alarcos"
+  },
+  "author": {
+    "canonical": "Friedrich Schlegel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schlegel-alarcos",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schlegel-alarcos.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schlegel-alarcos.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schlegel-alarcos.xml",
+      "size_bytes": 115696,
+      "checksum_sha256": "09cac15370f18684c7b7076bd7a69091bf70e8d7b518aad8ec358aea6ecf573c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich von Schlegel: Ausgewählte Werke. Herausgegeben von Dr. Eberhard Sauer, Berlin: Dom-Verlag, 1922."
+    }
+  ]
+}

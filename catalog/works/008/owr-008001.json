@@ -1,0 +1,46 @@
+{
+  "id": "owr-008001",
+  "slug": "alfhild-agrell-smastadslif",
+  "title": {
+    "canonical": "Småstadslif",
+    "sv": "Småstadslif"
+  },
+  "author": {
+    "canonical": "Alfhild Agrell"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.agrell-smastadslif",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/agrell-smastadslif.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/agrell-smastadslif.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/agrell-smastadslif.xml",
+      "size_bytes": 419259,
+      "checksum_sha256": "31f28ca4df877e7d8a5069beb0c1362eebdc4097c8e6170f82d189ca4d9c189b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

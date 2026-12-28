@@ -1,0 +1,51 @@
+{
+  "id": "owr-004445",
+  "slug": "branko-mihajlovic-before-dawn-a-novel-in-two-parts",
+  "title": {
+    "canonical": "Before dawn : a novel in two parts",
+    "sr": "Пред зору : роман у два дела",
+    "en": "Before dawn : a novel in two parts"
+  },
+  "author": {
+    "canonical": "Branko Mihajlović",
+    "sr": "Бранко Михајловић"
+  },
+  "aliases": [
+    "Pred zoru : roman u dva dela"
+  ],
+  "author_dates": "1857-1918",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18780_BrankoM_PredZoru",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18780_BrankoM_PredZoru.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Српска народна задружна штампарија",
+      "publication_year": "1878",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18780_BrankoM_PredZoru.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18780_BrankoM_PredZoru.xml",
+      "size_bytes": 614638,
+      "checksum_sha256": "7711a0df140528c4604dca5286e0b81fb7ae495cc027568ac48089602b27cc77",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Српска народна задружна штампарија, Новоми Сад, 1878"
+    }
+  ]
+}

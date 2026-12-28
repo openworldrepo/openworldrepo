@@ -1,0 +1,47 @@
+{
+  "id": "owr-004001",
+  "slug": "henryk-sienkiewicz-rodzina-polanieckich",
+  "title": {
+    "canonical": "Rodzina Połanieckich",
+    "pl": "Rodzina Połanieckich"
+  },
+  "author": {
+    "canonical": "Henryk Sienkiewicz"
+  },
+  "aliases": [],
+  "author_dates": "1846-1916",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POL0072_sienkiewicz_rodzina-polanieckich",
+      "upstream_version": "95fe196",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-pol/blob/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0072_sienkiewicz_rodzina-polanieckich.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": "Warszawa: Gebethner i Wolff",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/eltec/pol/POL0072_sienkiewicz_rodzina-polanieckich.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-pol/95fe196e35720b3de9644ef3ef1d1bb242bae99a/level1/POL0072_sienkiewicz_rodzina-polanieckich.xml",
+      "size_bytes": 1512550,
+      "checksum_sha256": "6159b224575dd8560091df7d4d64431b43280057a6d36d9523b09240348d9a72",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Warszawa: Gebethner i Wolff, 1895"
+    }
+  ]
+}

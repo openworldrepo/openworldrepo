@@ -1,0 +1,48 @@
+{
+  "id": "owr-002960",
+  "slug": "ephrem-the-syrian-hymns-on-nativity-nativity-4",
+  "title": {
+    "canonical": "Hymns on Nativity: Nativity 4",
+    "en": "Hymns on Nativity: Nativity 4"
+  },
+  "author": {
+    "canonical": "Ephrem the Syrian",
+    "tr": "Süryani Efrem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-552",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/552.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Secrétariat du CorpusSCO",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/syriac/552.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/552.xml",
+      "size_bytes": 52035,
+      "checksum_sha256": "b1c9dbe8656bd4f89fd0c7355530fd2e4dabdff2fbc37776b7b68f130978139a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Corpus Scriptorum Christianorum Orientalium"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-002748",
+  "slug": "anonymous-the-apocryphal-acts-of-the-apostles-history-of-philip-the-apostle-and",
+  "title": {
+    "canonical": "The Apocryphal Acts of the Apostles: History of Philip, the Apostle and Evangelist",
+    "en": "The Apocryphal Acts of the Apostles: History of Philip, the Apostle and Evangelist",
+    "syr": "ܬܫܥܝܬܐ ܕܦܝܠܝܦܘܣ ܫܠܝܚܐ ܘܡܣܒܪܢܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-336",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/336.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Williams and Norgate",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/syriac/336.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/336.xml",
+      "size_bytes": 54065,
+      "checksum_sha256": "01de3872a2b17bd4e640dae9e9005e25b4ebb0edfa4892176fef3bd19797417d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apocryphal Acts of the Apostles"
+    }
+  ]
+}

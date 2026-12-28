@@ -1,0 +1,46 @@
+{
+  "id": "owr-006008",
+  "slug": "gautier-de-costes-de-la-calprenede-hermenegilde",
+  "title": {
+    "canonical": "Herménégilde",
+    "fr": "Herménégilde"
+  },
+  "author": {
+    "canonical": "Gautier de Costes de La Calprenede"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-calprenede-hermenegilde",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-calprenede-hermenegilde.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-calprenede-hermenegilde.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-calprenede-hermenegilde.xml",
+      "size_bytes": 131108,
+      "checksum_sha256": "dc7930dc41f1eab47a35f3d68f396e387272d9951d1e2214fc3f8ba4cb973ce5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003749",
+  "slug": "andor-maria-bebike-memoarjai-egy-kis-kutya-oneletrajza",
+  "title": {
+    "canonical": "Bébike memoárjai : Egy kis kutya önéletrajza",
+    "hu": "Bébike memoárjai : Egy kis kutya önéletrajza"
+  },
+  "author": {
+    "canonical": "Andor Mária"
+  },
+  "aliases": [],
+  "author_dates": "1890-1960",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU11129",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU11129.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Révai",
+      "publication_year": "1918",
+      "volumes": null,
+      "path": "text/eltec/hun/HU11129.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU11129.xml",
+      "size_bytes": 428534,
+      "checksum_sha256": "6a31e78273cf088b0027f5a72035ac632da603abbabce085c1c1823d09a5a2eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Révai, Budapest, 1918"
+    }
+  ]
+}

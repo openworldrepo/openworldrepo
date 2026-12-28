@@ -1,0 +1,52 @@
+{
+  "id": "owr-003220",
+  "slug": "anonymous-encomium-on-victor",
+  "title": {
+    "canonical": "Encomium on Victor",
+    "en": "Encomium on Victor"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "pseudo.celestinus",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pseudo-celestinus/pseudo.celestinus_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/pseudo.celestinus",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/pseudo-celestinus/pseudo.celestinus_TEI",
+      "size_bytes": 1420775,
+      "checksum_sha256": "c3d0f32d14c6046c01069f862edff14a2c8ad647e891a5309e110b074c7cfc09",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "pscelestinus.encomium.01.xml",
+        "pscelestinus.encomium.02.xml",
+        "pscelestinus.encomium.03.xml"
+      ]
+    }
+  ]
+}

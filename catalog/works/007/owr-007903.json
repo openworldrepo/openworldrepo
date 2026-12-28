@@ -1,0 +1,51 @@
+{
+  "id": "owr-007903",
+  "slug": "pyotr-plavilshchikov-kuteykin-s-agreement",
+  "title": {
+    "canonical": "Kuteykin's Agreement",
+    "ru": "Сговор Кутейкина",
+    "en": "Kuteykin's Agreement"
+  },
+  "author": {
+    "canonical": "Pyotr Plavilshchikov",
+    "ru": "Пётр Алексеевич Плавильщиков"
+  },
+  "aliases": [
+    "Sgovor Kuteykina"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.plavilshchikov-sgovor-kutejkina",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/plavilshchikov-sgovor-kutejkina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/plavilshchikov-sgovor-kutejkina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/plavilshchikov-sgovor-kutejkina.xml",
+      "size_bytes": 75485,
+      "checksum_sha256": "a728770df63d0c9c42f3243c5f4976fcdd407d159c5f00e8dae7f60bb53de19d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Русская драматургия XVIII века. – М.: Современник, 1986. – С. 445–460."
+    }
+  ]
+}

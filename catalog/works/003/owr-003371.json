@@ -1,0 +1,47 @@
+{
+  "id": "owr-003371",
+  "slug": "karel-vaclav-rais-zapad",
+  "title": {
+    "canonical": "Západ",
+    "cs": "Západ"
+  },
+  "author": {
+    "canonical": "Karel Václav Rais"
+  },
+  "aliases": [],
+  "author_dates": "1859-1926",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "cs",
+  "languages": [
+    "cs"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "CS0070_1899_Rais_Zapad",
+      "upstream_version": "18c4494",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-cze/blob/18c449461fb2b30ba08512a5ea89afe73b514a09/level1/CS0070_1899_Rais_Zapad.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cs",
+      "editor": null,
+      "publisher": "Unie",
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/eltec/cze/CS0070_1899_Rais_Zapad.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-cze/18c449461fb2b30ba08512a5ea89afe73b514a09/level1/CS0070_1899_Rais_Zapad.xml",
+      "size_bytes": 560487,
+      "checksum_sha256": "5b9eb786c1f58fba149c797e4d17b3e32b486c47270abe12ba6115fcd561f329",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Unie, Praha, 1899"
+    }
+  ]
+}

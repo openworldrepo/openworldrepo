@@ -1,0 +1,46 @@
+{
+  "id": "owr-006256",
+  "slug": "alexandre-guillaume-de-moissy-les-revenants",
+  "title": {
+    "canonical": "Les Revenants.",
+    "fr": "Les Revenants."
+  },
+  "author": {
+    "canonical": "Alexandre-Guillaume de Moissy"
+  },
+  "aliases": [],
+  "author_dates": "1712-1777",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moissy-revenants",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-revenants.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moissy-revenants.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-revenants.xml",
+      "size_bytes": 47501,
+      "checksum_sha256": "039872084e92149a089d67c5ce54ceb04c541ae24a5ca285d8a6ff5fb0533223",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

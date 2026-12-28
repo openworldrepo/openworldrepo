@@ -1,0 +1,52 @@
+{
+  "id": "owr-007802",
+  "slug": "alexander-griboyedov-the-young-married-couple",
+  "title": {
+    "canonical": "The Young Married Couple",
+    "ru": "Молодые супруги",
+    "en": "The Young Married Couple"
+  },
+  "author": {
+    "canonical": "Alexander Griboyedov",
+    "ru": "Александр Сергеевич Грибоедов",
+    "tr": "Aleksandr Griboyedov"
+  },
+  "aliases": [
+    "Molodye suprugi"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.griboyedov-molodye-suprugi",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/griboyedov-molodye-suprugi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/griboyedov-molodye-suprugi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/griboyedov-molodye-suprugi.xml",
+      "size_bytes": 96158,
+      "checksum_sha256": "cb0c2596099bc064893bb3ca15c41cfb9e1c212e6b405e81f9c5a7c416435c49",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А.С. Грибоедов. Сочинения. ГИХЛ, М.-Л., 1959 Подготовка текста, предисловии и комментарии Вл. Орлова"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003606",
+  "slug": "gustave-aimard-belle-riviere",
+  "title": {
+    "canonical": "Belle rivière",
+    "fr": "Belle rivière"
+  },
+  "author": {
+    "canonical": "Gustave Aimard"
+  },
+  "aliases": [],
+  "author_dates": "1818-1883",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00302_Aimard",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00302_Aimard.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "H. Geffroy",
+      "publication_year": "1894",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00302_Aimard.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00302_Aimard.xml",
+      "size_bytes": 940260,
+      "checksum_sha256": "bd498ff6e0c4c412af0b4cba581b6fe0a6a417abdc6cbe842e00e2e3d2bdcb61",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "H. Geffroy, Paris, 1894"
+    }
+  ]
+}

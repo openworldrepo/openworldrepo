@@ -1,0 +1,47 @@
+{
+  "id": "owr-007432",
+  "slug": "friedrich-schiller-maria-stuart",
+  "title": {
+    "canonical": "Maria Stuart",
+    "de": "Maria Stuart"
+  },
+  "author": {
+    "canonical": "Friedrich Schiller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schiller-maria-stuart",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-maria-stuart.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schiller-maria-stuart.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-maria-stuart.xml",
+      "size_bytes": 380665,
+      "checksum_sha256": "d1dcf6f3dfd1dd61dd7eb3d9faa934e004654e305117682b00c0ac99d70f2c23",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Schiller: Maria Stuart. Ein Trauerspiel. In: ders.: Sämtliche Werke. Auf Grund der Originaldrucke herausgegeben von Gerhard Fricke und Herbert G. Göpfert in Verbindung mit Herbert Stubenrauch. Zweiter Band: Dramen II. 3. Auflage. München: Hanser 1962, S. 549–686."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007515",
+  "slug": "sophie-bernhardi-geb-tieck-ballade",
+  "title": {
+    "canonical": "Ballade",
+    "de": "Ballade"
+  },
+  "author": {
+    "canonical": "Sophie Bernhardi geb. Tieck"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.tieck-ballade",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-ballade.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/tieck-ballade.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-ballade.xml",
+      "size_bytes": 22419,
+      "checksum_sha256": "cc3da1f6a91e9351888343feeb18fac8f6ed7aca50786131889856ea14bec440",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sophie B.: Ballade. In: Musen-Almanach für das Jahr 1802. Herausgegeben von A. W. Schlegel und L. Tieck. Tübingen: Cotta 1802, S. 64–78."
+    }
+  ]
+}

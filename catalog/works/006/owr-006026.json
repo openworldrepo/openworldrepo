@@ -1,0 +1,46 @@
+{
+  "id": "owr-006026",
+  "slug": "jean-francois-de-la-harpe-le-comte-de-warwik",
+  "title": {
+    "canonical": "Le Comte de Warwik",
+    "fr": "Le Comte de Warwik"
+  },
+  "author": {
+    "canonical": "Jean-François de La Harpe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-harpe-comte-de-warwick",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-harpe-comte-de-warwick.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-harpe-comte-de-warwick.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-harpe-comte-de-warwick.xml",
+      "size_bytes": 155432,
+      "checksum_sha256": "b09c6c6cc8d43dc9af779fac64c00aa288a20980ca6a1478d69fece1aa84354a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

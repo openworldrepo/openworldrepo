@@ -1,0 +1,47 @@
+{
+  "id": "owr-004692",
+  "slug": "pedro-calderon-de-la-barca-dar-tiempo-al-tiempo",
+  "title": {
+    "canonical": "Dar tiempo al tiempo",
+    "es": "Dar tiempo al tiempo"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.dar-tiempo-al-tiempo",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/dar-tiempo-al-tiempo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/dar-tiempo-al-tiempo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/dar-tiempo-al-tiempo.xml",
+      "size_bytes": 278924,
+      "checksum_sha256": "7df01ca0c8e6f5c68b3c54ca7ec95c490ef84cbd74f41dc61c81ac0bf294368c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Pedro Calderón de la Barca, Dar tiempo al tiempo, ed. Ignacio Arellano, Kassel: Reichenberger, 1999."
+    }
+  ]
+}

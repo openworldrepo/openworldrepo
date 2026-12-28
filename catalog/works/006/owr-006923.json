@@ -1,0 +1,49 @@
+{
+  "id": "owr-006923",
+  "slug": "georg-buchner-woyzeck",
+  "title": {
+    "canonical": "Woyzeck",
+    "de": "Woyzeck",
+    "tr": "Woyzeck",
+    "en": "Woyzeck"
+  },
+  "author": {
+    "canonical": "Georg Büchner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.buechner-woyzeck",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/buechner-woyzeck.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/buechner-woyzeck.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/buechner-woyzeck.xml",
+      "size_bytes": 124136,
+      "checksum_sha256": "4b5ad114ace0c871dd8992a2645a0ff50a8c004249dc0b70be962ba75dffa5e0",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Georg Büchner: Sämtliche Werke und Briefe. Historisch-kritische Ausgabe mit Kommentar (Hamburger Ausgabe). Herausgegeben von Werner R. Lehmann, Band 1–2, Reinbek: Christian Wegner, 1967–1971, bzw. [2. Aufl.] München: Hanser, 1974."
+    }
+  ]
+}

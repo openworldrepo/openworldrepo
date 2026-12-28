@@ -1,0 +1,46 @@
+{
+  "id": "owr-005219",
+  "slug": "brosse-le-turne-de-virgile",
+  "title": {
+    "canonical": "Le Turne de Virgile",
+    "fr": "Le Turne de Virgile"
+  },
+  "author": {
+    "canonical": "Brosse"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.brosse-turne",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/brosse-turne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/brosse-turne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/brosse-turne.xml",
+      "size_bytes": 177504,
+      "checksum_sha256": "dd132f256e049dcbc2134bf3296ba1ea74a812b4773f49d7e97dc97c7c61d25d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

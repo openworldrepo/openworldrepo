@@ -1,0 +1,47 @@
+{
+  "id": "owr-004307",
+  "slug": "ivo-kovacic-mladi-gozdar",
+  "title": {
+    "canonical": "Mladi gozdar",
+    "sl": "Mladi gozdar"
+  },
+  "author": {
+    "canonical": "Ivo Kovačič"
+  },
+  "aliases": [],
+  "author_dates": "1873-1936",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV10013",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10013.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV10013.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10013.xml",
+      "size_bytes": 191377,
+      "checksum_sha256": "4a13e03c794f3c4d78d4e929086e5e95b3464d09eb37f7be644352782cd8b39f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1904"
+    }
+  ]
+}

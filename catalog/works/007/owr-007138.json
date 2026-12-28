@@ -1,0 +1,47 @@
+{
+  "id": "owr-007138",
+  "slug": "karl-friedrich-hensler-der-schornsteinfeger",
+  "title": {
+    "canonical": "Der Schornsteinfeger",
+    "de": "Der Schornsteinfeger"
+  },
+  "author": {
+    "canonical": "Karl Friedrich Hensler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hensler-der-schornsteinfeger",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hensler-der-schornsteinfeger.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hensler-der-schornsteinfeger.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hensler-der-schornsteinfeger.xml",
+      "size_bytes": 214693,
+      "checksum_sha256": "ab0155bff95e52e0296912f384a35ca44f9d4474195e6d076f6638b1f68bf9eb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Karl Friedrich Hensler: Der Schornsteinfeger. Ein Original Lustspiel in drey Aufzügen. Wien: Wallishausser 1791. (S. 1–91.)"
+    }
+  ]
+}

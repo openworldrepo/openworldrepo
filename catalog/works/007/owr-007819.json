@@ -1,0 +1,51 @@
+{
+  "id": "owr-007819",
+  "slug": "yakov-knyazhnin-dido",
+  "title": {
+    "canonical": "Dido",
+    "ru": "Дидона",
+    "en": "Dido"
+  },
+  "author": {
+    "canonical": "Yakov Knyazhnin",
+    "ru": "Яков Борисович Княжнин"
+  },
+  "aliases": [
+    "Didona"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.knyazhnin-didona",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-didona.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/knyazhnin-didona.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/knyazhnin-didona.xml",
+      "size_bytes": 162048,
+      "checksum_sha256": "d9753f09778c28a5e472a0d240a3075cfb976b9217692c4a2c400bcf20aab870",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Княжнин Я.Б. Избранные произведения. Л.: Советский писатель, 1961. С. 61–116. (Библиотека поэта; Большая серия)."
+    }
+  ]
+}

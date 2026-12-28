@@ -1,0 +1,47 @@
+{
+  "id": "owr-007057",
+  "slug": "christian-dietrich-grabbe-napoleon-oder-die-hundert-tage",
+  "title": {
+    "canonical": "Napoleon oder Die hundert Tage",
+    "de": "Napoleon oder Die hundert Tage"
+  },
+  "author": {
+    "canonical": "Christian Dietrich Grabbe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.grabbe-napoleon",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grabbe-napoleon.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/grabbe-napoleon.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grabbe-napoleon.xml",
+      "size_bytes": 528135,
+      "checksum_sha256": "7babac826c815cc26796685a54510959a4100bcca74c05d83a28e00932b52964",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christian Dietrich Grabbe: Werke und Briefe. Historisch-kritische Gesamtausgabe in sechs Bänden. Herausgegeben von der Akademie der Wissenschaften in Göttingen, bearb. von Alfred Bergmann, Emsdetten (Westf.): Lechte, 1960–1970."
+    }
+  ]
+}

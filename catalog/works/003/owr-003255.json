@@ -1,0 +1,77 @@
+{
+  "id": "owr-003255",
+  "slug": "new-testament-acts-bohairic",
+  "title": {
+    "canonical": "Acts (Bohairic)",
+    "en": "Acts (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.05-acts",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/05-acts",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 2069310,
+      "checksum_sha256": "4bc6b66da975b7b9824dab2377296e96666000f3c28f39ae44960961938fcc65",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "05_Acts_01.xml",
+        "05_Acts_02.xml",
+        "05_Acts_03.xml",
+        "05_Acts_04.xml",
+        "05_Acts_05.xml",
+        "05_Acts_06.xml",
+        "05_Acts_07.xml",
+        "05_Acts_08.xml",
+        "05_Acts_09.xml",
+        "05_Acts_10.xml",
+        "05_Acts_11.xml",
+        "05_Acts_12.xml",
+        "05_Acts_13.xml",
+        "05_Acts_14.xml",
+        "05_Acts_15.xml",
+        "05_Acts_16.xml",
+        "05_Acts_17.xml",
+        "05_Acts_18.xml",
+        "05_Acts_19.xml",
+        "05_Acts_20.xml",
+        "05_Acts_21.xml",
+        "05_Acts_22.xml",
+        "05_Acts_23.xml",
+        "05_Acts_24.xml",
+        "05_Acts_25.xml",
+        "05_Acts_26.xml",
+        "05_Acts_27.xml",
+        "05_Acts_28.xml"
+      ]
+    }
+  ]
+}

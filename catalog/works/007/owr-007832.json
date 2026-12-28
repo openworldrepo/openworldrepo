@@ -1,0 +1,51 @@
+{
+  "id": "owr-007832",
+  "slug": "ivan-krylov-podshchipa-or-trumf",
+  "title": {
+    "canonical": "Podshchipa or Trumf",
+    "ru": "Подщипа или Трумф",
+    "en": "Podshchipa or Trumf"
+  },
+  "author": {
+    "canonical": "Ivan Krylov",
+    "ru": "Иван Андреевич Крылов"
+  },
+  "aliases": [
+    "Podshchipa ili Trumf"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.krylov-podschipa-ili-trumf",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/krylov-podschipa-ili-trumf.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/krylov-podschipa-ili-trumf.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/krylov-podschipa-ili-trumf.xml",
+      "size_bytes": 97751,
+      "checksum_sha256": "12ad42ce56bb2788daa4d2dddfbbb48178704060c253d11e82bb0669f2e0d136",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Крылов И. А. Полное собрание сочинений: в 3 томах / Редакция текста и примечания Н. Л. Бродского. — М.: Государственное издательство художественной литературы, 1946. — Т. II. [Драматургия]. — С. 341—375."
+    }
+  ]
+}

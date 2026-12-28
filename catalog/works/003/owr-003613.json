@@ -1,0 +1,47 @@
+{
+  "id": "owr-003613",
+  "slug": "zulma-carraud-la-petite-jeanne",
+  "title": {
+    "canonical": "La petite Jeanne",
+    "fr": "La petite Jeanne"
+  },
+  "author": {
+    "canonical": "Zulma Carraud"
+  },
+  "aliases": [],
+  "author_dates": "1796-1889",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00701_Carraud",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00701_Carraud.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Hachette",
+      "publication_year": "1884",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00701_Carraud.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00701_Carraud.xml",
+      "size_bytes": 335160,
+      "checksum_sha256": "cf4a31070411cf8b49fed0faa509d593d78bbe8767cc4e1894d9594f014fc28c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hachette, Paris, 1884"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006878",
+  "slug": "roderich-benedix-doctor-wespe",
+  "title": {
+    "canonical": "Doctor Wespe",
+    "de": "Doctor Wespe"
+  },
+  "author": {
+    "canonical": "Roderich Benedix"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.benedix-doctor-wespe",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/benedix-doctor-wespe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/benedix-doctor-wespe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/benedix-doctor-wespe.xml",
+      "size_bytes": 319956,
+      "checksum_sha256": "265e4de643d2b5f80c9de10cc5efa1e2542958abcaa3f129aa484019d820c3fe",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Roderich Benedix: Doctor Wespe. Lustspiel in fünf Aufzügen. In: Gesammelte Dramatische Werke von Roderich Benedix. Zweiter Band. Leipzig: Weber 1865, S. 159–288."
+    }
+  ]
+}

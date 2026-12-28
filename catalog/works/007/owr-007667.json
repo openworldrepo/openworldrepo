@@ -1,0 +1,47 @@
+{
+  "id": "owr-007667",
+  "slug": "szigligeti-ede-csikos",
+  "title": {
+    "canonical": "Csikós",
+    "hu": "Csikós"
+  },
+  "author": {
+    "canonical": "Szigligeti Ede"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.szigligeti-csikos",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szigligeti-csikos.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/szigligeti-csikos.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/szigligeti-csikos.xml",
+      "size_bytes": 226530,
+      "checksum_sha256": "a9171b5158e02a7757f1fbaa5e65222bc4c85c5981ddab0e3d5a8aa007b79d53",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Színművek / Szigligeti Ede Szigligeti Ede Q897099 editor Szalai Sándor 1960 Budapest Szépirodalmi Könyvkiadó"
+    }
+  ]
+}

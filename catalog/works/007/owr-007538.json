@@ -1,0 +1,47 @@
+{
+  "id": "owr-007538",
+  "slug": "richard-wagner-die-meistersinger-von-nurnberg",
+  "title": {
+    "canonical": "Die Meistersinger von Nürnberg",
+    "de": "Die Meistersinger von Nürnberg"
+  },
+  "author": {
+    "canonical": "Richard Wagner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wagner-die-meistersinger-von-nuernberg",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-die-meistersinger-von-nuernberg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wagner-die-meistersinger-von-nuernberg.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wagner-die-meistersinger-von-nuernberg.xml",
+      "size_bytes": 311096,
+      "checksum_sha256": "9923e4ee9a3143760d18532f3fb8760d3d8ed2e333063fb08e5030695bcdf822",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Richard Wagner: Die Musikdramen. Mit einem Vorwort von Joachim Kaiser, Hamburg: Hoffmann und Campe, 1971."
+    }
+  ]
+}

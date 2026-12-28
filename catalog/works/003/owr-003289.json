@@ -1,0 +1,68 @@
+{
+  "id": "owr-003289",
+  "slug": "old-testament-daniel-bohairic",
+  "title": {
+    "canonical": "Daniel (Bohairic)",
+    "en": "Daniel (Bohairic)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.ot.27-daniel",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.ot/27-daniel",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.ot/bohairic.ot_TEI",
+      "size_bytes": 1390102,
+      "checksum_sha256": "60f67a851864abb407a877757d6f9fbb73397f677dbc6b702d436370f0853faa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "27_Daniel_01.xml",
+        "27_Daniel_02.xml",
+        "27_Daniel_03.xml",
+        "27_Daniel_04.xml",
+        "27_Daniel_05.xml",
+        "27_Daniel_06.xml",
+        "27_Daniel_07.xml",
+        "27_Daniel_08.xml",
+        "27_Daniel_09.xml",
+        "27_Daniel_10.xml",
+        "27_Daniel_11.xml",
+        "27_Daniel_12.xml",
+        "27_Daniel_13.xml",
+        "27_Daniel_14.xml",
+        "27_Daniel_15.xml",
+        "27_Daniel_16.xml",
+        "27_Daniel_17.xml",
+        "27_Daniel_18.xml",
+        "27_Daniel_19.xml"
+      ]
+    }
+  ]
+}

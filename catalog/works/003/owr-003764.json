@@ -1,0 +1,47 @@
+{
+  "id": "owr-003764",
+  "slug": "kupa-arpad-kepzelt-kiralyok-torteneti-regeny",
+  "title": {
+    "canonical": "Képzelt királyok : Történeti regény",
+    "hu": "Képzelt királyok : Történeti regény"
+  },
+  "author": {
+    "canonical": "Kupa Árpád"
+  },
+  "aliases": [],
+  "author_dates": "1858-1916",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU14315",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14315.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Singer-Wolfner",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/eltec/hun/HU14315.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14315.xml",
+      "size_bytes": 771628,
+      "checksum_sha256": "3cc71cd465f6f21db9bb51fc07cc60ec61d01f9157ca71bbc86619dd8a8825ae",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Singer-Wolfner, Budapest, 1898"
+    }
+  ]
+}

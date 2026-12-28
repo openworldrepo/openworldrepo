@@ -1,0 +1,47 @@
+{
+  "id": "owr-003476",
+  "slug": "maria-janitschek-ninive",
+  "title": {
+    "canonical": "Ninive",
+    "de": "Ninive"
+  },
+  "author": {
+    "canonical": "Maria Janitschek"
+  },
+  "aliases": [],
+  "author_dates": "1859-1927",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU075",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU075.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Verlag Kreisende Ringe",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU075.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU075.xml",
+      "size_bytes": 370719,
+      "checksum_sha256": "25c630ee2bcfaa1e5dafd4c126612578a852de49e3aec2ccced45bd44d19a0ce",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Verlag Kreisende Ringe, Leipzig, 1896"
+    }
+  ]
+}

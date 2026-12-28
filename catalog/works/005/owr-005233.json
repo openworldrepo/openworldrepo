@@ -1,0 +1,46 @@
+{
+  "id": "owr-005233",
+  "slug": "andre-charles-cailleau-les-tragedies-de-m-de-voltaire",
+  "title": {
+    "canonical": "Les Tragédies de M. de Voltaire",
+    "fr": "Les Tragédies de M. de Voltaire"
+  },
+  "author": {
+    "canonical": "André-Charles Cailleau"
+  },
+  "aliases": [],
+  "author_dates": "1731-1798",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cailleau-tragedies-voltaire",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cailleau-tragedies-voltaire.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cailleau-tragedies-voltaire.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cailleau-tragedies-voltaire.xml",
+      "size_bytes": 105293,
+      "checksum_sha256": "1a374e84b69475ead66699207a497f99d02a9d4d15d70ad13583b2e7ea6abe50",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

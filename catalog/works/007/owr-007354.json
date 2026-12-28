@@ -1,0 +1,47 @@
+{
+  "id": "owr-007354",
+  "slug": "gottlieb-konrad-pfeffel-der-einsiedler",
+  "title": {
+    "canonical": "Der Einsiedler",
+    "de": "Der Einsiedler"
+  },
+  "author": {
+    "canonical": "Gottlieb Konrad Pfeffel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.pfeffel-der-einsiedler",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/pfeffel-der-einsiedler.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/pfeffel-der-einsiedler.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/pfeffel-der-einsiedler.xml",
+      "size_bytes": 53600,
+      "checksum_sha256": "519dc806604d0f992db66d3ef0b233db1d481bcadefcb994207e738bb074b09f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "[ Gottlieb Konrad Pfeffel:] Der Einsiedler. Ein Trauerspiel in Versen von einem Aufzuge. Carlsruhe: Macklot 1761. (S. 1–48.)"
+    }
+  ]
+}

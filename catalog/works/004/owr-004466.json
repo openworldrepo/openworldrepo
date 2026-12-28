@@ -1,0 +1,51 @@
+{
+  "id": "owr-004466",
+  "slug": "pera-todorovic-belgrade-secrets-a-historical-novel-from-the-serbian-past-from-the-end",
+  "title": {
+    "canonical": "Belgrade secrets: a historical novel from the Serbian past, from the end of the last century!. Vol. 1",
+    "sr": "Београдске тајне : историски роман из српске прошлости, с краја прошлог века!. Св. 1",
+    "en": "Belgrade secrets: a historical novel from the Serbian past, from the end of the last century!. Vol. 1"
+  },
+  "author": {
+    "canonical": "Pera Todorović",
+    "sr": "Пера Тодоровић"
+  },
+  "aliases": [
+    "Beogradske tajne : istoriski roman iz srpske prošlosti, s kraja prošlog veka!. Sv. 1"
+  ],
+  "author_dates": "1852-1907",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18923_NN_BeogradskeTajne",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18923_NN_BeogradskeTajne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Забавник \"Малих новина\". год. 1 ; књ. 1",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18923_NN_BeogradskeTajne.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18923_NN_BeogradskeTajne.xml",
+      "size_bytes": 1349350,
+      "checksum_sha256": "9bc93db390c836648d4b376df7ad7cad089564efb818e2182cd74843e559c219",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Забавник \"Малих новина\". год. 1 ; књ. 1, Београд, 1892"
+    }
+  ]
+}

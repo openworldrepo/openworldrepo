@@ -1,0 +1,51 @@
+{
+  "id": "owr-007755",
+  "slug": "alexander-blok-the-king-in-the-square",
+  "title": {
+    "canonical": "The King in the Square",
+    "ru": "Король на площади",
+    "en": "The King in the Square"
+  },
+  "author": {
+    "canonical": "Alexander Blok",
+    "ru": "Александр Александрович Блок"
+  },
+  "aliases": [
+    "Korol na ploshchadi"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.blok-korol-na-ploschadi",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/blok-korol-na-ploschadi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/blok-korol-na-ploschadi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/blok-korol-na-ploschadi.xml",
+      "size_bytes": 110715,
+      "checksum_sha256": "212e2a5d01eab965f38f5e17154fd82cc94037b306398d835c82c2b28002963a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Александр Блок. Собрание сочинений в шести томах. Том четвертый. Драматические произведения. М., \"Правда\", 1971"
+    }
+  ]
+}

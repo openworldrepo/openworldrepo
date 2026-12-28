@@ -1,0 +1,46 @@
+{
+  "id": "owr-007722",
+  "slug": "maurycy-mann-sztuka-i-milosc",
+  "title": {
+    "canonical": "Sztuka i miłość",
+    "pl": "Sztuka i miłość"
+  },
+  "author": {
+    "canonical": "Maurycy Mann"
+  },
+  "aliases": [],
+  "author_dates": "1814-1876",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "poldracor.mann-sztuka",
+      "upstream_version": "24ea7d8",
+      "upstream_url": "https://github.com/dracor-org/poldracor/blob/24ea7d846968af62d54043c5eb431da07f64b426/tei/mann-sztuka.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/pol/mann-sztuka.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/poldracor/24ea7d846968af62d54043c5eb431da07f64b426/tei/mann-sztuka.xml",
+      "size_bytes": 152544,
+      "checksum_sha256": "663d6fb188263c88f6ce36f4d3608c07b9a7ccf53bf1428a6cd6307344c53989",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

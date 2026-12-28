@@ -1,0 +1,47 @@
+{
+  "id": "owr-007000",
+  "slug": "christian-furchtegott-gellert-das-band",
+  "title": {
+    "canonical": "Das Band",
+    "de": "Das Band"
+  },
+  "author": {
+    "canonical": "Christian Fürchtegott Gellert"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gellert-das-band",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gellert-das-band.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gellert-das-band.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gellert-das-band.xml",
+      "size_bytes": 63012,
+      "checksum_sha256": "8c65c49026a7bcad1032473f72883850577f3d577390951df61116b2d893123a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christian Fürchtegott Gellert: Das Band. Ein Schäferspiel in einem Aufzuge. In: C. F. Gellerts sämmtliche Schriften. Neue rechtmäßige Ausgabe. Dritter Theil. Leipzig: Weidmann und Hahn 1839, S. 381-408."
+    }
+  ]
+}

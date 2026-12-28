@@ -1,0 +1,46 @@
+{
+  "id": "owr-005052",
+  "slug": "henri-de-bornier-moliere-au-theatre",
+  "title": {
+    "canonical": "Molière au Théâtre",
+    "fr": "Molière au Théâtre"
+  },
+  "author": {
+    "canonical": "Henri de Bornier"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bayart-romieu-moliere-au-theatre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bayart-romieu-moliere-au-theatre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bayart-romieu-moliere-au-theatre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bayart-romieu-moliere-au-theatre.xml",
+      "size_bytes": 121296,
+      "checksum_sha256": "4499890854ae250a445fdb2dc5cf3affbc61b00f4b9a69f7bf78b91fe08d3487",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

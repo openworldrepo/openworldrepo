@@ -1,0 +1,47 @@
+{
+  "id": "owr-003765",
+  "slug": "abranyi-kornel-regi-es-uj-nemesek-eredeti-regeny",
+  "title": {
+    "canonical": "Régi és uj nemesek : Eredeti regény",
+    "hu": "Régi és uj nemesek : Eredeti regény"
+  },
+  "author": {
+    "canonical": "Ábrányi Kornél"
+  },
+  "aliases": [],
+  "author_dates": "1849-1913",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU14548",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14548.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Athenaeum",
+      "publication_year": "1896",
+      "volumes": null,
+      "path": "text/eltec/hun/HU14548.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU14548.xml",
+      "size_bytes": 515073,
+      "checksum_sha256": "4765d43917b45fb8f11e2582eed65edc98b06fcb45bf3f58126eed76205deeb2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenaeum, Budapest, 1896"
+    }
+  ]
+}

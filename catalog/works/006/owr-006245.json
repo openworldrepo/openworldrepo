@@ -1,0 +1,46 @@
+{
+  "id": "owr-006245",
+  "slug": "alexandre-guillaume-de-moissy-les-liaisons-dangereuses",
+  "title": {
+    "canonical": "Les Liaisons Dangereuses",
+    "fr": "Les Liaisons Dangereuses"
+  },
+  "author": {
+    "canonical": "Alexandre-Guillaume de Moissy"
+  },
+  "aliases": [],
+  "author_dates": "1712-1777",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.moissy-liaisons-dangereuses",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-liaisons-dangereuses.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/moissy-liaisons-dangereuses.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/moissy-liaisons-dangereuses.xml",
+      "size_bytes": 48919,
+      "checksum_sha256": "6d5f3820060f978e4bc4ba3f1527d9ce49140b1678a6740253245c63b8bf14b1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

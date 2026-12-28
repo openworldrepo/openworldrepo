@@ -1,0 +1,47 @@
+{
+  "id": "owr-007133",
+  "slug": "heinrich-heine-william-ratcliff",
+  "title": {
+    "canonical": "William Ratcliff",
+    "de": "William Ratcliff"
+  },
+  "author": {
+    "canonical": "Heinrich Heine"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.heine-william-ratcliff",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heine-william-ratcliff.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/heine-william-ratcliff.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/heine-william-ratcliff.xml",
+      "size_bytes": 92721,
+      "checksum_sha256": "c1335713e485059081d32fb1a5b758e7d05847ed081162f379c45f71cfd5f64e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Heine: Werke und Briefe in zehn Bänden. Herausgegeben von Hans Kaufmann, 2. Auflage, Berlin und Weimar: Aufbau, 1972."
+    }
+  ]
+}

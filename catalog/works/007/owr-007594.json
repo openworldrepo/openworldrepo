@@ -1,0 +1,47 @@
+{
+  "id": "owr-007594",
+  "slug": "friedrich-wolf-cyankali",
+  "title": {
+    "canonical": "Cyankali",
+    "de": "Cyankali"
+  },
+  "author": {
+    "canonical": "Friedrich Wolf"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.wolf-cyankali",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wolf-cyankali.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/wolf-cyankali.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/wolf-cyankali.xml",
+      "size_bytes": 197506,
+      "checksum_sha256": "defebd1073d8f62596c7eecf248ea33af0b05b753f203a73af22f873f1ee7542",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Wolf: Cyankali. Ein Schauspiel. In: Professor Mamlock. Cyankali. Dramen. Berlin: Aufbau Taschenbuch Verlag 2004. (S. 87–162.)"
+    }
+  ]
+}

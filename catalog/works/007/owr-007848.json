@@ -1,0 +1,51 @@
+{
+  "id": "owr-007848",
+  "slug": "vladimir-mayakovsky-the-bathhouse",
+  "title": {
+    "canonical": "The Bathhouse",
+    "ru": "Баня",
+    "en": "The Bathhouse"
+  },
+  "author": {
+    "canonical": "Vladimir Mayakovsky",
+    "ru": "Владимир Владимирович Маяковский"
+  },
+  "aliases": [
+    "Banya"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.mayakovsky-banja",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/mayakovsky-banja.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/mayakovsky-banja.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/mayakovsky-banja.xml",
+      "size_bytes": 207099,
+      "checksum_sha256": "6c2acbc0f7aa571176e64f97a8f5ba9f0ff9c9a5503731e412ea7a45b586bb0c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "В. В. Маяковский. Полное собрание сочинений. В 13-ти тт. Т. 11. М.: Гослитиздат, 1958."
+    }
+  ]
+}

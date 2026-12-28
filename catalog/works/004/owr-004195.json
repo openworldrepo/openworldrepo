@@ -1,0 +1,47 @@
+{
+  "id": "owr-004195",
+  "slug": "adela-xenopol-pe-urma-razboiului-roman",
+  "title": {
+    "canonical": "Pe urma războiului. Roman",
+    "ro": "Pe urma războiului. Roman"
+  },
+  "author": {
+    "canonical": "Adela Xenopol"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM066",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM066.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "TIPOGRAFIA CURȚII REGALE F. GÖBL FII",
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM066.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM066.xml",
+      "size_bytes": 159431,
+      "checksum_sha256": "9a6dc81e7b18fed703cfd37e52bd8f87b9fe0cd63f5a659db2696dcf0461ac54",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "TIPOGRAFIA CURȚII REGALE F. GÖBL FII, Bucureşti, 1913"
+    }
+  ]
+}

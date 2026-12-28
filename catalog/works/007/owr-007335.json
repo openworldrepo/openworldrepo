@@ -1,0 +1,47 @@
+{
+  "id": "owr-007335",
+  "slug": "johann-nestroy-der-talisman",
+  "title": {
+    "canonical": "Der Talisman",
+    "de": "Der Talisman"
+  },
+  "author": {
+    "canonical": "Johann Nestroy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.nestroy-der-talisman",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-der-talisman.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/nestroy-der-talisman.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-der-talisman.xml",
+      "size_bytes": 266429,
+      "checksum_sha256": "86ad0273051de7fa8d54073c7b34c5752e27499ea6c7c70efc11332dd0b498fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Nestroy: Werke. Ausgewählt und mit einem Nachwort versehen von Oskar Maurus Fontana, München: Winkler, 1962."
+    }
+  ]
+}

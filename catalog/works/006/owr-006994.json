@@ -1,0 +1,47 @@
+{
+  "id": "owr-006994",
+  "slug": "gustav-freytag-der-gelehrte",
+  "title": {
+    "canonical": "Der Gelehrte",
+    "de": "Der Gelehrte"
+  },
+  "author": {
+    "canonical": "Gustav Freytag"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.freytag-der-gelehrte",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/freytag-der-gelehrte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/freytag-der-gelehrte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/freytag-der-gelehrte.xml",
+      "size_bytes": 84261,
+      "checksum_sha256": "fdf2b395f1467e577754b77116deacc2558f001f279167dc9fa18cd3c63b3efa",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gustav Freytag: Der Gelehrte. Trauerspiel in einem Act. In: Dramatische Werke von Gustav Freytag. Leipzig: Hirzel 1858, S. 113–158."
+    }
+  ]
+}

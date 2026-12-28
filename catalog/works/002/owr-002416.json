@@ -1,0 +1,58 @@
+{
+  "id": "owr-002416",
+  "slug": "kangyur-old-tantras",
+  "title": {
+    "canonical": "Old Tantras",
+    "en": "Old Tantras",
+    "bo": "རྙིང་རྒྱུད"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "rnying rgyud",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "rnying-rgyud",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 3,
+      "path": "text/esukhia/derge-kangyur/rnying-rgyud",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 8257761,
+      "checksum_sha256": "2eec79bb445db5a2307c3f51d2e47c99e713c8824299a5cec15a242b9ce39223",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "097_རྙིང་རྒྱུད།_ཀ.txt",
+        "098_རྙིང་རྒྱུད།_ཁ.txt",
+        "099_རྙིང་རྒྱུད།_ག.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

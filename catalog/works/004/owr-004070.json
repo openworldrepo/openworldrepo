@@ -1,0 +1,47 @@
+{
+  "id": "owr-004070",
+  "slug": "joao-jose-grave-a-morte-vence",
+  "title": {
+    "canonical": "A morte vence",
+    "pt": "A morte vence"
+  },
+  "author": {
+    "canonical": "João José Grave"
+  },
+  "aliases": [],
+  "author_dates": "1872-1934",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0041_JoJoGra_Morte",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0041_JoJoGra_Morte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Livraria Chadron",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/eltec/por/POR0041_JoJoGra_Morte.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0041_JoJoGra_Morte.xml",
+      "size_bytes": 404423,
+      "checksum_sha256": "1f8a62213ddb30669f8975fcc1de6c0bb2b4f68adfd9415a26cdb75a23c7b3d2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Livraria Chadron, Porto, 1922"
+    }
+  ]
+}

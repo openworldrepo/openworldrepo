@@ -1,0 +1,48 @@
+{
+  "id": "owr-002933",
+  "slug": "ambrose-ps-justin-martyr-hypomnemata-against-the-greeks",
+  "title": {
+    "canonical": "Hypomnemata: Against the Greeks",
+    "en": "Hypomnemata: Against the Greeks",
+    "syr": "ܗܘܦܡܢܡܛܐ"
+  },
+  "author": {
+    "canonical": "Ambrose (Ps.-Justin Martyr)"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-525",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/525.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "William Cureton",
+      "publisher": "Rivington",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/syriac/525.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/525.xml",
+      "size_bytes": 21021,
+      "checksum_sha256": "a59ad66210830cdb666094257957c2bfa69b5511eee08bfad01cfdb70be7d0bc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Spicilegium Syriacum"
+    }
+  ]
+}

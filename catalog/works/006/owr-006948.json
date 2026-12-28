@@ -1,0 +1,47 @@
+{
+  "id": "owr-006948",
+  "slug": "eduard-devrient-hans-heiling",
+  "title": {
+    "canonical": "Hans Heiling",
+    "de": "Hans Heiling"
+  },
+  "author": {
+    "canonical": "Eduard Devrient"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.devrient-hans-heiling",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/devrient-hans-heiling.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/devrient-hans-heiling.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/devrient-hans-heiling.xml",
+      "size_bytes": 195427,
+      "checksum_sha256": "5d6dbe1c3f3235aa294aa952a74eca1d4210800acc7a7d262fefc90fcabdfd4f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Marschner: Hans Heiling. Romantische Oper in drei Aufzügen und einem Vorspiel, Dichtung von Philipp Eduard Devrient, hg. v. Carl Friedrich Wittmann, Leipzig: Reclam, [1895]."
+    }
+  ]
+}

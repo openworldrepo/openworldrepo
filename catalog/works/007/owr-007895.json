@@ -1,0 +1,52 @@
+{
+  "id": "owr-007895",
+  "slug": "alexander-ostrovsky-what-you-seek-you-will-find-the-marriage-of-balzaminov",
+  "title": {
+    "canonical": "What You Seek, You Will Find (The Marriage of Balzaminov)",
+    "ru": "За чем пойдешь, то и найдешь (Женитьба Бальзаминова)",
+    "en": "What You Seek, You Will Find (The Marriage of Balzaminov)"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Za chem poydesh, to i naydesh (Zhenitba Balzaminova)"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-za-chem-pojdesh-to-i-najdesh",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-za-chem-pojdesh-to-i-najdesh.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-za-chem-pojdesh-to-i-najdesh.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-za-chem-pojdesh-to-i-najdesh.xml",
+      "size_bytes": 206565,
+      "checksum_sha256": "d740a22315edd3ce14973acbcc77d0de7eee0cdc990deff90bc9c9fdb0fdcf25",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Собрание сочинений в 10 томах. Под общ. ред. Г. И. Владыкина, А. И. Ревякина, В. А. Филиппова. -- М.: Гос. изд-во худ. лит-ры, 1959. -- Том 2."
+    }
+  ]
+}

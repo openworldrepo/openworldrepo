@@ -1,0 +1,47 @@
+{
+  "id": "owr-003791",
+  "slug": "viraghalmi-ferenc-egy-cserepar-naploja",
+  "title": {
+    "canonical": "Egy cserepár naplója",
+    "hu": "Egy cserepár naplója"
+  },
+  "author": {
+    "canonical": "Virághalmi Ferenc"
+  },
+  "aliases": [],
+  "author_dates": "1826-1875",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU17960",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17960.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Khór-Wein",
+      "publication_year": "1866",
+      "volumes": null,
+      "path": "text/eltec/hun/HU17960.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17960.xml",
+      "size_bytes": 253564,
+      "checksum_sha256": "0fcd237e0abbc9b16f5d2008c5100edcc60db9f5e36260329331fbd96e27a25a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Khór-Wein, Pest, 1866"
+    }
+  ]
+}

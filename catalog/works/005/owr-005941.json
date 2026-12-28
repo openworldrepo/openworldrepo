@@ -1,0 +1,46 @@
+{
+  "id": "owr-005941",
+  "slug": "harny-de-guerville-le-petit-maitre-en-province",
+  "title": {
+    "canonical": "Le Petit-Maître en Province",
+    "fr": "Le Petit-Maître en Province"
+  },
+  "author": {
+    "canonical": "Harny de Guerville"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.harny-petit-maitre-province",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/harny-petit-maitre-province.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/harny-petit-maitre-province.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/harny-petit-maitre-province.xml",
+      "size_bytes": 98454,
+      "checksum_sha256": "fb675e123ef367d226c98dbc132446b09688cc239bd6197d912cdc061a056ddb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

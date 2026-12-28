@@ -1,0 +1,46 @@
+{
+  "id": "owr-006345",
+  "slug": "augustin-nadal-mariamne",
+  "title": {
+    "canonical": "Mariamne",
+    "fr": "Mariamne"
+  },
+  "author": {
+    "canonical": "Augustin Nadal"
+  },
+  "aliases": [],
+  "author_dates": "1659-1741",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.nadal-mariamne",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/nadal-mariamne.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/nadal-mariamne.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/nadal-mariamne.xml",
+      "size_bytes": 178364,
+      "checksum_sha256": "12e10c449650676f4040619b083115f948d063129b328ce5da8f84bc44061a92",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

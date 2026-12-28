@@ -1,0 +1,47 @@
+{
+  "id": "owr-007565",
+  "slug": "christian-weise-masaniello",
+  "title": {
+    "canonical": "Masaniello",
+    "de": "Masaniello"
+  },
+  "author": {
+    "canonical": "Christian Weise"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.weise-masaniello",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/weise-masaniello.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/weise-masaniello.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/weise-masaniello.xml",
+      "size_bytes": 482203,
+      "checksum_sha256": "6c527b37e953851f533c30b8bf13842a7f95258f7cfe94dd6e57e3601f7e9d93",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Christian Weise: Masaniello. Herausgegeben von Fritz Martini. Stuttgart: Reclam 1972."
+    }
+  ]
+}

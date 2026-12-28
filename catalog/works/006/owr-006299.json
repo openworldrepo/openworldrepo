@@ -1,0 +1,46 @@
+{
+  "id": "owr-006299",
+  "slug": "francois-mons-le-dernier-klephte",
+  "title": {
+    "canonical": "Le Dernier Klephte",
+    "fr": "Le Dernier Klephte"
+  },
+  "author": {
+    "canonical": "François Mons"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mons-dernier-klephte",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mons-dernier-klephte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mons-dernier-klephte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mons-dernier-klephte.xml",
+      "size_bytes": 92371,
+      "checksum_sha256": "04d0556d007618a63e0e3ca395ddd27e06a28bda69f6b2592ed3ba36637c4d0c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

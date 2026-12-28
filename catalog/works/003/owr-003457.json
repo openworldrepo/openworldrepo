@@ -1,0 +1,47 @@
+{
+  "id": "owr-003457",
+  "slug": "hermann-conradi-adam-mensch",
+  "title": {
+    "canonical": "Adam Mensch",
+    "de": "Adam Mensch"
+  },
+  "author": {
+    "canonical": "Hermann Conradi"
+  },
+  "aliases": [],
+  "author_dates": "1862-1890",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU056",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU056.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Wilhelm Friedrich",
+      "publication_year": "1889",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU056.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU056.xml",
+      "size_bytes": 789983,
+      "checksum_sha256": "0eb53b9ba7024f5ea29269f70e659284e8fdacd58cf93f435696f6ba36543ae5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Wilhelm Friedrich, Leipzig, 1889"
+    }
+  ]
+}

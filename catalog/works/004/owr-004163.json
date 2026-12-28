@@ -1,0 +1,47 @@
+{
+  "id": "owr-004163",
+  "slug": "c-boerescu-aldo-si-aminta",
+  "title": {
+    "canonical": "Aldo si Aminta",
+    "ro": "Aldo si Aminta"
+  },
+  "author": {
+    "canonical": "C. Boerescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM034",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM034.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Tip. Bisericească din Sf. Mitropolie",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM034.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM034.xml",
+      "size_bytes": 298846,
+      "checksum_sha256": "7533bd14cc756f0f9bb5b73c57a20b39e3c229c40d31e035313d7d7cf9dd7767",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Tip. Bisericească din Sf. Mitropolie, Bucharest, 1855"
+    }
+  ]
+}

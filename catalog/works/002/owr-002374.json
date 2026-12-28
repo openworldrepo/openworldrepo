@@ -1,0 +1,59 @@
+{
+  "id": "owr-002374",
+  "slug": "liu-xin-miscellaneous-records-of-the-western-capital",
+  "title": {
+    "canonical": "Miscellaneous Records of the Western Capital",
+    "en": "Miscellaneous Records of the Western Capital",
+    "lzh": "西京雜記"
+  },
+  "author": {
+    "canonical": "Liu Xin"
+  },
+  "aliases": [
+    "Xijing Zaji"
+  ],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0001",
+      "upstream_version": "2e9fc31",
+      "upstream_url": "https://github.com/kanripo/KR3l0001/tree/2e9fc315959206efc1f73ac032e7a050f7478a35",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3l0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0001/2e9fc315959206efc1f73ac032e7a050f7478a35",
+      "size_bytes": 48453,
+      "checksum_sha256": "a3788683dd7b3a991d7ca715c01597d9c0dc7bbd629a538450eb8854707110a5",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0001_000.txt",
+        "KR3l0001_001.txt",
+        "KR3l0001_002.txt",
+        "KR3l0001_003.txt",
+        "KR3l0001_004.txt",
+        "KR3l0001_005.txt",
+        "KR3l0001_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007336",
+  "slug": "johann-nestroy-der-unbedeutende",
+  "title": {
+    "canonical": "Der Unbedeutende",
+    "de": "Der Unbedeutende"
+  },
+  "author": {
+    "canonical": "Johann Nestroy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.nestroy-der-unbedeutende",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-der-unbedeutende.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/nestroy-der-unbedeutende.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/nestroy-der-unbedeutende.xml",
+      "size_bytes": 265801,
+      "checksum_sha256": "adcc56d48dde5a6b8275bdd4e534c3c4f4a414bbb042dd514ab960941b70c5bd",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Nestroy: Gesammelte Werke. Ausgabe in sechs Bänden, Wien: Verlag von Anton Schroll & Co., 1962."
+    }
+  ]
+}

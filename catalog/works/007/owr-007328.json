@@ -1,0 +1,47 @@
+{
+  "id": "owr-007328",
+  "slug": "adolph-mullner-die-schuld",
+  "title": {
+    "canonical": "Die Schuld",
+    "de": "Die Schuld"
+  },
+  "author": {
+    "canonical": "Adolph Müllner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.muellner-die-schuld",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/muellner-die-schuld.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/muellner-die-schuld.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/muellner-die-schuld.xml",
+      "size_bytes": 253339,
+      "checksum_sha256": "7421dc9871ce1eb8ae2a3a08e87ea55048ccf4e83552fb3d21b79c9ac6f565c8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Adolph Müllner: Dramatische Werke. Braunschweig: Friedrich Vieweg, 1828."
+    }
+  ]
+}

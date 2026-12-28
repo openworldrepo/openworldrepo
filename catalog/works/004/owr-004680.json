@@ -1,0 +1,47 @@
+{
+  "id": "owr-004680",
+  "slug": "pedro-calderon-de-la-barca-apolo-y-climene",
+  "title": {
+    "canonical": "Apolo y Climene",
+    "es": "Apolo y Climene"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.apolo-y-climene",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/apolo-y-climene.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/apolo-y-climene.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/apolo-y-climene.xml",
+      "size_bytes": 298808,
+      "checksum_sha256": "39c0a7a1d10ae00ebd82b15ff2c84afe0be7574d5aece8184081f6d6fd45e9fe",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, Apolo y Climene. En: Comedias, 4. Dirección de Luis Iglesias Feijoo y Sebastian Neumeister. Madrid: Fundación José Antonio de Castro, 2010. 978-84-96452-89-3"
+    }
+  ]
+}

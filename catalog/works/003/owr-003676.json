@@ -1,0 +1,47 @@
+{
+  "id": "owr-003676",
+  "slug": "georges-eekhoud-l-autre-vue",
+  "title": {
+    "canonical": "L'autre vue",
+    "fr": "L'autre vue"
+  },
+  "author": {
+    "canonical": "Georges Eekhoud"
+  },
+  "aliases": [],
+  "author_dates": "1854-1927",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA05101_Eekhoud",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05101_Eekhoud.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Société du \"Mercure de France\"",
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA05101_Eekhoud.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA05101_Eekhoud.xml",
+      "size_bytes": 305314,
+      "checksum_sha256": "f850808be3ca5c44e0fcdba2bca49ad13e4110d0a72021d64de016f085a95145",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Société du \"Mercure de France\", Paris, 1904"
+    }
+  ]
+}

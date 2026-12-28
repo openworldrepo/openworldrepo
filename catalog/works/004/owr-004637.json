@@ -1,0 +1,47 @@
+{
+  "id": "owr-004637",
+  "slug": "johann-georg-daniel-arnold-der-pfingstmontag",
+  "title": {
+    "canonical": "Der Pfingstmontag",
+    "gsw": "Der Pfingstmontag"
+  },
+  "author": {
+    "canonical": "Johann Georg Daniel Arnold"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.arnold-der-pfingstmontag",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/arnold-der-pfingstmontag.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/arnold-der-pfingstmontag.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/arnold-der-pfingstmontag.xml",
+      "size_bytes": 406272,
+      "checksum_sha256": "97ea5a8d90c6a98b203e5c5f33f1fed287aba053af08242aedd17e65188ab004",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "G. D. Arnold: Der Pfingstmontag. Lustspiel in Straßburger Mundart. Nach der vom Dichter durchgesehenen zweiten Ausgabe des Jahres 1816 herausgegeben von J. Lefftz und E. Marckwald. Straßburg: Trübner 1914."
+    }
+  ]
+}

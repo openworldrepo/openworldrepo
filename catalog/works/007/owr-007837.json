@@ -1,0 +1,51 @@
+{
+  "id": "owr-007837",
+  "slug": "dmitry-lensky-she-s-both-good-and-bad-and-silly-and-smart",
+  "title": {
+    "canonical": "She's Both Good and Bad, and Silly and Smart",
+    "ru": "Хороша и дурна, и глупа и умна",
+    "en": "She's Both Good and Bad, and Silly and Smart"
+  },
+  "author": {
+    "canonical": "Dmitry Lensky",
+    "ru": "Дмитрий Тимофеевич Ленский"
+  },
+  "aliases": [
+    "Khorosha i durna, i glupa i umna"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.lensky-horosha-i-durna",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lensky-horosha-i-durna.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/lensky-horosha-i-durna.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lensky-horosha-i-durna.xml",
+      "size_bytes": 194838,
+      "checksum_sha256": "2618a17767b5ee6e067097ae3dff8efee749978cf6c41796d0eae7a71d81fb45",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Русский водевиль. М., \"Искусство\", 1970"
+    }
+  ]
+}

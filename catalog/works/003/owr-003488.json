@@ -1,0 +1,47 @@
+{
+  "id": "owr-003488",
+  "slug": "elisabeth-von-heyking-briefe-die-ihn-nicht-erreichten",
+  "title": {
+    "canonical": "Briefe, die ihn nicht erreichten",
+    "de": "Briefe, die ihn nicht erreichten"
+  },
+  "author": {
+    "canonical": "Elisabeth von Heyking"
+  },
+  "aliases": [],
+  "author_dates": "1861-1925",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU087",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU087.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Gebrüder Paetel",
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU087.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU087.xml",
+      "size_bytes": 397515,
+      "checksum_sha256": "9a528cf3b3fe4bac0224e068d3f73f7ba8a8e25d66083b1d2b7b92aa22526d32",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gebrüder Paetel, Berlin, 1903"
+    }
+  ]
+}

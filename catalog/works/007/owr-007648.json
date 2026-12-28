@@ -1,0 +1,47 @@
+{
+  "id": "owr-007648",
+  "slug": "jokai-mor-levente",
+  "title": {
+    "canonical": "Levente",
+    "hu": "Levente"
+  },
+  "author": {
+    "canonical": "Jókai Mór"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.jokai-levente",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-levente.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/jokai-levente.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-levente.xml",
+      "size_bytes": 445464,
+      "checksum_sha256": "2d88137ff2896e8264fd4999d1ddbca0e9fd285f27a20cd6cc761b385b4b370d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Levente Jókai Mór Q379621 1909 Budapest Révai"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007519",
+  "slug": "ludwig-tieck-die-theegesellschaft",
+  "title": {
+    "canonical": "Die Theegesellschaft",
+    "de": "Die Theegesellschaft"
+  },
+  "author": {
+    "canonical": "Ludwig Tieck"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.tieck-die-theegesellschaft",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-die-theegesellschaft.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/tieck-die-theegesellschaft.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/tieck-die-theegesellschaft.xml",
+      "size_bytes": 123799,
+      "checksum_sha256": "5628631833363cb4c5cacef6dce52c0d289e852d4a8b135e2f54becffff64f93",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ludwig Tieck: Die Theegesellschaft. Lustspiel in Einem Aufzuge. In: Ludwig Tieck's Schriften. Zwölfter Band. Berlin: Reimer 1829. S. 355–420."
+    }
+  ]
+}

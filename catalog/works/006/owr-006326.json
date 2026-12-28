@@ -1,0 +1,46 @@
+{
+  "id": "owr-006326",
+  "slug": "alfred-de-musset-barberine",
+  "title": {
+    "canonical": "Barberine",
+    "fr": "Barberine"
+  },
+  "author": {
+    "canonical": "Alfred de Musset"
+  },
+  "aliases": [],
+  "author_dates": "1810-1857",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.musset-barberine",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/musset-barberine.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/musset-barberine.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/musset-barberine.xml",
+      "size_bytes": 185085,
+      "checksum_sha256": "0d0d909395e931e7d9c4d05affa8697c82887b7a749327145faeded721552847",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

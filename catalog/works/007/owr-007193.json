@@ -1,0 +1,47 @@
+{
+  "id": "owr-007193",
+  "slug": "franz-kafka-der-gruftwachter",
+  "title": {
+    "canonical": "Der Gruftwächter",
+    "de": "Der Gruftwächter"
+  },
+  "author": {
+    "canonical": "Franz Kafka"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kafka-der-gruftwaechter",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kafka-der-gruftwaechter.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kafka-der-gruftwaechter.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kafka-der-gruftwaechter.xml",
+      "size_bytes": 26542,
+      "checksum_sha256": "8318a87d42b233861c229d34a6454d2cdb2a74112207a82874a199e225d0eabe",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franz Kafka: Der Gruftwächter [1917]. In: Ders.: Nachgelassene Schriften und Fragmente I. Hrsg. von Malcolm Pasley. Frankfurt/M.: S. Fischer 1993, S. 290–303."
+    }
+  ]
+}

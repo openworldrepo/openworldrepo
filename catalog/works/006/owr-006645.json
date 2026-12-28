@@ -1,0 +1,46 @@
+{
+  "id": "owr-006645",
+  "slug": "george-sand-aldo-le-rimeur",
+  "title": {
+    "canonical": "Aldo le Rimeur",
+    "fr": "Aldo le Rimeur"
+  },
+  "author": {
+    "canonical": "George Sand"
+  },
+  "aliases": [],
+  "author_dates": "1804-1876",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sand-aldo-le-rimeur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sand-aldo-le-rimeur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sand-aldo-le-rimeur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sand-aldo-le-rimeur.xml",
+      "size_bytes": 116566,
+      "checksum_sha256": "40253bb3b18f59e809c0161ec6af48f652223445f8d7a99fcb7af6a91cc7587f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

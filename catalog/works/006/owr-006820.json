@@ -1,0 +1,47 @@
+{
+  "id": "owr-006820",
+  "slug": "johann-andre-der-comodienfeind",
+  "title": {
+    "canonical": "Der Comödienfeind",
+    "de": "Der Comödienfeind"
+  },
+  "author": {
+    "canonical": "Johann André"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.andre-der-comoedienfeind",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/andre-der-comoedienfeind.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/andre-der-comoedienfeind.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/andre-der-comoedienfeind.xml",
+      "size_bytes": 66790,
+      "checksum_sha256": "bf06f25bb77eed0d445efce8af8a6ff4d4c04e0df00417c8c0583ddbb1c09c00",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Der Comödienfeind. Ein Lustspiel in einem Aufzuge, von J. A. Offenbach am Mayn: Weiß 1765. (S. 1–48.)"
+    }
+  ]
+}

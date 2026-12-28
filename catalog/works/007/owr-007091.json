@@ -1,0 +1,47 @@
+{
+  "id": "owr-007091",
+  "slug": "karoline-von-gunderode-udohla",
+  "title": {
+    "canonical": "Udohla",
+    "de": "Udohla"
+  },
+  "author": {
+    "canonical": "Karoline von Günderode"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.guenderode-udohla",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/guenderode-udohla.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/guenderode-udohla.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/guenderode-udohla.xml",
+      "size_bytes": 66574,
+      "checksum_sha256": "bf8a293a5fb048cd830cf48895913ceb0dfe17ac97095411f0c548546f36e80e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Karoline von Günderode: Gesammelte Werke. Herausgegeben von Leopold Hirschberg. Band 1–3, Berlin-Wilmersdorf: Bibliophiler Verlag von O. Goldschmidt-Gabrielli, 1920–1922."
+    }
+  ]
+}

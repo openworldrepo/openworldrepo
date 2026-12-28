@@ -1,0 +1,47 @@
+{
+  "id": "owr-007198",
+  "slug": "hans-kaltneker-das-bergwerk",
+  "title": {
+    "canonical": "Das Bergwerk",
+    "de": "Das Bergwerk"
+  },
+  "author": {
+    "canonical": "Hans Kaltneker"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kaltneker-das-bergwerk",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kaltneker-das-bergwerk.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kaltneker-das-bergwerk.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kaltneker-das-bergwerk.xml",
+      "size_bytes": 178702,
+      "checksum_sha256": "b62bcf840adae3259f3aa58e854c9bceb4e78bc05f6183af925fe740836c498b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hans Kaltneker: Dichtungen und Dramen. Herausgegeben von Paul Zsolnay, eingeleitet von Felix Salten, Berlin, Wien, Leipzig: Paul Zsolnay Verlag, 1925."
+    }
+  ]
+}

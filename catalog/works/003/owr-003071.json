@@ -1,0 +1,50 @@
+{
+  "id": "owr-003071",
+  "slug": "anonymous-canticle-of-the-flower",
+  "title": {
+    "canonical": "Canticle of the Flower",
+    "en": "Canticle of the Flower",
+    "gez": "ማኅሌተ፡ ጽጌ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "Māḫleta ṣǝge"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT1834Mahlet",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1834Mahlet.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT1834Mahlet.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/1001-2000/LIT1834Mahlet.xml",
+      "size_bytes": 39448,
+      "checksum_sha256": "db69ba5c24b1ed1b62744f0cb9e5627ebac39f501f926162dc163d00d61e9e61",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

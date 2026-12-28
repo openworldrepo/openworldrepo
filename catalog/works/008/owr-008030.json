@@ -1,0 +1,46 @@
+{
+  "id": "owr-008030",
+  "slug": "harald-molander-varflod",
+  "title": {
+    "canonical": "Vårflod",
+    "sv": "Vårflod"
+  },
+  "author": {
+    "canonical": "Harald Molander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "swedracor.molander-varflod",
+      "upstream_version": "d6cc8bd",
+      "upstream_url": "https://github.com/dracor-org/swedracor/blob/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/molander-varflod.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/swe/molander-varflod.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/swedracor/d6cc8bd74461e50f12fcc0b0afe80cdce0f18a17/tei/molander-varflod.xml",
+      "size_bytes": 400748,
+      "checksum_sha256": "6dcd024b11f799d9129a916f3bfdd467990d38f1ff47ff341bbe3e9cb99c4b57",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-3.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

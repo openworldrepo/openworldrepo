@@ -1,0 +1,47 @@
+{
+  "id": "owr-006953",
+  "slug": "agathe-doerk-nachtwache",
+  "title": {
+    "canonical": "Nachtwache",
+    "de": "Nachtwache"
+  },
+  "author": {
+    "canonical": "Agathe Doerk"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.doerk-nachtwache",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/doerk-nachtwache.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/doerk-nachtwache.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/doerk-nachtwache.xml",
+      "size_bytes": 26506,
+      "checksum_sha256": "375748f1e3618486a5dec101101f0352eeec1a88a56f1702982f97139b9b45b3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Agathe Doerk: Nachtwache. In: Nachtwache und Anderes. Leipzig: Xenien-Verlag 1916, S. 55–68."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005063",
+  "slug": "henry-becque-l-enlevement-comedie-en-trois-actes",
+  "title": {
+    "canonical": "L'Enlèvement Comédie en Trois Actes",
+    "fr": "L'Enlèvement Comédie en Trois Actes"
+  },
+  "author": {
+    "canonical": "Henry Becque"
+  },
+  "aliases": [],
+  "author_dates": "1837-1899",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.becque-enlevement",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/becque-enlevement.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/becque-enlevement.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/becque-enlevement.xml",
+      "size_bytes": 159933,
+      "checksum_sha256": "f29e111ac7e9dcafb567de02058b056233dd5897afa0271dbc243c86b0f01968",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

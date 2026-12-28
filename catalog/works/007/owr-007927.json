@@ -1,0 +1,51 @@
+{
+  "id": "owr-007927",
+  "slug": "aleksandr-sukhovo-kobylin-krechinsky-s-wedding",
+  "title": {
+    "canonical": "Krechinsky's Wedding",
+    "ru": "Свадьба Кречинского",
+    "en": "Krechinsky's Wedding"
+  },
+  "author": {
+    "canonical": "Aleksandr Sukhovo-Kobylin",
+    "ru": "Александр Васильевич Сухово-Кобылин"
+  },
+  "aliases": [
+    "Svadba Krechinskogo"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sukhovo-kobylin-svadba-krechinskogo",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sukhovo-kobylin-svadba-krechinskogo.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sukhovo-kobylin-svadba-krechinskogo.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sukhovo-kobylin-svadba-krechinskogo.xml",
+      "size_bytes": 347188,
+      "checksum_sha256": "056e561bc809f943b9b9f803fc219572400738cbd987e770cff8eeea08b990b2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. В. Сухово-Кобылин Свадьба Кречинского. Комедия в трех действиях. — М.: Художественная литература, 1974."
+    }
+  ]
+}

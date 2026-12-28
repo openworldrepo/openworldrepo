@@ -1,0 +1,47 @@
+{
+  "id": "owr-003167",
+  "slug": "old-testament-the-third-ethiopian-book-of-maccabees",
+  "title": {
+    "canonical": "The Third Ethiopian Book of Maccabees",
+    "en": "The Third Ethiopian Book of Maccabees"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT5839ThirdEthioMaccabees",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/5001-6000/LIT5839ThirdEthioMaccabees.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT5839ThirdEthioMaccabees.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/5001-6000/LIT5839ThirdEthioMaccabees.xml",
+      "size_bytes": 68731,
+      "checksum_sha256": "26f95a92b3a9c889f0a656af09e974b39126879d4c58bdb0a9f11820eeabafde",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

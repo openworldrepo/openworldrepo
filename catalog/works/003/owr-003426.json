@@ -1,0 +1,47 @@
+{
+  "id": "owr-003426",
+  "slug": "ferdinand-kurnberger-der-amerika-mude",
+  "title": {
+    "canonical": "Der Amerika-Müde",
+    "de": "Der Amerika-Müde"
+  },
+  "author": {
+    "canonical": "Ferdinand Kürnberger"
+  },
+  "aliases": [],
+  "author_dates": "1823-1879",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU025",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU025.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Meidinger",
+      "publication_year": "1855",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU025.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU025.xml",
+      "size_bytes": 1427218,
+      "checksum_sha256": "f049476d02d1c3246d28a03a1836c48ef2fc1f3b8f98be162366893b65b3568d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Meidinger, Frankfurt (Main), 1855"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "owr-002359",
+  "slug": "liu-hui-sea-island-mathematical-manual",
+  "title": {
+    "canonical": "Sea Island Mathematical Manual",
+    "en": "Sea Island Mathematical Manual",
+    "lzh": "海島算經"
+  },
+  "author": {
+    "canonical": "Liu Hui"
+  },
+  "aliases": [
+    "Haidao Suanjing"
+  ],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "mathematics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0035",
+      "upstream_version": "705a530",
+      "upstream_url": "https://github.com/kanripo/KR3f0035/tree/705a5309c23c71ef5df7a484bb76fcaff1ce85ab",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3f0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0035/705a5309c23c71ef5df7a484bb76fcaff1ce85ab",
+      "size_bytes": 12319,
+      "checksum_sha256": "3badf701bbe30551eb87445a5e4e4bd2194a66be127d087ebb7430bc038fc608",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0035_000.txt",
+        "KR3f0035_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-004781",
+  "slug": "pedro-calderon-de-la-barca-la-cisma-de-ingalaterra",
+  "title": {
+    "canonical": "La cisma de Ingalaterra",
+    "es": "La cisma de Ingalaterra"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-cisma-de-ingalaterra",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-cisma-de-ingalaterra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-cisma-de-ingalaterra.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-cisma-de-ingalaterra.xml",
+      "size_bytes": 203748,
+      "checksum_sha256": "a5a2df3091f688275b62b9f02da8b97ab789e46e07f9fd0f9f0efea22e1ec50e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, La cisma de Ingalaterra. Edición crítica de Juan Manuel Escudero Baztán. Teatro del Siglo de Oro. Ediciones críticas, 115. Kassel: Edition Reichenberger, 2001. 3-935004-20-6"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007351",
+  "slug": "bertha-pappenheim-frauenrecht",
+  "title": {
+    "canonical": "Frauenrecht",
+    "de": "Frauenrecht"
+  },
+  "author": {
+    "canonical": "Bertha Pappenheim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.pappenheim-frauenrecht",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/pappenheim-frauenrecht.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/pappenheim-frauenrecht.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/pappenheim-frauenrecht.xml",
+      "size_bytes": 79658,
+      "checksum_sha256": "0264ec19de6eadc1f280a36b32eac719b14e11b310e3fc7003602ba404ce1a12",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bertha Pappenheim: Frauenrecht. Schauspiel in drei Aufzügen. In: Bertha Pappenheim (Anna O.): Literarische und publizistische Texte. Herausgegeben von Lena Kugler und Albrecht Koschorke. Wien: Turia + Kant 2002. (S. 269–295.)"
+    }
+  ]
+}

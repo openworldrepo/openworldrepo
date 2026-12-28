@@ -1,0 +1,46 @@
+{
+  "id": "owr-005801",
+  "slug": "jean-pierre-claris-de-florian-hero-et-leandre",
+  "title": {
+    "canonical": "Héro et Léandre",
+    "fr": "Héro et Léandre"
+  },
+  "author": {
+    "canonical": "Jean Pierre Claris de Florian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.florian-hero-leandre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/florian-hero-leandre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/florian-hero-leandre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/florian-hero-leandre.xml",
+      "size_bytes": 20770,
+      "checksum_sha256": "4c95edbb04346fa541d2431a3c9d0592d7e3c37446a2742a541661653b9eedf3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005616",
+  "slug": "marie-catherine-desjardins-le-favori",
+  "title": {
+    "canonical": "Le Favori",
+    "fr": "Le Favori"
+  },
+  "author": {
+    "canonical": "Marie-Catherine Desjardins"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.desjardins-favori",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desjardins-favori.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/desjardins-favori.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/desjardins-favori.xml",
+      "size_bytes": 173802,
+      "checksum_sha256": "02a1f6b04e174ba43091eb972adbc2342db9508cb0859a1d3df215c000d9a238",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

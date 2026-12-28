@@ -1,0 +1,47 @@
+{
+  "id": "owr-004849",
+  "slug": "pedro-calderon-de-la-barca-mejor-esta-que-estaba",
+  "title": {
+    "canonical": "Mejor está que estaba",
+    "es": "Mejor está que estaba"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.mejor-esta-que-estaba",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/mejor-esta-que-estaba.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/mejor-esta-que-estaba.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/mejor-esta-que-estaba.xml",
+      "size_bytes": 231122,
+      "checksum_sha256": "adbf6cab50ac8602ee7307119f262d8a74af2185128a3acab164263563b21ff4",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, Sexta parte de comedias. Edición de José María Viña Liste. Madrid: Fundación José Antonio de Castro, 2010. 978-84-96452-96-1"
+    }
+  ]
+}

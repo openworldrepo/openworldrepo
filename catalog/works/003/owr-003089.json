@@ -1,0 +1,50 @@
+{
+  "id": "owr-003089",
+  "slug": "old-testament-wisdom-of-solomon",
+  "title": {
+    "canonical": "Wisdom of Solomon",
+    "en": "Wisdom of Solomon",
+    "gez": "ጥበበ፡ ሰሎሞን"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [
+    "Ṭǝbaba Salomon"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT2516Wisdom",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2516Wisdom.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT2516Wisdom.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2516Wisdom.xml",
+      "size_bytes": 220030,
+      "checksum_sha256": "c2e15da4893ba597bbf6afee3fb5ddbeac44c02a317a0b4384b4c2624cea5747",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

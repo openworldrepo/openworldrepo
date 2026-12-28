@@ -1,0 +1,47 @@
+{
+  "id": "owr-003454",
+  "slug": "theodor-fontane-graf-petofy",
+  "title": {
+    "canonical": "Graf Petöfy",
+    "de": "Graf Petöfy"
+  },
+  "author": {
+    "canonical": "Theodor Fontane"
+  },
+  "aliases": [],
+  "author_dates": "1819-1898",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU053",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU053.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Aufbau",
+      "publication_year": "1973",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU053.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU053.xml",
+      "size_bytes": 470043,
+      "checksum_sha256": "f25c5773da27359d3d4e28182f0d30e0062b4fe60b437fa9c7759093d9a28435",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aufbau, Berlin, 1973"
+    }
+  ]
+}

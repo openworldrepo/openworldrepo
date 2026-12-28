@@ -1,0 +1,47 @@
+{
+  "id": "owr-004755",
+  "slug": "pedro-calderon-de-la-barca-el-principe-constante",
+  "title": {
+    "canonical": "El príncipe constante",
+    "es": "El príncipe constante"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-principe-constante",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-principe-constante.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-principe-constante.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-principe-constante.xml",
+      "size_bytes": 201281,
+      "checksum_sha256": "a7c53e3d6b07db6dfe51c286743f79f5848fbaa4ad0e4948978321c3bf6aac17",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto base: Primera Parte de Comedias de don Pedro Calderón de la Barca. Madrid, 1636. Esta obra pertenece a la Colección Teatro clásico español. Canon 60. Edición a cargo de Luis Iglesias Feijoo. La colección esencial del TC/12. Grupo de investigación Calderón de la Barca. (QCL)"
+    }
+  ]
+}

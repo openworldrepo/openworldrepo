@@ -1,0 +1,47 @@
+{
+  "id": "owr-003615",
+  "slug": "alphonse-daudet-le-petit-chose",
+  "title": {
+    "canonical": "Le petit chose",
+    "fr": "Le petit chose"
+  },
+  "author": {
+    "canonical": "Alphonse Daudet"
+  },
+  "aliases": [],
+  "author_dates": "1840-1897",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00901_Daudet",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00901_Daudet.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Librairie de France",
+      "publication_year": "1930",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00901_Daudet.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00901_Daudet.xml",
+      "size_bytes": 529867,
+      "checksum_sha256": "a50e7b62db5d140e6d2b72b96275ba82b40b1b7ed1e0dcf401bf671d6c351153",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Librairie de France, Paris, 1930"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "owr-007749",
+  "slug": "leonid-andreyev-thou-shalt-not-kill",
+  "title": {
+    "canonical": "Thou Shalt Not Kill",
+    "ru": "Не убий",
+    "en": "Thou Shalt Not Kill"
+  },
+  "author": {
+    "canonical": "Leonid Andreyev",
+    "ru": "Леонид Николаевич Андреев"
+  },
+  "aliases": [
+    "Ne ubiy"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.andreyev-ne-ubiy",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/andreyev-ne-ubiy.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/andreyev-ne-ubiy.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/andreyev-ne-ubiy.xml",
+      "size_bytes": 335800,
+      "checksum_sha256": "8dc73a8fd3eeaaaf553ca2ebad07be72bc539dd443077d66b774e2766bee24c2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Леонид Андреев. Собрание сочинений в шести томах. Том четвертый М., \"Художественная литература\", 1994"
+    }
+  ]
+}

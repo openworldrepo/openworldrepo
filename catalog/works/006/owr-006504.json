@@ -1,0 +1,46 @@
+{
+  "id": "owr-006504",
+  "slug": "jean-francois-regnard-arlequin-aux-enfers-comedie",
+  "title": {
+    "canonical": "Arlequin aux Enfers, Comédie",
+    "fr": "Arlequin aux Enfers, Comédie"
+  },
+  "author": {
+    "canonical": "Jean-François Regnard"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.regnard-arlequin-aux-enfers",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-arlequin-aux-enfers.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/regnard-arlequin-aux-enfers.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/regnard-arlequin-aux-enfers.xml",
+      "size_bytes": 89145,
+      "checksum_sha256": "24c7d35345e9acaca877b23238b70ac63bd65b21b1f4e4460fba19dbb007acd8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003602",
+  "slug": "adam-juliette-madame-adam-lambert-juliette-lamber-mon-village",
+  "title": {
+    "canonical": "Mon Village",
+    "fr": "Mon Village"
+  },
+  "author": {
+    "canonical": "Adam Juliette Madame Adam Lambert Juliette Lamber AdamJ 64000638 Q270617 https://fr.wikipedia.org/wiki/Juliette_Adam"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00101_Adam",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00101_Adam.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Michel Lévy Frères, Libraries Éditeurs, Rue Vivienne 2",
+      "publication_year": "1868",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00101_Adam.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00101_Adam.xml",
+      "size_bytes": 150940,
+      "checksum_sha256": "05617ad441c2cdd77f6234edfdf6e796953c092e5ca8ad2a92e36ad54b211573",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Michel Lévy Frères, Libraries Éditeurs, Rue Vivienne 2, Paris, 1868"
+    }
+  ]
+}

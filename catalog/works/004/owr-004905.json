@@ -1,0 +1,46 @@
+{
+  "id": "owr-004905",
+  "slug": "francois-andrieux-moliere-et-ses-amis-ou-la-soiree-d-auteuil",
+  "title": {
+    "canonical": "Molière et ses Amis ou La Soirée d'Auteuil",
+    "fr": "Molière et ses Amis ou La Soirée d'Auteuil"
+  },
+  "author": {
+    "canonical": "François Andrieux"
+  },
+  "aliases": [],
+  "author_dates": "1759-1833",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.andrieux-moliere-et-ses-amis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/andrieux-moliere-et-ses-amis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/andrieux-moliere-et-ses-amis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/andrieux-moliere-et-ses-amis.xml",
+      "size_bytes": 134845,
+      "checksum_sha256": "94d3d7048cb4459aff60206502f657ce779cc446f5373bec8534d9e23a83b8f4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

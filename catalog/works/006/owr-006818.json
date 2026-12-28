@@ -1,0 +1,47 @@
+{
+  "id": "owr-006818",
+  "slug": "karl-alexander-die-verpfandung",
+  "title": {
+    "canonical": "Die Verpfändung",
+    "de": "Die Verpfändung"
+  },
+  "author": {
+    "canonical": "Karl Alexander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.alexander-die-verpfaendung",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/alexander-die-verpfaendung.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/alexander-die-verpfaendung.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/alexander-die-verpfaendung.xml",
+      "size_bytes": 77348,
+      "checksum_sha256": "2ebf4db7ffbd5a09d8acb3096557ddd997d06bd36809f3c7507bc1f595305f91",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Karl Alexander: Die Verpfändung. Ein Schauspiel in einem Aufzuge. Brünn: Neumann 1779. (S. 1–45.)"
+    }
+  ]
+}

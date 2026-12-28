@@ -1,0 +1,46 @@
+{
+  "id": "owr-004950",
+  "slug": "louis-francois-archambault-janot",
+  "title": {
+    "canonical": "Janot",
+    "fr": "Janot"
+  },
+  "author": {
+    "canonical": "Louis-François Archambault"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.archambault-janot-battus",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/archambault-janot-battus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/archambault-janot-battus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/archambault-janot-battus.xml",
+      "size_bytes": 121789,
+      "checksum_sha256": "4fb17fad3f55ce37a129a1ab7a3875e3b95e68b6dd0623525c4aefd235f7a596",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

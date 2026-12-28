@@ -1,0 +1,46 @@
+{
+  "id": "owr-006379",
+  "slug": "jean-de-palaprat-le-muet",
+  "title": {
+    "canonical": "Le Muet",
+    "fr": "Le Muet"
+  },
+  "author": {
+    "canonical": "Jean de Palaprat"
+  },
+  "aliases": [],
+  "author_dates": "1650-1721",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.palaprat-le-muet",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/palaprat-le-muet.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/palaprat-le-muet.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/palaprat-le-muet.xml",
+      "size_bytes": 278631,
+      "checksum_sha256": "d262b5c592b387be5e2437438d67fe8a9bf0fafe4577c4b374b5aa877dbe27ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

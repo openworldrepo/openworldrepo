@@ -1,0 +1,46 @@
+{
+  "id": "owr-006318",
+  "slug": "montfleury-les-betes-raisonnables",
+  "title": {
+    "canonical": "Les Bêtes Raisonnables",
+    "fr": "Les Bêtes Raisonnables"
+  },
+  "author": {
+    "canonical": "Montfleury"
+  },
+  "aliases": [],
+  "author_dates": "1639-1685",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.montfleury-les-betes-raisonnables",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/montfleury-les-betes-raisonnables.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/montfleury-les-betes-raisonnables.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/montfleury-les-betes-raisonnables.xml",
+      "size_bytes": 61426,
+      "checksum_sha256": "920ccc775cf02690b24f533035c1b5086d9b9488ec38f1375c0d341cae3094f1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006846",
+  "slug": "achim-von-arnim-halle",
+  "title": {
+    "canonical": "Halle",
+    "de": "Halle"
+  },
+  "author": {
+    "canonical": "Achim von Arnim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.arnim-halle",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/arnim-halle.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/arnim-halle.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/arnim-halle.xml",
+      "size_bytes": 498411,
+      "checksum_sha256": "91a68c23f321fab52d98ba4e2bd6819ddf73accaa0f5f89b447de767e62ae7dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Achim von Arnim: Sämmtliche Werke. Berlin: Expedition des Arnimschen Verlags, 1846."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003880",
+  "slug": "bjornstjerne-matrtinius-bjornson-en-glad-gut",
+  "title": {
+    "canonical": "En Glad Gut",
+    "no": "En Glad Gut"
+  },
+  "author": {
+    "canonical": "Bjørnstjerne Matrtinius Bjørnson"
+  },
+  "aliases": [],
+  "author_dates": "1832-1910",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "no",
+  "languages": [
+    "no"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "NOR0010_Bjornson_EnGladGut_tekst",
+      "upstream_version": "78bf7c1",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-nor/blob/78bf7c179d863908be2f932a89b0e793cb4d6f03/level1/NOR0010_Bjornson_EnGladGut_tekst.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "no",
+      "editor": null,
+      "publisher": "Gjertsen Forlag",
+      "publication_year": "1860",
+      "volumes": null,
+      "path": "text/eltec/nor/NOR0010_Bjornson_EnGladGut_tekst.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-nor/78bf7c179d863908be2f932a89b0e793cb4d6f03/level1/NOR0010_Bjornson_EnGladGut_tekst.xml",
+      "size_bytes": 169814,
+      "checksum_sha256": "b76a298db0c2f09e8251ee2d7b9ea875659cb75cd365e3b9845c8df78979c694",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gjertsen Forlag, Kjøbenhavn, 1860"
+    }
+  ]
+}

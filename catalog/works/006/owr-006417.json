@@ -1,0 +1,46 @@
+{
+  "id": "owr-006417",
+  "slug": "pirouette-le-jeune-homme-bleme",
+  "title": {
+    "canonical": "Le Jeune Homme Blême",
+    "fr": "Le Jeune Homme Blême"
+  },
+  "author": {
+    "canonical": "Pirouette"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.pirouette-jeune-homme-bleme",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pirouette-jeune-homme-bleme.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/pirouette-jeune-homme-bleme.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pirouette-jeune-homme-bleme.xml",
+      "size_bytes": 8841,
+      "checksum_sha256": "e10f0475ff8d2581136f38e5c923615c36bba56dff4f586288efad3bcac0e4df",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

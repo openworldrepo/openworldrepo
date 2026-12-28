@@ -1,0 +1,47 @@
+{
+  "id": "owr-006954",
+  "slug": "hedwig-dohm-der-seelenretter",
+  "title": {
+    "canonical": "Der Seelenretter",
+    "de": "Der Seelenretter"
+  },
+  "author": {
+    "canonical": "Hedwig Dohm"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.dohm-der-seelenretter",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dohm-der-seelenretter.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/dohm-der-seelenretter.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/dohm-der-seelenretter.xml",
+      "size_bytes": 102529,
+      "checksum_sha256": "bebc866329090f561e3787f6744e258c89aea87a2c1f49ee2d9ab625abf57c2d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hedwig Dohm: Der Seelenretter. Lustspiel in einem Act. Berlin: Krause 1875. (S. 1–46.)"
+    }
+  ]
+}

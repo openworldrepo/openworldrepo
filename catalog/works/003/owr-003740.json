@@ -1,0 +1,47 @@
+{
+  "id": "owr-003740",
+  "slug": "toldy-istvan-anatole-regeny",
+  "title": {
+    "canonical": "Anatole : Regény",
+    "hu": "Anatole : Regény"
+  },
+  "author": {
+    "canonical": "Toldy István"
+  },
+  "aliases": [],
+  "author_dates": "1844-1879",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU07694",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07694.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Franklin-Társulat",
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/hun/HU07694.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU07694.xml",
+      "size_bytes": 443638,
+      "checksum_sha256": "6964763cef4e954f5d7a602e3d512407ee726c64297bcdcc18879733dcfb3cf3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franklin-Társulat, Budapest, 1906"
+    }
+  ]
+}

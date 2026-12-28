@@ -1,0 +1,48 @@
+{
+  "id": "owr-002732",
+  "slug": "ephrem-the-syrian-hymns-on-nisibis-nisibis-66",
+  "title": {
+    "canonical": "Hymns on Nisibis: Nisibis 66",
+    "en": "Hymns on Nisibis: Nisibis 66"
+  },
+  "author": {
+    "canonical": "Ephrem the Syrian",
+    "tr": "Süryani Efrem"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-320",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/320.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Secrétariat du CorpusSCO",
+      "publication_year": "1963",
+      "volumes": null,
+      "path": "text/syriac/320.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/320.xml",
+      "size_bytes": 13894,
+      "checksum_sha256": "2ea7ddec3d49a2f0175f008f5ba3beb92307f87e6c0345d4518c6b8b41a6f790",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Corpus Scriptorum Christianorum Orientalium"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003719",
+  "slug": "petofi-sandor-a-hoher-kotele",
+  "title": {
+    "canonical": "A hóhér kötele",
+    "hu": "A hóhér kötele"
+  },
+  "author": {
+    "canonical": "Petőfi Sándor"
+  },
+  "aliases": [],
+  "author_dates": "1823-1849",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU01009",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU01009.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Unikornis",
+      "publication_year": "1993",
+      "volumes": null,
+      "path": "text/eltec/hun/HU01009.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU01009.xml",
+      "size_bytes": 231631,
+      "checksum_sha256": "c7eb6ccb67a4e9bacbe4e7a15ad27183a3325a3d5c23d774366b81da90cd0554",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Unikornis, Budapest, 1993"
+    }
+  ]
+}

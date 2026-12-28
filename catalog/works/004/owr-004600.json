@@ -1,0 +1,48 @@
+{
+  "id": "owr-004600",
+  "slug": "vasyl-barvinok-skoshenyi-tsvit-vyyimok-z-halytskykh-obrazkiv",
+  "title": {
+    "canonical": "Skoshenyi tsvit (Vyyimok z halytskykh obrazkiv)",
+    "uk": "Скошений цвіт (Виїмок з галицьких образків)"
+  },
+  "author": {
+    "canonical": "Vasyl Barvinok",
+    "uk": "Василь Барвінок"
+  },
+  "aliases": [],
+  "author_dates": "1850-1883",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "UKR18771_BarvinokSkoshenyiTsvit",
+      "upstream_version": "a8c3d71",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ukr/blob/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18771_BarvinokSkoshenyiTsvit.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": "Товариство ім. Шевченка",
+      "publication_year": "1877",
+      "volumes": null,
+      "path": "text/eltec/ukr/UKR18771_BarvinokSkoshenyiTsvit.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ukr/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18771_BarvinokSkoshenyiTsvit.xml",
+      "size_bytes": 582571,
+      "checksum_sha256": "0074c96d26c842b7aa4e94ab48911a4abc20851203851601da6f247618841e2a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Товариство ім. Шевченка, Львів, 1877"
+    }
+  ]
+}

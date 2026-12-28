@@ -1,0 +1,46 @@
+{
+  "id": "owr-005351",
+  "slug": "michel-paul-guy-de-chabanon-la-toison-d-or",
+  "title": {
+    "canonical": "La Toison D'Or.",
+    "fr": "La Toison D'Or."
+  },
+  "author": {
+    "canonical": "Michel Paul Guy de Chabanon"
+  },
+  "aliases": [],
+  "author_dates": "1730-1792",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.chabanon-toison-d-or",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chabanon-toison-d-or.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/chabanon-toison-d-or.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chabanon-toison-d-or.xml",
+      "size_bytes": 91062,
+      "checksum_sha256": "7eef42c4d0311b6f7b2e85fc6274168070c9f75cdcd507f2f5e6084ea665ad0b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

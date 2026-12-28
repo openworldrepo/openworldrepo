@@ -1,0 +1,49 @@
+{
+  "id": "owr-004569",
+  "slug": "august-strindberg-roda-rummet",
+  "title": {
+    "canonical": "Röda rummet",
+    "sv": "Röda rummet",
+    "tr": "Kırmızı Oda",
+    "en": "The Red Room"
+  },
+  "author": {
+    "canonical": "August Strindberg"
+  },
+  "aliases": [],
+  "author_dates": "1849-1912",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sv",
+  "languages": [
+    "sv"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SWE262937_Strindberg",
+      "upstream_version": "eef89d9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-swe/blob/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE262937_Strindberg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sv",
+      "editor": null,
+      "publisher": "Wiksell förlag, Stockholm 1981.",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/swe/SWE262937_Strindberg.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-swe/eef89d94921e48ff00f75dcdb0f8bcf7d4e273e4/level1/SWE262937_Strindberg.xml",
+      "size_bytes": 587220,
+      "checksum_sha256": "baff27989a003c992aa16f8eff2d6a82db97e0216fa9cb502d5ce24a33309806",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Wiksell förlag, Stockholm 1981., 1981."
+    }
+  ]
+}

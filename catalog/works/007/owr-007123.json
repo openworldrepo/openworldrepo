@@ -1,0 +1,47 @@
+{
+  "id": "owr-007123",
+  "slug": "friedrich-hebbel-der-rubin",
+  "title": {
+    "canonical": "Der Rubin",
+    "de": "Der Rubin"
+  },
+  "author": {
+    "canonical": "Friedrich Hebbel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hebbel-der-rubin",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-der-rubin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hebbel-der-rubin.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-der-rubin.xml",
+      "size_bytes": 179641,
+      "checksum_sha256": "f7e9d1c549403d081b1a4017a78f55387f17eb1d4238c9d1c79cd2009a80e669",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Hebbel: Werke. Herausgegeben von Gerhard Fricke, Werner Keller und Karl Pörnbacher, Band 1–5, München: Hanser, 1963."
+    }
+  ]
+}

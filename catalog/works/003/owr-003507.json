@@ -1,0 +1,46 @@
+{
+  "id": "owr-003507",
+  "slug": "george-william-mcarthur-reynolds-the-mysteries-of-london",
+  "title": {
+    "canonical": "The mysteries of London"
+  },
+  "author": {
+    "canonical": "George William McArthur Reynolds"
+  },
+  "aliases": [],
+  "author_dates": "1814-1879",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG18460_Reynolds",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18460_Reynolds.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "John Dicks",
+      "publication_year": "1846",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG18460_Reynolds.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG18460_Reynolds.xml",
+      "size_bytes": 5485763,
+      "checksum_sha256": "66064a453edfe6506b9a5d78eef625514714c4e81b91c69083fdbd315ed61642",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "John Dicks, 1846"
+    }
+  ]
+}

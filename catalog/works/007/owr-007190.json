@@ -1,0 +1,47 @@
+{
+  "id": "owr-007190",
+  "slug": "karl-immermann-eudoxia",
+  "title": {
+    "canonical": "Eudoxia",
+    "de": "Eudoxia"
+  },
+  "author": {
+    "canonical": "Karl Immermann"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.immermann-eudoxia",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/immermann-eudoxia.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/immermann-eudoxia.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/immermann-eudoxia.xml",
+      "size_bytes": 95052,
+      "checksum_sha256": "a4541e1587232b5f182baa04c79aa9fca6d9f21a464877c10252c681bd4a0274",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Karl Immermann: Werke. Herausgegeben von Benno von Wiese, Band 1–5, Frankfurt a.M., Wiesbaden: Athenäum, 1971–1977."
+    }
+  ]
+}

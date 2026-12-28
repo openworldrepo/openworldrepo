@@ -1,0 +1,46 @@
+{
+  "id": "owr-005531",
+  "slug": "charles-cros-le-capitaliste",
+  "title": {
+    "canonical": "Le Capitaliste",
+    "fr": "Le Capitaliste"
+  },
+  "author": {
+    "canonical": "Charles Cros"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cros-capitaliste",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-capitaliste.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cros-capitaliste.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cros-capitaliste.xml",
+      "size_bytes": 15402,
+      "checksum_sha256": "8460e3d0c1fc05a61d37ac8a25fcf2897dc6eecbb429f1ed5e9ea28fdebcf8df",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

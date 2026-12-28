@@ -1,0 +1,46 @@
+{
+  "id": "owr-006132",
+  "slug": "jean-mairet-sophonisbe",
+  "title": {
+    "canonical": "Sophonisbe",
+    "fr": "Sophonisbe"
+  },
+  "author": {
+    "canonical": "Jean Mairet"
+  },
+  "aliases": [],
+  "author_dates": "1604-1686",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mairet-sophonisbe",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mairet-sophonisbe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mairet-sophonisbe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mairet-sophonisbe.xml",
+      "size_bytes": 193600,
+      "checksum_sha256": "f7ee99544ac9516b0bc49f65c7b2888d68a371c3fb0ad7976129c689afcf2f9e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

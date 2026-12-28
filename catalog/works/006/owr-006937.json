@@ -1,0 +1,47 @@
+{
+  "id": "owr-006937",
+  "slug": "peter-cornelius-der-barbier-von-bagdad",
+  "title": {
+    "canonical": "Der Barbier von Bagdad",
+    "de": "Der Barbier von Bagdad"
+  },
+  "author": {
+    "canonical": "Peter Cornelius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.cornelius-der-barbier-von-bagdad",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/cornelius-der-barbier-von-bagdad.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/cornelius-der-barbier-von-bagdad.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/cornelius-der-barbier-von-bagdad.xml",
+      "size_bytes": 107570,
+      "checksum_sha256": "cf3d651efeb027fbf2926db95cde00209aa1e76ac869a9179d7d06c8bb5cae8a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Peter Cornelius: Der Barbier von Bagdad. Komische Oper in zwei Aufzügen, Herausgegeben v. Wilhelm Zentner, Stuttgart: Reclam-Verlag, [o. J.]."
+    }
+  ]
+}

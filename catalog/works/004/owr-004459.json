@@ -1,0 +1,51 @@
+{
+  "id": "owr-004459",
+  "slug": "draga-gavrilovic-a-maiden-novel",
+  "title": {
+    "canonical": "A maiden novel",
+    "sr": "Девојачки роман",
+    "en": "A maiden novel"
+  },
+  "author": {
+    "canonical": "Draga Gavrilović",
+    "sr": "Драга Гавриловић"
+  },
+  "aliases": [
+    "Devojački roman"
+  ],
+  "author_dates": "1854-1917",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sr",
+  "languages": [
+    "sr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SRP18890_DraginjaG_DevRoman",
+      "upstream_version": "355cea8",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-srp/blob/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18890_DraginjaG_DevRoman.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sr",
+      "editor": null,
+      "publisher": "Књижевна заједница Кикинде",
+      "publication_year": "1990",
+      "volumes": null,
+      "path": "text/eltec/srp/SRP18890_DraginjaG_DevRoman.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18890_DraginjaG_DevRoman.xml",
+      "size_bytes": 515144,
+      "checksum_sha256": "289cd8a41c37030c391f95aafbe4a2df2425e94f2c707d3e020c7d7456ad6081",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Књижевна заједница Кикинде, Кикинда, 1990"
+    }
+  ]
+}

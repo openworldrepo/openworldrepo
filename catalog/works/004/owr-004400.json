@@ -1,0 +1,47 @@
+{
+  "id": "owr-004400",
+  "slug": "leopoldo-alas-pipa",
+  "title": {
+    "canonical": "Pipá",
+    "es": "Pipá"
+  },
+  "author": {
+    "canonical": "Leopoldo Alas"
+  },
+  "aliases": [],
+  "author_dates": "1852-1901",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA3026_LeopoldoAlas_Pipa",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA3026_LeopoldoAlas_Pipa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Librería de Santa Fe",
+      "publication_year": "1886",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA3026_LeopoldoAlas_Pipa.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA3026_LeopoldoAlas_Pipa.xml",
+      "size_bytes": 83145,
+      "checksum_sha256": "c84d84a45ec9cb1e0e2a7ed038caca24fa2adc310856ca9bad72f6fd52b3cad4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Librería de Santa Fe, Madrid, 1886"
+    }
+  ]
+}

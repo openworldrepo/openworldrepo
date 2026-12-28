@@ -1,0 +1,47 @@
+{
+  "id": "owr-007063",
+  "slug": "franz-grillparzer-die-argonauten",
+  "title": {
+    "canonical": "Die Argonauten",
+    "de": "Die Argonauten"
+  },
+  "author": {
+    "canonical": "Franz Grillparzer"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.grillparzer-die-argonauten",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grillparzer-die-argonauten.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/grillparzer-die-argonauten.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/grillparzer-die-argonauten.xml",
+      "size_bytes": 230401,
+      "checksum_sha256": "7bea5fe4d355ee066189caadf9dcd50eaba146ea12b798d2fec98d63a2c1eba1",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Franz Grillparzer: Die Argonauten. Trauerspiel in vier Aufzügen. In: Franz Grillparzer. Sämtliche Werke, ausgewählte Briefe, Gespräche, Berichte. Herausgegeben von Peter Frank und Karl Pörnbacher. Erster Band: Gedichte – Epigramme – Dramen I. München: Hanser 1960, S. 817–888."
+    }
+  ]
+}

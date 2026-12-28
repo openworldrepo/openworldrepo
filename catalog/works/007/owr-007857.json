@@ -1,0 +1,51 @@
+{
+  "id": "owr-007857",
+  "slug": "nikolai-nikolev-the-conceited-poet",
+  "title": {
+    "canonical": "The Conceited Poet",
+    "ru": "Самолюбивый стихотворец",
+    "en": "The Conceited Poet"
+  },
+  "author": {
+    "canonical": "Nikolai Nikolev",
+    "ru": "Николай Петрович Николев"
+  },
+  "aliases": [
+    "Samolyubivyy stikhotvorets"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.nikolev-samolyubivyj-stihotvorec",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/nikolev-samolyubivyj-stihotvorec.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/nikolev-samolyubivyj-stihotvorec.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/nikolev-samolyubivyj-stihotvorec.xml",
+      "size_bytes": 266329,
+      "checksum_sha256": "fac1f815645b376f21a6a874ac8fc66c20a23cab0dbe1766b3ee8571e4dd0cb5",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Серия \"Библиотека поэта\". Большая серия. Второе издание. М.-Л., \"Советский писатель\", 1964"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-007029",
+  "slug": "johann-wolfgang-goethe-faust-der-tragodie-zweiter-teil",
+  "title": {
+    "canonical": "Faust. Der Tragödie zweiter Teil",
+    "de": "Faust. Der Tragödie zweiter Teil",
+    "tr": "Faust, İkinci Bölüm",
+    "en": "Faust, Part Two"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-faust-der-tragoedie-zweiter-teil",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-faust-der-tragoedie-zweiter-teil.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-faust-der-tragoedie-zweiter-teil.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-faust-der-tragoedie-zweiter-teil.xml",
+      "size_bytes": 645500,
+      "checksum_sha256": "784c617d2d9e6f5374fb8595af2b624caacc97b3214dc023326c32cbc8bb6a7a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Faust. Der Tragödie zweiter Teil. In fünf Akten. In: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band III: Dramatische Dichtungen. Erster Band. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz. Vierte Auflage. Hamburg: Wegner 1959, S. 146–364."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "owr-004406",
+  "slug": "miguel-de-unamuno-niebla",
+  "title": {
+    "canonical": "Niebla",
+    "es": "Niebla",
+    "tr": "Sis",
+    "en": "Mist"
+  },
+  "author": {
+    "canonical": "Miguel de Unamuno"
+  },
+  "aliases": [],
+  "author_dates": "1864-1936",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA4003_Unamuno_Niebla",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA4003_Unamuno_Niebla.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Renacimiento",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA4003_Unamuno_Niebla.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA4003_Unamuno_Niebla.xml",
+      "size_bytes": 362248,
+      "checksum_sha256": "e14d872da49dfd34089ff7b5cf7fb092281e0f720c3ee8a58a8e7f71923cd5be",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Renacimiento, Madrid, 1914"
+    }
+  ]
+}

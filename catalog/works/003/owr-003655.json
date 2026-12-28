@@ -1,0 +1,47 @@
+{
+  "id": "owr-003655",
+  "slug": "pierre-alexis-ponson-du-terrail-la-baronne-trepassee",
+  "title": {
+    "canonical": "La baronne trépassée",
+    "fr": "La baronne trépassée"
+  },
+  "author": {
+    "canonical": "Pierre Alexis Ponson du Terrail"
+  },
+  "aliases": [],
+  "author_dates": "1829-1871",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA03101_Ponson",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03101_Ponson.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Baudry",
+      "publication_year": "1853",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA03101_Ponson.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA03101_Ponson.xml",
+      "size_bytes": 461305,
+      "checksum_sha256": "200eb0456a2b6f3d6d9ad524bcf95e452aebcc8079c8afd4df1391df810f8e5d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Baudry, Paris, 1853"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-002412",
+  "slug": "kangyur-flower-ornament-scripture-avatamsaka",
+  "title": {
+    "canonical": "Flower Ornament Scripture (Avataṃsaka)",
+    "en": "Flower Ornament Scripture (Avataṃsaka)",
+    "bo": "ཕལ་ཆེན",
+    "tr": "Çiçek Süslemesi Sutrası"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "phal chen",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "phal-chen",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 4,
+      "path": "text/esukhia/derge-kangyur/phal-chen",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 13245290,
+      "checksum_sha256": "05e3cdf811a0ca2c52d7fb3712efca5e6c67999cec67e44b5f5ce82a61ebf638",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "035_ཕལ་ཆེན།_ཀ.txt",
+        "036_ཕལ་ཆེན།_ཁ.txt",
+        "037_ཕལ་ཆེན།_ག.txt",
+        "038_ཕལ་ཆེན།_ཨ.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

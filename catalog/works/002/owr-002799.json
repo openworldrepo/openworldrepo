@@ -1,0 +1,47 @@
+{
+  "id": "owr-002799",
+  "slug": "nestorius-the-book-of-heraclides",
+  "title": {
+    "canonical": "The Book of Heraclides",
+    "en": "The Book of Heraclides"
+  },
+  "author": {
+    "canonical": "Nestorius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-391",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/391.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Paulus Bedjan",
+      "publisher": "Otto Harrassowitz",
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/syriac/391.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/391.xml",
+      "size_bytes": 1756488,
+      "checksum_sha256": "f36cad6fbcad8c16d63c57315d7f723e74b0e46ae41dc49c9fac393082098ae0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Nestorius. Le Livre d’Héraclide de Damas"
+    }
+  ]
+}

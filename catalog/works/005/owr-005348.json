@@ -1,0 +1,46 @@
+{
+  "id": "owr-005348",
+  "slug": "le-chevalier-pierre-cerou-l-amant-auteur-et-valet",
+  "title": {
+    "canonical": "L'Amant Auteur et Valet",
+    "fr": "L'Amant Auteur et Valet"
+  },
+  "author": {
+    "canonical": "Le Chevalier Pierre Cérou"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.cerou-amant-auteur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cerou-amant-auteur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/cerou-amant-auteur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/cerou-amant-auteur.xml",
+      "size_bytes": 117046,
+      "checksum_sha256": "e2efe2aa724202ca9bcc42a80b4d0b23a289d40521b401132d93a174f5dadb8d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

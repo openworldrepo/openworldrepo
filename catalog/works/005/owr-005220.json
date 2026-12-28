@@ -1,0 +1,46 @@
+{
+  "id": "owr-005220",
+  "slug": "aristide-bruant-chansons-et-monologues",
+  "title": {
+    "canonical": "Chansons et Monologues",
+    "fr": "Chansons et Monologues"
+  },
+  "author": {
+    "canonical": "Aristide Bruant"
+  },
+  "aliases": [],
+  "author_dates": "1851-1925",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bruand-chansons-et-monologues",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bruand-chansons-et-monologues.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bruand-chansons-et-monologues.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bruand-chansons-et-monologues.xml",
+      "size_bytes": 49345,
+      "checksum_sha256": "1bca5a0cb20647bcd69b4327843b73cad3a0d1ef051ecd6a040f060ff0c7c5c7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

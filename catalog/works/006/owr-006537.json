@@ -1,0 +1,46 @@
+{
+  "id": "owr-006537",
+  "slug": "claude-felix-roger-dialogue-entre-un-auteur-et-un-receveur-de-la-capitation",
+  "title": {
+    "canonical": "Dialogue entre un Auteur et un Receveur de la Capitation",
+    "fr": "Dialogue entre un Auteur et un Receveur de la Capitation"
+  },
+  "author": {
+    "canonical": "Claude-Félix Roger"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.roger-auteur-capitation",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/roger-auteur-capitation.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/roger-auteur-capitation.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/roger-auteur-capitation.xml",
+      "size_bytes": 47334,
+      "checksum_sha256": "3519710a90e66c2c82fd705ec8a29a92ea1fe9048e741e788831c80362b4e607",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

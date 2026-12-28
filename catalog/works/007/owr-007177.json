@@ -1,0 +1,47 @@
+{
+  "id": "owr-007177",
+  "slug": "ernst-von-houwald-die-freistatt",
+  "title": {
+    "canonical": "Die Freistatt",
+    "de": "Die Freistatt"
+  },
+  "author": {
+    "canonical": "Ernst von Houwald"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.houwald-die-freistatt",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/houwald-die-freistatt.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/houwald-die-freistatt.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/houwald-die-freistatt.xml",
+      "size_bytes": 53747,
+      "checksum_sha256": "3e34a17081a59cd002169e0fe34fbadee5c7beea9c76289ddcc44de07a21bf09",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ernst von Houwald: Die Freistatt. Ein tragisches Bild in einem Acte. In: Vermischte Schriften von Ernst von Houwald. Erstes Bändchen. Leipzig: Göschen 1825, S. 1–44."
+    }
+  ]
+}

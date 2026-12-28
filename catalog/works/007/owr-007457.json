@@ -1,0 +1,47 @@
+{
+  "id": "owr-007457",
+  "slug": "arthur-schnitzler-die-frau-mit-dem-dolche",
+  "title": {
+    "canonical": "Die Frau mit dem Dolche",
+    "de": "Die Frau mit dem Dolche"
+  },
+  "author": {
+    "canonical": "Arthur Schnitzler"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schnitzler-die-frau-mit-dem-dolche",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-die-frau-mit-dem-dolche.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schnitzler-die-frau-mit-dem-dolche.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schnitzler-die-frau-mit-dem-dolche.xml",
+      "size_bytes": 63566,
+      "checksum_sha256": "901395186870bf7d05d7e692c222ca1addea57a70531d0c11fa03e9132d46578",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arthur Schnitzler: Die Dramatischen Werke. Frankfurt a.M.: S. Fischer Verlag, 1962."
+    }
+  ]
+}

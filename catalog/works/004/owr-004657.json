@@ -1,0 +1,47 @@
+{
+  "id": "owr-004657",
+  "slug": "fernand-kuhne-bureaukrate",
+  "title": {
+    "canonical": "Bureaukrate!",
+    "gsw": "Bureaukrate!"
+  },
+  "author": {
+    "canonical": "Fernand Kühne"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.kuehne-bureaukrate",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/kuehne-bureaukrate.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/kuehne-bureaukrate.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/kuehne-bureaukrate.xml",
+      "size_bytes": 70958,
+      "checksum_sha256": "44bc5b3aa2b78923eb3ddbba6862ade8fc345257c5a104c79c560a08b44401b1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Fernand Kuehne Bureaukrate! Dialektkomödie in einem Akt Société Alsacienne d'Edtion „Alsatia“ S. A."
+    }
+  ]
+}

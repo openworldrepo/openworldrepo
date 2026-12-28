@@ -1,0 +1,62 @@
+{
+  "id": "owr-003269",
+  "slug": "new-testament-hebrews-bohairic",
+  "title": {
+    "canonical": "Hebrews (Bohairic)",
+    "en": "Hebrews (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.19-hebrews",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/19-hebrews",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 603108,
+      "checksum_sha256": "0fb2dafbf5b9ee7f45c3fd6eee45813f56404bbb244abcf464996f175b200e60",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "19_Hebrews_01.xml",
+        "19_Hebrews_02.xml",
+        "19_Hebrews_03.xml",
+        "19_Hebrews_04.xml",
+        "19_Hebrews_05.xml",
+        "19_Hebrews_06.xml",
+        "19_Hebrews_07.xml",
+        "19_Hebrews_08.xml",
+        "19_Hebrews_09.xml",
+        "19_Hebrews_10.xml",
+        "19_Hebrews_11.xml",
+        "19_Hebrews_12.xml",
+        "19_Hebrews_13.xml"
+      ]
+    }
+  ]
+}

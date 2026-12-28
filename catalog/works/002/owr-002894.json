@@ -1,0 +1,49 @@
+{
+  "id": "owr-002894",
+  "slug": "anonymous-history-of-karka-d-beth-slok",
+  "title": {
+    "canonical": "History of Karka d-Beth Slok",
+    "en": "History of Karka d-Beth Slok",
+    "syr": "ܬܫܥܢܬܐ ܕܟܲܪܟܼܵܐ ܕܒܹܝܬܼ ܤܠܘܿܟܼ ܘܲܕܼܤܵܗ̈ܕܹܐ ܕܒܹܗ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-486",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/486.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "Paul Bedjan",
+      "publisher": "Harrasssowitz",
+      "publication_year": "1890",
+      "volumes": null,
+      "path": "text/syriac/486.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/486.xml",
+      "size_bytes": 84371,
+      "checksum_sha256": "4249465c10f4f59f222feccd7e13a4665b1b4b188f10c853ba069388c75bf337",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Acta martyrum et sanctorum"
+    }
+  ]
+}

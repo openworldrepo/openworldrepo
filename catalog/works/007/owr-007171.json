@@ -1,0 +1,47 @@
+{
+  "id": "owr-007171",
+  "slug": "arno-holz-oskar-jerschke-traumulus",
+  "title": {
+    "canonical": "Traumulus",
+    "de": "Traumulus"
+  },
+  "author": {
+    "canonical": "Arno Holz, Oskar Jerschke"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.holz-jerschke-traumulus",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/holz-jerschke-traumulus.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/holz-jerschke-traumulus.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/holz-jerschke-traumulus.xml",
+      "size_bytes": 258683,
+      "checksum_sha256": "2dfee709b5e9b1941ed36b8a5c4d0fd4338a9b2f6eaeafcfd58f6f211b4af3d2",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Arno Holz und Oskar Jerschke: Traumulus. Achtes bis zehntes Tausend, Dresden: Carl Reißner, 1909."
+    }
+  ]
+}

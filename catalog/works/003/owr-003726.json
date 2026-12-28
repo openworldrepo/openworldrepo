@@ -1,0 +1,47 @@
+{
+  "id": "owr-003726",
+  "slug": "eotvos-jozsef-magyarorszag-1514-ben-regeny",
+  "title": {
+    "canonical": "Magyarország 1514-ben : Regény",
+    "hu": "Magyarország 1514-ben : Regény"
+  },
+  "author": {
+    "canonical": "Eötvös József"
+  },
+  "aliases": [],
+  "author_dates": "1813-1871",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU04774",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU04774.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Magyar Helikon : Szépirodalmi Kvk.",
+      "publication_year": "1972",
+      "volumes": null,
+      "path": "text/eltec/hun/HU04774.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU04774.xml",
+      "size_bytes": 1791196,
+      "checksum_sha256": "81668d9e6d013386d9afe47004d87a9f4c944a1dff9e44b89f8826df97ca670f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Magyar Helikon : Szépirodalmi Kvk., Budapest, 1972"
+    }
+  ]
+}

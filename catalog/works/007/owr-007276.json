@@ -1,0 +1,47 @@
+{
+  "id": "owr-007276",
+  "slug": "heinrich-lautensack-medusa",
+  "title": {
+    "canonical": "Medusa",
+    "de": "Medusa"
+  },
+  "author": {
+    "canonical": "Heinrich Lautensack"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.lautensack-medusa",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lautensack-medusa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/lautensack-medusa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/lautensack-medusa.xml",
+      "size_bytes": 71976,
+      "checksum_sha256": "20b998e7566a1a6c7359ee0ad1766f8bd4b1e6caa0dc546fa8a1eb444dc73df7",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich Lautensack: Das verstörte Fest. Gesammelte Werke. Herausgegeben von Wilhelm Lukas Kristl, München: Carl Hanser Verlag, 1966."
+    }
+  ]
+}

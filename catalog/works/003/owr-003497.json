@@ -1,0 +1,47 @@
+{
+  "id": "owr-003497",
+  "slug": "gustav-meyrink-der-golem",
+  "title": {
+    "canonical": "Der Golem",
+    "de": "Der Golem"
+  },
+  "author": {
+    "canonical": "Gustav Meyrink"
+  },
+  "aliases": [],
+  "author_dates": "1868-1932",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU096",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU096.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Kurt Wolff",
+      "publication_year": "1917",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU096.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU096.xml",
+      "size_bytes": 608771,
+      "checksum_sha256": "b4e13df99c0fe47ce079a515c3021fd8b4633952ea1eccbb84ab85c189f493fc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Kurt Wolff, Leipzig, 1917"
+    }
+  ]
+}

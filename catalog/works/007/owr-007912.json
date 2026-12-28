@@ -1,0 +1,52 @@
+{
+  "id": "owr-007912",
+  "slug": "alexander-pushkin-mozart-and-salieri",
+  "title": {
+    "canonical": "Mozart and Salieri",
+    "ru": "Моцарт и Сальери",
+    "en": "Mozart and Salieri"
+  },
+  "author": {
+    "canonical": "Alexander Pushkin",
+    "ru": "Александр Сергеевич Пушкин",
+    "tr": "Aleksandr Puşkin"
+  },
+  "aliases": [
+    "Motsart i Saleri"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.pushkin-mocart-i-saleri",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-mocart-i-saleri.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/pushkin-mocart-i-saleri.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-mocart-i-saleri.xml",
+      "size_bytes": 27674,
+      "checksum_sha256": "6173c2f28730f80c0e890e545d4afda6bd795f9e093144aed8c53d4ee9684652",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "[Print source from which digital version was made?]."
+    }
+  ]
+}

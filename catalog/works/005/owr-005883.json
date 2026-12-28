@@ -1,0 +1,46 @@
+{
+  "id": "owr-005883",
+  "slug": "jean-giraudoux-l-impromptu-de-paris",
+  "title": {
+    "canonical": "L'Impromptu de Paris",
+    "fr": "L'Impromptu de Paris"
+  },
+  "author": {
+    "canonical": "Jean Giraudoux"
+  },
+  "aliases": [],
+  "author_dates": "1882-1944",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.giraudoux-impromptu-de-paris",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/giraudoux-impromptu-de-paris.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/giraudoux-impromptu-de-paris.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/giraudoux-impromptu-de-paris.xml",
+      "size_bytes": 150020,
+      "checksum_sha256": "145990e0f851c0efd178a08447cc35a7980ce9edbf8e0efb81bd702b6088d7ca",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

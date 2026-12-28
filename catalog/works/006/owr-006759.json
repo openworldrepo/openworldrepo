@@ -1,0 +1,46 @@
+{
+  "id": "owr-006759",
+  "slug": "alfred-de-musset-quitte-pour-le-peur",
+  "title": {
+    "canonical": "Quitte pour le Peur",
+    "fr": "Quitte pour le Peur"
+  },
+  "author": {
+    "canonical": "Alfred de Musset"
+  },
+  "aliases": [],
+  "author_dates": "1797-1863",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.vigny-quitte-pour-la-peur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vigny-quitte-pour-la-peur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/vigny-quitte-pour-la-peur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/vigny-quitte-pour-la-peur.xml",
+      "size_bytes": 94604,
+      "checksum_sha256": "a72ed6f90e1df0ff69bc33b11ba09cc0922a91efead24c47a39d1f5641c0ef5e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

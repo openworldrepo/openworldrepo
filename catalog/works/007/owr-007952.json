@@ -1,0 +1,51 @@
+{
+  "id": "owr-007952",
+  "slug": "ivan-turgenev-a-rash-thing-to-do",
+  "title": {
+    "canonical": "A Rash Thing to Do",
+    "ru": "Неосторожность",
+    "en": "A Rash Thing to Do"
+  },
+  "author": {
+    "canonical": "Ivan Turgenev",
+    "ru": "Иван Сергеевич Тургенев"
+  },
+  "aliases": [
+    "Neostorozhnost"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.turgenev-neostorozhnost",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-neostorozhnost.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/turgenev-neostorozhnost.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-neostorozhnost.xml",
+      "size_bytes": 167169,
+      "checksum_sha256": "8761be2759b21a36564c740b016836e51bd79cae9c79ed5e6717a94e9d1b7558",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Источник: Тургенев И. С. Собрание сочинений. В 12-ти томах. — М.: «Художественная литература», 1976—1979. Т. 9"
+    }
+  ]
+}

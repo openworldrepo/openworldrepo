@@ -1,0 +1,47 @@
+{
+  "id": "owr-004152",
+  "slug": "ilie-ighel-tilharul-fulger-roman-criminal",
+  "title": {
+    "canonical": "Tîlharul Fulger. Roman criminal",
+    "ro": "Tîlharul Fulger. Roman criminal"
+  },
+  "author": {
+    "canonical": "Ilie Ighel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM023",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM023.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Librăriei H. Steinberg",
+      "publication_year": "1892",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM023.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM023.xml",
+      "size_bytes": 170260,
+      "checksum_sha256": "e38482556feb787c914768f54200db8f18cc2baaf57a44e27fa4cb2cf87ae2e4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Librăriei H. Steinberg, Bucharest, 1892"
+    }
+  ]
+}

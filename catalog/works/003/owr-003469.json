@@ -1,0 +1,47 @@
+{
+  "id": "owr-003469",
+  "slug": "carl-spitteler-conrad",
+  "title": {
+    "canonical": "Conrad",
+    "de": "Conrad"
+  },
+  "author": {
+    "canonical": "Carl Spitteler"
+  },
+  "aliases": [],
+  "author_dates": "1845-1925",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU068",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU068.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Artemis",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU068.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU068.xml",
+      "size_bytes": 346589,
+      "checksum_sha256": "84713a001db54c0b04ffbc1cd7f5442f26b7182fd6c039c60a7ac6b27a378e4c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Artemis, Zürich"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003483",
+  "slug": "lily-braun-lebenssucher",
+  "title": {
+    "canonical": "Lebenssucher",
+    "de": "Lebenssucher"
+  },
+  "author": {
+    "canonical": "Lily Braun"
+  },
+  "aliases": [],
+  "author_dates": "1865-1916",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU082",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU082.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Hermann Klemm",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU082.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU082.xml",
+      "size_bytes": 947872,
+      "checksum_sha256": "59eccb8db363609baace70ad8c233e65fa7efa66d0658848aa65897be726a543",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermann Klemm, Berlin, 1922"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "owr-007911",
+  "slug": "alexander-pushkin-the-stone-guest",
+  "title": {
+    "canonical": "The Stone Guest",
+    "ru": "Каменный гость",
+    "en": "The Stone Guest"
+  },
+  "author": {
+    "canonical": "Alexander Pushkin",
+    "ru": "Александр Сергеевич Пушкин",
+    "tr": "Aleksandr Puşkin"
+  },
+  "aliases": [
+    "Kamennyy gost"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.pushkin-kamenniy-gost",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-kamenniy-gost.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/pushkin-kamenniy-gost.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-kamenniy-gost.xml",
+      "size_bytes": 92087,
+      "checksum_sha256": "1aa45f292351edf994a12e9084c601063811042c658a9055a4f3911ea7d553c6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А.С. Пушкин. Собрание сочинений в 10 томах. Том 4. Государственное издательство художественной литературы. М. 1960."
+    }
+  ]
+}

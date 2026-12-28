@@ -1,0 +1,46 @@
+{
+  "id": "owr-006440",
+  "slug": "eugene-de-pradel-un-trait-de-moliere",
+  "title": {
+    "canonical": "Un Trait de Molière",
+    "fr": "Un Trait de Molière"
+  },
+  "author": {
+    "canonical": "Eugène de Pradel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.pradel-trait-de-moliere",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pradel-trait-de-moliere.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/pradel-trait-de-moliere.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/pradel-trait-de-moliere.xml",
+      "size_bytes": 47301,
+      "checksum_sha256": "3182e6ab1aaeb6f6439865858e4db6a28c9bdab0dd65717ca5fc2f7cf784ae57",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

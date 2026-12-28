@@ -1,0 +1,58 @@
+{
+  "id": "owr-002287",
+  "slug": "chen-pengnian-expanded-rhymes-revised",
+  "title": {
+    "canonical": "Expanded Rhymes, Revised",
+    "en": "Expanded Rhymes, Revised",
+    "lzh": "重修廣韻"
+  },
+  "author": {
+    "canonical": "Chen Pengnian"
+  },
+  "aliases": [
+    "Chongxiu Guangyun"
+  ],
+  "author_dates": null,
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0055",
+      "upstream_version": "7ecddd8",
+      "upstream_url": "https://github.com/kanripo/KR1j0055/tree/7ecddd8d58552413d6639d7801bdd8252e7da325",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR1j0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0055/7ecddd8d58552413d6639d7801bdd8252e7da325",
+      "size_bytes": 751497,
+      "checksum_sha256": "0449cd3adf99bceaa13ebe9182435ad03a66698e4bf0c72d93b8429aa9eb9e80",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0055_000.txt",
+        "KR1j0055_001.txt",
+        "KR1j0055_002.txt",
+        "KR1j0055_003.txt",
+        "KR1j0055_004.txt",
+        "KR1j0055_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

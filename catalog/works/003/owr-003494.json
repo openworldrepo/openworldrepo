@@ -1,0 +1,47 @@
+{
+  "id": "owr-003494",
+  "slug": "lena-christ-madam-baurin",
+  "title": {
+    "canonical": "Madam Bäurin",
+    "de": "Madam Bäurin"
+  },
+  "author": {
+    "canonical": "Lena Christ"
+  },
+  "aliases": [],
+  "author_dates": "1881-1920",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU093",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU093.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Süddeutscher Verlag",
+      "publication_year": "1972",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU093.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU093.xml",
+      "size_bytes": 276685,
+      "checksum_sha256": "a32ae0d97159e7369a2dfb2ffac0b193fd26b2f8f76ad873ff3874482a5c78db",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Süddeutscher Verlag, München, 1972"
+    }
+  ]
+}

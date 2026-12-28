@@ -1,0 +1,46 @@
+{
+  "id": "owr-006137",
+  "slug": "andre-mareschal-le-dictateur-romain",
+  "title": {
+    "canonical": "Le Dictateur Romain",
+    "fr": "Le Dictateur Romain"
+  },
+  "author": {
+    "canonical": "André Mareschal"
+  },
+  "aliases": [],
+  "author_dates": "2002-2003",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mareschala-dictateur-romain",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mareschala-dictateur-romain.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mareschala-dictateur-romain.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mareschala-dictateur-romain.xml",
+      "size_bytes": 193010,
+      "checksum_sha256": "56073bddeae2f82f3f80732030441f6f47e2cead0a02a71fe9e1c02e280ec23e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

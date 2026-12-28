@@ -1,0 +1,46 @@
+{
+  "id": "owr-005964",
+  "slug": "victor-hugo-les-burgraves-trilogie",
+  "title": {
+    "canonical": "Les Burgraves Trilogie",
+    "fr": "Les Burgraves Trilogie"
+  },
+  "author": {
+    "canonical": "Victor Hugo"
+  },
+  "aliases": [],
+  "author_dates": "1802-1885",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.hugo-burgraves",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/hugo-burgraves.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/hugo-burgraves.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/hugo-burgraves.xml",
+      "size_bytes": 305984,
+      "checksum_sha256": "2796335de1f24156c331e2f98c8f1d66cec12ff6118a27f062718341f323779d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

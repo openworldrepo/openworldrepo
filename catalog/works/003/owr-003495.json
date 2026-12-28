@@ -1,0 +1,47 @@
+{
+  "id": "owr-003495",
+  "slug": "arthur-schnitzler-der-weg-ins-freie",
+  "title": {
+    "canonical": "Der Weg ins Freie",
+    "de": "Der Weg ins Freie"
+  },
+  "author": {
+    "canonical": "Arthur Schnitzler"
+  },
+  "aliases": [],
+  "author_dates": "1862-1931",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU094",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU094.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "S. Fischer Verlag",
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU094.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU094.xml",
+      "size_bytes": 938931,
+      "checksum_sha256": "89484784bf31ccf42311b5af08dc0d7362255376438af545cf4619aacc1fa300",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Fischer Verlag, Frankfurt a.M., 1961"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003698",
+  "slug": "cecile-de-valgand-blondine-roman-nouveau",
+  "title": {
+    "canonical": "Blondine, roman nouveau",
+    "fr": "Blondine, roman nouveau"
+  },
+  "author": {
+    "canonical": "Cécile de Valgand"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA07301_Valgand",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07301_Valgand.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Charpentier",
+      "publication_year": "1853",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA07301_Valgand.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA07301_Valgand.xml",
+      "size_bytes": 314563,
+      "checksum_sha256": "13297f3aecf50ee4527c0ed6d1e5f798cf0e926342b0dc8589ea89d8ec9dc724",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Charpentier, Paris, 1853"
+    }
+  ]
+}

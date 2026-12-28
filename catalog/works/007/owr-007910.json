@@ -1,0 +1,50 @@
+{
+  "id": "owr-007910",
+  "slug": "alexander-pushkin-boris-godunov",
+  "title": {
+    "canonical": "Boris Godunov",
+    "ru": "Борис Годунов",
+    "en": "Boris Godunov",
+    "tr": "Boris Godunov"
+  },
+  "author": {
+    "canonical": "Alexander Pushkin",
+    "ru": "Александр Сергеевич Пушкин",
+    "tr": "Aleksandr Puşkin"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.pushkin-boris-godunov",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-boris-godunov.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/pushkin-boris-godunov.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-boris-godunov.xml",
+      "size_bytes": 216442,
+      "checksum_sha256": "2abd24e32c212d9ab104dce8c12cad5f0924df05a614dbdf4ca59e472b3e6939",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

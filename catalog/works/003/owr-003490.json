@@ -1,0 +1,47 @@
+{
+  "id": "owr-003490",
+  "slug": "bruno-wille-die-abendburg",
+  "title": {
+    "canonical": "Die Abendburg",
+    "de": "Die Abendburg"
+  },
+  "author": {
+    "canonical": "Bruno Wille"
+  },
+  "aliases": [],
+  "author_dates": "1860-1928",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU089",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU089.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Eugen Diederichs",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU089.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU089.xml",
+      "size_bytes": 1190695,
+      "checksum_sha256": "af30718bbfd9ebba6f9716906d94956fd63220f990b6c26fb98000a05fb2dfc6",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Eugen Diederichs, Jena, 1909"
+    }
+  ]
+}

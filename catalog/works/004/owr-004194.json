@@ -1,0 +1,47 @@
+{
+  "id": "owr-004194",
+  "slug": "e-lovinescu-lulu-roman",
+  "title": {
+    "canonical": "Lulù. Roman",
+    "ro": "Lulù. Roman"
+  },
+  "author": {
+    "canonical": "E. Lovinescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM065",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM065.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Librăriei Alcalay and Co.",
+      "publication_year": "1920",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM065.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM065.xml",
+      "size_bytes": 189882,
+      "checksum_sha256": "70b6554b2cd4d5a8ffad084032a1dce72c800c0d9e6f264a049ceab0df00e1a2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Librăriei Alcalay and Co., București, 1920"
+    }
+  ]
+}

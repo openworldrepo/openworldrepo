@@ -1,0 +1,51 @@
+{
+  "id": "owr-007918",
+  "slug": "mikhail-saltykov-shchedrin-pazukhin-s-death",
+  "title": {
+    "canonical": "Pazukhin's Death",
+    "ru": "Смерть Пазухина",
+    "en": "Pazukhin's Death"
+  },
+  "author": {
+    "canonical": "Mikhail Saltykov-Shchedrin",
+    "ru": "Михаил Евграфович Салтыков-Щедрин"
+  },
+  "aliases": [
+    "Smert Pazukhina"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.saltykov-shchedrin-smert-pazuhina",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/saltykov-shchedrin-smert-pazuhina.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/saltykov-shchedrin-smert-pazuhina.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/saltykov-shchedrin-smert-pazuhina.xml",
+      "size_bytes": 330821,
+      "checksum_sha256": "3431cd297df75e11cdb86b50dbe25df6e947ea9628da19ef4a7665b1da1d934a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Салтыков-Щедрин М.Е. Смерть Пазухина // М.Е. Салтыков-Щедрин. Собрание сочинений в 20 томах. М.: Художественная литература, 1965. Т. 4. С. 64—127."
+    }
+  ]
+}

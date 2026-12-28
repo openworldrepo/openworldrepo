@@ -1,0 +1,46 @@
+{
+  "id": "owr-005336",
+  "slug": "evariste-carrance-la-prostituee",
+  "title": {
+    "canonical": "La Prostituée",
+    "fr": "La Prostituée"
+  },
+  "author": {
+    "canonical": "Évariste Carrance"
+  },
+  "aliases": [],
+  "author_dates": "1840-1916",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.carrance-la-prostituee",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carrance-la-prostituee.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/carrance-la-prostituee.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/carrance-la-prostituee.xml",
+      "size_bytes": 8835,
+      "checksum_sha256": "f73525d12d8cb199c63dd6e1eb1b9ad94ddf4fe0a23e3631bc64aedc905e3bf7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

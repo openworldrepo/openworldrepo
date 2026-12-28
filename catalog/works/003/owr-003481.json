@@ -1,0 +1,47 @@
+{
+  "id": "owr-003481",
+  "slug": "eduard-von-keyserling-dumala",
+  "title": {
+    "canonical": "Dumala",
+    "de": "Dumala"
+  },
+  "author": {
+    "canonical": "Eduard von Keyserling"
+  },
+  "aliases": [],
+  "author_dates": "1855-1918",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU080",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU080.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "S. Fischer",
+      "publication_year": "1922",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU080.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU080.xml",
+      "size_bytes": 250133,
+      "checksum_sha256": "98e95997b4924ecddf2d7b6e4131f9797cb961a90da59242b62599c76330ef84",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "S. Fischer, Berlin, 1922"
+    }
+  ]
+}

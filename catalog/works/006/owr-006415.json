@@ -1,0 +1,46 @@
+{
+  "id": "owr-006415",
+  "slug": "alexis-piron-la-nouvelle-messaline",
+  "title": {
+    "canonical": "La Nouvelle Messaline",
+    "fr": "La Nouvelle Messaline"
+  },
+  "author": {
+    "canonical": "Alexis Piron"
+  },
+  "aliases": [],
+  "author_dates": "1689-1773",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.piron-nouvelle-messaline",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/piron-nouvelle-messaline.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/piron-nouvelle-messaline.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/piron-nouvelle-messaline.xml",
+      "size_bytes": 50228,
+      "checksum_sha256": "4bbd7038952862ec530f0052cad15b9a0694e7afdcdf342cb9eb6927c0d30168",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

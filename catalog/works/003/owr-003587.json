@@ -1,0 +1,46 @@
+{
+  "id": "owr-003587",
+  "slug": "herbert-george-wells-tono-bungay",
+  "title": {
+    "canonical": "Tono-bungay"
+  },
+  "author": {
+    "canonical": "Herbert George Wells"
+  },
+  "aliases": [],
+  "author_dates": "1866-1946",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "en",
+  "languages": [
+    "en"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ENG19090_Wells",
+      "upstream_version": "3db3b67",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-eng/blob/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19090_Wells.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "en",
+      "editor": null,
+      "publisher": "Macmillan and Co",
+      "publication_year": "1909",
+      "volumes": null,
+      "path": "text/eltec/eng/ENG19090_Wells.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-eng/3db3b6738a836f0e1b276b6c9703e42f4297f978/level1/ENG19090_Wells.xml",
+      "size_bytes": 830541,
+      "checksum_sha256": "a1c0b2378fbcb2e68b45c908a4245b443b347700e18c7150b87e2b5e09ce7e8c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Macmillan and Co, 1909"
+    }
+  ]
+}

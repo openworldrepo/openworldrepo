@@ -1,0 +1,51 @@
+{
+  "id": "owr-003192",
+  "slug": "mena-of-pshati-life-of-isaac-of-alexandria",
+  "title": {
+    "canonical": "Life of Isaac of Alexandria",
+    "en": "Life of Isaac of Alexandria"
+  },
+  "author": {
+    "canonical": "Mena of Pshati"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.life.isaac",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic-life-isaac/bohairic.life.isaac_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.life.isaac",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic-life-isaac/bohairic.life.isaac_TEI",
+      "size_bytes": 983634,
+      "checksum_sha256": "4bd8ac7b8d818f6e4ad501c963f94ca5f626ff136fd593e6f739eaaaa4fcd579",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "bohairic.life.isaac01.xml",
+        "bohairic.life.isaac02.xml",
+        "bohairic.life.isaac03.xml"
+      ]
+    }
+  ]
+}

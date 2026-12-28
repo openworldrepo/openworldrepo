@@ -1,0 +1,46 @@
+{
+  "id": "owr-006647",
+  "slug": "george-sand-moliere",
+  "title": {
+    "canonical": "Molière",
+    "fr": "Molière"
+  },
+  "author": {
+    "canonical": "George Sand"
+  },
+  "aliases": [],
+  "author_dates": "1804-1876",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sand-moliere",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sand-moliere.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sand-moliere.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sand-moliere.xml",
+      "size_bytes": 403915,
+      "checksum_sha256": "53121a9b9ec354ce065cab4b7d36df87976dc2df6c9a2d18e9ed4a854d2313ef",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

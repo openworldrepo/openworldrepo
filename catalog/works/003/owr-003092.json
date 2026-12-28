@@ -1,0 +1,50 @@
+{
+  "id": "owr-003092",
+  "slug": "old-testament-book-of-samuel-2-ethiopic-book-of-kings-2",
+  "title": {
+    "canonical": "Book of Samuel 2 = (Ethiopic) Book of Kings 2",
+    "en": "Book of Samuel 2 = (Ethiopic) Book of Kings 2",
+    "gez": "ነገሥት፡ ዳግማዊ"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [
+    "Nagaśt dāgǝmāwi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "gez",
+  "languages": [
+    "gez"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "betamasaheft",
+      "role": "primary",
+      "upstream_id": "LIT2698Sam",
+      "upstream_version": "9e0507e",
+      "upstream_url": "https://github.com/BetaMasaheft/Works/blob/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2698Sam.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gez",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/betamasaheft/LIT2698Sam.xml",
+      "external_url": "https://raw.githubusercontent.com/BetaMasaheft/Works/9e0507ee0a62e79478bd726fbe68eb6499a6bfef/2001-3000/LIT2698Sam.xml",
+      "size_bytes": 287074,
+      "checksum_sha256": "edd12d83440bba67b9babc7ae6ce8022c927630964c94baf1100308028f180cc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

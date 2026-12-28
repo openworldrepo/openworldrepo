@@ -1,0 +1,49 @@
+{
+  "id": "owr-002893",
+  "slug": "joshua-the-stylite-chronicle-of-ps-joshua-the-stylite",
+  "title": {
+    "canonical": "Chronicle of Ps.-Joshua the Stylite",
+    "en": "Chronicle of Ps.-Joshua the Stylite",
+    "syr": "ܡܟܬܒܢܘܬܐ ܕܬܫܥܝܬܐ ܕܙܒܢܐ ܕܐܘܠܨܢܐ ܕܗܘ̣ܐ ܒܐܘܪܗܝ ܘܒܐܡܕ ܘܒܟܠܗ̇ ܒܝܬ ܢܗܪܝܢ",
+    "tr": "Stilit Yeşu Vakayinamesi"
+  },
+  "author": {
+    "canonical": "Joshua the Stylite"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-485",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/485.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "William Wright",
+      "publisher": "University Press",
+      "publication_year": "1882",
+      "volumes": null,
+      "path": "text/syriac/485.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/485.xml",
+      "size_bytes": 210991,
+      "checksum_sha256": "eed893a345779ea57a3608a574f63c7870446cf173ffadc447c06ca7467e0fbc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The Chronicle of Joshua the Stylite, composed in Syriac A.D. 507"
+    }
+  ]
+}

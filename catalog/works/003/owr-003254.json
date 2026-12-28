@@ -1,0 +1,70 @@
+{
+  "id": "owr-003254",
+  "slug": "new-testament-john-bohairic",
+  "title": {
+    "canonical": "John (Bohairic)",
+    "en": "John (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.04-john",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/04-john",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 1654610,
+      "checksum_sha256": "1e02b156ff339657ec4a6fcd150a51cd454daa3742c55c9f5a5f4c7d74888816",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "04_John_01.xml",
+        "04_John_02.xml",
+        "04_John_03.xml",
+        "04_John_04.xml",
+        "04_John_05.xml",
+        "04_John_06.xml",
+        "04_John_07.xml",
+        "04_John_08.xml",
+        "04_John_09.xml",
+        "04_John_10.xml",
+        "04_John_11.xml",
+        "04_John_12.xml",
+        "04_John_13.xml",
+        "04_John_14.xml",
+        "04_John_15.xml",
+        "04_John_16.xml",
+        "04_John_17.xml",
+        "04_John_18.xml",
+        "04_John_19.xml",
+        "04_John_20.xml",
+        "04_John_21.xml"
+      ]
+    }
+  ]
+}

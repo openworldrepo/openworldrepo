@@ -1,0 +1,47 @@
+{
+  "id": "owr-007231",
+  "slug": "benedikt-josef-von-koller-der-zauberstein",
+  "title": {
+    "canonical": "Der Zauberstein",
+    "de": "Der Zauberstein"
+  },
+  "author": {
+    "canonical": "Benedikt Josef von Koller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.koller-der-zauberstein",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koller-der-zauberstein.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/koller-der-zauberstein.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koller-der-zauberstein.xml",
+      "size_bytes": 80328,
+      "checksum_sha256": "7e22a7bf4bb1b0e0332437c74b3033e6caa7bafe2a804f4f5b204c01752a1611",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "J. Koller: Der Zauberstein. Eine Posse in einem Aufzuge. Vierte Fortsetzung der beiden Billets. In: Dramatische Beiträge. Osnabrück: Blothe 1804, S. 249–298."
+    }
+  ]
+}

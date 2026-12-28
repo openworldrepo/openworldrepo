@@ -1,0 +1,46 @@
+{
+  "id": "owr-005350",
+  "slug": "michel-paul-guy-de-chabanon-le-faux-noble",
+  "title": {
+    "canonical": "Le Faux Noble",
+    "fr": "Le Faux Noble"
+  },
+  "author": {
+    "canonical": "Michel Paul Guy de Chabanon"
+  },
+  "aliases": [],
+  "author_dates": "1730-1792",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.chabanon-faux-noble",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chabanon-faux-noble.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/chabanon-faux-noble.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chabanon-faux-noble.xml",
+      "size_bytes": 258957,
+      "checksum_sha256": "fee3481baba0c1d188ffff22613f0ee180fc3eaee36227bdc7c8557c8ae2fd53",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

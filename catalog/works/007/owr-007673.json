@@ -1,0 +1,47 @@
+{
+  "id": "owr-007673",
+  "slug": "toth-ede-a-falu-rossza",
+  "title": {
+    "canonical": "A falu rossza",
+    "hu": "A falu rossza"
+  },
+  "author": {
+    "canonical": "Tóth Ede"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.toth-a-falu-rossza",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/toth-a-falu-rossza.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/toth-a-falu-rossza.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/toth-a-falu-rossza.xml",
+      "size_bytes": 295241,
+      "checksum_sha256": "efb005a22f2fd06acbc8a89b369b0e00f5933d2258504f480ec77c4d31822aeb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A falu rossza Tóth Ede Q1327111 1984 Budapest Szépirodalmi Könyvkiadó"
+    }
+  ]
+}

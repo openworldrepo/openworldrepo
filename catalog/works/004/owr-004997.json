@@ -1,0 +1,46 @@
+{
+  "id": "owr-004997",
+  "slug": "pierre-yves-barre-jean-baptiste-radet-candide-marie",
+  "title": {
+    "canonical": "Candide Marié",
+    "fr": "Candide Marié"
+  },
+  "author": {
+    "canonical": "Pierre-Yves Barré, Jean-Baptiste Radet"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.barre-radet-candide",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/barre-radet-candide.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/barre-radet-candide.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/barre-radet-candide.xml",
+      "size_bytes": 137181,
+      "checksum_sha256": "72b943f40d515f68e11873a53757aadaa7ba0ebfad0b4f016a7708c301873c6a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

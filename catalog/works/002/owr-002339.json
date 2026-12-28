@@ -1,0 +1,55 @@
+{
+  "id": "owr-002339",
+  "slug": "sun-tzu-the-art-of-war",
+  "title": {
+    "canonical": "The Art of War",
+    "en": "The Art of War",
+    "lzh": "孫子",
+    "tr": "Savaş Sanatı"
+  },
+  "author": {
+    "canonical": "Sun Tzu"
+  },
+  "aliases": [
+    "Sunzi Bingfa"
+  ],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0003",
+      "upstream_version": "8a2b8f6",
+      "upstream_url": "https://github.com/kanripo/KR3b0003/tree/8a2b8f6a2442ff69976dfd48b1610cbcba7a746b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3b0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0003/8a2b8f6a2442ff69976dfd48b1610cbcba7a746b",
+      "size_bytes": 25943,
+      "checksum_sha256": "164d52330c0a50fae0709d43cc9747ec89bd04bbcf4090ac1710571fb347369e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0003_000.txt",
+        "KR3b0003_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

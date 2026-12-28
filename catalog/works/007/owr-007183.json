@@ -1,0 +1,47 @@
+{
+  "id": "owr-007183",
+  "slug": "august-wilhelm-iffland-die-jager",
+  "title": {
+    "canonical": "Die Jäger",
+    "de": "Die Jäger"
+  },
+  "author": {
+    "canonical": "August Wilhelm Iffland"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.iffland-die-jaeger",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/iffland-die-jaeger.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/iffland-die-jaeger.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/iffland-die-jaeger.xml",
+      "size_bytes": 375585,
+      "checksum_sha256": "c4d892f9ff858867e1212d70079fb8ff7d1c14edd7d6c84aab43c84b373a0444",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August Wilhelm Iffland: Die Jäger. Herausgegeben von Jürg Mathes, Stuttgart: Philipp Reclam Jun., 1976."
+    }
+  ]
+}

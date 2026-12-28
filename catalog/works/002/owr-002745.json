@@ -1,0 +1,49 @@
+{
+  "id": "owr-002745",
+  "slug": "anonymous-the-apocryphal-acts-of-the-apostles-an-account-of-the-decease-of-saint",
+  "title": {
+    "canonical": "The Apocryphal Acts of the Apostles: An Account of the Decease of Saint John, Apostle and Evangelist",
+    "en": "The Apocryphal Acts of the Apostles: An Account of the Decease of Saint John, Apostle and Evangelist",
+    "syr": "ܫܪܒܐ ܕܥܠ ܥܘܢܕܢܗ ܕܩܕܝܫܐ ܝܘܚܢܢ ܫܠܝܚܐ ܘܐܢܓܠܝܣܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "biography",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-333",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/333.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "Williams and Norgate",
+      "publication_year": "1871",
+      "volumes": null,
+      "path": "text/syriac/333.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/333.xml",
+      "size_bytes": 19943,
+      "checksum_sha256": "84dbb20e2558ad1792da3c033b693deae5416f65bdb96965fb50bb43f6c99315",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Apocryphal Acts of the Apostles"
+    }
+  ]
+}

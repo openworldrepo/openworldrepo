@@ -1,0 +1,49 @@
+{
+  "id": "owr-007932",
+  "slug": "alexander-sumarokov-khorev",
+  "title": {
+    "canonical": "Khorev",
+    "ru": "Хорев",
+    "en": "Khorev"
+  },
+  "author": {
+    "canonical": "Alexander Sumarokov",
+    "ru": "Александр Петрович Сумароков"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sumarokov-horev",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-horev.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sumarokov-horev.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-horev.xml",
+      "size_bytes": 138663,
+      "checksum_sha256": "e48fc33dd9f8d755d297e3d4fe7a8827c79ff21730f9860fcdc1567395e88aeb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А.П.Сумароков. Избранные произведения. Л.: Советский писатель, 1957. С. 317—364."
+    }
+  ]
+}

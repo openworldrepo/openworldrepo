@@ -1,0 +1,65 @@
+{
+  "id": "owr-002280",
+  "slug": "confucius-analects",
+  "title": {
+    "canonical": "Analects",
+    "en": "Analects",
+    "lzh": "論語",
+    "tr": "Konuşmalar"
+  },
+  "author": {
+    "canonical": "Confucius",
+    "tr": "Konfüçyüs"
+  },
+  "aliases": [
+    "Lunyu"
+  ],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0005",
+      "upstream_version": "4dfc45f",
+      "upstream_url": "https://github.com/kanripo/KR1h0005/tree/4dfc45fa515cd81a9e355ae0056ec22f1beaf70b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR1h0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0005/4dfc45fa515cd81a9e355ae0056ec22f1beaf70b",
+      "size_bytes": 141089,
+      "checksum_sha256": "513b1d161b4981a601ba4faaec53ddd2fef800653b93aeaea6a063d73a50ec77",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0005_000.txt",
+        "KR1h0005_001.txt",
+        "KR1h0005_002.txt",
+        "KR1h0005_003.txt",
+        "KR1h0005_004.txt",
+        "KR1h0005_005.txt",
+        "KR1h0005_006.txt",
+        "KR1h0005_007.txt",
+        "KR1h0005_008.txt",
+        "KR1h0005_009.txt",
+        "KR1h0005_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

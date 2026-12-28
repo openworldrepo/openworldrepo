@@ -1,0 +1,47 @@
+{
+  "id": "owr-003627",
+  "slug": "zenaide-fleuriot-alberte",
+  "title": {
+    "canonical": "Alberte",
+    "fr": "Alberte"
+  },
+  "author": {
+    "canonical": "Zénaïde Fleuriot"
+  },
+  "aliases": [],
+  "author_dates": "1829-1890",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA01403_Fleuriot",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01403_Fleuriot.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "V. Lecoffre",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA01403_Fleuriot.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01403_Fleuriot.xml",
+      "size_bytes": 425317,
+      "checksum_sha256": "f016ea9a83fe000a49cda9790683d937c5e2317674ee1142d16e3b43cf45bf03",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "V. Lecoffre, Paris, 1881"
+    }
+  ]
+}

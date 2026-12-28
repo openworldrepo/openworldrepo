@@ -1,0 +1,56 @@
+{
+  "id": "owr-002397",
+  "slug": "zhong-rong-gradings-of-poets",
+  "title": {
+    "canonical": "Gradings of Poets",
+    "en": "Gradings of Poets",
+    "lzh": "詩品"
+  },
+  "author": {
+    "canonical": "Zhong Rong"
+  },
+  "aliases": [
+    "Shipin"
+  ],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0003",
+      "upstream_version": "b88bdde",
+      "upstream_url": "https://github.com/kanripo/KR4i0003/tree/b88bdde215948cc0c1d7933bf4d1ddbb5876267a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR4i0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0003/b88bdde215948cc0c1d7933bf4d1ddbb5876267a",
+      "size_bytes": 23618,
+      "checksum_sha256": "ab31600d05c8d5b4603d02ca734c6cd9a89a960d18642ba9b661bb304ed72d9d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0003_000.txt",
+        "KR4i0003_001.txt",
+        "KR4i0003_002.txt",
+        "KR4i0003_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

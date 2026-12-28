@@ -1,0 +1,47 @@
+{
+  "id": "owr-004681",
+  "slug": "pedro-calderon-de-la-barca-argenis-y-poliarco",
+  "title": {
+    "canonical": "Argenis y Poliarco",
+    "es": "Argenis y Poliarco"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.argenis-y-poliarco",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/argenis-y-poliarco.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/argenis-y-poliarco.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/argenis-y-poliarco.xml",
+      "size_bytes": 242585,
+      "checksum_sha256": "a5a4e4c8f76d01b4d6aa8f42446746a3c1cb7d6691cf4946c6e2e70ed34b1b13",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Pedro Calderón de la Barca, Argenis y Poliarco. Edición crítica de Alicia Vara López. Biblioteca Áurea Hispánica. Dirección de Ignacio Arellano. Universidad de Navarra / Iberoamericana / Vervuert, 2015. 95. Comedias completas de Calderón 12. https://doi.org/10.31819/9783954872459"
+    }
+  ]
+}

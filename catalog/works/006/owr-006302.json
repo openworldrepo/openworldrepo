@@ -1,0 +1,46 @@
+{
+  "id": "owr-006302",
+  "slug": "charles-monselet-les-deux-dumas",
+  "title": {
+    "canonical": "Les Deux Dumas",
+    "fr": "Les Deux Dumas"
+  },
+  "author": {
+    "canonical": "Charles Monselet"
+  },
+  "aliases": [],
+  "author_dates": "1825-1888",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.monselet-deux-dumas",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/monselet-deux-dumas.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/monselet-deux-dumas.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/monselet-deux-dumas.xml",
+      "size_bytes": 52247,
+      "checksum_sha256": "ebcd2ea86d936eb4c90b45c96b1b80461cfa38ce9226d22dd41dc13698f1d5ac",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005108",
+  "slug": "tristan-bernard-les-plaisirs-du-dimanche-comedie",
+  "title": {
+    "canonical": "Les Plaisirs du Dimanche, Comédie",
+    "fr": "Les Plaisirs du Dimanche, Comédie"
+  },
+  "author": {
+    "canonical": "Tristan Bernard"
+  },
+  "aliases": [],
+  "author_dates": "1866-1947",
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.bernardt-plaisirs-du-dimanche",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-plaisirs-du-dimanche.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/bernardt-plaisirs-du-dimanche.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/bernardt-plaisirs-du-dimanche.xml",
+      "size_bytes": 71759,
+      "checksum_sha256": "35a50f29ea16dc427a01d9296c1b30653b6b1fc7ad271e9ffafe1ed1241dd1b7",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

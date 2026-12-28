@@ -1,0 +1,46 @@
+{
+  "id": "owr-005635",
+  "slug": "jean-donneau-de-vise-les-amours-du-soleil",
+  "title": {
+    "canonical": "Les Amours du Soleil",
+    "fr": "Les Amours du Soleil"
+  },
+  "author": {
+    "canonical": "Jean Donneau de Visé"
+  },
+  "aliases": [],
+  "author_dates": "1638-1710",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.donneau-de-vise-amours-du-soleil",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/donneau-de-vise-amours-du-soleil.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/donneau-de-vise-amours-du-soleil.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/donneau-de-vise-amours-du-soleil.xml",
+      "size_bytes": 294839,
+      "checksum_sha256": "82db13748f74a50d7401ffbe961e9d3d601910686e1ec8d9fce4f0e784bf8a4f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

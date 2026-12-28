@@ -1,0 +1,47 @@
+{
+  "id": "owr-003712",
+  "slug": "kemeny-zsigmond-szerelem-es-hiusag",
+  "title": {
+    "canonical": "Szerelem és hiúság",
+    "hu": "Szerelem és hiúság"
+  },
+  "author": {
+    "canonical": "Kemény Zsigmond"
+  },
+  "aliases": [],
+  "author_dates": "1814-1875",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU00731",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00731.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Interpopulart",
+      "publication_year": "1995",
+      "volumes": null,
+      "path": "text/eltec/hun/HU00731.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU00731.xml",
+      "size_bytes": 216918,
+      "checksum_sha256": "e9fefe865af483936aff95e2896c043f0cfd8b5d97ece806bdd8cfc654505a3f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Interpopulart, Szentendre, 1995"
+    }
+  ]
+}

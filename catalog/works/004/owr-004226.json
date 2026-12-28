@@ -1,0 +1,47 @@
+{
+  "id": "owr-004226",
+  "slug": "pantazi-ghica-un-boem-roman",
+  "title": {
+    "canonical": "Un boem român",
+    "ro": "Un boem român"
+  },
+  "author": {
+    "canonical": "Pantazi Ghica"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM097",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM097.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Typographia jurnaluluĭ Naționalul, Otelul Bossel, Nr. 18.",
+      "publication_year": "1860",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM097.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM097.xml",
+      "size_bytes": 569028,
+      "checksum_sha256": "7d2e8a00ed7f1921cf6d6ee989445f728076049f233b704e89891b8a44b9d2e3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Typographia jurnaluluĭ Naționalul, Otelul Bossel, Nr. 18., Bucharest, 1860"
+    }
+  ]
+}

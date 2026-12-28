@@ -1,0 +1,52 @@
+{
+  "id": "owr-007876",
+  "slug": "alexander-ostrovsky-an-unexpected-event",
+  "title": {
+    "canonical": "An Unexpected Event",
+    "ru": "Неожиданный случай",
+    "en": "An Unexpected Event"
+  },
+  "author": {
+    "canonical": "Alexander Ostrovsky",
+    "ru": "Александр Николаевич Островский",
+    "tr": "Aleksandr Ostrovski"
+  },
+  "aliases": [
+    "Neozhidannyy sluchay"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.ostrovsky-neozhidannyj-sluchaj",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-neozhidannyj-sluchaj.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/ostrovsky-neozhidannyj-sluchaj.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/ostrovsky-neozhidannyj-sluchaj.xml",
+      "size_bytes": 120461,
+      "checksum_sha256": "0996495e5d9ae2948f80755be903cb56facb15f24133fdacd4b038cae0680bb7",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А. Н. Островский. Полное собрание сочинений. Том I Пьесы 1847-1854 М., ГИХЛ, 1949 (lib.ru)"
+    }
+  ]
+}

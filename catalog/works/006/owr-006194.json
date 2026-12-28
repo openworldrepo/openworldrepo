@@ -1,0 +1,46 @@
+{
+  "id": "owr-006194",
+  "slug": "louis-sebastien-mercier-les-tombeaux-de-verone",
+  "title": {
+    "canonical": "Les Tombeaux de Vérone.",
+    "fr": "Les Tombeaux de Vérone."
+  },
+  "author": {
+    "canonical": "Louis-Sébastien Mercier"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.mercier-tombeaux-de-verone",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mercier-tombeaux-de-verone.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/mercier-tombeaux-de-verone.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/mercier-tombeaux-de-verone.xml",
+      "size_bytes": 211765,
+      "checksum_sha256": "70af45d48a71f09583b708b82d86f256ddcd39997f371247446c9b221ca7ecc2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

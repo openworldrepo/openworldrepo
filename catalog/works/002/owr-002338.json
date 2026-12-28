@@ -1,0 +1,59 @@
+{
+  "id": "owr-002338",
+  "slug": "lu-wang-six-secret-teachings",
+  "title": {
+    "canonical": "Six Secret Teachings",
+    "en": "Six Secret Teachings",
+    "lzh": "六韜"
+  },
+  "author": {
+    "canonical": "Lü Wang"
+  },
+  "aliases": [
+    "Liutao"
+  ],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0002",
+      "upstream_version": "5807edc",
+      "upstream_url": "https://github.com/kanripo/KR3b0002/tree/5807edc3a66667057ce3693fdefc78c05ca557fc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3b0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0002/5807edc3a66667057ce3693fdefc78c05ca557fc",
+      "size_bytes": 59972,
+      "checksum_sha256": "ad3d1a2b13aed38255dff376cc0280f8307360946a0a8eedc43e6a127a0eb4b4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0002_000.txt",
+        "KR3b0002_001.txt",
+        "KR3b0002_002.txt",
+        "KR3b0002_003.txt",
+        "KR3b0002_004.txt",
+        "KR3b0002_005.txt",
+        "KR3b0002_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

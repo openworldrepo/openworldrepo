@@ -1,0 +1,47 @@
+{
+  "id": "owr-003605",
+  "slug": "gustave-aimard-les-trappeurs-de-l-arkansas",
+  "title": {
+    "canonical": "Les Trappeurs de l'Arkansas",
+    "fr": "Les Trappeurs de l'Arkansas"
+  },
+  "author": {
+    "canonical": "Gustave Aimard"
+  },
+  "aliases": [],
+  "author_dates": "1818-1883",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA00301_Aimard",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00301_Aimard.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Amyot",
+      "publication_year": "1858",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA00301_Aimard.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA00301_Aimard.xml",
+      "size_bytes": 606271,
+      "checksum_sha256": "6d9d913ed1b03f998cc0b576b4cc05e952de1ca1de33b520eb1a8584166dd40b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Amyot, Paris, 1858"
+    }
+  ]
+}

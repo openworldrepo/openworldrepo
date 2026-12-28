@@ -1,0 +1,47 @@
+{
+  "id": "owr-003418",
+  "slug": "adalbert-stifter-die-narrenburg",
+  "title": {
+    "canonical": "Die Narrenburg",
+    "de": "Die Narrenburg"
+  },
+  "author": {
+    "canonical": "Adalbert Stifter"
+  },
+  "aliases": [],
+  "author_dates": "1805-1868",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU017",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU017.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Insel",
+      "publication_year": "1959",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU017.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU017.xml",
+      "size_bytes": 271125,
+      "checksum_sha256": "b892ef1047cea0bed9c5426a02334dccf6c4be55aa09a8563cad04e85a5f764a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Insel, Wiesbaden, 1959"
+    }
+  ]
+}

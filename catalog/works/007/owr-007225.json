@@ -1,0 +1,47 @@
+{
+  "id": "owr-007225",
+  "slug": "friedrich-gottlieb-klopstock-hermanns-schlacht",
+  "title": {
+    "canonical": "Hermanns Schlacht",
+    "de": "Hermanns Schlacht"
+  },
+  "author": {
+    "canonical": "Friedrich Gottlieb Klopstock"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.klopstock-hermanns-schlacht",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klopstock-hermanns-schlacht.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/klopstock-hermanns-schlacht.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/klopstock-hermanns-schlacht.xml",
+      "size_bytes": 259396,
+      "checksum_sha256": "df252e225266fd1ccc2fa8689377c9fa01b313a807e61a89b2f73315246060ab",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Gottlieb Klopstock: Sämmtliche Werke. Leipzig: Verlag von Georg Joachim Göschen, 1844."
+    }
+  ]
+}

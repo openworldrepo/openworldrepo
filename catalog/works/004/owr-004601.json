@@ -1,0 +1,48 @@
+{
+  "id": "owr-004601",
+  "slug": "oleksa-storozhenko-marko-proklyatyi-poema",
+  "title": {
+    "canonical": "Marko Proklyatyi. Poema",
+    "uk": "Марко Проклятий. Поема"
+  },
+  "author": {
+    "canonical": "Oleksa Storozhenko",
+    "uk": "Олекса Стороженко"
+  },
+  "aliases": [],
+  "author_dates": "1806-1874",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "uk",
+  "languages": [
+    "uk"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "UKR18791_StorozhenkoMarkoProkliatyi",
+      "upstream_version": "a8c3d71",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ukr/blob/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18791_StorozhenkoMarkoProkliatyi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "uk",
+      "editor": null,
+      "publisher": "Л. Нітче",
+      "publication_year": "1879",
+      "volumes": null,
+      "path": "text/eltec/ukr/UKR18791_StorozhenkoMarkoProkliatyi.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ukr/a8c3d71301cdba767e33551ff0099da1dc51681a/level1/UKR18791_StorozhenkoMarkoProkliatyi.xml",
+      "size_bytes": 331488,
+      "checksum_sha256": "0e96877b3c9de7d457344b9c165e74dba5c8b60948415e6f7a4ce03ed7a53f9c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Л. Нітче, Одеса, 1879"
+    }
+  ]
+}

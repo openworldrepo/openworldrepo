@@ -1,0 +1,47 @@
+{
+  "id": "owr-007207",
+  "slug": "heinrich-von-kleist-die-familie-schroffenstein",
+  "title": {
+    "canonical": "Die Familie Schroffenstein",
+    "de": "Die Familie Schroffenstein"
+  },
+  "author": {
+    "canonical": "Heinrich von Kleist"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kleist-die-familie-schroffenstein",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-die-familie-schroffenstein.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kleist-die-familie-schroffenstein.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kleist-die-familie-schroffenstein.xml",
+      "size_bytes": 364348,
+      "checksum_sha256": "9eb76c134157f3530e004b86d9fdcb9b787db46e3218de4fb92123b6114d0bc4",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Heinrich von Kleist: Die Familie Schroffenstein. Ein Trauerspiel in fünf Aufzügen. In: Werke und Briefe in vier Bänden. Herausgegeben von Siegfried Streller in Zusammenarbeit mit Peter Goldammer und Wolfgang Barthel, Anita Golz, Rudolf Loch. Band 1. Berlin und Weimar: Aufbau-Verlag 1978, S. 97–209."
+    }
+  ]
+}

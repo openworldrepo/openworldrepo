@@ -1,0 +1,46 @@
+{
+  "id": "owr-005414",
+  "slug": "pierre-corneille-l-illusion-comique",
+  "title": {
+    "canonical": "L'Illusion Comique",
+    "fr": "L'Illusion Comique"
+  },
+  "author": {
+    "canonical": "Pierre Corneille"
+  },
+  "aliases": [],
+  "author_dates": "1606-1684",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.corneillep-illusion-comique",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-illusion-comique.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/corneillep-illusion-comique.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/corneillep-illusion-comique.xml",
+      "size_bytes": 214403,
+      "checksum_sha256": "ccee81bd93b1cfbddbe191732c7dc82c9f713b18ac3a1490152d5f945e8d9bdf",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

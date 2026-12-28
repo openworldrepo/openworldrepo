@@ -1,0 +1,46 @@
+{
+  "id": "owr-005171",
+  "slug": "louis-de-boissy-la-vie-est-un-songe",
+  "title": {
+    "canonical": "La Vie Est un Songe",
+    "fr": "La Vie Est un Songe"
+  },
+  "author": {
+    "canonical": "Louis de Boissy"
+  },
+  "aliases": [],
+  "author_dates": "1694-1758",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.boissy-vie-est-un-songe",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boissy-vie-est-un-songe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/boissy-vie-est-un-songe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boissy-vie-est-un-songe.xml",
+      "size_bytes": 153218,
+      "checksum_sha256": "c1f4179daf8c154a5ddfef3c4dfc231c38137a300af8a07bf55a485855581c46",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

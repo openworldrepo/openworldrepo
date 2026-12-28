@@ -1,0 +1,47 @@
+{
+  "id": "owr-007681",
+  "slug": "giovanni-domenico-bregolini-pausania",
+  "title": {
+    "canonical": "Pausania",
+    "it": "Pausania"
+  },
+  "author": {
+    "canonical": "Giovanni Domenico Bregolini"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.bregolini-pausania",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/bregolini-pausania.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/bregolini-pausania.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/bregolini-pausania.xml",
+      "size_bytes": 209065,
+      "checksum_sha256": "ee5d19841df690d3e95d50229f7639d4e2e40150bb3b5fa9dd95570e4abb1776",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Bregolini, Giovanni Domenico: Pausania. Padova: Pasquati, 1679"
+    }
+  ]
+}

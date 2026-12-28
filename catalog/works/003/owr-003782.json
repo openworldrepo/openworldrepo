@@ -1,0 +1,47 @@
+{
+  "id": "owr-003782",
+  "slug": "kovacs-jozsef-egy-magyar-amazon",
+  "title": {
+    "canonical": "Egy magyar amazon",
+    "hu": "Egy magyar amazon"
+  },
+  "author": {
+    "canonical": "Kovács József"
+  },
+  "aliases": [],
+  "author_dates": "1832-1897",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16672",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16672.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Réthy Nyomda",
+      "publication_year": "1869",
+      "volumes": null,
+      "path": "text/eltec/hun/HU16672.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16672.xml",
+      "size_bytes": 194845,
+      "checksum_sha256": "4f809e24e565376697c877e0138a4bbacf36895252f4f79a2b643af13c8695ce",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Réthy Nyomda, Arad, 1869"
+    }
+  ]
+}

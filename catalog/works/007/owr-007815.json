@@ -1,0 +1,51 @@
+{
+  "id": "owr-007815",
+  "slug": "nikolai-khmelnitsky-social-occasion",
+  "title": {
+    "canonical": "Social Occasion",
+    "ru": "Светский случай",
+    "en": "Social Occasion"
+  },
+  "author": {
+    "canonical": "Nikolai Khmelnitsky",
+    "ru": "Николай Иванович Хмельницкий"
+  },
+  "aliases": [
+    "Svetskiy sluchay"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.khmelnitsky-svetskiy-sluchay",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-svetskiy-sluchay.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/khmelnitsky-svetskiy-sluchay.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-svetskiy-sluchay.xml",
+      "size_bytes": 106218,
+      "checksum_sha256": "ff0689892776abe168fe793cf150d04a51bdf8cc542030ea7a571d42c9778b2e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Стихотворная комедия конца XVIII - начала XI в. Вступительная статья, подготовка текста и примечания М. О. Янковского Серия \"Библиотека поэта\". Большая серия. Второе издание. М.-Л., \"Советский писатель\", 1964"
+    }
+  ]
+}

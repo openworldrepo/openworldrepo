@@ -1,0 +1,47 @@
+{
+  "id": "owr-003410",
+  "slug": "otto-ruppius-das-vermachtnis-des-pedlars",
+  "title": {
+    "canonical": "Das Vermächtnis des Pedlars",
+    "de": "Das Vermächtnis des Pedlars"
+  },
+  "author": {
+    "canonical": "Otto Ruppius"
+  },
+  "aliases": [],
+  "author_dates": "1819-1864",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU009",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU009.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Philipp Reclam jun.",
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/eltec/deu/DEU009.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU009.xml",
+      "size_bytes": 635536,
+      "checksum_sha256": "a6f8d088d88fde09b3a39e797b90ab356e5b45887b7eb80b19fbf6f04cbaa05d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Philipp Reclam jun., Leipzig"
+    }
+  ]
+}

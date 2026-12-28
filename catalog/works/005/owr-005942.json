@@ -1,0 +1,46 @@
+{
+  "id": "owr-005942",
+  "slug": "harny-de-guerville-la-sybille",
+  "title": {
+    "canonical": "La Sybille",
+    "fr": "La Sybille"
+  },
+  "author": {
+    "canonical": "Harny de Guerville"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.harny-sybille",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/harny-sybille.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/harny-sybille.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/harny-sybille.xml",
+      "size_bytes": 69580,
+      "checksum_sha256": "26f760a9a395d36e3c7d8fedbaa85f13cc0d9c2874efa861787c2b14a0e240d1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

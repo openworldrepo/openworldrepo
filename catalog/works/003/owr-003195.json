@@ -1,0 +1,52 @@
+{
+  "id": "owr-003195",
+  "slug": "anonymous-documentary-papyri",
+  "title": {
+    "canonical": "Documentary Papyri",
+    "en": "Documentary Papyri"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "doc.papyri",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/doc-papyri/doc.papyri_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/doc.papyri",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/doc-papyri/doc.papyri_TEI",
+      "size_bytes": 24477,
+      "checksum_sha256": "a085acd67ae4f520e0ce8100fa9ceaf6996f4a977c0c70c46ca6f82f9ee00ebd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "cpr.2.237.xml",
+        "cpr.4.16.xml",
+        "cpr.31.14.xml"
+      ]
+    }
+  ]
+}

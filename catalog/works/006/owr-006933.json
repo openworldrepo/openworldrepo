@@ -1,0 +1,47 @@
+{
+  "id": "owr-006933",
+  "slug": "hans-chlumberg-die-fuhrer",
+  "title": {
+    "canonical": "Die Führer",
+    "de": "Die Führer"
+  },
+  "author": {
+    "canonical": "Hans Chlumberg"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.chlumberg-die-fuehrer",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/chlumberg-die-fuehrer.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/chlumberg-die-fuehrer.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/chlumberg-die-fuehrer.xml",
+      "size_bytes": 313444,
+      "checksum_sha256": "ddeeb8d38de3ffd5c5b2034b86397bcd667a059e0f65fdfa55df2873423e0a2a",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hans Chlumberg: Die Führer. Wien und Leipzig: Verlag Karl Harbauer, 1919."
+    }
+  ]
+}

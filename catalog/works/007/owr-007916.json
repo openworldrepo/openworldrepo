@@ -1,0 +1,52 @@
+{
+  "id": "owr-007916",
+  "slug": "alexander-pushkin-scenes-from-knightly-times",
+  "title": {
+    "canonical": "Scenes from Knightly Times",
+    "ru": "Сцены из рыцарских времен",
+    "en": "Scenes from Knightly Times"
+  },
+  "author": {
+    "canonical": "Alexander Pushkin",
+    "ru": "Александр Сергеевич Пушкин",
+    "tr": "Aleksandr Puşkin"
+  },
+  "aliases": [
+    "Stseny iz rytsarskikh vremen"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.pushkin-stseny-iz-rytsarskih-vremen",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-stseny-iz-rytsarskih-vremen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/pushkin-stseny-iz-rytsarskih-vremen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/pushkin-stseny-iz-rytsarskih-vremen.xml",
+      "size_bytes": 65822,
+      "checksum_sha256": "da814a6fcf431b7a89aa51b391d621e21aa8a74321952372033a252ec353657b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "А.С. Пушкин. Собрание сочинений в 10 томах. Том 4. Государственное издательство художественной литературы. М. 1960."
+    }
+  ]
+}

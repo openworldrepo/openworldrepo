@@ -1,0 +1,47 @@
+{
+  "id": "owr-003625",
+  "slug": "zenaide-fleuriot-un-enfant-gate",
+  "title": {
+    "canonical": "Un enfant gâté",
+    "fr": "Un enfant gâté"
+  },
+  "author": {
+    "canonical": "Zénaïde Fleuriot"
+  },
+  "aliases": [],
+  "author_dates": "1829-1890",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA01401_Fleuriot",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01401_Fleuriot.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Hachette",
+      "publication_year": "1881",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA01401_Fleuriot.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA01401_Fleuriot.xml",
+      "size_bytes": 233238,
+      "checksum_sha256": "4668541e6db67a007ebd108ca8d6c55650454bbe6c57affdd0af2e828165d236",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hachette, Paris, 1881"
+    }
+  ]
+}

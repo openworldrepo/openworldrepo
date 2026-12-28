@@ -1,0 +1,53 @@
+{
+  "id": "owr-003227",
+  "slug": "old-testament-jonah-2",
+  "title": {
+    "canonical": "Jonah",
+    "en": "Jonah"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "sahidic.jonah",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/sahidic.jonah/sahidic.jonah_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/sahidic.jonah",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/sahidic.jonah/sahidic.jonah_TEI",
+      "size_bytes": 116700,
+      "checksum_sha256": "b222fca2545466b22a5926f7c654434f5b22757ad551352a1e3a95ae4c40a5f0",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "Jonah_01.xml",
+        "Jonah_02.xml",
+        "Jonah_03.xml",
+        "Jonah_04.xml"
+      ]
+    }
+  ]
+}

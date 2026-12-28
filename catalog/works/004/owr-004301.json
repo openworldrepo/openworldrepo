@@ -1,0 +1,47 @@
+{
+  "id": "owr-004301",
+  "slug": "josip-jurcic-deseti-brat",
+  "title": {
+    "canonical": "Deseti brat",
+    "sl": "Deseti brat"
+  },
+  "author": {
+    "canonical": "Josip Jurčič"
+  },
+  "aliases": [],
+  "author_dates": "1844-1881",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV10007",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10007.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1866",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV10007.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV10007.xml",
+      "size_bytes": 456345,
+      "checksum_sha256": "3cc1869605f2b723a32012a027ec3f4c02dc28dffa53242ebfef71f94ef35d5d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1866"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "owr-007800",
+  "slug": "maxim-gorky-vassa-zheleznova-the-mother",
+  "title": {
+    "canonical": "Vassa Zheleznova (The Mother)",
+    "ru": "Васса Железнова (Мать)",
+    "en": "Vassa Zheleznova (The Mother)"
+  },
+  "author": {
+    "canonical": "Maxim Gorky",
+    "ru": "Максим Горький",
+    "tr": "Maksim Gorki"
+  },
+  "aliases": [
+    "Vassa Zheleznova (Mat)"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gorky-vassa-zheleznova",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gorky-vassa-zheleznova.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gorky-vassa-zheleznova.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gorky-vassa-zheleznova.xml",
+      "size_bytes": 237919,
+      "checksum_sha256": "914bb8d9d55a46369cd69f5d08f6e2d45a2ba906913c89381f3f0639029e6331",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "\"Собрание сочинений в тридцати томах\": Государственное издательство художественной литературы; Москва; 1949. Том 12. Пьесы 1908-1915"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-003258",
+  "slug": "new-testament-ii-corinthians-bohairic",
+  "title": {
+    "canonical": "II Corinthians (Bohairic)",
+    "en": "II Corinthians (Bohairic)"
+  },
+  "author": {
+    "canonical": "New Testament",
+    "tr": "Yeni Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "bohairic.nt.08-ii-corinthians",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/bohairic.nt/08-ii-corinthians",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_TEI",
+      "size_bytes": 525367,
+      "checksum_sha256": "4908067e81cec09128e3fbd1c33a34d62df26ea1a6242799e9ceca0440970c7c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "08_II_Corinthians_01.xml",
+        "08_II_Corinthians_02.xml",
+        "08_II_Corinthians_03.xml",
+        "08_II_Corinthians_04.xml",
+        "08_II_Corinthians_05.xml",
+        "08_II_Corinthians_06.xml",
+        "08_II_Corinthians_07.xml",
+        "08_II_Corinthians_08.xml",
+        "08_II_Corinthians_09.xml",
+        "08_II_Corinthians_10.xml",
+        "08_II_Corinthians_11.xml",
+        "08_II_Corinthians_12.xml",
+        "08_II_Corinthians_13.xml"
+      ]
+    }
+  ]
+}

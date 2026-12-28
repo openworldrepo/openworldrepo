@@ -1,0 +1,47 @@
+{
+  "id": "owr-003786",
+  "slug": "teleki-sandorne-tabu-regeny",
+  "title": {
+    "canonical": "Tabu : Regény",
+    "hu": "Tabu : Regény"
+  },
+  "author": {
+    "canonical": "Teleki Sándorné"
+  },
+  "aliases": [],
+  "author_dates": "1864-1937",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU17606",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17606.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Athenaeum",
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/eltec/hun/HU17606.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU17606.xml",
+      "size_bytes": 527436,
+      "checksum_sha256": "26b0304a14824ba57763f9654285dd44651834106d6bb3b55612a543134ce860",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Athenaeum, Budapest, 1919"
+    }
+  ]
+}

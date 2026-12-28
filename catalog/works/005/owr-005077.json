@@ -1,0 +1,46 @@
+{
+  "id": "owr-005077",
+  "slug": "fernand-beissier-les-noces-de-polichinelle",
+  "title": {
+    "canonical": "Les Noces de Polichinelle",
+    "fr": "Les Noces de Polichinelle"
+  },
+  "author": {
+    "canonical": "Fernand Beissier"
+  },
+  "aliases": [],
+  "author_dates": "1858-1936",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.beissier-les-noces-de-guignol",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/beissier-les-noces-de-guignol.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/beissier-les-noces-de-guignol.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/beissier-les-noces-de-guignol.xml",
+      "size_bytes": 66503,
+      "checksum_sha256": "975b5babd7a2f23ede7dd8b452175ee56336aafa0e658436c078e836a810d9ca",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

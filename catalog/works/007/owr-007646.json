@@ -1,0 +1,47 @@
+{
+  "id": "owr-007646",
+  "slug": "jokai-mor-dozsa-gyorgy",
+  "title": {
+    "canonical": "Dózsa György",
+    "hu": "Dózsa György"
+  },
+  "author": {
+    "canonical": "Jókai Mór"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.jokai-dozsa-gyorgy",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-dozsa-gyorgy.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/jokai-dozsa-gyorgy.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/jokai-dozsa-gyorgy.xml",
+      "size_bytes": 207226,
+      "checksum_sha256": "1ef6f69d470d49c4428c01e1d692b057ea9327ba1a31244d4f57b43ca6c96d34",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Jókai Mór Összes művei Drámák I. Jókai Mór Q379621 editor Solt Andor Lengyel Dénes Nagy Miklós 1971 Budapest Akadémiai Kiadó"
+    }
+  ]
+}

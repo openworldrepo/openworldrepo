@@ -1,0 +1,47 @@
+{
+  "id": "owr-003861",
+  "slug": "antonio-fogazzaro-malombra",
+  "title": {
+    "canonical": "Malombra",
+    "it": "Malombra"
+  },
+  "author": {
+    "canonical": "Antonio Fogazzaro"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "IT19140_Fogazzaro_Malombra",
+      "upstream_version": "100a485",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-ita/blob/100a4851ed1a1092f082c0ecd109f621c8f62ed4/level1/IT19140_Fogazzaro_Malombra.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": "Baldini & Castoldi",
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/eltec/ita/IT19140_Fogazzaro_Malombra.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-ita/100a4851ed1a1092f082c0ecd109f621c8f62ed4/level1/IT19140_Fogazzaro_Malombra.xml",
+      "size_bytes": 998830,
+      "checksum_sha256": "7aa4e7ceb93edb087c983e4f22eb84fb3d91b98eac0f2e8b0716ff435d8ec054",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Baldini & Castoldi, Milano, 1914"
+    }
+  ]
+}

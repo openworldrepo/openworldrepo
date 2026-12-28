@@ -1,0 +1,47 @@
+{
+  "id": "owr-007131",
+  "slug": "friedrich-hebbel-ein-trauerspiel-in-sizilien",
+  "title": {
+    "canonical": "Ein Trauerspiel in Sizilien",
+    "de": "Ein Trauerspiel in Sizilien"
+  },
+  "author": {
+    "canonical": "Friedrich Hebbel"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hebbel-trauerspiel-in-sizilien",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-trauerspiel-in-sizilien.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hebbel-trauerspiel-in-sizilien.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hebbel-trauerspiel-in-sizilien.xml",
+      "size_bytes": 95744,
+      "checksum_sha256": "34d41591efa51d8dff219be421656b6c3a7b92844b41a00118fa21493462d81e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Hebbel: Werke. Herausgegeben von Gerhard Fricke, Werner Keller und Karl Pörnbacher, Band 1–5, München: Hanser, 1963."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006542",
+  "slug": "claude-rose-rosimond-l-avocat-savetier",
+  "title": {
+    "canonical": "L'Avocat Savetier",
+    "fr": "L'Avocat Savetier"
+  },
+  "author": {
+    "canonical": "Claude Rose Rosimond"
+  },
+  "aliases": [],
+  "author_dates": "1640-1686",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.rosimond-avocat-savetier",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rosimond-avocat-savetier.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/rosimond-avocat-savetier.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/rosimond-avocat-savetier.xml",
+      "size_bytes": 107081,
+      "checksum_sha256": "ad1d0cf5dcf4870aba7e32d1dbc45cda47a1783218ed5b9f8a7e3fe462378bee",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

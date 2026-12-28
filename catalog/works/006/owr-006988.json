@@ -1,0 +1,47 @@
+{
+  "id": "owr-006988",
+  "slug": "friedrich-de-la-motte-fouque-aslauga",
+  "title": {
+    "canonical": "Aslauga",
+    "de": "Aslauga"
+  },
+  "author": {
+    "canonical": "Friedrich de la Motte Fouqué"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.fouque-aslauga",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/fouque-aslauga.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/fouque-aslauga.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/fouque-aslauga.xml",
+      "size_bytes": 229925,
+      "checksum_sha256": "e022add93a260689e1c1be9890bdca2b0c315656b2abbc4d17d4f0953658c9f3",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich de la Motte Fouqué: Ausgewählte Dramen und Epen. Herausgegeben von Christoph F. Lorenz, Hildesheim: Georg Olms AG, 1996 [Nachdruck der Ausgabe 1810]."
+    }
+  ]
+}

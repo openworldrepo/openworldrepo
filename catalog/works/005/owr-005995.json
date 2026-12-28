@@ -1,0 +1,46 @@
+{
+  "id": "owr-005995",
+  "slug": "jules-jouy-ernest-gerny-les-bis",
+  "title": {
+    "canonical": "Les Bis",
+    "fr": "Les Bis"
+  },
+  "author": {
+    "canonical": "Jules Jouy, Ernest Gerny"
+  },
+  "aliases": [],
+  "author_dates": "1855-1897",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.jouy-gerny-les-bis",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/jouy-gerny-les-bis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/jouy-gerny-les-bis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/jouy-gerny-les-bis.xml",
+      "size_bytes": 11765,
+      "checksum_sha256": "f7b557c9c80204b28a31a92c3bac693be4207d42b6b0a7de2c3e1ecb8109507f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

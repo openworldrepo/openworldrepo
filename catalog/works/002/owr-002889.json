@@ -1,0 +1,49 @@
+{
+  "id": "owr-002889",
+  "slug": "eusebius-of-caesarea-ecclesiastical-history-book-7",
+  "title": {
+    "canonical": "Ecclesiastical History, Book 7",
+    "en": "Ecclesiastical History, Book 7",
+    "syr": "ܣܦܪܐ ܫܒܥܐ ܕܬܫ̈ܥܝܬܐ ܕܥܕܬܐ"
+  },
+  "author": {
+    "canonical": "Eusebius of Caesarea",
+    "tr": "Eusebios"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-481",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/481.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "William Wright; Norman McLean",
+      "publisher": "University Press",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/syriac/481.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/481.xml",
+      "size_bytes": 10385,
+      "checksum_sha256": "ec5b1336b514957d685cb90de5e5f6d22c1c6614f82a8152da1e4b34f7de58f9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The ecclesiastical history of Eusebius in Syriac"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006985",
+  "slug": "hermann-essig-der-frauenmut",
+  "title": {
+    "canonical": "Der Frauenmut",
+    "de": "Der Frauenmut"
+  },
+  "author": {
+    "canonical": "Hermann Essig"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.essig-der-frauenmut",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/essig-der-frauenmut.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/essig-der-frauenmut.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/essig-der-frauenmut.xml",
+      "size_bytes": 387430,
+      "checksum_sha256": "4f51a29dc0ba946f6be432cf18c8b59c50f79232e697c6458ff6c6f039278a6b",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermann Essig: Der Frauenmut, Berlin: Verlag Der Sturm, [o.J.]."
+    }
+  ]
+}

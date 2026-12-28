@@ -1,0 +1,47 @@
+{
+  "id": "owr-004767",
+  "slug": "pedro-calderon-de-la-barca-el-veneno-y-la-triaca",
+  "title": {
+    "canonical": "El veneno y la triaca",
+    "es": "El veneno y la triaca"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-veneno-y-la-triaca",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-veneno-y-la-triaca.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-veneno-y-la-triaca.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-veneno-y-la-triaca.xml",
+      "size_bytes": 120881,
+      "checksum_sha256": "a17ddfd2baa44d76a293629d6085107a632859a6a480e54eb9c2bd280692a6af",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto crítico preparado por Juan Manuel Escudero procedente de la edición Calderón de la Barca, Pedro, El veneno y la triaca, Juan Manuel Escudero, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 2000. 3-931887-94-4."
+    }
+  ]
+}

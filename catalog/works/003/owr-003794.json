@@ -1,0 +1,47 @@
+{
+  "id": "owr-003794",
+  "slug": "abrai-karoly-48-tol-vilagosig",
+  "title": {
+    "canonical": "48-tól Világosig",
+    "hu": "48-tól Világosig"
+  },
+  "author": {
+    "canonical": "Ábrai Károly"
+  },
+  "aliases": [],
+  "author_dates": "1830-1912",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU18411",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU18411.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Wodianer Nyomda",
+      "publication_year": "1860",
+      "volumes": null,
+      "path": "text/eltec/hun/HU18411.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU18411.xml",
+      "size_bytes": 412384,
+      "checksum_sha256": "512f8cc7a7f7ebc045b853841d1e77b523e7c7b5dad0df00df9feb8808b584fc",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Wodianer Nyomda, Budapest, 1860"
+    }
+  ]
+}

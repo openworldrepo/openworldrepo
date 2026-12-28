@@ -1,0 +1,47 @@
+{
+  "id": "owr-004806",
+  "slug": "pedro-calderon-de-la-barca-la-segunda-esposa",
+  "title": {
+    "canonical": "La segunda esposa",
+    "es": "La segunda esposa"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-segunda-esposa",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-segunda-esposa.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-segunda-esposa.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-segunda-esposa.xml",
+      "size_bytes": 125432,
+      "checksum_sha256": "c6aecae03f139b60e0803da04bcb3334c476cfcd00b627c453a4116d3e17f8fa",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de V. García Ruiz, Pamplona, Universidad de Navarra; Kassel, Reichenberger, 1993. 3-928064-48-7"
+    }
+  ]
+}

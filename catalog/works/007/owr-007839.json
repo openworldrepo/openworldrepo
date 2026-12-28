@@ -1,0 +1,49 @@
+{
+  "id": "owr-007839",
+  "slug": "mikhail-lermontov-menschen-und-leidenschaften",
+  "title": {
+    "canonical": "Menschen und Leidenschaften",
+    "ru": "Menschen und Leidenschaften",
+    "en": "People and Passions"
+  },
+  "author": {
+    "canonical": "Mikhail Lermontov",
+    "ru": "Михаил Юрьевич Лермонтов"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.lermontov-menschen-und-leidenschaften",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lermontov-menschen-und-leidenschaften.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/lermontov-menschen-und-leidenschaften.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/lermontov-menschen-und-leidenschaften.xml",
+      "size_bytes": 263680,
+      "checksum_sha256": "922d3984b650cfe3efbbe5012d41f5c0e2bfff2b6305bb8e97fc8d751f2c5608",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Лермонтов М. Ю. Собрание сочинений: В 4 т. / АН СССР. Ин-т рус. лит. (Пушкин. дом). — Изд. 2-е, испр. и доп. — Л.: Наука. Ленингр. отд-ние, 1979—1981. Т. 3. Драмы. — 1980. — С. 135—192."
+    }
+  ]
+}

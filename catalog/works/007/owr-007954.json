@@ -1,0 +1,51 @@
+{
+  "id": "owr-007954",
+  "slug": "ivan-turgenev-a-conversation-on-the-highway",
+  "title": {
+    "canonical": "A Conversation on the Highway",
+    "ru": "Разговор на большой дороге",
+    "en": "A Conversation on the Highway"
+  },
+  "author": {
+    "canonical": "Ivan Turgenev",
+    "ru": "Иван Сергеевич Тургенев"
+  },
+  "aliases": [
+    "Razgovor na bolshoy doroge"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.turgenev-razgovor-na-bolshoj-doroge",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-razgovor-na-bolshoj-doroge.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/turgenev-razgovor-na-bolshoj-doroge.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/turgenev-razgovor-na-bolshoj-doroge.xml",
+      "size_bytes": 77725,
+      "checksum_sha256": "ae24de595ff4bfb3e4818b676b41171e949c6b7cd4578e22c1e6395561cba1e6",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Тургенев И. С. Собрание сочинений. В 12-ти томах. – М.: \"Художественная литература\", 1976–1979. Т. 10"
+    }
+  ]
+}

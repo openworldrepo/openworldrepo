@@ -1,0 +1,51 @@
+{
+  "id": "owr-007759",
+  "slug": "mikhail-bulgakov-on-the-run",
+  "title": {
+    "canonical": "On the Run",
+    "ru": "Бег",
+    "en": "On the Run"
+  },
+  "author": {
+    "canonical": "Mikhail Bulgakov",
+    "ru": "Михаил Афанасьевич Булгаков"
+  },
+  "aliases": [
+    "Beg"
+  ],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.bulgakov-beg",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-beg.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/bulgakov-beg.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/bulgakov-beg.xml",
+      "size_bytes": 309179,
+      "checksum_sha256": "8259704a84d05d175badf178f111034a033aef8ae9d54bd03454a75bc2679771",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Собр. соч. в 5 т. Т.3. Пьесы. М.: Худож. лит., 1992."
+    }
+  ]
+}

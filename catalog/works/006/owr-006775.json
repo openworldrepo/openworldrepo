@@ -1,0 +1,46 @@
+{
+  "id": "owr-006775",
+  "slug": "voltaire-le-droit-du-seigneur",
+  "title": {
+    "canonical": "Le Droit du Seigneur",
+    "fr": "Le Droit du Seigneur"
+  },
+  "author": {
+    "canonical": "Voltaire"
+  },
+  "aliases": [],
+  "author_dates": "1694-1778",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.voltaire-droit-du-seigneur",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-droit-du-seigneur.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/voltaire-droit-du-seigneur.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/voltaire-droit-du-seigneur.xml",
+      "size_bytes": 258152,
+      "checksum_sha256": "68210cd1569ac0b8ef45c72d3bedb3f7fb9deafd09eb2b46e1ec82b29c4d7d17",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

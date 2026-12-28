@@ -1,0 +1,58 @@
+{
+  "id": "owr-002321",
+  "slug": "yang-xuanzhi-record-of-the-monasteries-of-luoyang",
+  "title": {
+    "canonical": "Record of the Monasteries of Luoyang",
+    "en": "Record of the Monasteries of Luoyang",
+    "lzh": "洛陽伽藍記"
+  },
+  "author": {
+    "canonical": "Yang Xuanzhi"
+  },
+  "aliases": [
+    "Luoyang Qielan Ji"
+  ],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0090",
+      "upstream_version": "820515e",
+      "upstream_url": "https://github.com/kanripo/KR2k0090/tree/820515ecba3435055057d93d8377d93c2095f481",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR2k0090",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0090/820515ecba3435055057d93d8377d93c2095f481",
+      "size_bytes": 107006,
+      "checksum_sha256": "65bbbc9685ec3a3a60e1a42ce3f3577b8b1bf355db2811c11981d19204a4722a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0090_000.txt",
+        "KR2k0090_001.txt",
+        "KR2k0090_002.txt",
+        "KR2k0090_003.txt",
+        "KR2k0090_004.txt",
+        "KR2k0090_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

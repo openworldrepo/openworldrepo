@@ -1,0 +1,53 @@
+{
+  "id": "owr-007793",
+  "slug": "nikolai-gogol-the-government-inspector",
+  "title": {
+    "canonical": "The Government Inspector",
+    "ru": "Ревизор",
+    "en": "The Government Inspector",
+    "tr": "Müfettiş"
+  },
+  "author": {
+    "canonical": "Nikolai Gogol",
+    "ru": "Николай Васильевич Гоголь",
+    "tr": "Nikolay Gogol"
+  },
+  "aliases": [
+    "Revizor"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.gogol-revizor",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-revizor.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/gogol-revizor.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/gogol-revizor.xml",
+      "size_bytes": 380407,
+      "checksum_sha256": "6a718689e4d0242151e14082477a8db0f085237c807fd5e9b07cd565fa8a0d39",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Н. В. Гоголь. Собрание сочинений в 9 т. Т. 4. М.: Русская книга, 1994."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006004",
+  "slug": "gautier-de-costes-de-la-calprenede-le-clarionte",
+  "title": {
+    "canonical": "Le Clarionte",
+    "fr": "Le Clarionte"
+  },
+  "author": {
+    "canonical": "Gautier de Costes de La Calprenede"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-calprenede-clarionte",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-calprenede-clarionte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-calprenede-clarionte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-calprenede-clarionte.xml",
+      "size_bytes": 236475,
+      "checksum_sha256": "b882d88fd30f11e03f5dc2ca75a40557f8072397535a38d850fd0b5c19ac5a0a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

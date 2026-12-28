@@ -1,0 +1,46 @@
+{
+  "id": "owr-006365",
+  "slug": "jacques-normand-les-petits-cadeaux",
+  "title": {
+    "canonical": "Les Petits Cadeaux",
+    "fr": "Les Petits Cadeaux"
+  },
+  "author": {
+    "canonical": "Jacques Normand"
+  },
+  "aliases": [],
+  "author_dates": "1848-1931",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.normand-les-petits-cadeaux",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/normand-les-petits-cadeaux.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/normand-les-petits-cadeaux.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/normand-les-petits-cadeaux.xml",
+      "size_bytes": 65976,
+      "checksum_sha256": "a9f5ccf3f2625e9be8556b2e758d0aa68707289e318f74a87d371e5f242821ed",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

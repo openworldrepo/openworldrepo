@@ -1,0 +1,46 @@
+{
+  "id": "owr-007717",
+  "slug": "jan-august-kisielewski-karykatury",
+  "title": {
+    "canonical": "Karykatury",
+    "pl": "Karykatury"
+  },
+  "author": {
+    "canonical": "Jan August Kisielewski"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "pl",
+  "languages": [
+    "pl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "poldracor.kisielewski-karykatury",
+      "upstream_version": "24ea7d8",
+      "upstream_url": "https://github.com/dracor-org/poldracor/blob/24ea7d846968af62d54043c5eb431da07f64b426/tei/kisielewski-karykatury.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/pol/kisielewski-karykatury.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/poldracor/24ea7d846968af62d54043c5eb431da07f64b426/tei/kisielewski-karykatury.xml",
+      "size_bytes": 223745,
+      "checksum_sha256": "7719b736e100891bd27489798bd3e44a30439bdb20c7e46fb6fe8ee75f8955ec",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-003779",
+  "slug": "boross-mihaly-vagy-idejeben-vagy-soha",
+  "title": {
+    "canonical": "Vagy idejében vagy soha",
+    "hu": "Vagy idejében vagy soha"
+  },
+  "author": {
+    "canonical": "Boross Mihály"
+  },
+  "aliases": [],
+  "author_dates": "1815-1899",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16361",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16361.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "gyurián J. Nyomda",
+      "publication_year": "1856",
+      "volumes": null,
+      "path": "text/eltec/hun/HU16361.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16361.xml",
+      "size_bytes": 131842,
+      "checksum_sha256": "84099adfadcc676b6c789206e68d912d47728e5c92cc5a1b129bca1ffe5727aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "gyurián J. Nyomda, Pest, 1856"
+    }
+  ]
+}

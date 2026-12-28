@@ -1,0 +1,46 @@
+{
+  "id": "owr-005359",
+  "slug": "nicolas-chamfort-mustapha-et-zeangir",
+  "title": {
+    "canonical": "Mustapha et Zéangir",
+    "fr": "Mustapha et Zéangir"
+  },
+  "author": {
+    "canonical": "Nicolas Chamfort"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.chamfort-mustapha-zeangir",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chamfort-mustapha-zeangir.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/chamfort-mustapha-zeangir.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/chamfort-mustapha-zeangir.xml",
+      "size_bytes": 200867,
+      "checksum_sha256": "b9baa9f017f2b6c879ec1f5637bcf68cbe05018ff61eec0a32758697ec725f41",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

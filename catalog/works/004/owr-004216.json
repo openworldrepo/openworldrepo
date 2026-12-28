@@ -1,0 +1,47 @@
+{
+  "id": "owr-004216",
+  "slug": "v-mestugean-getta-roman",
+  "title": {
+    "canonical": "Getta. Roman",
+    "ro": "Getta. Roman"
+  },
+  "author": {
+    "canonical": "V. Mestugean"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM087",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM087.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA LIBRĂRIEI ȘI TIPOGRAFIEI H. STEINBERG 94, Strada Lipscani",
+      "publication_year": "1916",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM087.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM087.xml",
+      "size_bytes": 196082,
+      "checksum_sha256": "d3277bda92e9bac34a6fd6440c694a45604573b982dbc0408693ab340598825d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA LIBRĂRIEI ȘI TIPOGRAFIEI H. STEINBERG 94, Strada Lipscani, Bucharest, 1916"
+    }
+  ]
+}

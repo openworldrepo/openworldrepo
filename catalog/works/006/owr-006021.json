@@ -1,0 +1,46 @@
+{
+  "id": "owr-006021",
+  "slug": "jean-de-la-fontaine-ragotin-ou-le-roman-comique",
+  "title": {
+    "canonical": "Ragotin ou Le Roman Comique",
+    "fr": "Ragotin ou Le Roman Comique"
+  },
+  "author": {
+    "canonical": "Jean de La Fontaine"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.la-fontaine-ragotin",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-fontaine-ragotin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/la-fontaine-ragotin.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/la-fontaine-ragotin.xml",
+      "size_bytes": 237207,
+      "checksum_sha256": "0866799fa940339c86e48622d201946648fdc5b5058104c70556b44778e194c8",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

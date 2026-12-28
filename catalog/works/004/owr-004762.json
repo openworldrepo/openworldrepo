@@ -1,0 +1,47 @@
+{
+  "id": "owr-004762",
+  "slug": "pedro-calderon-de-la-barca-el-segundo-scipion",
+  "title": {
+    "canonical": "El segundo Scipión",
+    "es": "El segundo Scipión"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-segundo-scipion",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-segundo-scipion.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-segundo-scipion.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-segundo-scipion.xml",
+      "size_bytes": 333164,
+      "checksum_sha256": "e64275bbc6f375e0dd9e221d2a1e08be8f62a2dcf7c2da72681459106b18f064",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Ignacio Arellano, (sin publicar)."
+    }
+  ]
+}

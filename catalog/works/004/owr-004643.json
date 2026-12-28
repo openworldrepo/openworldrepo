@@ -1,0 +1,47 @@
+{
+  "id": "owr-004643",
+  "slug": "paul-clemens-charlot",
+  "title": {
+    "canonical": "„Charlot“",
+    "gsw": "„Charlot“"
+  },
+  "author": {
+    "canonical": "Paul Clemens"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "gsw",
+  "languages": [
+    "gsw"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "alsdracor.clemens-charlot",
+      "upstream_version": "0240525",
+      "upstream_url": "https://github.com/dracor-org/alsdracor/blob/0240525788a4199de1abd8ceb779a1c147770b04/tei/clemens-charlot.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "gsw",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/als/clemens-charlot.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/alsdracor/0240525788a4199de1abd8ceb779a1c147770b04/tei/clemens-charlot.xml",
+      "size_bytes": 83352,
+      "checksum_sha256": "ea4ffaf6c948049b3b9ba286596d3a68679483fd80261a2abb4de2ca700d40d4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-2.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Paul Clemens „Charlot“ E ürgelungenes Stückel in 1 Akt im elsässischa Dialekt von Paul Clemens, Bischheim (Nur Herrenrollen) Société Alsacienne d'Edition (Alsatia) S. A."
+    }
+  ]
+}

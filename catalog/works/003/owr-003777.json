@@ -1,0 +1,47 @@
+{
+  "id": "owr-003777",
+  "slug": "kada-elek-a-darazs-merge-regeny",
+  "title": {
+    "canonical": "A darázs mérge : Regény",
+    "hu": "A darázs mérge : Regény"
+  },
+  "author": {
+    "canonical": "Kada Elek"
+  },
+  "aliases": [],
+  "author_dates": "1852-1913",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU16355",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16355.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Könyves Kálmán",
+      "publication_year": "1893",
+      "volumes": null,
+      "path": "text/eltec/hun/HU16355.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU16355.xml",
+      "size_bytes": 154318,
+      "checksum_sha256": "5984250d85707af25546e3ec3dc25141495db5aed21f64b8c33a961458bf58dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Könyves Kálmán, Budapest, 1893"
+    }
+  ]
+}

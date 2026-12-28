@@ -1,0 +1,47 @@
+{
+  "id": "owr-007228",
+  "slug": "theodor-korner-die-blumen",
+  "title": {
+    "canonical": "Die Blumen",
+    "de": "Die Blumen"
+  },
+  "author": {
+    "canonical": "Theodor Körner"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.koerner-die-blumen",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koerner-die-blumen.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/koerner-die-blumen.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/koerner-die-blumen.xml",
+      "size_bytes": 20935,
+      "checksum_sha256": "589e298531ebb14b34ae99aa027bfb9965cccc744bc75dc04bb72a8914cbb094",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theodor Körner: Die Blumen. Ein Spiel in Versen. In: Theodor Körner's Werke. Vollständigste Ausgabe mit mehreren bisher ungedruckten Gedichten und Briefen. Zweiter Teil. Gedichte. Zweite Abtheilung. Berlin: Hempel [ 1879 ]. (S. 215–220.)"
+    }
+  ]
+}

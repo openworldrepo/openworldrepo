@@ -1,0 +1,47 @@
+{
+  "id": "owr-006932",
+  "slug": "helmina-von-chezy-euryanthe",
+  "title": {
+    "canonical": "Euryanthe",
+    "de": "Euryanthe"
+  },
+  "author": {
+    "canonical": "Helmina von Chézy"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.chezy-euryanthe",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/chezy-euryanthe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/chezy-euryanthe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/chezy-euryanthe.xml",
+      "size_bytes": 130406,
+      "checksum_sha256": "23a6bcf44fe82d92939d108baeb96ac0a15efe5f77d0ed4288fb6a31a1e11596",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Carl Maria von Weber: Euryanthe. Romantische Oper in drei Aufzügen, Dichtung von Helmine von Chezy, hg. v. Carl Friedrich Wittmann, Leipzig: Reclam, [o.J.]."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-007486",
+  "slug": "reinhard-sorge-der-sieg-des-christos",
+  "title": {
+    "canonical": "Der Sieg des Christos",
+    "de": "Der Sieg des Christos"
+  },
+  "author": {
+    "canonical": "Reinhard Sorge"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.sorge-der-sieg-des-christos",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sorge-der-sieg-des-christos.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/sorge-der-sieg-des-christos.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/sorge-der-sieg-des-christos.xml",
+      "size_bytes": 254894,
+      "checksum_sha256": "94af5c3c3c309faf3f63189af836db9bd0aa6b241a122d774f024cf78bd50698",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Reinhard Johannes Sorge: Werke in drei Bänden. Eingeleitet und herausgegeben von Hans Gerd Rötzer, Nürnberg: Glock und Lutz, 1964."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-006708",
+  "slug": "sophocle-oedipe-roi-traduction-nouvelle-de-leconte-de-lisle",
+  "title": {
+    "canonical": "Oedipe Roi Traduction Nouvelle de Leconte de Lisle",
+    "fr": "Oedipe Roi Traduction Nouvelle de Leconte de Lisle"
+  },
+  "author": {
+    "canonical": "Sophocle"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sophocle-oedipe-roi",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sophocle-oedipe-roi.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sophocle-oedipe-roi.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sophocle-oedipe-roi.xml",
+      "size_bytes": 156896,
+      "checksum_sha256": "543c5fe086d620bec48fe5da9ca4cb8f09c291df791a02c885779817055bae49",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

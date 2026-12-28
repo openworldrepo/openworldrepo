@@ -1,0 +1,47 @@
+{
+  "id": "owr-007105",
+  "slug": "otto-erich-hartleben-rosenmontag",
+  "title": {
+    "canonical": "Rosenmontag",
+    "de": "Rosenmontag"
+  },
+  "author": {
+    "canonical": "Otto Erich Hartleben"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.hartleben-rosenmontag",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hartleben-rosenmontag.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/hartleben-rosenmontag.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/hartleben-rosenmontag.xml",
+      "size_bytes": 334424,
+      "checksum_sha256": "16e56c202d440f6104c553cf570320bbb9946ac22e1e739a875e3ae33b79e066",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Otto Erich Hartleben: Ausgewählte Werke in drei Bänden. Auswahl und Einleitung von Franz Ferdinand Heitmüller, Berlin: S. Fischer Verlag, 1913."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005738",
+  "slug": "felix-auguste-duvert-augustin-theodore-de-lauzanne-le-huron",
+  "title": {
+    "canonical": "Le Huron",
+    "fr": "Le Huron"
+  },
+  "author": {
+    "canonical": "Félix-Auguste Duvert, Augustin Théodore de Lauzanne de Vauroussel, Xavier-Boniface Saintine"
+  },
+  "aliases": [],
+  "author_dates": "1795-1876",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.duvert-huron",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/duvert-huron.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/duvert-huron.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/duvert-huron.xml",
+      "size_bytes": 129448,
+      "checksum_sha256": "7de6055a29cfcb468c4eee65ae55b2a4ba72b0675d3b56e8a620cc355b3f9e39",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

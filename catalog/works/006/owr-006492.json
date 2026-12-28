@@ -1,0 +1,46 @@
+{
+  "id": "owr-006492",
+  "slug": "jean-racine-jean-baptiste-moreau-esther",
+  "title": {
+    "canonical": "Esther",
+    "fr": "Esther"
+  },
+  "author": {
+    "canonical": "Jean Racine, Jean-Baptiste Moreau"
+  },
+  "aliases": [],
+  "author_dates": "1639-1699",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.racine-esther",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-esther.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/racine-esther.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-esther.xml",
+      "size_bytes": 164103,
+      "checksum_sha256": "d95ce99cdfb35e7fef1367f134c0e706c9914472e41b71b19232df7b8f513e99",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

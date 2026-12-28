@@ -1,0 +1,51 @@
+{
+  "id": "owr-007922",
+  "slug": "alexander-shakhovskoy-a-lesson-to-coquettes-or-the-lipetsk-waters",
+  "title": {
+    "canonical": "A Lesson to Coquettes, or the Lipetsk Waters",
+    "ru": "Урок кокеткам, или липецкие воды",
+    "en": "A Lesson to Coquettes, or the Lipetsk Waters"
+  },
+  "author": {
+    "canonical": "Alexander Shakhovskoy",
+    "ru": "Александр Александрович Шаховской"
+  },
+  "aliases": [
+    "Urok koketkam, ili lipetskie vody"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.shakhovskoy-urok-koketkam",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/shakhovskoy-urok-koketkam.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/shakhovskoy-urok-koketkam.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/shakhovskoy-urok-koketkam.xml",
+      "size_bytes": 338976,
+      "checksum_sha256": "b74aa7f5204dfd3a6d74eb96288007d0cf8f485fffbe588929d784ac8b0b337c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Стихотворная комедия, комическая опера, водевиль конца XVIII – начала XIX века: В 2-х т. Т. 2 (Вступ. ст., биограф, справки, сост., подгот. текста и примеч. А. А. Гозенпуда. – Л.: Сов. писатель, 1990. – 768 с. (Б-ка поэта. Большая серия)."
+    }
+  ]
+}

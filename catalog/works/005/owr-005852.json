@@ -1,0 +1,46 @@
+{
+  "id": "owr-005852",
+  "slug": "stephanie-felicite-du-crest-de-genlis-les-flacons",
+  "title": {
+    "canonical": "Les Flacons",
+    "fr": "Les Flacons"
+  },
+  "author": {
+    "canonical": "Stéphanie-Félicité du Crest de Genlis"
+  },
+  "aliases": [],
+  "author_dates": "1746-1830",
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.genlis-flacons",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/genlis-flacons.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/genlis-flacons.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/genlis-flacons.xml",
+      "size_bytes": 46751,
+      "checksum_sha256": "8f904a9c5d948b671748003be964c543adf0ddd680c39d8f193616d6cc100f65",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

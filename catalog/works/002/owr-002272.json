@@ -1,0 +1,72 @@
+{
+  "id": "owr-002272",
+  "slug": "kong-yingda-book-of-documents-with-the-correct-meaning",
+  "title": {
+    "canonical": "Book of Documents, with the Correct Meaning",
+    "en": "Book of Documents, with the Correct Meaning",
+    "lzh": "尚書正義"
+  },
+  "author": {
+    "canonical": "Kong Yingda"
+  },
+  "aliases": [
+    "Shangshu Zhengyi"
+  ],
+  "author_dates": null,
+  "author_century": 7,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0003",
+      "upstream_version": "61f56ee",
+      "upstream_url": "https://github.com/kanripo/KR1b0003/tree/61f56ee7cedf00830bc02b2abd4e5924db13077d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR1b0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0003/61f56ee7cedf00830bc02b2abd4e5924db13077d",
+      "size_bytes": 945122,
+      "checksum_sha256": "336f976d28232a6a0d3361c9addb7f85104e4fe0c2402a068c1883c3fde6db52",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0003_000.txt",
+        "KR1b0003_001.txt",
+        "KR1b0003_002.txt",
+        "KR1b0003_003.txt",
+        "KR1b0003_004.txt",
+        "KR1b0003_005.txt",
+        "KR1b0003_006.txt",
+        "KR1b0003_007.txt",
+        "KR1b0003_008.txt",
+        "KR1b0003_009.txt",
+        "KR1b0003_010.txt",
+        "KR1b0003_011.txt",
+        "KR1b0003_012.txt",
+        "KR1b0003_013.txt",
+        "KR1b0003_014.txt",
+        "KR1b0003_015.txt",
+        "KR1b0003_016.txt",
+        "KR1b0003_017.txt",
+        "KR1b0003_018.txt",
+        "KR1b0003_019.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

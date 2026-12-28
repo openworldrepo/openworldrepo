@@ -1,0 +1,61 @@
+{
+  "id": "owr-002383",
+  "slug": "tao-yuanming-collected-works-of-tao-yuanming",
+  "title": {
+    "canonical": "Collected Works of Tao Yuanming",
+    "en": "Collected Works of Tao Yuanming",
+    "lzh": "陶淵明集"
+  },
+  "author": {
+    "canonical": "Tao Yuanming"
+  },
+  "aliases": [
+    "Tao Yuanming Ji"
+  ],
+  "author_dates": null,
+  "author_century": 5,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0008",
+      "upstream_version": "b344882",
+      "upstream_url": "https://github.com/kanripo/KR4b0008/tree/b344882c607ae6a2ca50c9351f3922c54489a6e8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR4b0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0008/b344882c607ae6a2ca50c9351f3922c54489a6e8",
+      "size_bytes": 119854,
+      "checksum_sha256": "325970b349fdcb5a99a6030604dbae4c58bc3f89176a94b68c6ea2af6578c7d1",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0008_000.txt",
+        "KR4b0008_001.txt",
+        "KR4b0008_002.txt",
+        "KR4b0008_003.txt",
+        "KR4b0008_004.txt",
+        "KR4b0008_005.txt",
+        "KR4b0008_006.txt",
+        "KR4b0008_007.txt",
+        "KR4b0008_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

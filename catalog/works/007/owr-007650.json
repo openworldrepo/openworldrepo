@@ -1,0 +1,47 @@
+{
+  "id": "owr-007650",
+  "slug": "kisfaludy-karoly-a-kerok",
+  "title": {
+    "canonical": "A kérők",
+    "hu": "A kérők"
+  },
+  "author": {
+    "canonical": "Kisfaludy Károly"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.kisfaludy-a-kerok",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/kisfaludy-a-kerok.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/kisfaludy-a-kerok.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/kisfaludy-a-kerok.xml",
+      "size_bytes": 151699,
+      "checksum_sha256": "0bf91f31425a2180db7837c1c672f7b3b386b9fa0179f744253d5bd043a3e807",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A kérők Eredeti vígjáték három felvonásban Kisfaludy Károly Q927190 1984 Budapest Szépirodalmi Könyvkiadó"
+    }
+  ]
+}

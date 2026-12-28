@@ -1,0 +1,47 @@
+{
+  "id": "owr-006995",
+  "slug": "gustav-freytag-die-journalisten",
+  "title": {
+    "canonical": "Die Journalisten",
+    "de": "Die Journalisten"
+  },
+  "author": {
+    "canonical": "Gustav Freytag"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.freytag-die-journalisten",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/freytag-die-journalisten.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/freytag-die-journalisten.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/freytag-die-journalisten.xml",
+      "size_bytes": 321427,
+      "checksum_sha256": "dbb88409ad3d63cd0568de03727fec2cd06170983b6e3d7fbe5e11a33790d981",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gustav Freytag: Die Journalisten. Mit einem Nachwort von Bernd Goldmann, Stuttgart: Reclam, 1977 [Universal-Bibliothek, Band 6003]."
+    }
+  ]
+}

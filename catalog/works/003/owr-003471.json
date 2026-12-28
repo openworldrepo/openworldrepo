@@ -1,0 +1,47 @@
+{
+  "id": "owr-003471",
+  "slug": "theodor-fontane-schach-von-wuthenow",
+  "title": {
+    "canonical": "Schach von Wuthenow",
+    "de": "Schach von Wuthenow"
+  },
+  "author": {
+    "canonical": "Theodor Fontane"
+  },
+  "aliases": [],
+  "author_dates": "1819-1898",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU070",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU070.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Aufbau",
+      "publication_year": "1973",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU070.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU070.xml",
+      "size_bytes": 338766,
+      "checksum_sha256": "2893a2594786ff9a3cadda20dfebb57a75417bf2e5bb4971afd6949c1a58317e",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aufbau, Berlin, 1973"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "owr-006987",
+  "slug": "gorch-fock-cili-cohrs",
+  "title": {
+    "canonical": "Cili Cohrs",
+    "de": "Cili Cohrs"
+  },
+  "author": {
+    "canonical": "Gorch Fock"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.fock-cili-cohrs",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/fock-cili-cohrs.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/fock-cili-cohrs.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/fock-cili-cohrs.xml",
+      "size_bytes": 60912,
+      "checksum_sha256": "0bf5636513d68d6e2dd327d36d73ae5b402fcdc93692a72408f1ff6fa4b69dda",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Gorch Fock: Sämtliche Werke in fünf Bänden. Herausgegeben von Jakob Kinau, Hamburg: Verlag von M. Glogau jr., 1925."
+    }
+  ]
+}

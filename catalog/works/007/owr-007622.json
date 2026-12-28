@@ -1,0 +1,47 @@
+{
+  "id": "owr-007622",
+  "slug": "csath-geza-hamvazoszerda",
+  "title": {
+    "canonical": "Hamvazószerda",
+    "hu": "Hamvazószerda"
+  },
+  "author": {
+    "canonical": "Csáth Géza"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "hundracor.csath-hamvazoszerda",
+      "upstream_version": "ec60213",
+      "upstream_url": "https://github.com/dracor-org/hundracor/blob/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csath-hamvazoszerda.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/hun/csath-hamvazoszerda.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/hundracor/ec602132bf2f5e429b63475d16f2b635fd8476fe/tei/csath-hamvazoszerda.xml",
+      "size_bytes": 45919,
+      "checksum_sha256": "5ea3f580907191b29ceec3a2979b8858ac707fdef80f2b3f47fec290c6ba22f9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "A varázsló halála Csáth Géza Q469956 1987 Budapest Szépirodalmi Könyvkiadó ISBN 963 15 3370 0"
+    }
+  ]
+}

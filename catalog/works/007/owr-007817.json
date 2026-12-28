@@ -1,0 +1,51 @@
+{
+  "id": "owr-007817",
+  "slug": "nikolai-khmelnitsky-mutual-trials",
+  "title": {
+    "canonical": "Mutual Trials",
+    "ru": "Взаимные испытания",
+    "en": "Mutual Trials"
+  },
+  "author": {
+    "canonical": "Nikolai Khmelnitsky",
+    "ru": "Николай Иванович Хмельницкий"
+  },
+  "aliases": [
+    "Vzaimnye ispytaniya"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.khmelnitsky-vzaimnye-ispytaniya",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-vzaimnye-ispytaniya.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/khmelnitsky-vzaimnye-ispytaniya.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/khmelnitsky-vzaimnye-ispytaniya.xml",
+      "size_bytes": 86298,
+      "checksum_sha256": "1f7b77ab504a4165714916388ee489d214d6772a5d29c5c960fe3c1da9ba0eeb",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Стихотворная комедия конца XVIII - начала XI в. Вступительная статья, подготовка текста и примечания М. О. Янковского Серия \"Библиотека поэта\". Большая серия. Второе издание. М.-Л., \"Советский писатель\", 1964"
+    }
+  ]
+}

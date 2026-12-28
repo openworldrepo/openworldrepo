@@ -1,0 +1,47 @@
+{
+  "id": "owr-004138",
+  "slug": "alexandru-macedonski-thalassa",
+  "title": {
+    "canonical": "THALASSA",
+    "ro": "THALASSA"
+  },
+  "author": {
+    "canonical": "Alexandru Macedonski"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM009",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM009.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM009.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM009.xml",
+      "size_bytes": 196196,
+      "checksum_sha256": "e726698f0c6db09bf7c39773276c1552303852896bdfde5d412356118b3ae7cb",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1906"
+    }
+  ]
+}

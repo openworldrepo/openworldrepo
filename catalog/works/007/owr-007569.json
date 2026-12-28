@@ -1,0 +1,47 @@
+{
+  "id": "owr-007569",
+  "slug": "johanna-von-weissenthurn-das-manuscript",
+  "title": {
+    "canonical": "Das Manuscript",
+    "de": "Das Manuscript"
+  },
+  "author": {
+    "canonical": "Johanna von Weißenthurn"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.weissenthurn-das-manuscript",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/weissenthurn-das-manuscript.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/weissenthurn-das-manuscript.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/weissenthurn-das-manuscript.xml",
+      "size_bytes": 301360,
+      "checksum_sha256": "c1a62d8db87974e250c61ed226294683d9fd2f524ed5a934caf3d01da1f2ec6d",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johanna Franul von Weißenthurn: Neue Schauspiele. Band 1–2, Wien: Kaulfuss & Armbruster, 1817; Band 13., Wien: J. B. Wallishausser, 1834."
+    }
+  ]
+}

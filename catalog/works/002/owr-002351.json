@@ -1,0 +1,63 @@
+{
+  "id": "owr-002351",
+  "slug": "zhang-ji-treatise-on-cold-damage-with-commentary",
+  "title": {
+    "canonical": "Treatise on Cold Damage, with commentary",
+    "en": "Treatise on Cold Damage, with commentary",
+    "lzh": "傷寒論注釋"
+  },
+  "author": {
+    "canonical": "Zhang Ji"
+  },
+  "aliases": [
+    "Shanghan Lun Zhushi"
+  ],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0008",
+      "upstream_version": "8683621",
+      "upstream_url": "https://github.com/kanripo/KR3e0008/tree/8683621a8fcea7434d08c220109de949ee1591fd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/kanripo/KR3e0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0008/8683621a8fcea7434d08c220109de949ee1591fd",
+      "size_bytes": 325641,
+      "checksum_sha256": "037fd06039bf3207a0a86a8b00cafafbe415ac38cb579c918360d60189fdec3a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0008_000.txt",
+        "KR3e0008_001.txt",
+        "KR3e0008_002.txt",
+        "KR3e0008_003.txt",
+        "KR3e0008_004.txt",
+        "KR3e0008_005.txt",
+        "KR3e0008_006.txt",
+        "KR3e0008_007.txt",
+        "KR3e0008_008.txt",
+        "KR3e0008_009.txt",
+        "KR3e0008_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

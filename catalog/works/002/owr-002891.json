@@ -1,0 +1,49 @@
+{
+  "id": "owr-002891",
+  "slug": "eusebius-of-caesarea-ecclesiastical-history-book-9",
+  "title": {
+    "canonical": "Ecclesiastical History, Book 9",
+    "en": "Ecclesiastical History, Book 9",
+    "syr": "ܣܦܪܐ ܕܬܫܥܐ ܕܬܫ̈ܥܝܬܐ ܕܥܕܬܐ"
+  },
+  "author": {
+    "canonical": "Eusebius of Caesarea",
+    "tr": "Eusebios"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "history",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-483",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/483.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": "William Wright; Norman McLean",
+      "publisher": "University Press",
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/syriac/483.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/483.xml",
+      "size_bytes": 136587,
+      "checksum_sha256": "296a6952046169a8c30d5223cfa4b35640cd156b37a5f5a2d55732ed26e752d4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "The ecclesiastical history of Eusebius in Syriac"
+    }
+  ]
+}

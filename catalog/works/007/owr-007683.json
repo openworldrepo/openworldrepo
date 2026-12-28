@@ -1,0 +1,47 @@
+{
+  "id": "owr-007683",
+  "slug": "antonio-decio-acripanda",
+  "title": {
+    "canonical": "Acripanda",
+    "it": "Acripanda"
+  },
+  "author": {
+    "canonical": "Antonio Decio"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "it",
+  "languages": [
+    "it"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "itadracor.decio-acripanda",
+      "upstream_version": "2347dab",
+      "upstream_url": "https://github.com/dracor-org/itadracor/blob/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/decio-acripanda.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "it",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ita/decio-acripanda.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/itadracor/2347dab9a1f993fccf61a0d6d0ff67e986768eba/tei/decio-acripanda.xml",
+      "size_bytes": 274213,
+      "checksum_sha256": "9a943fe2080ded008dc72969caa4991cbae0bb982f9d3617647507f6d8b39da5",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Decio, Antonio: Acripanda. In: Poggiali, Gaetano: Teatro italiano antico. Vol. 8. Livorno: Masi, 1789"
+    }
+  ]
+}

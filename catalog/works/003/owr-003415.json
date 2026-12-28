@@ -1,0 +1,47 @@
+{
+  "id": "owr-003415",
+  "slug": "ludwig-tieck-vittoria-accorombona",
+  "title": {
+    "canonical": "Vittoria Accorombona",
+    "de": "Vittoria Accorombona"
+  },
+  "author": {
+    "canonical": "Ludwig Tieck"
+  },
+  "aliases": [],
+  "author_dates": "1773-1853",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU014",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU014.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Winkler",
+      "publication_year": "1963",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU014.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU014.xml",
+      "size_bytes": 873886,
+      "checksum_sha256": "1e16fa7ad8387bdac7a5b50670538384b9c3fb933206181370f249ae561fadf3",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Winkler, München, 1963"
+    }
+  ]
+}

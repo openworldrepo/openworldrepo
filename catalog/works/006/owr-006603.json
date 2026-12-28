@@ -1,0 +1,46 @@
+{
+  "id": "owr-006603",
+  "slug": "claude-louis-michel-de-sacy-l-ile-deserte-ou-le-naufrage",
+  "title": {
+    "canonical": "L'Ile Déserte ou Le Naufrage",
+    "fr": "L'Ile Déserte ou Le Naufrage"
+  },
+  "author": {
+    "canonical": "Claude-Louis-Michel de Sacy"
+  },
+  "aliases": [],
+  "author_dates": "1746-1794",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.sacy-l-ile-deserte",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-l-ile-deserte.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/sacy-l-ile-deserte.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/sacy-l-ile-deserte.xml",
+      "size_bytes": 20967,
+      "checksum_sha256": "bf43e9c01a6e1bc14c0b33273dc0f331b0c78618542fbd4921204889c03dc20b",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

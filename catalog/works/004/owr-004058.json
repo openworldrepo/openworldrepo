@@ -1,0 +1,47 @@
+{
+  "id": "owr-004058",
+  "slug": "diogo-de-macedo-o-cristao-novo",
+  "title": {
+    "canonical": "O cristão novo",
+    "pt": "O cristão novo"
+  },
+  "author": {
+    "canonical": "Diogo de Macedo"
+  },
+  "aliases": [],
+  "author_dates": "1844-1938",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "pt",
+  "languages": [
+    "pt"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "POR0029_DiodMac_Cristao",
+      "upstream_version": "8886868",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-por/blob/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0029_DiodMac_Cristao.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "pt",
+      "editor": null,
+      "publisher": "Imprensa Portuguesa",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/eltec/por/POR0029_DiodMac_Cristao.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-por/8886868916311001a8a8dd99aa6f18f6a2c68408/level1/POR0029_DiodMac_Cristao.xml",
+      "size_bytes": 164353,
+      "checksum_sha256": "d0608b0d9abe1a2f565b3c3391eabd9f30d380cdef77f34b32a1d0d9d0886580",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imprensa Portuguesa, Porto, 1876"
+    }
+  ]
+}

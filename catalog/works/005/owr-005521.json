@@ -1,0 +1,46 @@
+{
+  "id": "owr-005521",
+  "slug": "prosper-jolyot-de-crebillon-rhadamisthe-et-zenobie",
+  "title": {
+    "canonical": "Rhadamisthe et Zénobie",
+    "fr": "Rhadamisthe et Zénobie"
+  },
+  "author": {
+    "canonical": "Prosper Jolyot de Crébillon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.crebillon-rhadamisthe",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/crebillon-rhadamisthe.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/crebillon-rhadamisthe.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/crebillon-rhadamisthe.xml",
+      "size_bytes": 153945,
+      "checksum_sha256": "12c6340f8595955b834e391d4882791767e9ca93cd213b7949480b50fd7868ad",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

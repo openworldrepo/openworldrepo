@@ -1,0 +1,49 @@
+{
+  "id": "owr-002934",
+  "slug": "anonymous-julian-romance",
+  "title": {
+    "canonical": "Julian Romance",
+    "en": "Julian Romance",
+    "syr": "ܬܫܥܝ̈ܬܐ ܕܡ̈ܠܟܐ ܕܪܘܡܢܝܐ"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "religion",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-526",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/526.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1880",
+      "volumes": null,
+      "path": "text/syriac/526.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/526.xml",
+      "size_bytes": 722768,
+      "checksum_sha256": "0878f0a9b46823de7e2f24704a55fa41acfde8f19cdfb7d12b99586025d36945",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Julianos der Abtruennige, syrische Erzaehlungen"
+    }
+  ]
+}

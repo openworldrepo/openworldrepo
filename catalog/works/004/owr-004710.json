@@ -1,0 +1,47 @@
+{
+  "id": "owr-004710",
+  "slug": "pedro-calderon-de-la-barca-el-cordero-de-isaias",
+  "title": {
+    "canonical": "El cordero de Isaías",
+    "es": "El cordero de Isaías"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-cordero-de-isaias",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-cordero-de-isaias.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-cordero-de-isaias.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-cordero-de-isaias.xml",
+      "size_bytes": 183815,
+      "checksum_sha256": "d2408da720e6073891003bcb704654dc4384b5d5a3359add1ab7e7923908965f",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Calderón de la Barca, Pedro, El cordero de Isaías, Mª Carmen Pinillos, Pamplona – Kassel: Universidad de Navarra – Reichenberger, 1996. 3-930700-67-0 Texto crítico preparado por Mª Carmen Pinillos procedente de la edición indicada."
+    }
+  ]
+}

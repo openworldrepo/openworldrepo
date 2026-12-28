@@ -1,0 +1,47 @@
+{
+  "id": "owr-003482",
+  "slug": "karl-may-und-friede-auf-erden",
+  "title": {
+    "canonical": "Und Friede auf Erden!",
+    "de": "Und Friede auf Erden!"
+  },
+  "author": {
+    "canonical": "Karl May"
+  },
+  "aliases": [],
+  "author_dates": "1842-1912",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "DEU081",
+      "upstream_version": "dd1529a",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-deu/blob/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU081.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": "Friedrich Ernst Fehsenfeld",
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/eltec/deu/DEU081.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-deu/dd1529ae19fda711fa23c908f86bfa6e474e9412/level1/DEU081.xml",
+      "size_bytes": 1388841,
+      "checksum_sha256": "9185b8b69f3056fb751072f0619459e75215760787020f1a4c6de03d203a5e50",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Ernst Fehsenfeld, Freiburg i.Br., 1907"
+    }
+  ]
+}

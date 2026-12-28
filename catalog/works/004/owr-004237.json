@@ -1,0 +1,47 @@
+{
+  "id": "owr-004237",
+  "slug": "anton-koder-luteranci",
+  "title": {
+    "canonical": "Luteranci",
+    "sl": "Luteranci"
+  },
+  "author": {
+    "canonical": "Anton Koder"
+  },
+  "aliases": [],
+  "author_dates": "1851-1918",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "sl",
+  "languages": [
+    "sl"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SLV00098",
+      "upstream_version": "fda16a5",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-slv/blob/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00098.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "sl",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/eltec/slv/SLV00098.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-slv/fda16a592e4622d0f66755947f9cd64b3c720abb/level1/SLV00098.xml",
+      "size_bytes": 305093,
+      "checksum_sha256": "e3dad51c831f6496bda1fcbce1822c747fa494d487518ac016d635b9a14f9f6c",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "1883"
+    }
+  ]
+}

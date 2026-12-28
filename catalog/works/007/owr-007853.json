@@ -1,0 +1,51 @@
+{
+  "id": "owr-007853",
+  "slug": "nikolay-nekrasov-the-actor",
+  "title": {
+    "canonical": "The Actor",
+    "ru": "Актер",
+    "en": "The Actor"
+  },
+  "author": {
+    "canonical": "Nikolay Nekrasov",
+    "ru": "Николай Алексеевич Некрасов"
+  },
+  "aliases": [
+    "Akter"
+  ],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.nekrasov-akter",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/nekrasov-akter.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/nekrasov-akter.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/nekrasov-akter.xml",
+      "size_bytes": 87127,
+      "checksum_sha256": "ac3e2f38571e5174ae0112b5ed686a056bdc3454eb020ffa831e52f402481fe9",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Н.А. Некрасов. Полное собрание сочинений и писем в пятнадцати томах Художественные произведения. Тома 1-10 Том шестой. Драматические произведения 1840-1859 гг. Л., \"Наука\", 1983"
+    }
+  ]
+}

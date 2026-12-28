@@ -1,0 +1,47 @@
+{
+  "id": "owr-007510",
+  "slug": "ludwig-thoma-erster-klasse",
+  "title": {
+    "canonical": "Erster Klasse",
+    "de": "Erster Klasse"
+  },
+  "author": {
+    "canonical": "Ludwig Thoma"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.thoma-erster-klasse",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/thoma-erster-klasse.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/thoma-erster-klasse.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/thoma-erster-klasse.xml",
+      "size_bytes": 136606,
+      "checksum_sha256": "e3eb15ee4c456209077e080e4e8ea59ffc9bdb758398041301ec5f098779c941",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Ludwig Thoma: Gesammelte Werke in sechs Bänden. Erweiterte Neuausgabe. Textredaktion: Albrecht Knaus, München: Piper, 1968."
+    }
+  ]
+}

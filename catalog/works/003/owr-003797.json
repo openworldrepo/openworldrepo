@@ -1,0 +1,47 @@
+{
+  "id": "owr-003797",
+  "slug": "kanya-emilia-valsagos-napok",
+  "title": {
+    "canonical": "Válságos napok",
+    "hu": "Válságos napok"
+  },
+  "author": {
+    "canonical": "Kánya Emília"
+  },
+  "aliases": [],
+  "author_dates": "1830-1910",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU18993",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU18993.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Kocsi Nyomda",
+      "publication_year": "1876",
+      "volumes": null,
+      "path": "text/eltec/hun/HU18993.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU18993.xml",
+      "size_bytes": 685852,
+      "checksum_sha256": "d0223ee1996f72f593301f75d009de8e9f89fdb71080376b44650a2265f7e1e9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Kocsi Nyomda, Budapest, 1876"
+    }
+  ]
+}

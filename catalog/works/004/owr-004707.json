@@ -1,0 +1,47 @@
+{
+  "id": "owr-004707",
+  "slug": "pedro-calderon-de-la-barca-el-castillo-de-lindabridis",
+  "title": {
+    "canonical": "El castillo de Lindabridis",
+    "es": "El castillo de Lindabridis"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.el-castillo-de-lindabridis",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-castillo-de-lindabridis.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/el-castillo-de-lindabridis.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/el-castillo-de-lindabridis.xml",
+      "size_bytes": 259974,
+      "checksum_sha256": "10b2a4fbebc54cc12c3c7d24b956ba7f0afb7feac5ba4541defe8cad1db8c5b1",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Texto basado en COMEDIAS DE DON PEDRO CALDERÓN DE LA BARCA, Juan Jorge Keil ( Leipzig, 1830). Fue editado en forma electrónica por David Hildner y luego pasado al HTML para ser presentado en esta colección por Vern Williamsen en 2000."
+    }
+  ]
+}

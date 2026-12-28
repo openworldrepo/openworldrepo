@@ -1,0 +1,47 @@
+{
+  "id": "owr-004348",
+  "slug": "gertrudis-gomez-de-avellaneda-sab-novela-original",
+  "title": {
+    "canonical": "Sab. Novela original",
+    "es": "Sab. Novela original"
+  },
+  "author": {
+    "canonical": "Gertrudis Gómez de Avellaneda"
+  },
+  "aliases": [],
+  "author_dates": "1814-1873",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA1021_GomezDeAvellaneda_Sab",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1021_GomezDeAvellaneda_Sab.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Imprenta Calle del Barco n.º 26.",
+      "publication_year": "1841",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA1021_GomezDeAvellaneda_Sab.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1021_GomezDeAvellaneda_Sab.xml",
+      "size_bytes": 340380,
+      "checksum_sha256": "3f8d2fde9fe07b6805cee91b4ef8306a7c0c5db8a754a5efb38da11f12b0a552",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imprenta Calle del Barco n.º 26., Madrid, 1841"
+    }
+  ]
+}

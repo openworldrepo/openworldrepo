@@ -1,0 +1,47 @@
+{
+  "id": "owr-007143",
+  "slug": "theodor-herzl-der-fluchtling",
+  "title": {
+    "canonical": "Der Flüchtling",
+    "de": "Der Flüchtling"
+  },
+  "author": {
+    "canonical": "Theodor Herzl"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.herzl-der-fluechtling",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/herzl-der-fluechtling.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/herzl-der-fluechtling.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/herzl-der-fluechtling.xml",
+      "size_bytes": 86653,
+      "checksum_sha256": "67d43229269685d5e81ac0552d711c263e848ee57f21451de3cc40721c50de20",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Theodor Herzl: Der Flüchtling. Lustspiel in einem Aufzug. Leipzig: Reclam [ 1887 ]. (S. 1–30.)"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "owr-002929",
+  "slug": "john-rufus-life-of-peter-the-iberian",
+  "title": {
+    "canonical": "Life of Peter the Iberian",
+    "en": "Life of Peter the Iberian",
+    "syr": "ܬܫܥܝܬܐ ܕܕܘܒܪ̈ܘܗܝ ܕܩܕܝܫܐ ܦܛܪܘܣ ܐܝܒܪܝܐ"
+  },
+  "author": {
+    "canonical": "John Rufus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "biography",
+  "region": "near-east",
+  "original_language": "syr",
+  "languages": [
+    "syr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "syriac",
+      "role": "primary",
+      "upstream_id": "syriaccorpus-521",
+      "upstream_version": "833adc1",
+      "upstream_url": "https://github.com/srophe/syriac-corpus/blob/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/521.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "syr",
+      "editor": null,
+      "publisher": "J.C. Hinrichs",
+      "publication_year": "1895",
+      "volumes": null,
+      "path": "text/syriac/521.xml",
+      "external_url": "https://raw.githubusercontent.com/srophe/syriac-corpus/833adc148cc356a6c70c16f81b22df9188df717a/data/tei/521.xml",
+      "size_bytes": 166871,
+      "checksum_sha256": "c87b7e0facd1afed30d0bb912ff17de76f27b76027e5af88a7982aa611b94720",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Petrus der Iberer: ein Charakterbild zur Kirchen und Sittengeschichte des fünften Jahrhunderts: syrische Übersetzung einer um das Jahr 500 verfassten griechischen Biographie"
+    }
+  ]
+}

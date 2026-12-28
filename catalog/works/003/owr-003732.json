@@ -1,0 +1,47 @@
+{
+  "id": "owr-003732",
+  "slug": "cholnoky-laszlo-piroska",
+  "title": {
+    "canonical": "Piroska",
+    "hu": "Piroska"
+  },
+  "author": {
+    "canonical": "Cholnoky László"
+  },
+  "aliases": [],
+  "author_dates": "1879-1929",
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "hu",
+  "languages": [
+    "hu"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "HU05964",
+      "upstream_version": "5977c03",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-hun/blob/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU05964.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "hu",
+      "editor": null,
+      "publisher": "Noran",
+      "publication_year": "2000",
+      "volumes": null,
+      "path": "text/eltec/hun/HU05964.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-hun/5977c034202ff3be32f035a3c3782e97f84f90dc/level1/HU05964.xml",
+      "size_bytes": 1860088,
+      "checksum_sha256": "8ae67047f931b338a210bb1c979df2dcea8cada54aedb1a5df53934e92ec55dd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Noran, Budapest, 2000"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-003198",
+  "slug": "johannes-the-archimandrite-canons-of-apa-johannes",
+  "title": {
+    "canonical": "Canons of Apa Johannes",
+    "en": "Canons of Apa Johannes"
+  },
+  "author": {
+    "canonical": "Johannes the Archimandrite"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "johannes.canons",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/johannes-canons/johannes.canons_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/johannes.canons",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/johannes-canons/johannes.canons_TEI",
+      "size_bytes": 1268871,
+      "checksum_sha256": "182715164618ae3e9bc36d997a90fa6e57d5373b2e098e72f0a694e60ceab15f",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "johannes.canons.FA29-30.xml",
+        "johannes.canons.FA33-34.xml",
+        "johannes.canons.FA37-42.xml",
+        "johannes.canons.FA47-48.xml",
+        "johannes.canons.FA65-80.xml",
+        "johannes.canons.FA143-158.xml",
+        "johannes.canons.FA191-192.xml",
+        "johannes.canons.FA203-204.xml",
+        "johannes.canons.FA205-214.xml",
+        "johannes.canons.FA215-224.xml",
+        "johannes.canons.FA225-232.xml",
+        "johannes.canons.FA233-240.xml",
+        "johannes.canons.FA241-252.xml",
+        "johannes.canons.FA253-255.xml"
+      ]
+    }
+  ]
+}

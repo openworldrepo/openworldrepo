@@ -1,0 +1,47 @@
+{
+  "id": "owr-004222",
+  "slug": "duiliu-zamfirescu-anna-ceea-ce-nu-se-poate-roman",
+  "title": {
+    "canonical": "Anna (Ceea ce nu se poate). Roman",
+    "ro": "Anna (Ceea ce nu se poate). Roman"
+  },
+  "author": {
+    "canonical": "Duiliu Zamfirescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM093",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM093.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "EDITURA ȘI INSTITUTUL DE ARTE GRAFICE C. SFETEA",
+      "publication_year": "1911",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM093.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM093.xml",
+      "size_bytes": 221083,
+      "checksum_sha256": "1736d01d70e6f7c1103f91766e98f6052c8323f5f825c545ab4340ab5bd97da2",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "EDITURA ȘI INSTITUTUL DE ARTE GRAFICE C. SFETEA, Bucharest, 1911"
+    }
+  ]
+}

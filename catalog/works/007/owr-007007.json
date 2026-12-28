@@ -1,0 +1,47 @@
+{
+  "id": "owr-007007",
+  "slug": "emil-gerhauser-der-moloch",
+  "title": {
+    "canonical": "Der Moloch",
+    "de": "Der Moloch"
+  },
+  "author": {
+    "canonical": "Emil Gerhäuser"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 20,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.gerhaeuser-der-moloch",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gerhaeuser-der-moloch.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/gerhaeuser-der-moloch.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/gerhaeuser-der-moloch.xml",
+      "size_bytes": 133128,
+      "checksum_sha256": "0b539ffbcf08f7fe7075c7d1fc71e4c1074849bd470ecd4bec59dc47c50c8855",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Max von Schillings: Der Moloch. Musikalische Tragödie in drei Aufzügen, Dichtung frei nach Fr. Hebbels »Moloch-Fragment« von Emil Gerhäuser, Berlin: Bote & Bock, [1906]."
+    }
+  ]
+}

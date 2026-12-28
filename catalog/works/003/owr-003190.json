@@ -1,0 +1,51 @@
+{
+  "id": "owr-003190",
+  "slug": "anonymous-acts-of-pilate",
+  "title": {
+    "canonical": "Acts of Pilate",
+    "en": "Acts of Pilate"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "africa",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "coptic",
+      "role": "primary",
+      "upstream_id": "acts.pilate",
+      "upstream_version": "6fb5145",
+      "upstream_url": "https://github.com/CopticScriptorium/corpora/tree/6fb51458e7156dd5387c2b2dca207aac1692e4d0/acts-pilate/acts.pilate_TEI",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/coptic/acts.pilate",
+      "external_url": "https://raw.githubusercontent.com/CopticScriptorium/corpora/6fb51458e7156dd5387c2b2dca207aac1692e4d0/acts-pilate/acts.pilate_TEI",
+      "size_bytes": 61677,
+      "checksum_sha256": "d5245c8bcb3d339591f8eebedefa681d228562a54ebde832e22c0dfc8918d354",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "pilate.1643.27-28.xml",
+        "pilate.1643.31-32.xml"
+      ]
+    }
+  ]
+}

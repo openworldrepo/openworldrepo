@@ -1,0 +1,47 @@
+{
+  "id": "owr-007234",
+  "slug": "august-von-kotzebue-das-kostlichste",
+  "title": {
+    "canonical": "Das Köstlichste",
+    "de": "Das Köstlichste"
+  },
+  "author": {
+    "canonical": "August von Kotzebue"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.kotzebue-das-koestlichste",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kotzebue-das-koestlichste.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/kotzebue-das-koestlichste.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/kotzebue-das-koestlichste.xml",
+      "size_bytes": 47205,
+      "checksum_sha256": "75eb31fc79a2a29e4f0b865b3565b4043ac7bba0cb2e4cc212e72a27d7c9f9ab",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "August von Kotzebue: Das Köstlichste. Schauspiel in Einem Akt. In: Almanach Dramatischer Spiele zur geselligen Unterhaltung auf dem Lande. Vierter Jahrgang. Berlin: La Garde 1806, S. 97–130."
+    }
+  ]
+}

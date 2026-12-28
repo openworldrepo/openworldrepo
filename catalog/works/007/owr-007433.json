@@ -1,0 +1,47 @@
+{
+  "id": "owr-007433",
+  "slug": "friedrich-schiller-wallensteins-lager",
+  "title": {
+    "canonical": "Wallensteins Lager",
+    "de": "Wallensteins Lager"
+  },
+  "author": {
+    "canonical": "Friedrich Schiller"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.schiller-wallensteins-lager",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-wallensteins-lager.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/schiller-wallensteins-lager.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/schiller-wallensteins-lager.xml",
+      "size_bytes": 112670,
+      "checksum_sha256": "80eee4a7b2c87cc11a3f0939105bcc8ec15571033497976d0840a87b4844e08c",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Friedrich Schiller: Wallensteins Lager. In: ders.: Sämtliche Werke. Auf Grund der Originaldrucke herausgegeben von Gerhard Fricke und Herbert G. Göpfert in Verbindung mit Herbert Stubenrauch. Zweiter Band: Dramen II. 3. Auflage. München: Hanser 1962, S. 269–311."
+    }
+  ]
+}

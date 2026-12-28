@@ -1,0 +1,47 @@
+{
+  "id": "owr-003636",
+  "slug": "delphine-de-girardin-marguerite-ou-deux-amours",
+  "title": {
+    "canonical": "Marguerite, ou Deux amours",
+    "fr": "Marguerite, ou Deux amours"
+  },
+  "author": {
+    "canonical": "Delphine de Girardin"
+  },
+  "aliases": [],
+  "author_dates": "1804-1855",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "FRA02101_Girardin",
+      "upstream_version": "83f0a43",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-fra/blob/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02101_Girardin.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": "Michel Lévy frères",
+      "publication_year": "1859",
+      "volumes": null,
+      "path": "text/eltec/fra/FRA02101_Girardin.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-fra/83f0a43fdb967cd1db646027a1a237307e4924a1/level1/FRA02101_Girardin.xml",
+      "size_bytes": 441880,
+      "checksum_sha256": "6ffabda61ff6ade84158bc27dbde651b205f7a0015953d9a3bb03b0867b6a4e4",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Michel Lévy frères, Paris, 1859"
+    }
+  ]
+}

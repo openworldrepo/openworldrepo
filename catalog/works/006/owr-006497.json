@@ -1,0 +1,46 @@
+{
+  "id": "owr-006497",
+  "slug": "jean-racine-les-plaideurs",
+  "title": {
+    "canonical": "Les Plaideurs",
+    "fr": "Les Plaideurs"
+  },
+  "author": {
+    "canonical": "Jean Racine"
+  },
+  "aliases": [],
+  "author_dates": "1639-1699",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.racine-plaideurs-69",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-plaideurs-69.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/racine-plaideurs-69.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/racine-plaideurs-69.xml",
+      "size_bytes": 179647,
+      "checksum_sha256": "351feb977dcf0816b800898587fb1681e20f67ad3de74b52177a2438ac7f0308",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

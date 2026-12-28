@@ -1,0 +1,47 @@
+{
+  "id": "owr-004144",
+  "slug": "radu-ionescu-don-juanii-din-bucuresti",
+  "title": {
+    "canonical": "Don Juanii din București",
+    "ro": "Don Juanii din București"
+  },
+  "author": {
+    "canonical": "Radu Ionescu"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "ro",
+  "languages": [
+    "ro"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "ROM015",
+      "upstream_version": "418e9a9",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-rom/blob/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM015.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ro",
+      "editor": null,
+      "publisher": "Editura Minerva",
+      "publication_year": "1986",
+      "volumes": null,
+      "path": "text/eltec/rom/ROM015.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-rom/418e9a9e92ade7656e191e71ccd99abf44e4763d/level1/ROM015.xml",
+      "size_bytes": 159619,
+      "checksum_sha256": "e76cbb25f5a2f8aa6468b8a4ba2bdb0bd10680e9281232f9768c12141dff07aa",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Editura Minerva, Bucharest, 1986"
+    }
+  ]
+}

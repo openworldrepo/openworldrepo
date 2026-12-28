@@ -1,0 +1,47 @@
+{
+  "id": "owr-004337",
+  "slug": "juan-de-dios-mora-los-templarios-tomo-i",
+  "title": {
+    "canonical": "Los templarios. Tomo I",
+    "es": "Los templarios. Tomo I"
+  },
+  "author": {
+    "canonical": "Juan de Dios Mora"
+  },
+  "aliases": [],
+  "author_dates": "1827-1884",
+  "author_century": 19,
+  "category": "narrative",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "eltec",
+      "role": "primary",
+      "upstream_id": "SPA1008_Mora_LosTemplarios",
+      "upstream_version": "83e2a22",
+      "upstream_url": "https://github.com/COST-ELTeC/ELTeC-spa/blob/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1008_Mora_LosTemplarios.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": "Imprenta de Manuel Minuesa de los Ríos",
+      "publication_year": "1883",
+      "volumes": null,
+      "path": "text/eltec/spa/SPA1008_Mora_LosTemplarios.xml",
+      "external_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-spa/83e2a22d5ef66f96e59f47f7ef810358c4236322/level1/SPA1008_Mora_LosTemplarios.xml",
+      "size_bytes": 1470408,
+      "checksum_sha256": "4b31efe9b4a56e5ffbd49818f8c2558c4915e495ce6f32976b5dae80ab89e4b9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Imprenta de Manuel Minuesa de los Ríos, Madrid, 1883"
+    }
+  ]
+}

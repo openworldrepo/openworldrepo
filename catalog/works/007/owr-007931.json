@@ -1,0 +1,51 @@
+{
+  "id": "owr-007931",
+  "slug": "alexander-sumarokov-hamlet",
+  "title": {
+    "canonical": "Hamlet",
+    "ru": "Гамлет",
+    "en": "Hamlet"
+  },
+  "author": {
+    "canonical": "Alexander Sumarokov",
+    "ru": "Александр Петрович Сумароков"
+  },
+  "aliases": [
+    "Gamlet"
+  ],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "ru",
+  "languages": [
+    "ru"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "rusdracor.sumarokov-gamlet",
+      "upstream_version": "0b64c17",
+      "upstream_url": "https://github.com/dracor-org/rusdracor/blob/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-gamlet.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "ru",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/rus/sumarokov-gamlet.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/rusdracor/0b64c170d23ed49c8f6677ed2d687eceaa200770/tei/sumarokov-gamlet.xml",
+      "size_bytes": 153146,
+      "checksum_sha256": "da85e6d553e56b3adfa1ccd30af78c93135f828f4a3ac8eb7d873876bef109b8",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Новая Юность, номер 4, 2003 (61)"
+    }
+  ]
+}

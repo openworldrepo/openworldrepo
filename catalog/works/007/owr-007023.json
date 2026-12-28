@@ -1,0 +1,47 @@
+{
+  "id": "owr-007023",
+  "slug": "johann-wolfgang-goethe-die-laune-des-verliebten",
+  "title": {
+    "canonical": "Die Laune des Verliebten",
+    "de": "Die Laune des Verliebten"
+  },
+  "author": {
+    "canonical": "Johann Wolfgang Goethe"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "de",
+  "languages": [
+    "de"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "gerdracor.goethe-die-laune-des-verliebten",
+      "upstream_version": "a4b33cf",
+      "upstream_url": "https://github.com/dracor-org/gerdracor/blob/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-die-laune-des-verliebten.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "de",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/ger/goethe-die-laune-des-verliebten.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/gerdracor/a4b33cf217d22cd4b97b9618497dddd4fd8d829f/tei/goethe-die-laune-des-verliebten.xml",
+      "size_bytes": 73957,
+      "checksum_sha256": "b8c9925fbcab75e772e2e89139a52f6be58ff46772bca9b46df3cc3c8c29f854",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Johann Wolfgang Goethe: Die Laune des Verliebten. Ein Schäferspiel in Versen und einem Akte. In: Goethe. Berliner Ausgabe. Band 5. Berlin und Weimar: Aufbau-Verlag 1964, S. 7–29."
+    }
+  ]
+}

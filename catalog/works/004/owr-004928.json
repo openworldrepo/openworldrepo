@@ -1,0 +1,46 @@
+{
+  "id": "owr-004928",
+  "slug": "anonyme-le-portier-du-parnasse",
+  "title": {
+    "canonical": "Le Portier du Parnasse",
+    "fr": "Le Portier du Parnasse"
+  },
+  "author": {
+    "canonical": "[anonyme]"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.anonyme-portier-du-parnasse",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-portier-du-parnasse.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/anonyme-portier-du-parnasse.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-portier-du-parnasse.xml",
+      "size_bytes": 109917,
+      "checksum_sha256": "50b014f8b0c5fe2284071f87f673c281767c3879388d05e352ec34d9e0ec1c6d",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

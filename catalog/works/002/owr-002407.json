@@ -1,0 +1,58 @@
+{
+  "id": "owr-002407",
+  "slug": "kangyur-perfection-of-wisdom-in-twenty-five-thousand-lines",
+  "title": {
+    "canonical": "Perfection of Wisdom in Twenty-Five Thousand Lines",
+    "en": "Perfection of Wisdom in Twenty-Five Thousand Lines",
+    "bo": "ཉི་ཁྲི"
+  },
+  "author": {
+    "canonical": "Kangyur",
+    "tr": "Kangyur"
+  },
+  "aliases": [
+    "nyi khri",
+    "Kangyur",
+    "Kanjur"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "central-asia",
+  "original_language": "bo",
+  "languages": [
+    "bo"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "esukhia",
+      "role": "primary",
+      "upstream_id": "nyi-khri",
+      "upstream_version": "a582cf4",
+      "upstream_url": "https://github.com/Esukhia/derge-kangyur/tree/a582cf471b7c85a101035071078032f106a8e536/text",
+      "type": "text",
+      "format": "Esukhia",
+      "language": "bo",
+      "editor": null,
+      "publisher": "Derge Printing House",
+      "publication_year": "1721-1731",
+      "volumes": 3,
+      "path": "text/esukhia/derge-kangyur/nyi-khri",
+      "external_url": "https://raw.githubusercontent.com/Esukhia/derge-kangyur/a582cf471b7c85a101035071078032f106a8e536/text",
+      "size_bytes": 10020546,
+      "checksum_sha256": "b3d3112ada760f6ba01131484b59476783efc10f2ab7e853852e45bf680d1c19",
+      "fetched_at": "2026-12-28",
+      "license": "Public domain",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "026_ཉི་ཁྲི།_ཀ.txt",
+        "027_ཉི་ཁྲི།_ཁ.txt",
+        "028_ཉི་ཁྲི།_ག.txt"
+      ],
+      "edition_note": "Derge Kangyur, 1721-1731, after the printing blocks"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-005197",
+  "slug": "edme-boursault-le-portrait-du-peintre",
+  "title": {
+    "canonical": "Le Portrait du Peintre",
+    "fr": "Le Portrait du Peintre"
+  },
+  "author": {
+    "canonical": "Edme Boursault"
+  },
+  "aliases": [],
+  "author_dates": "1638-1701",
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.boursault-portrait-du-peintre",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boursault-portrait-du-peintre.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/boursault-portrait-du-peintre.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/boursault-portrait-du-peintre.xml",
+      "size_bytes": 108699,
+      "checksum_sha256": "da1a011e224b65a4af1140580bd19198b8f96787e3d7321efa3a428fedd6d1d9",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

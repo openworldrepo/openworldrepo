@@ -1,0 +1,47 @@
+{
+  "id": "owr-004819",
+  "slug": "pedro-calderon-de-la-barca-la-vina-del-senor",
+  "title": {
+    "canonical": "La viña del Señor",
+    "es": "La viña del Señor"
+  },
+  "author": {
+    "canonical": "Pedro Calderón de la Barca"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "es",
+  "languages": [
+    "es"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "caldracor.la-vina-del-senor-1996",
+      "upstream_version": "ce0a1cd",
+      "upstream_url": "https://github.com/dracor-org/caldracor/blob/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-vina-del-senor-1996.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "es",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/cal/la-vina-del-senor-1996.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/caldracor/ce0a1cde7bbc0821e6a922f576a13cdd8dba65dd/tei/la-vina-del-senor-1996.xml",
+      "size_bytes": 196819,
+      "checksum_sha256": "e39dc1ff768543cb4c63afa727b8e21c6b0313751ae351198ca8135baa460d8e",
+      "fetched_at": "2026-12-28",
+      "license": "CC0-1.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Edición digital a partir de la edición de Ignacio Arellano, Ángel L. Cilveti, Blanca Oteiza y María Carmen Pinillos, Pamplona – Kassel, Universidad de Navarra – Reichenberger, 1996. 3-930700-87-5."
+    }
+  ]
+}

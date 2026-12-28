@@ -1,0 +1,46 @@
+{
+  "id": "owr-004912",
+  "slug": "anonyme-le-club-des-dames-ou-le-retour-de-descartes",
+  "title": {
+    "canonical": "Le Club des Dames ou Le Retour de Descartes",
+    "fr": "Le Club des Dames ou Le Retour de Descartes"
+  },
+  "author": {
+    "canonical": "[anonyme]"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.anonyme-club-des-dames",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-club-des-dames.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/anonyme-club-des-dames.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/anonyme-club-des-dames.xml",
+      "size_bytes": 81028,
+      "checksum_sha256": "2e7b3cf52157370d00d1eb50adf30737319771a35c327fea9be228e0da9e0876",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

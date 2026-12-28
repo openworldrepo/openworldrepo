@@ -1,0 +1,46 @@
+{
+  "id": "owr-005629",
+  "slug": "denis-diderot-le-pere-de-famille",
+  "title": {
+    "canonical": "Le Père de Famille",
+    "fr": "Le Père de Famille"
+  },
+  "author": {
+    "canonical": "Denis Diderot"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.diderot-pere-de-famille",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/diderot-pere-de-famille.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/diderot-pere-de-famille.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/diderot-pere-de-famille.xml",
+      "size_bytes": 360274,
+      "checksum_sha256": "af629fbb58a41e187228e0874b868f5f29446c6f8dfc6f250e56d2b97b5318fd",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

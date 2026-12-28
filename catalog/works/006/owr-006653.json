@@ -1,0 +1,46 @@
+{
+  "id": "owr-006653",
+  "slug": "bernard-joseph-saurin-le-mariage-de-julie",
+  "title": {
+    "canonical": "Le Mariage de Julie",
+    "fr": "Le Mariage de Julie"
+  },
+  "author": {
+    "canonical": "Bernard-Joseph Saurin"
+  },
+  "aliases": [],
+  "author_dates": "1706-1781",
+  "author_century": 18,
+  "category": "drama",
+  "region": "europe",
+  "original_language": "fr",
+  "languages": [
+    "fr"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "dracor",
+      "role": "primary",
+      "upstream_id": "fredracor.saurin-mariage-de-julie",
+      "upstream_version": "fc88c85",
+      "upstream_url": "https://github.com/dracor-org/fredracor/blob/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/saurin-mariage-de-julie.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "fr",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "path": "text/dracor/fre/saurin-mariage-de-julie.xml",
+      "external_url": "https://raw.githubusercontent.com/dracor-org/fredracor/fc88c854aa410bf1f23b6b2457b3f934ee7a716c/tei/saurin-mariage-de-julie.xml",
+      "size_bytes": 118827,
+      "checksum_sha256": "35a427892e956d67cf20cc1409ba2514a57669c43721bbab864317d2d9a80d1a",
+      "fetched_at": "2026-12-28",
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "redistribution": true
+    }
+  ]
+}

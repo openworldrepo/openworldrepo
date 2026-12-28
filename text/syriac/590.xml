@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+    <teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="en" level="a" ref="http://syriaca.org/work/9083"
+                    >Letter 13: To Paul the solitary who was called to the primacy of another habitation - <foreign xml:lang="syr">ܠܘܬ ܐܢܫ ܝܚܝܕܝܐ ܕܐܬܩܪܝ ܠܪܫܢܘܬܐ ܕܥܘܡܪܐ ܐܚܪܢܐ</foreign></title>
+                <title xml:lang="en" level="s" ref="http://syriaca.org/work/9177">Letters of Mar Ishoʿyahb III</title>
+                <title level="s">Digital Syriac Corpus</title>
+                <author ref="http://syriaca.org/person/561">Ishoʿyahb III of Adiabene</author>
+                <sponsor>University of Oxford</sponsor>
+                <sponsor>Brigham Young University</sponsor>
+                <sponsor>Vanderbilt University</sponsor>
+                <sponsor>Initiative for Digital Humanities, Media, and Culture at Texas A&amp;M
+                    University</sponsor>
+                <funder/>
+                <principal>Kristian S. Heal</principal>
+                <principal>David G.K. Taylor</principal>
+                <editor role="editor" ref="http://syriaca.org/person.xml#dtaylor">David
+                    G.K. Taylor, University of Oxford</editor>
+                <editor role="editor" ref="http://syriaca.org/person.xml#abutts">Aaron Butts, The
+                    Catholic University of America</editor>
+                <editor role="editor" ref="http://syriaca.org/person.xml#kheal">Kristian S. Heal,
+                    Brigham Young University</editor>
+                <editor role="editor" ref="http://syriaca.org/person.xml#gkiraz">George A. Kiraz,
+                    Beth Mardutho: The Syriac Institute</editor>
+                <editor role="editor" ref="http://syriaca.org/person.xml#dmichelson">David A.
+                    Michelson, Vanderbilt University</editor>
+                <editor role="editor" ref="http://syriaca.org/person.xml#dschwartz">Daniel L.
+                    Schwartz, Texas A&amp;M University</editor>
+                <editor role="editor" ref="http://syriaca.org/person.xml#jwalters">James E. Walters,
+                    Rochester College</editor>
+                <respStmt>
+                    <resp>TEI XML encoding by</resp>
+                    <name type="person" ref="http://syriaca.org/person.xml#jwalters">James E.
+                        Walters</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Based on the work of</resp>
+                    <name type="person">Rubens Duval</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Edited by</resp>
+                    <name type="person"
+                        >James E. Walters</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Syriac text transcribed by</resp>
+                    <name/>
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <edition n="0.1"/>
+                <respStmt>
+                    <resp>based upon</resp>
+                    <name><ptr target="#sourceDesc1"/></name>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <distributor>
+                    <placeName>Jean and Alexander Heard Library System, Vanderbilt University,
+                        Nashville, Tennessee, USA</placeName>
+                </distributor>
+                <authority>Digital Syriac Corpus</authority>
+                <idno type="URI">https://syriaccorpus.org/590</idno>
+                <date from="0600" to="0659">7th century CE</date>
+                <availability>
+                    <p/>
+                    <licence target="http://creativecommons.org/licenses/by/4.0/">
+                        <p>Creative Commons — Attribution 4.0 International — CC BY 4.0</p>
+                        <p>https://creativecommons.org/licenses/by/4.0/</p>
+                    </licence>
+                    <ab><note>This electronic edition is designed for open access reuse. The Syriac base text is in the public domain. The TEI XML edition is copyrighted by James E. Walters and is released under a Creative Commons Attribution 4.0 International Public License (CC BY 4.0).</note></ab><ab><note>The HTML page is copyrighted by Vanderbilt University and released under a under a Creative Commons Attribution 4.0 International Public License (CC-BY 4.0, https://creativecommons.org/licenses/by/4.0/). Attribution for reuse should follow the suggested citation and also credit the copyright holder of the TEI XML edition.</note></ab>
+                </availability>
+                <date calendar="Gregorian"
+                    ><!-- Our date of publication of this XML document--></date>
+            </publicationStmt>
+            <sourceDesc xml:id="sourceDesc1">
+                <biblStruct>
+                    <monogr>
+                        <editor><forename>Rubens</forename><surname>Duval</surname></editor>
+                        <title level="m">Išō‘yahb III Patriarcha: Liber epistularum. 2 vols.</title>
+                        <idno type="URI">https://syriaca.org/cbss/DYG2IARR</idno>
+                        <idno type="zotero">DYG2IARR</idno>
+                        <ref/>
+                        <imprint>
+                            <pubPlace>Paris</pubPlace>
+                            <publisher>Typographeo Reipublicae</publisher>
+                            <date>1904-1905</date>
+                        </imprint>
+                    </monogr>
+                    <series><title level="s">CSCO</title><biblScope unit="vol"
+                            >Syr. II.64</biblScope></series>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Digital Syriac Corpus is collaboration of University of Oxford, Brigham Young University, Vanderbilt University, and the Center of Digital Humanities Research (CoDHR) at Texas A&amp;M University. </p>
+                
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="syr">Unvocalized Syriac of any variety or period</language>
+            </langUsage>
+            <creation>
+                <origDate type="composition" from="0600" to="0659">7th century CE (before 659)
+                    <note>Based on internal dates provided in the text.</note>
+                </origDate>
+            </creation>
+        </profileDesc>
+        <revisionDesc status="uncorrectedTranscription">
+            <change when="2026-03-09" who="http://syriaca.org/person.xml#jwalters">Created:
+                file</change>
+        </revisionDesc>
+    </teiHeader>
+    <text type="PrintTranscription">
+        <front>
+            <div xml:lang="en">
+                <p xml:lang="en">The Letters of Mar Ishoʿyahb III</p>
+                <p xml:lang="en">From Part 1: When he was a bishop</p>
+            </div>
+        </front>
+        <body>
+            <div xml:lang="syr" type="title">
+                <pb n="17"/>
+                <l>ܝܓ܀ ܕܠܘܬ ܐܢܫ ܝܚܝܕܝܐ ܕܐܬܩܪܝ ܠܪܫܢܘܬܐ ܕܥܘܡܪܐ ܐܚܪܢܐ܀</l>
+            </div>
+            <div xml:lang="syr" type="text">
+                
+                <l>ܝܫܘܥܝܗܒ ܠܦܘܠܘܣ ܐܚܝ: ܒܡܪܢ ܫܠܡ.</l>
+                <l>ܝܫܡ̇ܥܬ ܥܠ ܡܐܬܝܬܟ ܐܦ ܩ̇ܪܝܬ ܠܡܕܡ ܕܟܬܒܬܿ</l>
+                <l>ܠܝ. ܘܒܗܝ̇ ܕܐܪܡܝܬ̇ ܬܚܝܬ ܦܘܫܟܐ ܠܡܐܬܝܬܟ܆ ܠܘ</l>
+                <l>ܫܦܝܪ ܥܒܕܬܿ. ܠܐ ܓܝܪ ܐܝܬܝܗ̇ ܗܕܐ. ܠܡ̇ܢ ܕܒܟܠܙܒܢ</l>
+                <l>ܡܤܟ̇ܝܢ ܒܪܘܚܗ. ܒܟܠ ܝܫܘܚܠܵܦܐ ܕܥ̇ܪܨܝܢ. ܐܠܐ</l>
+                <l>ܟܒܪ ܡܛܠ ܦܫܝܛܘܬܐ ܤܓܝܐܬܐ ܕܥܝܕܟ. ܝܘܠܦܢܐ</l>
+                <l>ܕܙܢܝ̈ܐ ܘܕܕܘܒܪ̈ܐ ܘܕܫܡܐ: ܚܫܝܒ ܠܟ ܝܫܘܢܝܟ ܕܡ̣ܢ</l>
+                <l>ܕܘܟ ܠܕܘܟ. ܠܘ ܕܝܢ ܗܟܢܐ ܢܤܬܒܪ ܠܟ܆ ܐܠܐ ܐܬܪܬܐ</l>
+                <l>ܕܐܟܤܢܝܐ ܘܚܘܫܒܐ ܡܤܟܢܐ ܚܙܘܩ ܥܡܟ ܠܟܠ ܕܘܟ.</l>
+                <l>ܘܢܬܠܘܘܢܟ ܒܟܠ ܤܘܥܪ̈ܢܝܟ ܘܡܬܬܢܝܚ ܐܢܬ. ܢܦܫܟ ܕܝܢ</l>
+                <l>ܐܫܘܕ ܩܕܡ ܡܪܢ ܒܟܠܙܒܢ ܐܝܟ ܕܐܦ ܥܒ̇ܕ ܐܢܬ.</l>
+                <l>ܘܨܒܝܢܟ ܒܟܠܙܒܢ ܒܨܒܝܢܗ ܕܐܐܗܐ ܢܗܘܐ ܕܗ̣ܘ</l>
+                <l>ܢܕܒܪܟ ܒܟܠ ܤܘܥܪ̈ܢܝܟ ܒܐܘܪܚܐ ܕܫܪܪܗ. ܘܐܤܬܡܟ</l>
+                <l>ܥܠ ܩܘܫܬܐ ܘܡ̣ܢ ܡܕܡ ܠܐ ܬܕܚܠ. ܐܝܠܝܢ ܓܝܪ</l>
+                <l>ܕܡܡܠܠܝܢ ܫܪܪܐ: ܐܦ ܠܡܠܵܟܐ ܕܐܪܥܐ ܡܫܟܚܝܢ</l>
+                <l>ܠܡܲܟܤ̣ܘ. ܝܬܝܪܬܝܬ ܕܝܢ ܐܦ ܐܢ ܡ̇ܥܪܝܢ ܠܫܪܪܐ ܗ̇ܘ</l>
+                <l>ܕܡܡܲܠܠܝܢ. ܠܐܚ̈ܐ ܕܝܢ ܕܥܡܟ܆ ܠܐ ܬܗܘܐ ܡܠܦܢܐ</l>
+                <l>ܐܝܟ ܕܡ̣ܢ ܢܦܫܟ. ܐܠܐ ܡܥܗܕܢܐ ܒܠܚܘܕ ܕܦܘܕ̈ܢܐ</l>
+                <l>ܕܡܪܢ ܘܕܝܘܠܦ̈ܢܐ ܕܐܒܗ̈ܬܐ. ܘܡܐ ܕܥܗܕܬܿ ܐܢܘܿܢ.</l>
+                <l>ܐܦܝܼܣ ܐܢܘܢ ܕܢܛܪܘܢ. ܘܐܢ ܡܤܡܝܢ ܕܘܢ ܐܢܘܢ</l>
+                <l>ܒܚܘܒܐ. ܘܐܢ ܡܬܚܪܝܢ ܤܲܗܕ ܐܢܘܢ ܥܠ ܫܘܢܝܟ.</l>
+                <l>ܘܐܢ ܡܦܝܤܝܢ ܠܟ ܠܡܦܫ. ܐܦܝܣ ܐܢܘܢ ܠܡܛܪ</l>
+                <l>ܦܘܩ̈ܕܢܐ. ܘܐܢ ܠܐ ܢܛܪܝܢ ܐܘܕܥܘܟ ܡ̣ܢ ܟܕܘ ܕܠܐ</l>
+                <l>ܡܬܒܥܐ ܠܟ ܠܡܦܫ ܠܘܬܗܘܢ. ܘܐܢ ܐܠܨܐ</l>
+                <l>ܠܡܫܢܝܘ: ܤܕܘܪ ܩܕܡܝܗܘܢ ܓܠܝܐܝܬ ܥܠܵܠܬܐ</l>
+                <l>ܕܫܘܝܢܐ. ܘܫܲܢܐ ܕܠܐ ܪܘܓܙܐ ܘܕܠܐ ܥܕܠܝ. ܟܕ ܠܐ</l>
+                <l>ܡܪܦܐ ܐܢܬ ܡ̣ܢ ܒܬܪܟ ܩܘܛܪܓܐ ܟܐܢܐ ܠܠܫܢ̈ܐ</l>
+                <l>ܡܤܪ̈ܗܒܐ. ܗܐ ܗܠܝܢ ܟܠܗܝܢ ܠܡܤܒܠ ܠܐ</l>
+                
+                <pb n="18"/>
+                
+                <l>ܡܬܛܦܝܤܢܘܬܐ. ܐܢܕܝܢ ܡܫܬܡ̈ܥܢܐ ܢܗܘܘܢ ܠܦܘܩܕ̈ܢܐ</l>
+                <l>ܡܘܬܪ̈ܢܐ܆ ܕܓܘܐ ܡܟܝܠ ܠܝܬܘܗܝ ܥܘܬܪܐ ܕܡܝܬܪܘܬܐ</l>
+                <l>ܠܗܘܢ ܘܠܟ. ܘܐܘܤܦ ܐܠܦ ܕܬܘܤܦ ܬܐܬܪ. ܢܬܒܛܠ</l>
+                <l>ܠܟ ܕܝܢ ܝܬܝܪܐܝܬ ܡ̣ܢ ܟܠ ܡܕܡ. ܥܠ ܚܘܒܐ ܠܡܠܦܘ.</l>
+                <l>ܘܬܚܘܝܬܗ ܩܕܡܝܬ ܒܢܦܫܟ ܗܒ. ܕܝܬܝܪ ܢܬܩܒܠ</l>
+                <l>ܡܐܡܪܐ ܘܢܤܓܐ ܒܓܘܐ ܝܘܬܪܢܐ. ܠܘܩܒܠ ܥܝܕ̈ܐ</l>
+                <l>ܕܝܢ ܩܕ̈ܡܝܐ ܕܕܘܟܬܐ. ܐܝܠܝܢ ܕܟܒܪ ܐܠܨܬ ܠܡܫܚܠܦܘ.</l>
+                <l>ܒܩܠܝܠ ܩܠܝܠ ܐܢܟܬܫ. ܘܩܕܡܝܬ ܐܦܝܣ ܥܠ ܕܡܝܠܪܐ.</l>
+                <l>ܘܟܢ ܒܲܛܠ ܗ̇ܝ ܕܒܨܝܪܐ. ܐܝܟܢܐ ܕܟܕ ܒܦܚܡܐ ܕܥܡ</l>
+                <l>ܚܕܕ̈ܐ܆ ܢܬܬܕ̈ܝܢܢ ܐܝܠܝܢ ܕܡܬܒ̈ܥܝܢ. ܬܤܓܐ ܡܝܬܪܘܬܐ</l>
+                <l>ܕܗ̇ܝ ܕܡܢܟ ܡܬܐܡ̇ܪܐ. ܕܐܢ ܢܛܪܘܢܗ̇: ܢܕܥܘܢ</l>
+                <l>ܕܡܠܦܢܐ ܕܛܒܬܐ ܗܘܝܬ ܠܗܘܢ. ܘܐܢ ܠܐ ܢܛܪܘܢ.</l>
+                <l>ܢܕܥܘܢ ܕܒܛܒܬܐ ܒܤܘ. ܘܤܟܐ ܠܡܐܡܪ: ܥܡ</l>
+                <l>ܝܘܬܪܢܐ ܬܒ. ܘܥܡ ܝܘܬܪܢܐ ܝܫܲܢܐ. ܝܘܬܪܢܐ ܕܝܢ ܗܘ̇</l>
+                <l>ܢܬܚܫܒ ܠܟ ܕܡ̣ܢ ܬܐܪܬܟ ܡܤܬܗܕ. ܘܠܐ ܢܬܩܕܡ</l>
+                <l>ܪܥܝܢܟ ܠܡܕܡ. ܐܠܐ ܠܟܠ ܡܕܡ ܠܒܝܬ ܕܝܢܐ ܕܚܘܫ̈ܒܐ</l>
+                <l>ܐܥܠ. ܘܒܚܘܪ ܟܐܢܐܝܬ ܒܕܚܠܬܗ ܕܐܠܗܐ. ܘܐܚܘܕ</l>
+                <l>ܠܐܝܕܐ ܕܫܦܝܪܐ. ܘܗ̣ܘ ܕܝܢ ܐܠܗܐ ܕܫܠܡܐ: ܢܬܠ ܠܟ</l>
+                <l>ܫܠܡܐ ܒܡܥܡܪܟ. ܘܢܫܡܠܝܟ ܒܟܠ ܥܒ̇ܕ ܛܒ</l>
+                <l>ܠܡܥܒܕ ܨܒܝܢܗ. ܕܒܟܠ ܚܝܠ ܬܬܚܝܠ ܐܝܟ ܐܪܥܝܬܐ</l>
+                <l>ܕܨܒܝܢܗ. ܠܫܘܒܚܗ ܕܝܠܗ ܕܐܠܗܐ ܘܠܠܘܒܒܢ ܕܝܠܢ.</l>
+                <l>ܘܨܠܐ ܕܝܢ ܘܐܦ ܥܠܝ ܕܫܪܟܢܐ ܕܝܘ̈ܡܝ ܒܚܝ̈ܐ ܕܫܦܪܝܢ</l>
+                <l>ܠܨܒܝܢܗ ܕܐܠܗܐ ܐܥܒܕ: ܝܫܐܠ ܝܫܠܡܟ ܐܚܘܢ܆</l>
+                <l>ܡܪܝ ܚܢܢܝܫܘܥ ܘܐܚ̈ܐ ܕܡܥܝ. ܗܒ ܝܫܠܡܐ ܠܐܚ̈ܐ</l>
+                <l>ܕܥܡܟ ܘܐܦܝܣ ܐܢܘܢ ܠܡܨܠܝܘ ܥܠ ܡܚܝܠܘܬܝ ܀</l>
+                
+            </div>
+        </body>
+    </text>
+</TEI>

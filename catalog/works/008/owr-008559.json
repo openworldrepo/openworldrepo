@@ -1,0 +1,63 @@
+{
+  "id": "owr-008559",
+  "slug": "liu-sanwu-shu-zhuan-hui-xuan",
+  "title": {
+    "canonical": "Shu zhuan hui xuan",
+    "lzh": "書傳會選",
+    "zh": "书传会选"
+  },
+  "author": {
+    "canonical": "Liu Sanwu",
+    "lzh": "劉三吾",
+    "zh": "刘三吾"
+  },
+  "aliases": [
+    "Shuzhuanhui xuan",
+    "Shuzhuanhuixuan"
+  ],
+  "author_dates": "1312-1399",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0036",
+      "upstream_version": "6be79fa",
+      "upstream_url": "https://github.com/kanripo/KR1b0036/tree/6be79fa1116a632b9abd76025918e7c7455b0636",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0036/6be79fa1116a632b9abd76025918e7c7455b0636",
+      "size_bytes": 663911,
+      "checksum_sha256": "dc5a18572fb684d0ec293202c8de14369cc1672cc73b7ce9d269967fbb0d00ed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0036_000.txt",
+        "KR1b0036_001.txt",
+        "KR1b0036_002.txt",
+        "KR1b0036_003.txt",
+        "KR1b0036_004.txt",
+        "KR1b0036_005.txt",
+        "KR1b0036_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

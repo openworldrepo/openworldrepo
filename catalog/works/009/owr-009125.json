@@ -1,0 +1,63 @@
+{
+  "id": "owr-009125",
+  "slug": "lan-dingyuan-ping-tai-ji-lue",
+  "title": {
+    "canonical": "Ping tai ji lüe",
+    "lzh": "平臺紀略",
+    "zh": "平台纪略"
+  },
+  "author": {
+    "canonical": "Lan Dingyuan",
+    "lzh": "藍鼎元",
+    "zh": "蓝鼎元"
+  },
+  "aliases": [
+    "Pingtai jilüe",
+    "Pingtaijilüe"
+  ],
+  "author_dates": "1680-1733",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2c0023",
+      "upstream_version": "cc4140c",
+      "upstream_url": "https://github.com/kanripo/KR2c0023/tree/cc4140c6fdbcfa2fd5d322ea75eec106c7d81d3d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2c/KR2c0023",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2c0023/cc4140c6fdbcfa2fd5d322ea75eec106c7d81d3d",
+      "size_bytes": 191573,
+      "checksum_sha256": "200bc7fe54929d3aed48155445baad1ef7486ff734837b584ac572359243bde0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2c0023_000.txt",
+        "KR2c0023_001.txt",
+        "KR2c0023_002.txt",
+        "KR2c0023_003.txt",
+        "KR2c0023_004.txt",
+        "KR2c0023_005.txt",
+        "KR2c0023_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

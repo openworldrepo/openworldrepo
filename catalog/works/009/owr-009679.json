@@ -1,0 +1,58 @@
+{
+  "id": "owr-009679",
+  "slug": "kangxi-emperor-sheng-yu-guang-xun",
+  "title": {
+    "canonical": "Sheng yu guang xun",
+    "lzh": "聖諭廣訓",
+    "zh": "圣谕广训"
+  },
+  "author": {
+    "canonical": "Kangxi Emperor",
+    "lzh": "聖祖",
+    "zh": "圣祖"
+  },
+  "aliases": [
+    "Shengyu guangxun",
+    "Shengyuguangxun"
+  ],
+  "author_dates": "1654-1722",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0102",
+      "upstream_version": "24e5701",
+      "upstream_url": "https://github.com/kanripo/KR3a0102/tree/24e57015e8260b34aaeaf70395502064fbbc5d3e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0102",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0102/24e57015e8260b34aaeaf70395502064fbbc5d3e",
+      "size_bytes": 38541,
+      "checksum_sha256": "598e4e1ab59a6fa07c8ad51454f4ccf82e1c0c0311035f3e3660e347c000c8e1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0102_000.txt",
+        "KR3a0102_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

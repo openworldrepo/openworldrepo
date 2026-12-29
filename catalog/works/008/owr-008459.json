@@ -1,0 +1,59 @@
+{
+  "id": "owr-008459",
+  "slug": "lu-zhongli-zhou-yi-zha-ji",
+  "title": {
+    "canonical": "Zhou yi zha ji",
+    "lzh": "周易劄記",
+    "zh": "周易劄记"
+  },
+  "author": {
+    "canonical": "Lu Zhongli",
+    "lzh": "逯中立"
+  },
+  "aliases": [
+    "Zhouyi zhaji",
+    "Zhouyizhaji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0105",
+      "upstream_version": "e60c21c",
+      "upstream_url": "https://github.com/kanripo/KR1a0105/tree/e60c21cd5da30de4668e6df2746e8137e3d195f4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0105",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0105/e60c21cd5da30de4668e6df2746e8137e3d195f4",
+      "size_bytes": 118480,
+      "checksum_sha256": "43d848fec6d7556ab34c4414391e7cc8e674224a250276410f9ef82eb0f3c2cd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0105_000.txt",
+        "KR1a0105_001.txt",
+        "KR1a0105_002.txt",
+        "KR1a0105_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

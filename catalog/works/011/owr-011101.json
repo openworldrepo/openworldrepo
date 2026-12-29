@@ -1,0 +1,63 @@
+{
+  "id": "owr-011101",
+  "slug": "anonymous-yi-shu-shi-xuan",
+  "title": {
+    "canonical": "Yi shu shi xuan",
+    "lzh": "蟻術詩選",
+    "zh": "蚁术诗选"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yishu shixuan",
+    "Yishushixuan"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0588",
+      "upstream_version": "2e191ef",
+      "upstream_url": "https://github.com/kanripo/KR4d0588/tree/2e191ef2459865b9eb08a9e2211a696579a3594d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0588",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0588/2e191ef2459865b9eb08a9e2211a696579a3594d",
+      "size_bytes": 178320,
+      "checksum_sha256": "05010a65621059ede3de06c3f5f6cf3b106631cdb2e487980cf98c27448c99fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0588_000.txt",
+        "KR4d0588_001.txt",
+        "KR4d0588_002.txt",
+        "KR4d0588_003.txt",
+        "KR4d0588_004.txt",
+        "KR4d0588_005.txt",
+        "KR4d0588_006.txt",
+        "KR4d0588_007.txt",
+        "KR4d0588_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

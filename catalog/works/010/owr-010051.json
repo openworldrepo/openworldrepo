@@ -1,0 +1,64 @@
+{
+  "id": "owr-010051",
+  "slug": "li-heng-le-an-yu-lu",
+  "title": {
+    "canonical": "Le an yu lu",
+    "lzh": "樂菴語錄",
+    "zh": "乐庵语录"
+  },
+  "author": {
+    "canonical": "Li Heng",
+    "lzh": "李衡"
+  },
+  "aliases": [
+    "Le'an yulu",
+    "Le'anyulu"
+  ],
+  "author_dates": "1100-1178",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0020",
+      "upstream_version": "30d22e2",
+      "upstream_url": "https://github.com/kanripo/KR3j0020/tree/30d22e205876ba99c390a57d0575546286ea359f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0020/30d22e205876ba99c390a57d0575546286ea359f",
+      "size_bytes": 51048,
+      "checksum_sha256": "be64fb6c3d6c9187032d41e9c87450231f9dfd9431c5d0a6313bc40405c606f9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0020_000.txt",
+        "KR3j0020_001.txt",
+        "KR3j0020_002.txt",
+        "KR3j0020_003.txt",
+        "KR3j0020_004.txt",
+        "KR3j0020_005.txt",
+        "KR3j0020_006.txt",
+        "KR3j0020_007.txt",
+        "KR3j0020_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

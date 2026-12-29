@@ -1,0 +1,64 @@
+{
+  "id": "owr-008948",
+  "slug": "mao-qiling-lun-yu-ji-qiu-pian",
+  "title": {
+    "canonical": "Lun yu ji qiu pian",
+    "lzh": "論語稽求篇",
+    "zh": "论语稽求篇"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Lunyu jiqiu pian",
+    "Lunyujiqiupian"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0060",
+      "upstream_version": "19e3cb1",
+      "upstream_url": "https://github.com/kanripo/KR1h0060/tree/19e3cb172da8dc135246b629c24c520bff3f715c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0060/19e3cb172da8dc135246b629c24c520bff3f715c",
+      "size_bytes": 153358,
+      "checksum_sha256": "8399ff92c3eef376111445b54204b354802c6fc2686407d01d0237aec2b84f78",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0060_000.txt",
+        "KR1h0060_001.txt",
+        "KR1h0060_002.txt",
+        "KR1h0060_003.txt",
+        "KR1h0060_004.txt",
+        "KR1h0060_005.txt",
+        "KR1h0060_006.txt",
+        "KR1h0060_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

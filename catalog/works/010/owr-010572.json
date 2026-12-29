@@ -1,0 +1,57 @@
+{
+  "id": "owr-010572",
+  "slug": "jin-junqing-jin-shi-wen-ji",
+  "title": {
+    "canonical": "Jin shi wen ji",
+    "lzh": "金氏文集"
+  },
+  "author": {
+    "canonical": "Jin Junqing",
+    "lzh": "金君卿"
+  },
+  "aliases": [
+    "Jinshi wenji",
+    "Jinshiwenji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0043",
+      "upstream_version": "e8f99c7",
+      "upstream_url": "https://github.com/kanripo/KR4d0043/tree/e8f99c7186485c233b6bd7e9fce0adb71b08a57a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0043/e8f99c7186485c233b6bd7e9fce0adb71b08a57a",
+      "size_bytes": 93328,
+      "checksum_sha256": "8f351b4b6eb4a84ff5003d13c0fec53e967766d23f02667fb67e7cc2928b42c8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0043_000.txt",
+        "KR4d0043_001.txt",
+        "KR4d0043_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

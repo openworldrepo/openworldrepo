@@ -1,0 +1,58 @@
+{
+  "id": "owr-010356",
+  "slug": "anonymous-dong-nan-ji-wen",
+  "title": {
+    "canonical": "Dong nan ji wen",
+    "lzh": "東南紀聞",
+    "zh": "东南纪闻"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dongnan jiwen",
+    "Dongnanjiwen"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0078",
+      "upstream_version": "c4bfde7",
+      "upstream_url": "https://github.com/kanripo/KR3l0078/tree/c4bfde78d6bc228042009ffbc7478545e61d9688",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0078",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0078/c4bfde78d6bc228042009ffbc7478545e61d9688",
+      "size_bytes": 44286,
+      "checksum_sha256": "65297887b2994a1494dc55d6b423d532190231ac91cbe6b11bd91fbdbe4f9064",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0078_000.txt",
+        "KR3l0078_001.txt",
+        "KR3l0078_002.txt",
+        "KR3l0078_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-010495",
+  "slug": "anonymous-wen-ting-yun-shi-ji",
+  "title": {
+    "canonical": "Wen ting yun shi ji",
+    "lzh": "溫庭筠詩集",
+    "zh": "温庭筠诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Wentingyun shiji",
+    "Wentingyunshiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0077",
+      "upstream_version": "abfd81a",
+      "upstream_url": "https://github.com/kanripo/KR4c0077/tree/abfd81a2f78b638c11c1f6c8d0ed3678770e2d31",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0077",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0077/abfd81a2f78b638c11c1f6c8d0ed3678770e2d31",
+      "size_bytes": 67778,
+      "checksum_sha256": "595eda0bcfe650d84ea545109a956f66971380a170a16392ce79cc4fa186c65b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0077_001.txt",
+        "KR4c0077_002.txt",
+        "KR4c0077_003.txt",
+        "KR4c0077_004.txt",
+        "KR4c0077_005.txt",
+        "KR4c0077_006.txt",
+        "KR4c0077_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-012903",
+  "slug": "ma-danyang-jian-wu-ji",
+  "title": {
+    "canonical": "Jian wu ji",
+    "lzh": "漸悟集",
+    "zh": "渐悟集"
+  },
+  "author": {
+    "canonical": "Ma Danyang",
+    "lzh": "馬丹陽",
+    "zh": "马丹阳"
+  },
+  "aliases": [
+    "Jianwu ji",
+    "Jianwuji"
+  ],
+  "author_dates": "1123-1184",
+  "author_century": 12,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0044",
+      "upstream_version": "4bb11d9",
+      "upstream_url": "https://github.com/kanripo/KR5e0044/tree/4bb11d98379188d2dd25896273675a925e8f0803",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0044/4bb11d98379188d2dd25896273675a925e8f0803",
+      "size_bytes": 68971,
+      "checksum_sha256": "bed0ba95f2365bc9ffa4e6efcb423063d6a3ca6de7b1b373b687916e97d098da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0044_000.txt",
+        "KR5e0044_001.txt",
+        "KR5e0044_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

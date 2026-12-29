@@ -1,0 +1,63 @@
+{
+  "id": "owr-010448",
+  "slug": "chu-guangxi-tang-chu-guang-xi-shi-ji",
+  "title": {
+    "canonical": "Tang chu guang xi shi ji",
+    "lzh": "唐儲光羲詩集",
+    "zh": "唐储光羲诗集"
+  },
+  "author": {
+    "canonical": "Chu Guangxi",
+    "lzh": "儲光羲",
+    "zh": "储光羲"
+  },
+  "aliases": [
+    "Tang chuguangxi shiji",
+    "Tangchuguangxishiji",
+    "儲光羲詩集"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0026",
+      "upstream_version": "a01b11c",
+      "upstream_url": "https://github.com/kanripo/KR4c0026/tree/a01b11ce770ef473b170462143d276bd38380b4c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0026/a01b11ce770ef473b170462143d276bd38380b4c",
+      "size_bytes": 63608,
+      "checksum_sha256": "75831edf6d8c552f506668c6a7ba77594ca3b684af42f30eb481398cdf168a5f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0026_000.txt",
+        "KR4c0026_001.txt",
+        "KR4c0026_002.txt",
+        "KR4c0026_003.txt",
+        "KR4c0026_004.txt",
+        "KR4c0026_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-012958",
+  "slug": "xu-shi-san-tian-nei-jie-jing",
+  "title": {
+    "canonical": "San tian nei jie jing",
+    "lzh": "三天內解經",
+    "zh": "三天内解经"
+  },
+  "author": {
+    "canonical": "Xu Shi",
+    "lzh": "徐氏"
+  },
+  "aliases": [
+    "Santian neijiejing",
+    "Santianneijiejing"
+  ],
+  "author_dates": "active 421-478",
+  "author_century": 5,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0014",
+      "upstream_version": "f8b44d1",
+      "upstream_url": "https://github.com/kanripo/KR5g0014/tree/f8b44d17f1f7eea9361f45a07449eaaf99f26675",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0014/f8b44d17f1f7eea9361f45a07449eaaf99f26675",
+      "size_bytes": 16447,
+      "checksum_sha256": "31fbc7da083b155113a892c561ccf9d62e92bb140ebc98f8e8194ba85ac14518",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0014_000.txt",
+        "KR5g0014_001.txt",
+        "KR5g0014_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

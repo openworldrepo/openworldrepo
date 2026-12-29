@@ -1,0 +1,60 @@
+{
+  "id": "owr-008389",
+  "slug": "zhang-shi-nan-xuan-yi-shuo",
+  "title": {
+    "canonical": "Nan xuan yi shuo",
+    "lzh": "南軒易說",
+    "zh": "南轩易说"
+  },
+  "author": {
+    "canonical": "Zhang Shi",
+    "lzh": "張栻",
+    "zh": "张栻"
+  },
+  "aliases": [
+    "Nanxuan yi shuo",
+    "Nanxuanyishuo"
+  ],
+  "author_dates": "1133-1180",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0035",
+      "upstream_version": "bfbcb69",
+      "upstream_url": "https://github.com/kanripo/KR1a0035/tree/bfbcb699fbb154387120b7c8e2b370c1ca19f0e7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0035/bfbcb699fbb154387120b7c8e2b370c1ca19f0e7",
+      "size_bytes": 106862,
+      "checksum_sha256": "fe85c3d7415461357ef417a496d288c6daee2460e2e0bcf5fa42e55ef418340f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0035_000.txt",
+        "KR1a0035_001.txt",
+        "KR1a0035_002.txt",
+        "KR1a0035_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

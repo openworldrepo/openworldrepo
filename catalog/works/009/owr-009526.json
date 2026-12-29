@@ -1,0 +1,61 @@
+{
+  "id": "owr-009526",
+  "slug": "yang-shiqi-wen-yuan-ge-shu-mu",
+  "title": {
+    "canonical": "Wen yuan ge shu mu",
+    "lzh": "文淵閣書目",
+    "zh": "文渊阁书目"
+  },
+  "author": {
+    "canonical": "Yang Shiqi",
+    "lzh": "楊士奇",
+    "zh": "杨士奇"
+  },
+  "aliases": [
+    "Wenyuange shumu",
+    "Wenyuangeshumu"
+  ],
+  "author_dates": "1365-1444",
+  "author_century": 15,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0007",
+      "upstream_version": "be24b94",
+      "upstream_url": "https://github.com/kanripo/KR2n0007/tree/be24b941c81f05dca31b5c9c33622e77f905edcd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0007/be24b941c81f05dca31b5c9c33622e77f905edcd",
+      "size_bytes": 235163,
+      "checksum_sha256": "69539867a31ccf0feae96afecdaccb8675bcd3f89f279ba5201c9fc007a5cd53",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0007_000.txt",
+        "KR2n0007_001.txt",
+        "KR2n0007_002.txt",
+        "KR2n0007_003.txt",
+        "KR2n0007_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-010927",
+  "slug": "yu-shi-zi-yan-shi-xuan",
+  "title": {
+    "canonical": "Zi yan shi xuan",
+    "lzh": "紫巖詩選",
+    "zh": "紫岩诗选"
+  },
+  "author": {
+    "canonical": "Yu Shi",
+    "lzh": "于石"
+  },
+  "aliases": [
+    "Ziyan shixuan",
+    "Ziyanshixuan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0410",
+      "upstream_version": "4ef5d35",
+      "upstream_url": "https://github.com/kanripo/KR4d0410/tree/4ef5d3539183bee9e0e5657bcfe8c27b953b8d41",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0410",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0410/4ef5d3539183bee9e0e5657bcfe8c27b953b8d41",
+      "size_bytes": 55968,
+      "checksum_sha256": "c584795f1fcf991f5a819618d22a03d1cb02d7effc697695c781bc42a08ecb58",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0410_000.txt",
+        "KR4d0410_001.txt",
+        "KR4d0410_002.txt",
+        "KR4d0410_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

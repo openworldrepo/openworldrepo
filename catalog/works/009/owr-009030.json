@@ -1,0 +1,58 @@
+{
+  "id": "owr-009030",
+  "slug": "liu-jian-jing-shi-zheng-yin-qie-yun-zhi-nan",
+  "title": {
+    "canonical": "Jing shi zheng yin qie yun zhi nan",
+    "lzh": "經史正音切韻指南",
+    "zh": "经史正音切韵指南"
+  },
+  "author": {
+    "canonical": "Liu Jian",
+    "lzh": "劉鑑",
+    "zh": "刘鉴"
+  },
+  "aliases": [
+    "Jingshi zhengyin qieyun zhinan",
+    "Jingshizhengyinqieyunzhinan"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0067",
+      "upstream_version": "aa9cfab",
+      "upstream_url": "https://github.com/kanripo/KR1j0067/tree/aa9cfab06d77308240e7dff34ebd6330dc2e6ec5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0067",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0067/aa9cfab06d77308240e7dff34ebd6330dc2e6ec5",
+      "size_bytes": 5778,
+      "checksum_sha256": "c59e3de0c3c5e2b77b82022d50d2f99b5b10d94b4b6e95f5a83fda3ab8586fce",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0067_000.txt",
+        "KR1j0067_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

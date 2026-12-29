@@ -1,0 +1,58 @@
+{
+  "id": "owr-010042",
+  "slug": "anonymous-he-guan-zi",
+  "title": {
+    "canonical": "He guan zi",
+    "lzh": "鶡冠子",
+    "zh": "鹖冠子"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "He guanzi",
+    "Heguanzi"
+  ],
+  "author_dates": "Zhou dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0006",
+      "upstream_version": "01dd2ac",
+      "upstream_url": "https://github.com/kanripo/KR3j0006/tree/01dd2acbdb74b35fb4240f8e6a05e67e78bc7131",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0006/01dd2acbdb74b35fb4240f8e6a05e67e78bc7131",
+      "size_bytes": 120826,
+      "checksum_sha256": "6ba7a2b1b03734e0627c682b79edb8abbe373e8f5a29194ca41ad3b59384fa35",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0006_000.txt",
+        "KR3j0006_001.txt",
+        "KR3j0006_002.txt",
+        "KR3j0006_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-009023",
+  "slug": "ding-du-fu-shi-wen-hu-zhu-li-bu-yun-lue",
+  "title": {
+    "canonical": "Fu shi wen hu zhu li bu yun lüe",
+    "lzh": "附釋文互註禮部韻略",
+    "zh": "附释文互注礼部韵略"
+  },
+  "author": {
+    "canonical": "Ding Du",
+    "lzh": "丁度"
+  },
+  "aliases": [
+    "Fu shiwen huzhu libu yunlüe",
+    "Fushiwenhuzhulibuyunlüe"
+  ],
+  "author_dates": "990-1053",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0060",
+      "upstream_version": "350a554",
+      "upstream_url": "https://github.com/kanripo/KR1j0060/tree/350a5547d40ebd09f458f73d97ff47ece1072803",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0060/350a5547d40ebd09f458f73d97ff47ece1072803",
+      "size_bytes": 487791,
+      "checksum_sha256": "2df8c2f7f3e3911591f26d03c03c6b0ef30f23c4f4fc245f459629c3890b1da1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0060_001.txt",
+        "KR1j0060_002.txt",
+        "KR1j0060_003.txt",
+        "KR1j0060_004.txt",
+        "KR1j0060_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

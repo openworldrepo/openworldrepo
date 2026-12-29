@@ -1,0 +1,59 @@
+{
+  "id": "owr-011288",
+  "slug": "zhu-pu-xi-cun-shi-ji",
+  "title": {
+    "canonical": "Xi cun shi ji",
+    "lzh": "西村詩集",
+    "zh": "西村诗集"
+  },
+  "author": {
+    "canonical": "Zhu Pu",
+    "lzh": "朱朴"
+  },
+  "aliases": [
+    "Xicun shiji",
+    "Xicunshiji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0181",
+      "upstream_version": "f8d5430",
+      "upstream_url": "https://github.com/kanripo/KR4e0181/tree/f8d5430c7360552e88523aa8bd2c193736e36346",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0181",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0181/f8d5430c7360552e88523aa8bd2c193736e36346",
+      "size_bytes": 67072,
+      "checksum_sha256": "87cbb2cd7eac08c474653abd28582d357b454471cb6d13fca80baa83ed14123e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0181_000.txt",
+        "KR4e0181_001.txt",
+        "KR4e0181_002.txt",
+        "KR4e0181_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

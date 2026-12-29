@@ -1,0 +1,61 @@
+{
+  "id": "owr-012450",
+  "slug": "zhao-bingwen-dao-de-zhen-jing-ji-jie",
+  "title": {
+    "canonical": "Dao de zhen jing ji jie",
+    "lzh": "道德真經集解",
+    "zh": "道德真经集解"
+  },
+  "author": {
+    "canonical": "Zhao Bingwen",
+    "lzh": "趙秉文",
+    "zh": "赵秉文"
+  },
+  "aliases": [
+    "Daode zhenjing jijie",
+    "Daodezhenjingjijie"
+  ],
+  "author_dates": "1159-1232",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0080",
+      "upstream_version": "34b2b35",
+      "upstream_url": "https://github.com/kanripo/KR5c0080/tree/34b2b35ea7ded8eaeaab6f4760868da79d252f04",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0080",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0080/34b2b35ea7ded8eaeaab6f4760868da79d252f04",
+      "size_bytes": 108454,
+      "checksum_sha256": "29cdc5be022b7ff2783ac294c4f164d2c71fda1cd9243affb09a211b878fc820",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0080_000.txt",
+        "KR5c0080_001.txt",
+        "KR5c0080_002.txt",
+        "KR5c0080_003.txt",
+        "KR5c0080_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

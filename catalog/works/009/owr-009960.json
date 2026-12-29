@@ -1,0 +1,62 @@
+{
+  "id": "owr-009960",
+  "slug": "zhao-yiguang-han-shan-zhou-tan",
+  "title": {
+    "canonical": "Han shan zhou tan",
+    "lzh": "寒山帚談",
+    "zh": "寒山帚谈"
+  },
+  "author": {
+    "canonical": "Zhao Yiguang",
+    "lzh": "趙宧光",
+    "zh": "赵宧光"
+  },
+  "aliases": [
+    "Hanshanzhou tan",
+    "Hanshanzhoutan"
+  ],
+  "author_dates": "1559-1625",
+  "author_century": 16,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0051",
+      "upstream_version": "c33a394",
+      "upstream_url": "https://github.com/kanripo/KR3h0051/tree/c33a3946eec024100de1b47023432679144f07bb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0051/c33a3946eec024100de1b47023432679144f07bb",
+      "size_bytes": 137918,
+      "checksum_sha256": "bd53ed6e0494a99e82c3454d3922d9a78451760a0b14232ec7622792e3d4a286",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0051_000.txt",
+        "KR3h0051_001.txt",
+        "KR3h0051_002.txt",
+        "KR3h0051_003.txt",
+        "KR3h0051_004.txt",
+        "KR3h0051_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

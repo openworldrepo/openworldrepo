@@ -1,0 +1,59 @@
+{
+  "id": "owr-008907",
+  "slug": "dai-xi-shi-gu-lun-yu-da-wen",
+  "title": {
+    "canonical": "Shi gu lun yu da wen",
+    "lzh": "石鼓論語答問",
+    "zh": "石鼓论语答问"
+  },
+  "author": {
+    "canonical": "Dai Xi",
+    "lzh": "戴溪"
+  },
+  "aliases": [
+    "Shigu lunyu dawen",
+    "Shigulunyudawen"
+  ],
+  "author_dates": "active 1178-1215",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0019",
+      "upstream_version": "b1e54cd",
+      "upstream_url": "https://github.com/kanripo/KR1h0019/tree/b1e54cd31e5dfa8cb2a66fae0301643aafbd71af",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0019/b1e54cd31e5dfa8cb2a66fae0301643aafbd71af",
+      "size_bytes": 212667,
+      "checksum_sha256": "67aba9a1096a6f842151a4a27e211a4f65e85e4abdcee424fdf4026b684311fc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0019_000.txt",
+        "KR1h0019_001.txt",
+        "KR1h0019_002.txt",
+        "KR1h0019_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

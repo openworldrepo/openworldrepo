@@ -1,0 +1,62 @@
+{
+  "id": "owr-009904",
+  "slug": "wang-pu-tai-qing-shen-jian",
+  "title": {
+    "canonical": "Tai qing shen jian",
+    "lzh": "太清神鑑",
+    "zh": "太清神鉴"
+  },
+  "author": {
+    "canonical": "Wang Pu (王朴)",
+    "lzh": "王朴"
+  },
+  "aliases": [
+    "Taiqing shenjian",
+    "Taiqingshenjian"
+  ],
+  "author_dates": "died 959",
+  "author_century": 10,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0045",
+      "upstream_version": "b3e5b69",
+      "upstream_url": "https://github.com/kanripo/KR3g0045/tree/b3e5b69beb95f575bb47e9eaed1e6aadd23bffe5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0045/b3e5b69beb95f575bb47e9eaed1e6aadd23bffe5",
+      "size_bytes": 129086,
+      "checksum_sha256": "a819f0c497b533915a4c36874aee75df2643546840d35db0d94b64a3ecec90c3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0045_000.txt",
+        "KR3g0045_001.txt",
+        "KR3g0045_002.txt",
+        "KR3g0045_003.txt",
+        "KR3g0045_004.txt",
+        "KR3g0045_005.txt",
+        "KR3g0045_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

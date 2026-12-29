@@ -1,0 +1,59 @@
+{
+  "id": "owr-010509",
+  "slug": "hu-ceng-yong-shi-shi",
+  "title": {
+    "canonical": "Yong shi shi",
+    "lzh": "咏史詩",
+    "zh": "咏史诗"
+  },
+  "author": {
+    "canonical": "Hu Ceng",
+    "lzh": "胡曾"
+  },
+  "aliases": [
+    "Yongshishi",
+    "新彫注胡曾詠史詩"
+  ],
+  "author_dates": "9th century",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0091",
+      "upstream_version": "36bb994",
+      "upstream_url": "https://github.com/kanripo/KR4c0091/tree/36bb994baf920bca2f6c11646807b9d2dcc8e222",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0091",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0091/36bb994baf920bca2f6c11646807b9d2dcc8e222",
+      "size_bytes": 102494,
+      "checksum_sha256": "ff97dfba062d5022456411aac7975e8896eb2a6c9fa95f2b3ec04231357fca14",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0091_000.txt",
+        "KR4c0091_001.txt",
+        "KR4c0091_002.txt",
+        "KR4c0091_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

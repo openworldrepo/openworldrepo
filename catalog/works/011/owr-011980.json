@@ -1,0 +1,58 @@
+{
+  "id": "owr-011980",
+  "slug": "lin-yuan-gu-shen-pian",
+  "title": {
+    "canonical": "Gu shen pian",
+    "lzh": "谷神篇"
+  },
+  "author": {
+    "canonical": "Lin Yuan",
+    "lzh": "林轅",
+    "zh": "林辕"
+  },
+  "aliases": [
+    "Gushen pian",
+    "Gushenpian"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0253",
+      "upstream_version": "412d861",
+      "upstream_url": "https://github.com/kanripo/KR5a0253/tree/412d861eed9358c3c0b7d4f8b57ba363205a3ca2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0253",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0253/412d861eed9358c3c0b7d4f8b57ba363205a3ca2",
+      "size_bytes": 43875,
+      "checksum_sha256": "52e7e57ae049e4ba89ea67347ef3a93651c8c1257a3ee5f071c1a7a4e27ed6b4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0253_000.txt",
+        "KR5a0253_001.txt",
+        "KR5a0253_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

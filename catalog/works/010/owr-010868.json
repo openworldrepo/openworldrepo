@@ -1,0 +1,64 @@
+{
+  "id": "owr-010868",
+  "slug": "tang-shichi-ling-yan-ji",
+  "title": {
+    "canonical": "Ling yan ji",
+    "lzh": "靈巖集",
+    "zh": "灵岩集"
+  },
+  "author": {
+    "canonical": "Tang Shichi",
+    "lzh": "唐士恥",
+    "zh": "唐士耻"
+  },
+  "aliases": [
+    "Lingyanji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0350",
+      "upstream_version": "25caf6c",
+      "upstream_url": "https://github.com/kanripo/KR4d0350/tree/25caf6c558732770299ee12cc6d2d3da079ea106",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0350",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0350/25caf6c558732770299ee12cc6d2d3da079ea106",
+      "size_bytes": 197884,
+      "checksum_sha256": "a14150de9bbdccf36cd760cff239fcaa1e73819768b21da98beb09492f33116f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0350_000.txt",
+        "KR4d0350_001.txt",
+        "KR4d0350_002.txt",
+        "KR4d0350_003.txt",
+        "KR4d0350_004.txt",
+        "KR4d0350_005.txt",
+        "KR4d0350_006.txt",
+        "KR4d0350_007.txt",
+        "KR4d0350_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-011729",
+  "slug": "zhou-deqing-zhong-yuan-yin-yun",
+  "title": {
+    "canonical": "Zhong yuan yin yun",
+    "lzh": "中原音韻",
+    "zh": "中原音韵"
+  },
+  "author": {
+    "canonical": "Zhou Deqing",
+    "lzh": "周德清"
+  },
+  "aliases": [
+    "Zhongyuan yinyun",
+    "Zhongyuanyinyun"
+  ],
+  "author_dates": "active 1314-1324",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0090",
+      "upstream_version": "7a8b247",
+      "upstream_url": "https://github.com/kanripo/KR4j0090/tree/7a8b24797fe9ec4ec0a1a4b69f93897d0070946c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0090",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0090/7a8b24797fe9ec4ec0a1a4b69f93897d0070946c",
+      "size_bytes": 87599,
+      "checksum_sha256": "97db75b76842e7d7a7471593d8c32065c2c2e3671e9d1267ce5bcbe71f6d76c1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0090_000.txt",
+        "KR4j0090_001.txt",
+        "KR4j0090_002.txt",
+        "KR4j0090_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

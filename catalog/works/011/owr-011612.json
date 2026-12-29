@@ -1,0 +1,58 @@
+{
+  "id": "owr-011612",
+  "slug": "chen-kui-wen-ze",
+  "title": {
+    "canonical": "Wen ze",
+    "lzh": "文則",
+    "zh": "文则"
+  },
+  "author": {
+    "canonical": "Chen Kui",
+    "lzh": "陳騤",
+    "zh": "陈骙"
+  },
+  "aliases": [
+    "Wenze"
+  ],
+  "author_dates": "1128-1203",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0031",
+      "upstream_version": "da81245",
+      "upstream_url": "https://github.com/kanripo/KR4i0031/tree/da81245b6645c789b0c0352838047a37a83c974a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0031/da81245b6645c789b0c0352838047a37a83c974a",
+      "size_bytes": 65302,
+      "checksum_sha256": "c821ab736b12b5cd1f93b6a9d0defee40502272aa19a5855698e88cdc0654368",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0031_000.txt",
+        "KR4i0031_001.txt",
+        "KR4i0031_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

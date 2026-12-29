@@ -1,0 +1,59 @@
+{
+  "id": "owr-008778",
+  "slug": "li-qi-chun-qiu-wang-ba-lie-guo-shi-ji-bian",
+  "title": {
+    "canonical": "Chun qiu wang ba lie guo shi ji bian",
+    "lzh": "春秋王霸列國世紀編",
+    "zh": "春秋王霸列国世纪编"
+  },
+  "author": {
+    "canonical": "Li Qi (李琪)",
+    "lzh": "李琪"
+  },
+  "aliases": [
+    "Chunqiu wangba lieguo shiji bian",
+    "Chunqiuwangbalieguoshijibian"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0049",
+      "upstream_version": "d7cc2e0",
+      "upstream_url": "https://github.com/kanripo/KR1e0049/tree/d7cc2e00a70ec739eaf9d1682941ea7b99729a88",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0049/d7cc2e00a70ec739eaf9d1682941ea7b99729a88",
+      "size_bytes": 214250,
+      "checksum_sha256": "7cb6e793f17533a725729fb695d780fd35572e4c445ecb6795e658fc2711e7a9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0049_000.txt",
+        "KR1e0049_001.txt",
+        "KR1e0049_002.txt",
+        "KR1e0049_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

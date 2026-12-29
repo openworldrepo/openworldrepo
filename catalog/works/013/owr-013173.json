@@ -1,0 +1,58 @@
+{
+  "id": "owr-013173",
+  "slug": "anonymous-tai-qing-yuan-dao-zhen-jing",
+  "title": {
+    "canonical": "Tai qing yuan dao zhen jing",
+    "lzh": "太清元道真經",
+    "zh": "太清元道真经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Taiqingyuan dao zhenjing",
+    "Taiqingyuandaozhenjing"
+  ],
+  "author_dates": null,
+  "author_century": 9,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0232",
+      "upstream_version": "2a712b5",
+      "upstream_url": "https://github.com/kanripo/KR5g0232/tree/2a712b5bca079d83c1016ff808954333b2ec3f38",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0232",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0232/2a712b5bca079d83c1016ff808954333b2ec3f38",
+      "size_bytes": 8203,
+      "checksum_sha256": "59298ec4396792d73478986e72b814c0c1a52c7de948a58438f14b3c64f199b0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0232_000.txt",
+        "KR5g0232_001.txt",
+        "KR5g0232_002.txt",
+        "KR5g0232_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

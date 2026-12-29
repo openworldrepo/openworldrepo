@@ -1,0 +1,59 @@
+{
+  "id": "owr-009967",
+  "slug": "zhang-chou-shu-hua-jian-wen-biao",
+  "title": {
+    "canonical": "Shu hua jian wen biao",
+    "lzh": "書畫見聞表",
+    "zh": "书画见闻表"
+  },
+  "author": {
+    "canonical": "Zhang Chou",
+    "lzh": "張丑",
+    "zh": "张丑"
+  },
+  "aliases": [
+    "Shuhua jianwen biao",
+    "Shuhuajianwenbiao",
+    "清河書畫表"
+  ],
+  "author_dates": "1577-1635",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0058",
+      "upstream_version": "b2e2bf9",
+      "upstream_url": "https://github.com/kanripo/KR3h0058/tree/b2e2bf97c80605e43d35850f7afdeee01d9ce9f2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0058",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0058/b2e2bf97c80605e43d35850f7afdeee01d9ce9f2",
+      "size_bytes": 5671,
+      "checksum_sha256": "2e19381f5544807dfc97521296e4eaec105179a50f6eb34b755fef0c983b5a52",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0058_000.txt",
+        "KR3h0058_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

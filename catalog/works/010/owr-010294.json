@@ -1,0 +1,67 @@
+{
+  "id": "owr-010294",
+  "slug": "feng-zhi-yun-xian-za-ji",
+  "title": {
+    "canonical": "Yun xian za ji",
+    "lzh": "雲仙雜記",
+    "zh": "云仙杂记"
+  },
+  "author": {
+    "canonical": "Feng Zhi",
+    "lzh": "馮贄",
+    "zh": "冯贽"
+  },
+  "aliases": [
+    "Yunxian zaji",
+    "Yunxianzaji"
+  ],
+  "author_dates": "active 904",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0016",
+      "upstream_version": "9aa9499",
+      "upstream_url": "https://github.com/kanripo/KR3l0016/tree/9aa9499e5c74f67fbd9ec0ca57939b34c8bd5895",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0016/9aa9499e5c74f67fbd9ec0ca57939b34c8bd5895",
+      "size_bytes": 84199,
+      "checksum_sha256": "b619d6d7454b158913759f07e960cf88c2fe7c08b7c491bb831908685304b595",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0016_000.txt",
+        "KR3l0016_001.txt",
+        "KR3l0016_002.txt",
+        "KR3l0016_003.txt",
+        "KR3l0016_004.txt",
+        "KR3l0016_005.txt",
+        "KR3l0016_006.txt",
+        "KR3l0016_007.txt",
+        "KR3l0016_008.txt",
+        "KR3l0016_009.txt",
+        "KR3l0016_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

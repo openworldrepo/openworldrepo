@@ -1,0 +1,62 @@
+{
+  "id": "owr-010129",
+  "slug": "ma-yongqing-lan-zhen-zi",
+  "title": {
+    "canonical": "Lan zhen zi",
+    "lzh": "嬾眞子",
+    "zh": "嬾真子"
+  },
+  "author": {
+    "canonical": "Ma Yongqing",
+    "lzh": "馬永卿",
+    "zh": "马永卿"
+  },
+  "aliases": [
+    "Lan zhenzi",
+    "Lanzhenzi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0103",
+      "upstream_version": "e9877a9",
+      "upstream_url": "https://github.com/kanripo/KR3j0103/tree/e9877a927f5af9a0db5ea946fae26857e46e1cba",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0103",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0103/e9877a927f5af9a0db5ea946fae26857e46e1cba",
+      "size_bytes": 99463,
+      "checksum_sha256": "90ef7ebc29bbaa9cf24dddb0b763eae24894bdb13b11044b2d4fcac4d95c739b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0103_000.txt",
+        "KR3j0103_001.txt",
+        "KR3j0103_002.txt",
+        "KR3j0103_003.txt",
+        "KR3j0103_004.txt",
+        "KR3j0103_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

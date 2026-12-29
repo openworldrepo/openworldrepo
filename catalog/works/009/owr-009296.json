@@ -1,0 +1,60 @@
+{
+  "id": "owr-009296",
+  "slug": "wang-shidian-jin-bian",
+  "title": {
+    "canonical": "Jin bian",
+    "lzh": "禁扁"
+  },
+  "author": {
+    "canonical": "Wang Shidian",
+    "lzh": "王士點",
+    "zh": "王士点"
+  },
+  "aliases": [
+    "Jinbian"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0002",
+      "upstream_version": "052d118",
+      "upstream_url": "https://github.com/kanripo/KR2k0002/tree/052d118727e47af273a46a49602fab9c2d74e400",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0002/052d118727e47af273a46a49602fab9c2d74e400",
+      "size_bytes": 157530,
+      "checksum_sha256": "31eb69691f0be605fffb04f48a14645b04d426584b890d42fa8964672f74f222",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0002_000.txt",
+        "KR2k0002_001.txt",
+        "KR2k0002_002.txt",
+        "KR2k0002_003.txt",
+        "KR2k0002_004.txt",
+        "KR2k0002_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

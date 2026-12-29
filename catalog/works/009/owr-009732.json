@@ -1,0 +1,56 @@
+{
+  "id": "owr-009732",
+  "slug": "anonymous-lu-xin-jing",
+  "title": {
+    "canonical": "Lu xin jing",
+    "lzh": "顱顖經",
+    "zh": "颅顖经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Luxinjing"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0016",
+      "upstream_version": "922b38a",
+      "upstream_url": "https://github.com/kanripo/KR3e0016/tree/922b38a4ef54e3139702ae985508316e88716fcb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0016/922b38a4ef54e3139702ae985508316e88716fcb",
+      "size_bytes": 23292,
+      "checksum_sha256": "d11aa1a0c379bdc46abb42e1929e439310e8cf6f233364f2e5745075ba675dda",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0016_000.txt",
+        "KR3e0016_001.txt",
+        "KR3e0016_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

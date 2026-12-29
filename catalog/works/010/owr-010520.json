@@ -1,0 +1,61 @@
+{
+  "id": "owr-010520",
+  "slug": "wu-rong-tang-ying-ge-shi",
+  "title": {
+    "canonical": "Tang ying ge shi",
+    "lzh": "唐英歌詩",
+    "zh": "唐英歌诗"
+  },
+  "author": {
+    "canonical": "Wu Rong",
+    "lzh": "吳融",
+    "zh": "吴融"
+  },
+  "aliases": [
+    "Tangyingge shi",
+    "Tangyinggeshi"
+  ],
+  "author_dates": "846-904",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0102",
+      "upstream_version": "5707da9",
+      "upstream_url": "https://github.com/kanripo/KR4c0102/tree/5707da9d82ef95ad044df667368af31f2abf17d4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0102",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0102/5707da9d82ef95ad044df667368af31f2abf17d4",
+      "size_bytes": 69538,
+      "checksum_sha256": "904ffde97e7358467ea288483fd20d291ab37b902f3b8276990b5ab9b4c0e3f4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0102_000.txt",
+        "KR4c0102_001.txt",
+        "KR4c0102_002.txt",
+        "KR4c0102_003.txt",
+        "KR4c0102_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

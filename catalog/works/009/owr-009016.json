@@ -1,0 +1,64 @@
+{
+  "id": "owr-009016",
+  "slug": "gu-aiji-li-bian",
+  "title": {
+    "canonical": "Li bian",
+    "lzh": "隸辨",
+    "zh": "隶辨"
+  },
+  "author": {
+    "canonical": "Gu Aiji",
+    "lzh": "顧藹吉",
+    "zh": "顾蔼吉"
+  },
+  "aliases": [
+    "Libian"
+  ],
+  "author_dates": "active 1718",
+  "author_century": 18,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0052",
+      "upstream_version": "4474666",
+      "upstream_url": "https://github.com/kanripo/KR1j0052/tree/4474666ea79977b03bc87b67a8b7e8d026c3a2e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0052/4474666ea79977b03bc87b67a8b7e8d026c3a2e0",
+      "size_bytes": 916735,
+      "checksum_sha256": "a273d3a2175ee6533453eb31a0d1c21283e26df3cc312eb0e019847533cec806",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0052_000.txt",
+        "KR1j0052_001.txt",
+        "KR1j0052_002.txt",
+        "KR1j0052_003.txt",
+        "KR1j0052_004.txt",
+        "KR1j0052_005.txt",
+        "KR1j0052_006.txt",
+        "KR1j0052_007.txt",
+        "KR1j0052_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

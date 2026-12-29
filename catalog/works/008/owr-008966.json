@@ -1,0 +1,58 @@
+{
+  "id": "owr-008966",
+  "slug": "ying-huiqian-gu-yue-shu",
+  "title": {
+    "canonical": "Gu yue shu",
+    "lzh": "古樂書",
+    "zh": "古乐书"
+  },
+  "author": {
+    "canonical": "Ying Huiqian",
+    "lzh": "應撝謙",
+    "zh": "应㧑谦"
+  },
+  "aliases": [
+    "Guyueshu"
+  ],
+  "author_dates": "1615-1683",
+  "author_century": 17,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0014",
+      "upstream_version": "878c667",
+      "upstream_url": "https://github.com/kanripo/KR1i0014/tree/878c6675dab03836444462a9afd85cfafc5eb55a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0014/878c6675dab03836444462a9afd85cfafc5eb55a",
+      "size_bytes": 182912,
+      "checksum_sha256": "52d7ef1c753e0418567cef452bf5c3db48d6f495f3eac6f58a19c6f75d6edafd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0014_000.txt",
+        "KR1i0014_001.txt",
+        "KR1i0014_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

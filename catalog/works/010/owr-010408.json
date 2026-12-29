@@ -1,0 +1,62 @@
+{
+  "id": "owr-010408",
+  "slug": "zhu-xi-chu-ci-hou-yu",
+  "title": {
+    "canonical": "Chu ci hou yu",
+    "lzh": "楚辭後語",
+    "zh": "楚辞后语"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Chuci hou yu",
+    "Chucihouyu"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4a0008",
+      "upstream_version": "8a71c8f",
+      "upstream_url": "https://github.com/kanripo/KR4a0008/tree/8a71c8f19e182a1f3f5c5557a5d62313c8e73021",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4a/KR4a0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4a0008/8a71c8f19e182a1f3f5c5557a5d62313c8e73021",
+      "size_bytes": 114309,
+      "checksum_sha256": "26b9a586a7889da3ee4ff75a34ac1e2d363d06aa21568e180db38c207280ad25",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4a0008_000.txt",
+        "KR4a0008_001.txt",
+        "KR4a0008_002.txt",
+        "KR4a0008_003.txt",
+        "KR4a0008_004.txt",
+        "KR4a0008_005.txt",
+        "KR4a0008_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

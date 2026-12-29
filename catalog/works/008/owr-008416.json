@@ -1,0 +1,59 @@
+{
+  "id": "owr-008416",
+  "slug": "hu-fangping-yi-xue-qi-meng-tong-shi",
+  "title": {
+    "canonical": "Yi xue qi meng tong shi",
+    "lzh": "易學啟蒙通釋",
+    "zh": "易学启蒙通释"
+  },
+  "author": {
+    "canonical": "Hu Fangping",
+    "lzh": "胡方平"
+  },
+  "aliases": [
+    "Yixue qimeng tongshi",
+    "Yixueqimengtongshi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0062",
+      "upstream_version": "9698e0d",
+      "upstream_url": "https://github.com/kanripo/KR1a0062/tree/9698e0d4a539e3ff45830f372586cca4b2f5a731",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0062",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0062/9698e0d4a539e3ff45830f372586cca4b2f5a731",
+      "size_bytes": 197404,
+      "checksum_sha256": "308485936dfd7131a10878ac050931ea84d285b8ec23049ee97ce31488ffb0d0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0062_000.txt",
+        "KR1a0062_001.txt",
+        "KR1a0062_002.txt",
+        "KR1a0062_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

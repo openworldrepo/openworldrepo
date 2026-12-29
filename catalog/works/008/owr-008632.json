@@ -1,0 +1,58 @@
+{
+  "id": "owr-008632",
+  "slug": "mao-qiling-shi-zha",
+  "title": {
+    "canonical": "Shi zha",
+    "lzh": "詩札",
+    "zh": "诗札"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Shizha"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0052",
+      "upstream_version": "f3940a1",
+      "upstream_url": "https://github.com/kanripo/KR1c0052/tree/f3940a1278f10bc164b97d0a3276e88eff6dda49",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0052/f3940a1278f10bc164b97d0a3276e88eff6dda49",
+      "size_bytes": 39651,
+      "checksum_sha256": "d5f19c00581cd531d4a87d5913017a2c4d54c8883a7fd39d150fef02328fcab8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0052_000.txt",
+        "KR1c0052_001.txt",
+        "KR1c0052_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "owr-010936",
+  "slug": "li-junmin-zhuang-jing-ji",
+  "title": {
+    "canonical": "Zhuang jing ji",
+    "lzh": "莊靖集",
+    "zh": "庄靖集"
+  },
+  "author": {
+    "canonical": "Li Junmin",
+    "lzh": "李俊民"
+  },
+  "aliases": [
+    "Zhuangjingji"
+  ],
+  "author_dates": "Jin dynasty (1115-1234)",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0419",
+      "upstream_version": "aeb8d4a",
+      "upstream_url": "https://github.com/kanripo/KR4d0419/tree/aeb8d4acf089bd3500ccadabad5d0bc0e51db7d5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0419",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0419/aeb8d4acf089bd3500ccadabad5d0bc0e51db7d5",
+      "size_bytes": 264176,
+      "checksum_sha256": "45197b77af4f5ef8698144e275ef99bc5ed7180c2657b79a81733e47564f58f5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0419_000.txt",
+        "KR4d0419_001.txt",
+        "KR4d0419_002.txt",
+        "KR4d0419_003.txt",
+        "KR4d0419_004.txt",
+        "KR4d0419_005.txt",
+        "KR4d0419_006.txt",
+        "KR4d0419_007.txt",
+        "KR4d0419_008.txt",
+        "KR4d0419_009.txt",
+        "KR4d0419_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

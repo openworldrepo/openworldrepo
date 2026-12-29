@@ -1,0 +1,63 @@
+{
+  "id": "owr-010410",
+  "slug": "yang-xiong-yang-zi-yun-ji",
+  "title": {
+    "canonical": "Yang zi yun ji",
+    "lzh": "揚子雲集",
+    "zh": "扬子云集"
+  },
+  "author": {
+    "canonical": "Yang Xiong",
+    "lzh": "揚雄",
+    "zh": "扬雄"
+  },
+  "aliases": [
+    "Yangzi yunji",
+    "Yangziyunji"
+  ],
+  "author_dates": "53 BCE-18 CE",
+  "author_century": -1,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0001",
+      "upstream_version": "d37c266",
+      "upstream_url": "https://github.com/kanripo/KR4b0001/tree/d37c266640a1c426a36eaba9d7ee2e8508ea5ec0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0001/d37c266640a1c426a36eaba9d7ee2e8508ea5ec0",
+      "size_bytes": 253179,
+      "checksum_sha256": "b8465b5a69f03cf51d122487b96a7703b26bfb18d6f9d19a68fe6941446146fb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0001_000.txt",
+        "KR4b0001_001.txt",
+        "KR4b0001_002.txt",
+        "KR4b0001_003.txt",
+        "KR4b0001_004.txt",
+        "KR4b0001_005.txt",
+        "KR4b0001_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

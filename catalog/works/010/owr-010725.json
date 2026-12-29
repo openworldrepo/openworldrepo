@@ -1,0 +1,65 @@
+{
+  "id": "owr-010725",
+  "slug": "wu-fei-hu-shan-ji",
+  "title": {
+    "canonical": "Hu shan ji",
+    "lzh": "湖山集"
+  },
+  "author": {
+    "canonical": "Wu Fei",
+    "lzh": "吳芾",
+    "zh": "吴芾"
+  },
+  "aliases": [
+    "Hushanji"
+  ],
+  "author_dates": "died 1183",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0203",
+      "upstream_version": "98d6ef8",
+      "upstream_url": "https://github.com/kanripo/KR4d0203/tree/98d6ef8e2aac44271a283aea404a38d06f582a55",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0203",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0203/98d6ef8e2aac44271a283aea404a38d06f582a55",
+      "size_bytes": 246175,
+      "checksum_sha256": "c13604bc50e87ce1142a145aac915660d8c9c3858f25204e920025007bb9e4bb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0203_000.txt",
+        "KR4d0203_001.txt",
+        "KR4d0203_002.txt",
+        "KR4d0203_003.txt",
+        "KR4d0203_004.txt",
+        "KR4d0203_005.txt",
+        "KR4d0203_006.txt",
+        "KR4d0203_007.txt",
+        "KR4d0203_008.txt",
+        "KR4d0203_009.txt",
+        "KR4d0203_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

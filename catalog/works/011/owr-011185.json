@@ -1,0 +1,62 @@
+{
+  "id": "owr-011185",
+  "slug": "zhou-shixiu-chu-rao-ji",
+  "title": {
+    "canonical": "Chu rao ji",
+    "lzh": "芻蕘集",
+    "zh": "刍荛集"
+  },
+  "author": {
+    "canonical": "Zhou Shixiu",
+    "lzh": "周是修"
+  },
+  "aliases": [
+    "Churao ji",
+    "Churaoji"
+  ],
+  "author_dates": "died 1402",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0077",
+      "upstream_version": "85ceefa",
+      "upstream_url": "https://github.com/kanripo/KR4e0077/tree/85ceefadaff429350641ff28dd24ea145d7f8724",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0077",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0077/85ceefadaff429350641ff28dd24ea145d7f8724",
+      "size_bytes": 271192,
+      "checksum_sha256": "dbabedc96ce302dcc3155ac6eeed03eb30186acd416f39fdd8d56b8320d9b0da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0077_000.txt",
+        "KR4e0077_001.txt",
+        "KR4e0077_002.txt",
+        "KR4e0077_003.txt",
+        "KR4e0077_004.txt",
+        "KR4e0077_005.txt",
+        "KR4e0077_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

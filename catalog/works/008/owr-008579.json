@@ -1,0 +1,58 @@
+{
+  "id": "owr-008579",
+  "slug": "jiang-tingxi-shang-shu-di-li-jin-shi",
+  "title": {
+    "canonical": "Shang shu di li jin shi",
+    "lzh": "尚書地理今釋",
+    "zh": "尚书地理今释"
+  },
+  "author": {
+    "canonical": "Jiang Tingxi",
+    "lzh": "蔣廷錫",
+    "zh": "蒋廷锡"
+  },
+  "aliases": [
+    "Shangshu dili jinshi",
+    "Shangshudilijinshi"
+  ],
+  "author_dates": "1669-1732",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0057",
+      "upstream_version": "5b40eda",
+      "upstream_url": "https://github.com/kanripo/KR1b0057/tree/5b40eda3e340dbe75e91bf0424d9b0d4e8eb8154",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0057/5b40eda3e340dbe75e91bf0424d9b0d4e8eb8154",
+      "size_bytes": 62747,
+      "checksum_sha256": "172e812a91793879ad75dbf5f07ef37b21c86242acfeaad5501e50b2e15865ec",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0057_000.txt",
+        "KR1b0057_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

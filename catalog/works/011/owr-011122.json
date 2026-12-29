@@ -1,0 +1,63 @@
+{
+  "id": "owr-011122",
+  "slug": "tang-guifang-bai-yun-ji",
+  "title": {
+    "canonical": "Bai yun ji",
+    "lzh": "白雲集",
+    "zh": "白云集"
+  },
+  "author": {
+    "canonical": "Tang Guifang",
+    "lzh": "唐桂芳"
+  },
+  "aliases": [
+    "Bai yunji",
+    "Baiyunji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0014",
+      "upstream_version": "6a51743",
+      "upstream_url": "https://github.com/kanripo/KR4e0014/tree/6a5174325d4ef42551d66e0777eb78e33f9c8552",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0014/6a5174325d4ef42551d66e0777eb78e33f9c8552",
+      "size_bytes": 267116,
+      "checksum_sha256": "73d43743dcd5cd3435d4b57864b664d708398f40184af79bf175ababe9b20c68",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0014_000.txt",
+        "KR4e0014_001.txt",
+        "KR4e0014_002.txt",
+        "KR4e0014_003.txt",
+        "KR4e0014_004.txt",
+        "KR4e0014_005.txt",
+        "KR4e0014_006.txt",
+        "KR4e0014_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

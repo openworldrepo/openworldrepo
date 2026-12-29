@@ -1,0 +1,62 @@
+{
+  "id": "owr-011068",
+  "slug": "wu-dang-xue-yan-gao",
+  "title": {
+    "canonical": "Xue yan gao",
+    "lzh": "學言稿",
+    "zh": "学言稿"
+  },
+  "author": {
+    "canonical": "Wu Dang",
+    "lzh": "吳當",
+    "zh": "吴当"
+  },
+  "aliases": [
+    "Xueyangao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0553",
+      "upstream_version": "0c44994",
+      "upstream_url": "https://github.com/kanripo/KR4d0553/tree/0c449942ba079f37a72f5ba6410d0450a94a84ed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0553",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0553/0c449942ba079f37a72f5ba6410d0450a94a84ed",
+      "size_bytes": 110760,
+      "checksum_sha256": "643889bdf82af9f7742ddfdca1547ecd706a44d3747fda64f453951153f8cc53",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0553_000.txt",
+        "KR4d0553_001.txt",
+        "KR4d0553_002.txt",
+        "KR4d0553_003.txt",
+        "KR4d0553_004.txt",
+        "KR4d0553_005.txt",
+        "KR4d0553_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

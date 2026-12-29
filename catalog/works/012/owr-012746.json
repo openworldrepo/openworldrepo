@@ -1,0 +1,60 @@
+{
+  "id": "owr-012746",
+  "slug": "zhang-erqi-lao-zi-shuo-lue",
+  "title": {
+    "canonical": "Lao zi shuo lüe",
+    "lzh": "老子說畧",
+    "zh": "老子说畧"
+  },
+  "author": {
+    "canonical": "Zhang Erqi",
+    "lzh": "張爾岐",
+    "zh": "张尔岐"
+  },
+  "aliases": [
+    "Laozi shuo lüe",
+    "Laozishuolüe",
+    "老子說略"
+  ],
+  "author_dates": "1612-1678",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0385",
+      "upstream_version": "f216c2d",
+      "upstream_url": "https://github.com/kanripo/KR5c0385/tree/f216c2d53435fb8934136c6c717baa6c41bd8b2f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0385",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0385/f216c2d53435fb8934136c6c717baa6c41bd8b2f",
+      "size_bytes": 72103,
+      "checksum_sha256": "27f3378650312421329d2f879946383982e8380d6cc46f5d1db8909781b9983f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0385_000.txt",
+        "KR5c0385_001.txt",
+        "KR5c0385_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

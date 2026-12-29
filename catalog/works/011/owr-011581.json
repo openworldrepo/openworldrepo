@@ -1,0 +1,64 @@
+{
+  "id": "owr-011581",
+  "slug": "shen-jiazhe-nan-song-za-shi-shi",
+  "title": {
+    "canonical": "Nan song za shi shi",
+    "lzh": "南宋襍事詩",
+    "zh": "南宋襍事诗"
+  },
+  "author": {
+    "canonical": "Shen Jiazhe",
+    "lzh": "沈嘉轍",
+    "zh": "沈嘉辙"
+  },
+  "aliases": [
+    "Nansong za shi shi",
+    "Nansongzashishi"
+  ],
+  "author_dates": "active 1729",
+  "author_century": 18,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0166",
+      "upstream_version": "cc174d6",
+      "upstream_url": "https://github.com/kanripo/KR4h0166/tree/cc174d60d2d5185eb85f8f84eb65f9f77777c4da",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0166",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0166/cc174d60d2d5185eb85f8f84eb65f9f77777c4da",
+      "size_bytes": 418033,
+      "checksum_sha256": "fed6770c43260976bd551769ac1eecddba80195f0e2d295b3dae1a7ffc13ed77",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0166_000.txt",
+        "KR4h0166_001.txt",
+        "KR4h0166_002.txt",
+        "KR4h0166_003.txt",
+        "KR4h0166_004.txt",
+        "KR4h0166_005.txt",
+        "KR4h0166_006.txt",
+        "KR4h0166_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010482",
+  "slug": "fan-zongshi-jiang-shou-ju-yuan-chi-ji",
+  "title": {
+    "canonical": "Jiang shou ju yuan chi ji",
+    "lzh": "絳守居園池記",
+    "zh": "绛守居园池记"
+  },
+  "author": {
+    "canonical": "Fan Zongshi",
+    "lzh": "樊宗師",
+    "zh": "樊宗师"
+  },
+  "aliases": [
+    "Jiang shoujuyuan chiji",
+    "Jiangshoujuyuanchiji"
+  ],
+  "author_dates": "active 820",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0063",
+      "upstream_version": "3fe883c",
+      "upstream_url": "https://github.com/kanripo/KR4c0063/tree/3fe883cbf3c3b819bc8dbfea85fe90fa92c45ee8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0063/3fe883cbf3c3b819bc8dbfea85fe90fa92c45ee8",
+      "size_bytes": 35598,
+      "checksum_sha256": "4256fe389e7808a9912666589fd3b578be5b515d3547a63404e670f5b533a145",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0063_000.txt",
+        "KR4c0063_001.txt",
+        "KR4c0063_002.txt",
+        "KR4c0063_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

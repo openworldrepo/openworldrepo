@@ -1,0 +1,57 @@
+{
+  "id": "owr-008716",
+  "slug": "jiang-yong-shen-yi-kao-wu",
+  "title": {
+    "canonical": "Shen yi kao wu",
+    "lzh": "深衣考誤",
+    "zh": "深衣考误"
+  },
+  "author": {
+    "canonical": "Jiang Yong",
+    "lzh": "江永"
+  },
+  "aliases": [
+    "Shenyi kaowu",
+    "Shenyikaowu"
+  ],
+  "author_dates": "1681-1762",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0075",
+      "upstream_version": "553f29e",
+      "upstream_url": "https://github.com/kanripo/KR1d0075/tree/553f29e17b38641464410389f3bebc742e3fd5fb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0075",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0075/553f29e17b38641464410389f3bebc742e3fd5fb",
+      "size_bytes": 19749,
+      "checksum_sha256": "20c1cebd322f7adbb02f5159bf0411ec170ac6796175e3b9337380191ba437a7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0075_000.txt",
+        "KR1d0075_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

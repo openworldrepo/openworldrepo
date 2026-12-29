@@ -1,0 +1,61 @@
+{
+  "id": "owr-011247",
+  "slug": "wu-yan-wu-wen-su-zhai-gao",
+  "title": {
+    "canonical": "Wu wen su zhai gao",
+    "lzh": "吳文肅摘稿",
+    "zh": "吴文肃摘稿"
+  },
+  "author": {
+    "canonical": "Wu Yan",
+    "lzh": "吳儼",
+    "zh": "吴俨"
+  },
+  "aliases": [
+    "Wu wensu zhaigao",
+    "Wuwensuzhaigao"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0140",
+      "upstream_version": "1f475d3",
+      "upstream_url": "https://github.com/kanripo/KR4e0140/tree/1f475d3aa7d38387f6eacf6931ca084a9f84d83d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0140",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0140/1f475d3aa7d38387f6eacf6931ca084a9f84d83d",
+      "size_bytes": 148842,
+      "checksum_sha256": "6c81f64a90b84bd4f1ef422f6bcca7b4dce62921d2433fccd1bc86e09c0060c8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0140_000.txt",
+        "KR4e0140_001.txt",
+        "KR4e0140_002.txt",
+        "KR4e0140_003.txt",
+        "KR4e0140_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

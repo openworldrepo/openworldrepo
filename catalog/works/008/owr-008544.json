@@ -1,0 +1,59 @@
+{
+  "id": "owr-008544",
+  "slug": "zhao-shanxiang-hong-fan-tong-yi",
+  "title": {
+    "canonical": "Hong fan tong yi",
+    "lzh": "洪範統一",
+    "zh": "洪范统一"
+  },
+  "author": {
+    "canonical": "Zhao Shanxiang",
+    "lzh": "趙善湘",
+    "zh": "赵善湘"
+  },
+  "aliases": [
+    "Hongfan tongyi",
+    "Hongfantongyi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0021",
+      "upstream_version": "f52b2f3",
+      "upstream_url": "https://github.com/kanripo/KR1b0021/tree/f52b2f3647b7e806508e322392cd10f667e22b91",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0021/f52b2f3647b7e806508e322392cd10f667e22b91",
+      "size_bytes": 22964,
+      "checksum_sha256": "a0029b039fbb24bbdb0da07ded7daa2b62829cbc14e48655f4932cd2289c24ac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0021_000.txt",
+        "KR1b0021_001.txt",
+        "KR1b0021_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

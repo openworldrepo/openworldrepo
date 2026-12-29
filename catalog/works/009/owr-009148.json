@@ -1,0 +1,59 @@
+{
+  "id": "owr-009148",
+  "slug": "song-xiang-guo-yu-bu-yin",
+  "title": {
+    "canonical": "Guo yu bu yin",
+    "lzh": "國語補音",
+    "zh": "国语补音"
+  },
+  "author": {
+    "canonical": "Song Xiang",
+    "lzh": "宋庠"
+  },
+  "aliases": [
+    "Guoyu buyin",
+    "Guoyubuyin"
+  ],
+  "author_dates": "996-1066",
+  "author_century": 11,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0002",
+      "upstream_version": "b2b6dc8",
+      "upstream_url": "https://github.com/kanripo/KR2e0002/tree/b2b6dc8dcbab22ed482e123e61cda66dda7e5b94",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0002/b2b6dc8dcbab22ed482e123e61cda66dda7e5b94",
+      "size_bytes": 173652,
+      "checksum_sha256": "cc79e9c3468382c34bc4bbb56f7177662f71264e8586b507248dfd53d67f8fec",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0002_000.txt",
+        "KR2e0002_001.txt",
+        "KR2e0002_002.txt",
+        "KR2e0002_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-010035",
+  "slug": "yang-shen-yi-yu-tu-zan",
+  "title": {
+    "canonical": "Yi yu tu zan",
+    "lzh": "異魚圖贊",
+    "zh": "异鱼图赞"
+  },
+  "author": {
+    "canonical": "Yang Shen",
+    "lzh": "楊愼",
+    "zh": "杨愼"
+  },
+  "aliases": [
+    "Yiyu tuzan",
+    "Yiyutuzan"
+  ],
+  "author_dates": "1488-1559",
+  "author_century": 16,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0048",
+      "upstream_version": "f0e6b72",
+      "upstream_url": "https://github.com/kanripo/KR3i0048/tree/f0e6b72330de0c6a7e68a09074c690fc18d32a77",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0048/f0e6b72330de0c6a7e68a09074c690fc18d32a77",
+      "size_bytes": 23745,
+      "checksum_sha256": "06bff8bbf7a7e90c253b50be994d9c5ee6267d2930364cce9599c285ffaecd83",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0048_000.txt",
+        "KR3i0048_001.txt",
+        "KR3i0048_002.txt",
+        "KR3i0048_003.txt",
+        "KR3i0048_004.txt",
+        "KR3i0048_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010382",
+  "slug": "zhong-lu-qian-ding-lu",
+  "title": {
+    "canonical": "Qian ding lu",
+    "lzh": "前定錄",
+    "zh": "前定录"
+  },
+  "author": {
+    "canonical": "Zhong Lu",
+    "lzh": "鍾輅",
+    "zh": "钟辂"
+  },
+  "aliases": [
+    "Qiandinglu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0107",
+      "upstream_version": "af6ebf2",
+      "upstream_url": "https://github.com/kanripo/KR3l0107/tree/af6ebf2e54e9fb5a5828a0caacbff39f2daa8b1e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0107",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0107/af6ebf2e54e9fb5a5828a0caacbff39f2daa8b1e",
+      "size_bytes": 42876,
+      "checksum_sha256": "450af1be6bfa87c02441ff4cf14b9bda964a4019a48c4a4f363ec1b7b36e6208",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0107_000.txt",
+        "KR3l0107_001.txt",
+        "KR3l0107_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

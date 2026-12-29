@@ -1,0 +1,64 @@
+{
+  "id": "owr-008940",
+  "slug": "zhang-shichun-si-shu-liu-shu",
+  "title": {
+    "canonical": "Si shu liu shu",
+    "lzh": "四書留書",
+    "zh": "四书留书"
+  },
+  "author": {
+    "canonical": "Zhang Shichun",
+    "lzh": "章世純",
+    "zh": "章世纯"
+  },
+  "aliases": [
+    "Sishu liushu",
+    "Sishuliushu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0052",
+      "upstream_version": "017b211",
+      "upstream_url": "https://github.com/kanripo/KR1h0052/tree/017b21124498e83957a8480f33541342d3c3312b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0052/017b21124498e83957a8480f33541342d3c3312b",
+      "size_bytes": 149891,
+      "checksum_sha256": "0cd7928b437710ba82299c1078cab20bc5f8f915a8f94c0a29ec343fa577e5d5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0052_000.txt",
+        "KR1h0052_001.txt",
+        "KR1h0052_002.txt",
+        "KR1h0052_003.txt",
+        "KR1h0052_004.txt",
+        "KR1h0052_005.txt",
+        "KR1h0052_006.txt",
+        "KR1h0052_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

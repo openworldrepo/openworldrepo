@@ -1,0 +1,60 @@
+{
+  "id": "owr-012610",
+  "slug": "li-pengfei-san-yuan-yan-shou-can-zan-shu",
+  "title": {
+    "canonical": "San yuan yan shou can zan shu",
+    "lzh": "三元延壽參贊書",
+    "zh": "三元延寿参赞书"
+  },
+  "author": {
+    "canonical": "Li Pengfei",
+    "lzh": "李鵬飛",
+    "zh": "李鹏飞"
+  },
+  "aliases": [
+    "Sanyuan yanshou canzan shu",
+    "Sanyuanyanshoucanzanshu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0248",
+      "upstream_version": "cfa0443",
+      "upstream_url": "https://github.com/kanripo/KR5c0248/tree/cfa04436c9f63534ce236d90402661fd5beb8cbb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0248",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0248/cfa04436c9f63534ce236d90402661fd5beb8cbb",
+      "size_bytes": 95596,
+      "checksum_sha256": "18a56424c5f6867f43487e92945498b0b510545c7a085ec16a5a2722778f2e15",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0248_000.txt",
+        "KR5c0248_001.txt",
+        "KR5c0248_002.txt",
+        "KR5c0248_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

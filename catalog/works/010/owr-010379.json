@@ -1,0 +1,56 @@
+{
+  "id": "owr-010379",
+  "slug": "xue-yongruo-ji-yi-ji",
+  "title": {
+    "canonical": "Ji yi ji",
+    "lzh": "集異記",
+    "zh": "集异记"
+  },
+  "author": {
+    "canonical": "Xue Yongruo",
+    "lzh": "薛用弱"
+  },
+  "aliases": [
+    "Jiyiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0104",
+      "upstream_version": "7ae1b9d",
+      "upstream_url": "https://github.com/kanripo/KR3l0104/tree/7ae1b9de4fad59bcc4b720fc1dc15053680a0de6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0104",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0104/7ae1b9de4fad59bcc4b720fc1dc15053680a0de6",
+      "size_bytes": 22232,
+      "checksum_sha256": "9c976b28b324d0e4c1e063f033c6c1353da2ece74f1b1910e52d01c74bac236d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0104_000.txt",
+        "KR3l0104_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

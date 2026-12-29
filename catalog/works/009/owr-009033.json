@@ -1,0 +1,57 @@
+{
+  "id": "owr-009033",
+  "slug": "yang-shen-gu-yin-lue-li",
+  "title": {
+    "canonical": "Gu yin lüe li",
+    "lzh": "古音略例"
+  },
+  "author": {
+    "canonical": "Yang Shen",
+    "lzh": "楊愼",
+    "zh": "杨愼"
+  },
+  "aliases": [
+    "Guyin lüeli",
+    "Guyinlüeli"
+  ],
+  "author_dates": "1488-1559",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0070",
+      "upstream_version": "ceb60fa",
+      "upstream_url": "https://github.com/kanripo/KR1j0070/tree/ceb60fa8f10debf94185930fabd4481afdd70b4a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0070",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0070/ceb60fa8f10debf94185930fabd4481afdd70b4a",
+      "size_bytes": 28524,
+      "checksum_sha256": "855a98d3f4518f8951044cfef0d512d0f61609225ff8c994970e5a578b1310e1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0070_000.txt",
+        "KR1j0070_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-011631",
+  "slug": "wang-xing-mu-ming-ju-li",
+  "title": {
+    "canonical": "Mu ming ju li",
+    "lzh": "墓銘舉例",
+    "zh": "墓铭举例"
+  },
+  "author": {
+    "canonical": "Wang Xing",
+    "lzh": "王行"
+  },
+  "aliases": [
+    "Muming juli",
+    "Mumingjuli"
+  ],
+  "author_dates": "1331-1395",
+  "author_century": 14,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0050",
+      "upstream_version": "0c5a26a",
+      "upstream_url": "https://github.com/kanripo/KR4i0050/tree/0c5a26ad3fec3b79aba8447735494561ea5dcdad",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0050/0c5a26ad3fec3b79aba8447735494561ea5dcdad",
+      "size_bytes": 98470,
+      "checksum_sha256": "3c6f4c6b87fb72b161939dc5e752992021b3726d178d37dcaf94bdfb2cb26f2c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0050_000.txt",
+        "KR4i0050_001.txt",
+        "KR4i0050_002.txt",
+        "KR4i0050_003.txt",
+        "KR4i0050_004.txt",
+        "KR4i0050_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

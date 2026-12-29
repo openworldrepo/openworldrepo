@@ -1,0 +1,57 @@
+{
+  "id": "owr-011111",
+  "slug": "song-lian-song-jing-lian-wei-ke-ji",
+  "title": {
+    "canonical": "Song jing lian wei ke ji",
+    "lzh": "宋景濂未刻集"
+  },
+  "author": {
+    "canonical": "Song Lian",
+    "lzh": "宋濂"
+  },
+  "aliases": [
+    "Songjing lian weikeji",
+    "Songjinglianweikeji"
+  ],
+  "author_dates": "1310-1381",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0003",
+      "upstream_version": "52058fa",
+      "upstream_url": "https://github.com/kanripo/KR4e0003/tree/52058fa48f8e495b84d63836adce9c1269718416",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0003/52058fa48f8e495b84d63836adce9c1269718416",
+      "size_bytes": 116036,
+      "checksum_sha256": "7e261a7adaa89c09ce58b9efe6a647145cc6ba91da0ffcd0938407c495d375e5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0003_000.txt",
+        "KR4e0003_001.txt",
+        "KR4e0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

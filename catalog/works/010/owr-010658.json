@@ -1,0 +1,65 @@
+{
+  "id": "owr-010658",
+  "slug": "zong-ze-zong-zhong-jian-ji",
+  "title": {
+    "canonical": "Zong zhong jian ji",
+    "lzh": "宗忠簡集",
+    "zh": "宗忠简集"
+  },
+  "author": {
+    "canonical": "Zong Ze",
+    "lzh": "宗澤",
+    "zh": "宗泽"
+  },
+  "aliases": [
+    "Zongzhongjian ji",
+    "Zongzhongjianji"
+  ],
+  "author_dates": "1059-1128",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0135",
+      "upstream_version": "b53644c",
+      "upstream_url": "https://github.com/kanripo/KR4d0135/tree/b53644c1d6db89736174bb374ce39a4980b0f191",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0135",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0135/b53644c1d6db89736174bb374ce39a4980b0f191",
+      "size_bytes": 206148,
+      "checksum_sha256": "17680fce951c8954f88a9951c5a846184604a11c5029051676a7db4d16d9a10e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0135_000.txt",
+        "KR4d0135_001.txt",
+        "KR4d0135_002.txt",
+        "KR4d0135_003.txt",
+        "KR4d0135_004.txt",
+        "KR4d0135_005.txt",
+        "KR4d0135_006.txt",
+        "KR4d0135_007.txt",
+        "KR4d0135_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

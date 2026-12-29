@@ -1,0 +1,57 @@
+{
+  "id": "owr-009893",
+  "slug": "guo-pu-yu-zhao-ding-zhen-jing",
+  "title": {
+    "canonical": "Yu zhao ding zhen jing",
+    "lzh": "玉照定眞經",
+    "zh": "玉照定真经"
+  },
+  "author": {
+    "canonical": "Guo Pu",
+    "lzh": "郭璞"
+  },
+  "aliases": [
+    "Yuzhao ding zhenjing",
+    "Yuzhaodingzhenjing"
+  ],
+  "author_dates": "276-324",
+  "author_century": 3,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0034",
+      "upstream_version": "29efe4a",
+      "upstream_url": "https://github.com/kanripo/KR3g0034/tree/29efe4a62dde7581530192925ea550f9fcab8341",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0034/29efe4a62dde7581530192925ea550f9fcab8341",
+      "size_bytes": 51242,
+      "checksum_sha256": "d4c3bc80ce7f15fd29aa7e38097525d4d14172c9b8db6665d88d238bd8714ef6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0034_000.txt",
+        "KR3g0034_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

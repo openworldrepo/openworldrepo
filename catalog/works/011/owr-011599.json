@@ -1,0 +1,58 @@
+{
+  "id": "owr-011599",
+  "slug": "ye-mengde-shi-lin-shi-hua",
+  "title": {
+    "canonical": "Shi lin shi hua",
+    "lzh": "石林詩話",
+    "zh": "石林诗话"
+  },
+  "author": {
+    "canonical": "Ye Mengde",
+    "lzh": "葉夢得",
+    "zh": "叶梦得"
+  },
+  "aliases": [
+    "Shilin shihua",
+    "Shilinshihua"
+  ],
+  "author_dates": "1077-1148",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0018",
+      "upstream_version": "ebe1909",
+      "upstream_url": "https://github.com/kanripo/KR4i0018/tree/ebe1909b52627e8e8fb0fa04de96fb827c2eb401",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0018/ebe1909b52627e8e8fb0fa04de96fb827c2eb401",
+      "size_bytes": 50403,
+      "checksum_sha256": "3235a968cbc8c0160082269d2512fa30ebbc12df6b7b2fe2d2433959617dc2aa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0018_000.txt",
+        "KR4i0018_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

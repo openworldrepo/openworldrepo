@@ -1,0 +1,58 @@
+{
+  "id": "owr-010016",
+  "slug": "ouyang-xiu-luo-yang-mu-dan-ji",
+  "title": {
+    "canonical": "Luo yang mu dan ji",
+    "lzh": "洛陽牡丹記",
+    "zh": "洛阳牡丹记"
+  },
+  "author": {
+    "canonical": "Ouyang Xiu",
+    "lzh": "歐陽修",
+    "zh": "欧阳修"
+  },
+  "aliases": [
+    "Luoyang mudan ji",
+    "Luoyangmudanji"
+  ],
+  "author_dates": "1007-1072",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0029",
+      "upstream_version": "46bbffd",
+      "upstream_url": "https://github.com/kanripo/KR3i0029/tree/46bbffdaa9fc51b7590e30de7862c21be73f74b4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0029/46bbffdaa9fc51b7590e30de7862c21be73f74b4",
+      "size_bytes": 12745,
+      "checksum_sha256": "346e7c00bf6a07ed53d4c2da2f5b1336d4b248ce359d42d0e483beb42737bdaa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0029_000.txt",
+        "KR3i0029_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

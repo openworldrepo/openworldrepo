@@ -1,0 +1,58 @@
+{
+  "id": "owr-009292",
+  "slug": "anonymous-yue-shi-lue",
+  "title": {
+    "canonical": "Yue shi lüe",
+    "lzh": "越史略"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yue shilüe",
+    "Yueshilüe"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0023",
+      "upstream_version": "5ce9722",
+      "upstream_url": "https://github.com/kanripo/KR2i0023/tree/5ce9722795841250e023860e68566c7dc697c89c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0023",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0023/5ce9722795841250e023860e68566c7dc697c89c",
+      "size_bytes": 119767,
+      "checksum_sha256": "9f2646b5109ca747803ed2b1df46679c9c826d575f4fbad0278038bbb8d6d039",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0023_000.txt",
+        "KR2i0023_001.txt",
+        "KR2i0023_002.txt",
+        "KR2i0023_003.txt",
+        "KR2i0023_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

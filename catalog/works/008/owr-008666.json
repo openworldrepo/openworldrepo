@@ -1,0 +1,69 @@
+{
+  "id": "owr-008666",
+  "slug": "hui-shiqi-li-shuo",
+  "title": {
+    "canonical": "Li shuo",
+    "lzh": "禮說",
+    "zh": "礼说"
+  },
+  "author": {
+    "canonical": "Hui Shiqi",
+    "lzh": "惠士奇"
+  },
+  "aliases": [
+    "Lishuo"
+  ],
+  "author_dates": "1670-1741",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0022",
+      "upstream_version": "8ab3d1d",
+      "upstream_url": "https://github.com/kanripo/KR1d0022/tree/8ab3d1d8739864444363081a9b4303bd730a2221",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0022/8ab3d1d8739864444363081a9b4303bd730a2221",
+      "size_bytes": 610324,
+      "checksum_sha256": "1eb35ab76a643d5ed456c648c48e22fa451a12b4655be4732f2457c0607e8aeb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0022_000.txt",
+        "KR1d0022_001.txt",
+        "KR1d0022_002.txt",
+        "KR1d0022_003.txt",
+        "KR1d0022_004.txt",
+        "KR1d0022_005.txt",
+        "KR1d0022_006.txt",
+        "KR1d0022_007.txt",
+        "KR1d0022_008.txt",
+        "KR1d0022_009.txt",
+        "KR1d0022_010.txt",
+        "KR1d0022_011.txt",
+        "KR1d0022_012.txt",
+        "KR1d0022_013.txt",
+        "KR1d0022_014.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

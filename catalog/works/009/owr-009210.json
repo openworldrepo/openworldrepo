@@ -1,0 +1,59 @@
+{
+  "id": "owr-009210",
+  "slug": "kong-chuan-dong-jia-za-ji",
+  "title": {
+    "canonical": "Dong jia za ji",
+    "lzh": "東家雜記",
+    "zh": "东家杂记"
+  },
+  "author": {
+    "canonical": "Kong Chuan",
+    "lzh": "孔傳",
+    "zh": "孔传"
+  },
+  "aliases": [
+    "Dongjia zaji",
+    "Dongjiazaji"
+  ],
+  "author_dates": "1124-1134",
+  "author_century": 12,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0002",
+      "upstream_version": "5a15883",
+      "upstream_url": "https://github.com/kanripo/KR2g0002/tree/5a15883f537d4c6cd9145c3b1968810bfd7bc745",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0002/5a15883f537d4c6cd9145c3b1968810bfd7bc745",
+      "size_bytes": 69052,
+      "checksum_sha256": "e233b32beec6dc109f23facf96b3efe6dc092fe97481deaa1d164166a7384f09",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0002_000.txt",
+        "KR2g0002_001.txt",
+        "KR2g0002_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

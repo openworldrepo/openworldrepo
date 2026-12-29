@@ -1,0 +1,59 @@
+{
+  "id": "owr-012037",
+  "slug": "yinfu-yujian-yi-xian-zhuan",
+  "title": {
+    "canonical": "Yi xian zhuan",
+    "lzh": "疑仙傳",
+    "zh": "疑仙传"
+  },
+  "author": {
+    "canonical": "Yinfu Yujian",
+    "lzh": "隱夫玉簡",
+    "zh": "隐夫玉简"
+  },
+  "aliases": [
+    "Yixianzhuan"
+  ],
+  "author_dates": "Five Dynasties",
+  "author_century": 10,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0311",
+      "upstream_version": "86bc0d3",
+      "upstream_url": "https://github.com/kanripo/KR5a0311/tree/86bc0d3d16a78b5a7328d2717e83263d233e913c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0311",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0311/86bc0d3d16a78b5a7328d2717e83263d233e913c",
+      "size_bytes": 32624,
+      "checksum_sha256": "45be30931ceed35b9a4197aa661508147b6bf2e32c307d14a1611067d73ec5ee",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0311_000.txt",
+        "KR5a0311_001.txt",
+        "KR5a0311_002.txt",
+        "KR5a0311_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-010514",
+  "slug": "anonymous-si-kong-biao-sheng-shi-ji",
+  "title": {
+    "canonical": "Si kong biao sheng shi ji",
+    "lzh": "司空表聖詩集",
+    "zh": "司空表圣诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Sikong biaosheng shiji",
+    "Sikongbiaoshengshiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0096",
+      "upstream_version": "b612661",
+      "upstream_url": "https://github.com/kanripo/KR4c0096/tree/b612661a82383c1f39fb0333e5f5e12729922206",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0096",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0096/b612661a82383c1f39fb0333e5f5e12729922206",
+      "size_bytes": 51106,
+      "checksum_sha256": "d7d2f31b26f9a4d4757227067322d582a124a78acd33a031c70dea8291df8af2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0096_001.txt",
+        "KR4c0096_002.txt",
+        "KR4c0096_003.txt",
+        "KR4c0096_004.txt",
+        "KR4c0096_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

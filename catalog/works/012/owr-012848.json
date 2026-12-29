@@ -1,0 +1,58 @@
+{
+  "id": "owr-012848",
+  "slug": "wang-qingsheng-yuan-qing-zi-zhi-ming-pian",
+  "title": {
+    "canonical": "Yuan qing zi zhi ming pian",
+    "lzh": "爰清子至命篇"
+  },
+  "author": {
+    "canonical": "Wang Qingsheng",
+    "lzh": "王慶升",
+    "zh": "王庆升"
+  },
+  "aliases": [
+    "Yuan qingzi zhiming pian",
+    "Yuanqingzizhimingpian"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0112",
+      "upstream_version": "fa2a741",
+      "upstream_url": "https://github.com/kanripo/KR5d0112/tree/fa2a74110a07c01dba9ff5b8133dfb008eebb797",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0112",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0112/fa2a74110a07c01dba9ff5b8133dfb008eebb797",
+      "size_bytes": 19407,
+      "checksum_sha256": "4871e76e33149fc077fd8f454455f8c9463ea712a0d40221472a3ce5a0cedb4d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0112_000.txt",
+        "KR5d0112_001.txt",
+        "KR5d0112_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

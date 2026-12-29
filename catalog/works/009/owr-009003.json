@@ -1,0 +1,58 @@
+{
+  "id": "owr-009003",
+  "slug": "li-congzhou-zi-tong",
+  "title": {
+    "canonical": "Zi tong",
+    "lzh": "字通"
+  },
+  "author": {
+    "canonical": "Li Congzhou",
+    "lzh": "李從周",
+    "zh": "李从周"
+  },
+  "aliases": [
+    "Zitong"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0035",
+      "upstream_version": "8d89990",
+      "upstream_url": "https://github.com/kanripo/KR1j0035/tree/8d89990f58eeebfefdfc464bbdfb6a3257e3b55f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0035/8d89990f58eeebfefdfc464bbdfb6a3257e3b55f",
+      "size_bytes": 61244,
+      "checksum_sha256": "61afcf6f0c2d489eef9b5a29ade9a7f4190585f6b0ce7dfda7cca3370c2962d0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0035_000.txt",
+        "KR1j0035_001.txt",
+        "KR1j0035_002.txt",
+        "KR1j0035_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

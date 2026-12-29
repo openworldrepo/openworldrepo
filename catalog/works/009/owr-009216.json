@@ -1,0 +1,58 @@
+{
+  "id": "owr-009216",
+  "slug": "lu-yin-du-gong-bu-shi-nian-pu",
+  "title": {
+    "canonical": "Du gong bu shi nian pu",
+    "lzh": "杜工部詩年譜",
+    "zh": "杜工部诗年谱"
+  },
+  "author": {
+    "canonical": "Lu Yin",
+    "lzh": "魯訔",
+    "zh": "鲁訔"
+  },
+  "aliases": [
+    "Dugongbu shi nianpu",
+    "Dugongbushinianpu"
+  ],
+  "author_dates": "1100-1176",
+  "author_century": 12,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0008",
+      "upstream_version": "b98f848",
+      "upstream_url": "https://github.com/kanripo/KR2g0008/tree/b98f848e646b2733735ca483d9c4e195118799f4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0008/b98f848e646b2733735ca483d9c4e195118799f4",
+      "size_bytes": 26493,
+      "checksum_sha256": "ed9ec13b49058c1488495d87b7215bb00eb65c2a3d65df70c2421173991e646f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0008_000.txt",
+        "KR2g0008_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

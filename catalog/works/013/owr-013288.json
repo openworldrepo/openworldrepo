@@ -1,0 +1,56 @@
+{
+  "id": "owr-013288",
+  "slug": "anonymous-lu-di-wen-ji",
+  "title": {
+    "canonical": "Lü di wen ji",
+    "lzh": "呂帝文集",
+    "zh": "吕帝文集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Lüdi wenji",
+    "Lüdiwenji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0049",
+      "upstream_version": "c5100ea",
+      "upstream_url": "https://github.com/kanripo/KR5i0049/tree/c5100ea96227f4745e1a5a589f5ceaa79542dfdb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0049/c5100ea96227f4745e1a5a589f5ceaa79542dfdb",
+      "size_bytes": 147302,
+      "checksum_sha256": "0d80e7812ff4b2f3393ab0a4855c0b2c37f3538a418623435f6da50b5940b758",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0049_001.txt",
+        "KR5i0049_002.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

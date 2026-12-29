@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sqlite3
 import subprocess
 import sys
@@ -10,11 +11,15 @@ import tempfile
 import time
 import unicodedata
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "catalog"
+HOME = "openworldrepo/openworldrepo"  # holds the texts of editions that name no other repository
+STORE = os.environ.get("STORE_REPOSITORY", HOME)  # the repository that `store` fills
+TEXTS = Path(os.environ.get("STORE_ROOT", ROOT)).resolve()  # its checkout
 SEPARATOR = b"\n\x1e\n"  # stands between the files of an edition when their common size and checksum are taken
 BATCH = 1_600_000_000  # bytes of text in one push, about 400 MB compressed; GitHub refuses more than 2 GB
 FILE_LIMIT = 95_000_000  # GitHub refuses files over 100 MB
@@ -38,7 +43,7 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def git(*args, stdin=None, cwd=ROOT, **env):
+def git(*args, stdin=None, cwd=TEXTS, **env):
     """Run git and return its output. Extra keyword arguments become environment variables."""
     done = subprocess.run(["git", *args], cwd=cwd, input=stdin, text=True, capture_output=True,
                           env={**os.environ, **{k: str(v) for k, v in env.items()}})
@@ -47,7 +52,7 @@ def git(*args, stdin=None, cwd=ROOT, **env):
     return done.stdout
 
 
-def tree(commit, folder=None, cwd=ROOT):
+def tree(commit, folder=None, cwd=TEXTS):
     """Path -> blob ID for every file of a commit, or of one of its folders."""
     where = ["--", folder] if folder else []
     lines = git("-c", "core.quotePath=false", "ls-tree", "-r", commit, *where, cwd=cwd).splitlines()
@@ -61,7 +66,7 @@ def origin(src):
 
 
 def places(src):
-    """The files of a hosted edition in this repository."""
+    """The files of a hosted edition in the repository that holds it."""
     return [f"{src['path']}/{part}" for part in src["parts"]] if src.get("parts") else [src["path"]]
 
 
@@ -70,7 +75,7 @@ def main_tip():
     run did not make it itself: git refuses to fetch on top of commits whose texts it does not hold."""
     main = os.environ.get("STORE_BRANCH", "main")
     tip = git("ls-remote", "origin", f"refs/heads/{main}").split()[0]
-    here = subprocess.run(["git", "cat-file", "--batch-all-objects", "--batch-check=%(objectname)"], cwd=ROOT,
+    here = subprocess.run(["git", "cat-file", "--batch-all-objects", "--batch-check=%(objectname)"], cwd=TEXTS,
                           capture_output=True, text=True).stdout
     if tip not in here:
         git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", f"refs/heads/{main}")
@@ -109,6 +114,36 @@ def receive(batch, remotes, cwd):
     sys.exit(f"{len(batch)} texts could not be downloaded, first: {batch[0][1]['upstream_id']}")
 
 
+def snapshots(wanted, folder):
+    """Fetch whole commits, eight at a time, for an archive that has a repository for each work.
+
+    Returns the files of every commit. Asking for the files one repository after another would take hours."""
+    def snapshot(item):
+        number, url, ref = item
+        for attempt in range(1, 9):
+            with tempfile.TemporaryDirectory(prefix="snapshot-") as own:
+                git("init", "-q", "--bare", own)
+                done = subprocess.run(["git", "-c", "fetch.unpackLimit=1", "-c", "maintenance.auto=false", "fetch", "-q",
+                                       "--depth=1", "--no-tags", url, ref], cwd=own, text=True, capture_output=True,
+                                      env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+                if done.returncode == 0:
+                    files = tree(ref, cwd=own)
+                    for pack in sorted(Path(own, "objects/pack").glob("pack-*"), key=lambda p: p.suffix == ".idx"):
+                        shutil.move(pack, Path(folder, "objects/pack", pack.name))
+                    return files
+            time.sleep(15 * attempt)
+        raise RuntimeError(f"could not fetch {url}: {done.stderr.strip()[-500:]}")
+
+    with ThreadPoolExecutor(8) as pool:
+        found = {}
+        for (number, _, _), files in zip(wanted, pool.map(snapshot, wanted)):
+            found[number] = files
+            if len(found) % 500 == 0:
+                print(f"{len(found)}/{len(wanted)} repositories fetched", flush=True)
+    git("multi-pack-index", "write", cwd=folder)
+    return found
+
+
 def check_blobs(batch, cwd):
     """Compare size and SHA-256 of every edition in the batch with its catalog record."""
     with tempfile.TemporaryFile() as wanted:
@@ -135,7 +170,7 @@ def check_blobs(batch, cwd):
 
 
 def store():
-    """Copy every hosted text that main does not have yet from its archive into this repository.
+    """Copy every hosted text that main does not have yet from its archive into the repository `STORE`.
 
     Works on git objects only, so nothing is unpacked to disk. Each batch is one commit and one push;
     a run that was interrupted continues where it stopped.
@@ -144,24 +179,31 @@ def store():
     archives = {}
     for record in sorted((CATALOG / "works").rglob("*.json")):
         for src in load(record)["sources"]:
-            if src.get("path") and src["path"].startswith("text/"):
+            if (src.get("path") or "").startswith("text/") and src.get("repository", HOME) == STORE:
                 url, ref, path = origin(src)
                 archives.setdefault(src["source_id"], {}).setdefault((url, ref), []).append((src, path))
+    version = (TEXTS / "VERSION").read_text(encoding="utf-8").strip()
     tip, main = main_tip()
     have = tree(tip, "text")
     for archive, repositories in sorted(archives.items()):
         with tempfile.TemporaryDirectory(prefix="archive-") as folder:
             git("init", "-q", "--bare", folder)
-            todo, texts, remotes = [], [], {}
-            for number, ((url, ref), held) in enumerate(sorted(repositories.items(), key=lambda item: item[0])):
-                texts += held
-                if all(path in have for src, _ in held for path in places(src)):
-                    continue  # a text never changes under its name
+            todo, remotes = [], {}
+            texts = [text for held in repositories.values() for text in held]
+            # A text never changes under its name.
+            wanted = [(number, url, ref, held) for number, ((url, ref), held)
+                      in enumerate(sorted(repositories.items(), key=lambda item: item[0]))
+                      if not all(path in have for src, _ in held for path in places(src))]
+            whole = snapshots([item[:3] for item in wanted], folder) if len(wanted) > 100 else {}
+            for number, url, ref, held in wanted:
                 remote = f"r{number}"
-                git("remote", "add", remote, url, cwd=folder)
-                commit = ref if re.fullmatch(r"[0-9a-f]{40}", ref) else f"refs/tags/{ref}"
-                git("fetch", "-q", "--depth=1", "--filter=blob:none", remote, commit, cwd=folder)
-                there = tree("FETCH_HEAD", cwd=folder)
+                if whole:
+                    there = whole[number]
+                else:
+                    git("remote", "add", remote, url, cwd=folder)
+                    commit = ref if re.fullmatch(r"[0-9a-f]{40}", ref) else f"refs/tags/{ref}"
+                    git("fetch", "-q", "--depth=1", "--filter=blob:none", remote, commit, cwd=folder)
+                    there = tree("FETCH_HEAD", cwd=folder)
                 for src, path in sorted(held, key=lambda t: t[0]["path"]):
                     remotes[src["upstream_url"]] = remote
                     names_there = [f"{path}/{part}".lstrip("/") for part in src["parts"]] if src.get("parts") else [path]
@@ -186,12 +228,12 @@ def store():
                 tip = git("-c", "user.name=github-actions[bot]",
                           "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
                           "commit-tree", new, "-p", tip, "-m",
-                          f"v{VERSION}: texts from {names[archive]} ({number} of {len(batches)})").strip()
+                          f"v{version}: texts from {names[archive]} ({number} of {len(batches)})").strip()
                 archive_too = {**os.environ, "GIT_ALTERNATE_OBJECT_DIRECTORIES": f"{folder}/objects"}
                 for attempt in range(1, 4):
                     # The texts arrive compressed; searching for better compression would take hours.
                     push = subprocess.run(["git", "-c", "pack.window=0", "push", "-q", "origin",
-                                           f"{tip}:refs/heads/{main}"], cwd=ROOT, env=archive_too,
+                                           f"{tip}:refs/heads/{main}"], cwd=TEXTS, env=archive_too,
                                           text=True, capture_output=True)
                     if push.returncode == 0:
                         break
@@ -235,11 +277,11 @@ def validate():
                 errors.append(f"{path.name}: {src['language']} missing from languages")
             if src.get("path"):
                 local = ROOT / src["path"]
-                if local.is_file() and digest(local) != src.get("checksum_sha256"):
+                if "repository" not in src and local.is_file() and digest(local) != src.get("checksum_sha256"):
                     errors.append(f"{path.name}: checksum mismatch for {src['path']}")
                 if not src.get("checksum_sha256") or not src.get("size_bytes"):
                     errors.append(f"{path.name}: hosted file without size and checksum")
-                paths += places(src)
+                paths += [f"{src.get('repository', HOME)}/{path}" for path in places(src)]
                 if src["redistribution"] is not True:
                     errors.append(f"{path.name}: hosted file without redistribution permission")
         available = {s["language"] for s in work["sources"]}
@@ -298,7 +340,7 @@ def build():
                          s["license"]) for s in w["sources"]])
     db.commit()
     for query in ("iliad", "İLİAD", "galen", "mahabharata", "Mahābhārata", "carakasamhita", "論語", "analects", "revizor", "çehov", "madame bovary",
-                  "kebra nagast", "pistis sophia", "kangyur", "hellenica oxyrhynchia", "magical papyri"):
+                  "kebra nagast", "pistis sophia", "kangyur", "hellenica oxyrhynchia", "magical papyri", "太平御覽", "taipingyulan"):
         if not db.execute("SELECT 1 FROM search WHERE search MATCH ?", (fold(query) + "*",)).fetchone():
             sys.exit(f"search self-check failed: {query}")
     db.close()

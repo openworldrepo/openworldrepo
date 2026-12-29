@@ -1,0 +1,62 @@
+{
+  "id": "owr-009569",
+  "slug": "sun-fu-tang-shi-lun-duan",
+  "title": {
+    "canonical": "Tang shi lun duan",
+    "lzh": "唐史論斷",
+    "zh": "唐史论断"
+  },
+  "author": {
+    "canonical": "Sun Fu (孫甫)",
+    "lzh": "孫甫",
+    "zh": "孙甫"
+  },
+  "aliases": [
+    "Tangshi lunduan",
+    "Tangshilunduan"
+  ],
+  "author_dates": "998-1057",
+  "author_century": 11,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0004",
+      "upstream_version": "6c7e9bc",
+      "upstream_url": "https://github.com/kanripo/KR2o0004/tree/6c7e9bcb9f76fef7c31879d368cc19043de4aadf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0004/6c7e9bcb9f76fef7c31879d368cc19043de4aadf",
+      "size_bytes": 125334,
+      "checksum_sha256": "a0a101802a919428904d9e64e10114849d42820ed01020df711133631608c0a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0004_000.txt",
+        "KR2o0004_001.txt",
+        "KR2o0004_002.txt",
+        "KR2o0004_003.txt",
+        "KR2o0004_004.txt",
+        "KR2o0004_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

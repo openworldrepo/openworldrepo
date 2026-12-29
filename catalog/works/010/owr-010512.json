@@ -1,0 +1,62 @@
+{
+  "id": "owr-010512",
+  "slug": "zheng-gu-yun-tai-bian",
+  "title": {
+    "canonical": "Yun tai bian",
+    "lzh": "雲臺編",
+    "zh": "云台编"
+  },
+  "author": {
+    "canonical": "Zheng Gu",
+    "lzh": "鄭谷",
+    "zh": "郑谷"
+  },
+  "aliases": [
+    "Yuntai bian",
+    "Yuntaibian",
+    "鄭守愚文集"
+  ],
+  "author_dates": "ca. 896",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0094",
+      "upstream_version": "f2c287e",
+      "upstream_url": "https://github.com/kanripo/KR4c0094/tree/f2c287e2aa9b33186785d915fd8945255820eb5a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0094",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0094/f2c287e2aa9b33186785d915fd8945255820eb5a",
+      "size_bytes": 97708,
+      "checksum_sha256": "8d1169c38c9ee511d1cdf176cde6ab1d82f8be497e2d72dc09042f0bcfbd33a3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0094_000.txt",
+        "KR4c0094_001.txt",
+        "KR4c0094_002.txt",
+        "KR4c0094_003.txt",
+        "KR4c0094_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

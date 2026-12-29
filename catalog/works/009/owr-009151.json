@@ -1,0 +1,67 @@
+{
+  "id": "owr-009151",
+  "slug": "wu-jing-zhen-guan-zheng-yao",
+  "title": {
+    "canonical": "Zhen guan zheng yao",
+    "lzh": "貞觀政要",
+    "zh": "贞观政要"
+  },
+  "author": {
+    "canonical": "Wu Jing (吳兢)",
+    "lzh": "吳兢",
+    "zh": "吴兢"
+  },
+  "aliases": [
+    "Zhenguan zhengyao",
+    "Zhenguanzhengyao"
+  ],
+  "author_dates": "670-749",
+  "author_century": 8,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0006",
+      "upstream_version": "cedff6f",
+      "upstream_url": "https://github.com/kanripo/KR2e0006/tree/cedff6f25014ab6e134206439da181c16b63210b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0006/cedff6f25014ab6e134206439da181c16b63210b",
+      "size_bytes": 583946,
+      "checksum_sha256": "82f62aa2446eea36151ea5763d7cf8f5d21f126ff76a9ad95fb4c4f63d0c01f1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0006_000.txt",
+        "KR2e0006_001.txt",
+        "KR2e0006_002.txt",
+        "KR2e0006_003.txt",
+        "KR2e0006_004.txt",
+        "KR2e0006_005.txt",
+        "KR2e0006_006.txt",
+        "KR2e0006_007.txt",
+        "KR2e0006_008.txt",
+        "KR2e0006_009.txt",
+        "KR2e0006_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-009959",
+  "slug": "xiang-mu-shu-fa-ya-yan",
+  "title": {
+    "canonical": "Shu fa ya yan",
+    "lzh": "書法雅言",
+    "zh": "书法雅言"
+  },
+  "author": {
+    "canonical": "Xiang Mu",
+    "lzh": "項穆",
+    "zh": "项穆"
+  },
+  "aliases": [
+    "Shufa yayan",
+    "Shufayayan"
+  ],
+  "author_dates": "16th century",
+  "author_century": 16,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0050",
+      "upstream_version": "d4f65e0",
+      "upstream_url": "https://github.com/kanripo/KR3h0050/tree/d4f65e04860b4e073a64a7d832869955d125df31",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0050/d4f65e04860b4e073a64a7d832869955d125df31",
+      "size_bytes": 39778,
+      "checksum_sha256": "c7ee3e3ab9e4919261a1b6f38faa71a38c6140dc1d7eed730b42180ebb3b2d8a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0050_000.txt",
+        "KR3h0050_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

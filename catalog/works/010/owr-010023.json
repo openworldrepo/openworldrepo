@@ -1,0 +1,61 @@
+{
+  "id": "owr-010023",
+  "slug": "zhao-shiyu-jin-zhang-lan-pu",
+  "title": {
+    "canonical": "Jin zhang lan pu",
+    "lzh": "金漳蘭譜",
+    "zh": "金漳兰谱"
+  },
+  "author": {
+    "canonical": "Zhao Shiyu",
+    "lzh": "趙時庾",
+    "zh": "赵时庾"
+  },
+  "aliases": [
+    "Jinzhang lanpu",
+    "Jinzhanglanpu"
+  ],
+  "author_dates": "active 1233",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0036",
+      "upstream_version": "dbded66",
+      "upstream_url": "https://github.com/kanripo/KR3i0036/tree/dbded661b01888e1a585a016563a8f818392b454",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0036/dbded661b01888e1a585a016563a8f818392b454",
+      "size_bytes": 19514,
+      "checksum_sha256": "dfcc6bf32ee2533d3a3a8f76565e42a421125972cd49985ebe41392cb3dce2c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0036_000.txt",
+        "KR3i0036_001.txt",
+        "KR3i0036_002.txt",
+        "KR3i0036_003.txt",
+        "KR3i0036_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

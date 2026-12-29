@@ -1,0 +1,60 @@
+{
+  "id": "owr-009158",
+  "slug": "wang-yong-yan-yi-yi-mou-lu",
+  "title": {
+    "canonical": "Yan yi yi mou lu",
+    "lzh": "燕翼詒謀錄",
+    "zh": "燕翼诒谋录"
+  },
+  "author": {
+    "canonical": "Wang Yong",
+    "lzh": "王栐"
+  },
+  "aliases": [
+    "Yanyiyimoulu"
+  ],
+  "author_dates": "active 1227",
+  "author_century": 13,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0013",
+      "upstream_version": "6551dfa",
+      "upstream_url": "https://github.com/kanripo/KR2e0013/tree/6551dfa3b6149c6ac2bede5d754edda860025aa5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0013/6551dfa3b6149c6ac2bede5d754edda860025aa5",
+      "size_bytes": 80863,
+      "checksum_sha256": "e5be62b47b206a6b4195be4971ae02e3ba3d65ad50187d73ce2154c9467e8406",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0013_000.txt",
+        "KR2e0013_001.txt",
+        "KR2e0013_002.txt",
+        "KR2e0013_003.txt",
+        "KR2e0013_004.txt",
+        "KR2e0013_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

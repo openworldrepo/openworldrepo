@@ -1,0 +1,62 @@
+{
+  "id": "owr-011107",
+  "slug": "liang-yin-shi-men-ji",
+  "title": {
+    "canonical": "Shi men ji",
+    "lzh": "石門集",
+    "zh": "石门集"
+  },
+  "author": {
+    "canonical": "Liang Yin",
+    "lzh": "梁寅"
+  },
+  "aliases": [
+    "Shimenji"
+  ],
+  "author_dates": "1303-1389",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0594",
+      "upstream_version": "260990c",
+      "upstream_url": "https://github.com/kanripo/KR4d0594/tree/260990cb49ef431afd6ddebaa97027be76fc8c7e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0594",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0594/260990cb49ef431afd6ddebaa97027be76fc8c7e",
+      "size_bytes": 87163,
+      "checksum_sha256": "a1f49e481e1dbd8c74e02c589b2c2b92e307abad5d252ecb7d06b16119da7fcb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0594_000.txt",
+        "KR4d0594_001.txt",
+        "KR4d0594_002.txt",
+        "KR4d0594_003.txt",
+        "KR4d0594_004.txt",
+        "KR4d0594_005.txt",
+        "KR4d0594_006.txt",
+        "KR4d0594_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

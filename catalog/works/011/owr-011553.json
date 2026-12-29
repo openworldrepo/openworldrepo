@@ -1,0 +1,59 @@
+{
+  "id": "owr-011553",
+  "slug": "mao-jin-er-jia-gong-ci",
+  "title": {
+    "canonical": "Er jia gong ci",
+    "lzh": "二家宮詞",
+    "zh": "二家宫词"
+  },
+  "author": {
+    "canonical": "Mao Jin",
+    "lzh": "毛晉",
+    "zh": "毛晋"
+  },
+  "aliases": [
+    "Erjia gongci",
+    "Erjiagongci"
+  ],
+  "author_dates": "1599-1659",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0137",
+      "upstream_version": "d530f4c",
+      "upstream_url": "https://github.com/kanripo/KR4h0137/tree/d530f4c033128c970440aa6795e9811652e4e63a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0137",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0137/d530f4c033128c970440aa6795e9811652e4e63a",
+      "size_bytes": 38904,
+      "checksum_sha256": "bd5125e7b58204e3d1aed445d884e3911244668e0cc31e1ca80b209e8ab41bee",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0137_000.txt",
+        "KR4h0137_001.txt",
+        "KR4h0137_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

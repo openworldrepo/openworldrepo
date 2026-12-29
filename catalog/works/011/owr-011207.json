@@ -1,0 +1,55 @@
+{
+  "id": "owr-011207",
+  "slug": "cao-duan-cao-yue-chuan-ji",
+  "title": {
+    "canonical": "Cao yue chuan ji",
+    "lzh": "曹月川集"
+  },
+  "author": {
+    "canonical": "Cao Duan",
+    "lzh": "曹端"
+  },
+  "aliases": [
+    "Caoyuechuanji"
+  ],
+  "author_dates": "1376-1434",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0099",
+      "upstream_version": "21e109b",
+      "upstream_url": "https://github.com/kanripo/KR4e0099/tree/21e109b36187ba3694bf79f0888e56c79cf027bc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0099",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0099/21e109b36187ba3694bf79f0888e56c79cf027bc",
+      "size_bytes": 54922,
+      "checksum_sha256": "76e9fa6138d9d0edc754b09898f6762f29aca11f98a38aac0aec4c18170f2288",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0099_000.txt",
+        "KR4e0099_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

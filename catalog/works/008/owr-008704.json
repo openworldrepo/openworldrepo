@@ -1,0 +1,60 @@
+{
+  "id": "owr-008704",
+  "slug": "huang-daozhou-biao-ji-ji-zhuan",
+  "title": {
+    "canonical": "Biao ji ji zhuan",
+    "lzh": "表記集傳",
+    "zh": "表记集传"
+  },
+  "author": {
+    "canonical": "Huang Daozhou",
+    "lzh": "黃道周",
+    "zh": "黄道周"
+  },
+  "aliases": [
+    "Biaoji jizhuan",
+    "Biaojijizhuan"
+  ],
+  "author_dates": "1585-1646",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0063",
+      "upstream_version": "607c8d0",
+      "upstream_url": "https://github.com/kanripo/KR1d0063/tree/607c8d00a4d2430beea79c4dd951f82ab5418656",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0063/607c8d00a4d2430beea79c4dd951f82ab5418656",
+      "size_bytes": 316622,
+      "checksum_sha256": "59b67f4f9946ee7d7d5c600a511bb53c7cd8587318662d988e5bcf7f91b72778",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0063_000.txt",
+        "KR1d0063_001.txt",
+        "KR1d0063_002.txt",
+        "KR1d0063_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

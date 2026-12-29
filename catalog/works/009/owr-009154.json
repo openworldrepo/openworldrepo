@@ -1,0 +1,57 @@
+{
+  "id": "owr-009154",
+  "slug": "wang-yucheng-wu-dai-shi-que-wen",
+  "title": {
+    "canonical": "Wu dai shi que wen",
+    "lzh": "五代史闕文",
+    "zh": "五代史阙文"
+  },
+  "author": {
+    "canonical": "Wang Yucheng",
+    "lzh": "王禹偁"
+  },
+  "aliases": [
+    "Wudaishi quewen",
+    "Wudaishiquewen"
+  ],
+  "author_dates": "954-1001",
+  "author_century": 10,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0009",
+      "upstream_version": "e752240",
+      "upstream_url": "https://github.com/kanripo/KR2e0009/tree/e75224095aeb2dcd414dab177909e1d24a4ac54f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0009/e75224095aeb2dcd414dab177909e1d24a4ac54f",
+      "size_bytes": 17293,
+      "checksum_sha256": "ea897703ff1159453d0250586dc83d87192e3cf50bd17a8a74a7f77759f5a818",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0009_000.txt",
+        "KR2e0009_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

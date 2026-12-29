@@ -1,0 +1,60 @@
+{
+  "id": "owr-011176",
+  "slug": "yu-kan-xi-dan-yuan-shi-ji",
+  "title": {
+    "canonical": "Xi dan yuan shi ji",
+    "lzh": "希澹園詩集",
+    "zh": "希澹园诗集"
+  },
+  "author": {
+    "canonical": "Yu Kan",
+    "lzh": "虞堪"
+  },
+  "aliases": [
+    "Xi danyuan shiji",
+    "Xidanyuanshiji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0068",
+      "upstream_version": "5cbc128",
+      "upstream_url": "https://github.com/kanripo/KR4e0068/tree/5cbc128464753f20d830e93514937206104cd0cd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0068",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0068/5cbc128464753f20d830e93514937206104cd0cd",
+      "size_bytes": 81798,
+      "checksum_sha256": "dec350d7940d5751005267b982487ca753b776ed0007871e5700f1a5549e52c2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0068_000.txt",
+        "KR4e0068_001.txt",
+        "KR4e0068_002.txt",
+        "KR4e0068_003.txt",
+        "KR4e0068_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

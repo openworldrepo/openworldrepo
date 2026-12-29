@@ -1,0 +1,62 @@
+{
+  "id": "owr-010736",
+  "slug": "lin-jizhong-zhu-xuan-za-zhu",
+  "title": {
+    "canonical": "Zhu xuan za zhu",
+    "lzh": "竹軒雜著",
+    "zh": "竹轩杂著"
+  },
+  "author": {
+    "canonical": "Lin Jizhong",
+    "lzh": "林季仲"
+  },
+  "aliases": [
+    "Zhuxuan zazhu",
+    "Zhuxuanzazhu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0214",
+      "upstream_version": "30e8589",
+      "upstream_url": "https://github.com/kanripo/KR4d0214/tree/30e8589ba56db6b33cad5ba1db5b7eb08ceb1031",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0214",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0214/30e8589ba56db6b33cad5ba1db5b7eb08ceb1031",
+      "size_bytes": 113495,
+      "checksum_sha256": "24bcd3914b73923ac20b75f1c7213dde3aa59e2abeaaf021c32dc83fb2655687",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0214_000.txt",
+        "KR4d0214_001.txt",
+        "KR4d0214_002.txt",
+        "KR4d0214_003.txt",
+        "KR4d0214_004.txt",
+        "KR4d0214_005.txt",
+        "KR4d0214_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

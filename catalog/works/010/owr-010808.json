@@ -1,0 +1,62 @@
+{
+  "id": "owr-010808",
+  "slug": "qiu-wanqing-zhu-zhai-shi-ji",
+  "title": {
+    "canonical": "Zhu zhai shi ji",
+    "lzh": "竹齋詩集",
+    "zh": "竹斋诗集"
+  },
+  "author": {
+    "canonical": "Qiu Wanqing",
+    "lzh": "裘萬頃",
+    "zh": "裘万顷"
+  },
+  "aliases": [
+    "Zhuzhai shiji",
+    "Zhuzhaishiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0289",
+      "upstream_version": "6e930cc",
+      "upstream_url": "https://github.com/kanripo/KR4d0289/tree/6e930cc2a518afc59f52bf7e88de7e0e4dca4132",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0289",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0289/6e930cc2a518afc59f52bf7e88de7e0e4dca4132",
+      "size_bytes": 65983,
+      "checksum_sha256": "1aeb99c14c595f3b7faf1d6672fb6ec04a164f70eac00f557c589ae583917a1c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0289_000.txt",
+        "KR4d0289_001.txt",
+        "KR4d0289_002.txt",
+        "KR4d0289_003.txt",
+        "KR4d0289_004.txt",
+        "KR4d0289_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-009546",
+  "slug": "tao-zongyi-gu-ke-cong-chao",
+  "title": {
+    "canonical": "Gu ke cong chao",
+    "lzh": "古刻叢鈔",
+    "zh": "古刻丛钞"
+  },
+  "author": {
+    "canonical": "Tao Zongyi",
+    "lzh": "陶宗儀",
+    "zh": "陶宗仪"
+  },
+  "aliases": [
+    "Guke congchao",
+    "Gukecongchao"
+  ],
+  "author_dates": "active 1360-1368",
+  "author_century": 14,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0027",
+      "upstream_version": "3832ac0",
+      "upstream_url": "https://github.com/kanripo/KR2n0027/tree/3832ac01ba02b20950e5ffb0d2801b03fabd4325",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0027/3832ac01ba02b20950e5ffb0d2801b03fabd4325",
+      "size_bytes": 41767,
+      "checksum_sha256": "e028e57afc000455f4b2dc6620f177ebeff7d2e686185e878b7b961987fca5ad",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0027_000.txt",
+        "KR2n0027_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

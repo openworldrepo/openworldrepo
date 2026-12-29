@@ -1,0 +1,59 @@
+{
+  "id": "owr-012052",
+  "slug": "anonymous-san-dong-zan-song-ling-zhang",
+  "title": {
+    "canonical": "San dong zan song ling zhang",
+    "lzh": "三洞讚頌靈章",
+    "zh": "三洞赞颂灵章"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Sandong zansong lingzhang",
+    "Sandongzansonglingzhang",
+    "三洞讃頌靈章"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0326",
+      "upstream_version": "7e0685b",
+      "upstream_url": "https://github.com/kanripo/KR5a0326/tree/7e0685be724e07154bdd230798ec3d3e404a412b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0326",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0326/7e0685be724e07154bdd230798ec3d3e404a412b",
+      "size_bytes": 47585,
+      "checksum_sha256": "ab5dffb1acee2c8bf0959d34fc845d1796cb07c98965c4f3537ff760c0357d08",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0326_000.txt",
+        "KR5a0326_001.txt",
+        "KR5a0326_002.txt",
+        "KR5a0326_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

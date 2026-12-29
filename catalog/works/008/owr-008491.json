@@ -1,0 +1,59 @@
+{
+  "id": "owr-008491",
+  "slug": "zhang-ying-yi-jing-zhong-lun",
+  "title": {
+    "canonical": "Yi jing zhong lun",
+    "lzh": "易經衷論",
+    "zh": "易经衷论"
+  },
+  "author": {
+    "canonical": "Zhang Ying",
+    "lzh": "張英",
+    "zh": "张英"
+  },
+  "aliases": [
+    "Yijing zhonglun",
+    "Yijingzhonglun"
+  ],
+  "author_dates": "1637-1708",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0137",
+      "upstream_version": "5b5259e",
+      "upstream_url": "https://github.com/kanripo/KR1a0137/tree/5b5259e04c9e293ccf9c143ee5b97e5370e24c17",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0137",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0137/5b5259e04c9e293ccf9c143ee5b97e5370e24c17",
+      "size_bytes": 117416,
+      "checksum_sha256": "9466b0311d6ba79f7cf58fa521d181e5dfd719e0eb94e350b0134decf5c159ed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0137_000.txt",
+        "KR1a0137_001.txt",
+        "KR1a0137_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

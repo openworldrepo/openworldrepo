@@ -1,0 +1,58 @@
+{
+  "id": "owr-010311",
+  "slug": "jiang-xiufu-jia-you-za-zhi",
+  "title": {
+    "canonical": "Jia you za zhi",
+    "lzh": "嘉祐雜誌",
+    "zh": "嘉祐杂志"
+  },
+  "author": {
+    "canonical": "Jiang Xiufu",
+    "lzh": "江休復",
+    "zh": "江休复"
+  },
+  "aliases": [
+    "Jia you zazhi",
+    "Jiayouzazhi"
+  ],
+  "author_dates": "1005-1060",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0033",
+      "upstream_version": "c33dbea",
+      "upstream_url": "https://github.com/kanripo/KR3l0033/tree/c33dbea5b5982e2f55ac3ebdc60a91814f80ad4d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0033/c33dbea5b5982e2f55ac3ebdc60a91814f80ad4d",
+      "size_bytes": 38050,
+      "checksum_sha256": "6c7ea08a448139b2a26b6b3c3380cf254768c555d9d1f4d659da2eadecac9910",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0033_000.txt",
+        "KR3l0033_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

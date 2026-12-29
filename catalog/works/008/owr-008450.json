@@ -1,0 +1,61 @@
+{
+  "id": "owr-008450",
+  "slug": "yang-jue-zhou-yi-bian-lu",
+  "title": {
+    "canonical": "Zhou yi bian lu",
+    "lzh": "周易辯錄",
+    "zh": "周易辩录"
+  },
+  "author": {
+    "canonical": "Yang Jue",
+    "lzh": "楊爵",
+    "zh": "杨爵"
+  },
+  "aliases": [
+    "Zhouyi bianlu",
+    "Zhouyibianlu"
+  ],
+  "author_dates": "1493-1549",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0096",
+      "upstream_version": "a094287",
+      "upstream_url": "https://github.com/kanripo/KR1a0096/tree/a09428743b3d98351e2b27e62fd8c188e23ab0c9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0096",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0096/a09428743b3d98351e2b27e62fd8c188e23ab0c9",
+      "size_bytes": 269072,
+      "checksum_sha256": "011a6bf259489954afb0b5a1dff17314e6435a1e8ae9e80739947e7ae661cd84",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0096_000.txt",
+        "KR1a0096_001.txt",
+        "KR1a0096_002.txt",
+        "KR1a0096_003.txt",
+        "KR1a0096_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

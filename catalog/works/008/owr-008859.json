@@ -1,0 +1,61 @@
+{
+  "id": "owr-008859",
+  "slug": "huang-daozhou-xiao-jing-ji-zhuan",
+  "title": {
+    "canonical": "Xiao jing ji zhuan",
+    "lzh": "孝經集傳",
+    "zh": "孝经集传"
+  },
+  "author": {
+    "canonical": "Huang Daozhou",
+    "lzh": "黃道周",
+    "zh": "黄道周"
+  },
+  "aliases": [
+    "Xiaojing jizhuan",
+    "Xiaojingjizhuan"
+  ],
+  "author_dates": "1585-1646",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0010",
+      "upstream_version": "82b577b",
+      "upstream_url": "https://github.com/kanripo/KR1f0010/tree/82b577b72a834960985673ca2833d53fd71f80b2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0010/82b577b72a834960985673ca2833d53fd71f80b2",
+      "size_bytes": 272812,
+      "checksum_sha256": "6f45e0e546de38abd368b38605de81059a7a47c1391c95e16c3a0be03b3113c9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0010_000.txt",
+        "KR1f0010_001.txt",
+        "KR1f0010_002.txt",
+        "KR1f0010_003.txt",
+        "KR1f0010_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

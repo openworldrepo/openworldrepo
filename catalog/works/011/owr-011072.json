@@ -1,0 +1,65 @@
+{
+  "id": "owr-011072",
+  "slug": "li-jiben-yi-shan-wen-ji",
+  "title": {
+    "canonical": "Yi shan wen ji",
+    "lzh": "一山文集"
+  },
+  "author": {
+    "canonical": "Li Jiben",
+    "lzh": "李繼本",
+    "zh": "李继本"
+  },
+  "aliases": [
+    "Yishan wenji",
+    "Yishanwenji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0559",
+      "upstream_version": "764684e",
+      "upstream_url": "https://github.com/kanripo/KR4d0559/tree/764684e1d140763d73e7e4983a541d8192286e6b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0559",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0559/764684e1d140763d73e7e4983a541d8192286e6b",
+      "size_bytes": 212293,
+      "checksum_sha256": "d46e252fc225eef0175c015fa0893ca6f5f57d2fec229ab4ee7adb86cc8f4698",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0559_000.txt",
+        "KR4d0559_001.txt",
+        "KR4d0559_002.txt",
+        "KR4d0559_003.txt",
+        "KR4d0559_004.txt",
+        "KR4d0559_005.txt",
+        "KR4d0559_006.txt",
+        "KR4d0559_007.txt",
+        "KR4d0559_008.txt",
+        "KR4d0559_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

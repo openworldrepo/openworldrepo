@@ -1,0 +1,67 @@
+{
+  "id": "owr-008373",
+  "slug": "zhang-gen-wu-yuan-zhou-yi-jie",
+  "title": {
+    "canonical": "Wu yuan zhou yi jie",
+    "lzh": "吳園周易解",
+    "zh": "吴园周易解"
+  },
+  "author": {
+    "canonical": "Zhang Gen",
+    "lzh": "張根",
+    "zh": "张根"
+  },
+  "aliases": [
+    "Wuyuan zhouyi jie",
+    "Wuyuanzhouyijie"
+  ],
+  "author_dates": "1061-1120",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0019",
+      "upstream_version": "de2ad6c",
+      "upstream_url": "https://github.com/kanripo/KR1a0019/tree/de2ad6cd1eaa0887919d25657982c390bdaf32b9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0019/de2ad6cd1eaa0887919d25657982c390bdaf32b9",
+      "size_bytes": 163012,
+      "checksum_sha256": "a92e62acead37072bf94c58da41ca95abe028338d29df49d92b46019357683a1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0019_000.txt",
+        "KR1a0019_001.txt",
+        "KR1a0019_002.txt",
+        "KR1a0019_003.txt",
+        "KR1a0019_004.txt",
+        "KR1a0019_005.txt",
+        "KR1a0019_006.txt",
+        "KR1a0019_007.txt",
+        "KR1a0019_008.txt",
+        "KR1a0019_009.txt",
+        "KR1a0019_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-008495",
+  "slug": "yang-mingshi-zhou-yi-zha-ji",
+  "title": {
+    "canonical": "Zhou yi zha ji",
+    "lzh": "周易劄記",
+    "zh": "周易劄记"
+  },
+  "author": {
+    "canonical": "Yang Mingshi",
+    "lzh": "楊名時",
+    "zh": "杨名时"
+  },
+  "aliases": [
+    "Zhouyi zhaji",
+    "Zhouyizhaji"
+  ],
+  "author_dates": "1660-1736",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0141",
+      "upstream_version": "ad210f8",
+      "upstream_url": "https://github.com/kanripo/KR1a0141/tree/ad210f8ff3474eb3e730e4c62c73f38791cdc26f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0141",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0141/ad210f8ff3474eb3e730e4c62c73f38791cdc26f",
+      "size_bytes": 74189,
+      "checksum_sha256": "49213dbe3fac3e7623d4b46dff774a34d977729f2b825de1a20917e491e66713",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0141_000.txt",
+        "KR1a0141_001.txt",
+        "KR1a0141_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

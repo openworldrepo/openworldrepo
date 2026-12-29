@@ -1,0 +1,58 @@
+{
+  "id": "owr-010954",
+  "slug": "deng-wenyuan-ba-xi-ji",
+  "title": {
+    "canonical": "Ba xi ji",
+    "lzh": "巴西集"
+  },
+  "author": {
+    "canonical": "Deng Wenyuan",
+    "lzh": "鄧文原",
+    "zh": "邓文原"
+  },
+  "aliases": [
+    "Baxi ji",
+    "Baxiji"
+  ],
+  "author_dates": "1258-1328",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0438",
+      "upstream_version": "e77cad6",
+      "upstream_url": "https://github.com/kanripo/KR4d0438/tree/e77cad6335437e873385189c220eaa25a79978e8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0438",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0438/e77cad6335437e873385189c220eaa25a79978e8",
+      "size_bytes": 148944,
+      "checksum_sha256": "f21b1e297b0472584e2f5bc218ca36c016c1fe07389bf02e0c3ae0308a857d99",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0438_000.txt",
+        "KR4d0438_001.txt",
+        "KR4d0438_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

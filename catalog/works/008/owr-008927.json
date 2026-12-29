@@ -1,0 +1,63 @@
+{
+  "id": "owr-008927",
+  "slug": "zhu-gongqian-si-shu-tong-zhi",
+  "title": {
+    "canonical": "Si shu tong zhi",
+    "lzh": "四書通旨",
+    "zh": "四书通旨"
+  },
+  "author": {
+    "canonical": "Zhu Gongqian",
+    "lzh": "朱公遷",
+    "zh": "朱公迁"
+  },
+  "aliases": [
+    "Sishu tongzhi",
+    "Sishutongzhi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0039",
+      "upstream_version": "c95b800",
+      "upstream_url": "https://github.com/kanripo/KR1h0039/tree/c95b80013a57b98e434ca9725d06eea047bed3e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0039/c95b80013a57b98e434ca9725d06eea047bed3e4",
+      "size_bytes": 323465,
+      "checksum_sha256": "f8f61611c664bd1dd598db480eae84ac33f497f8c5d2b92d3d96b8e947ed7683",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0039_000.txt",
+        "KR1h0039_001.txt",
+        "KR1h0039_002.txt",
+        "KR1h0039_003.txt",
+        "KR1h0039_004.txt",
+        "KR1h0039_005.txt",
+        "KR1h0039_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

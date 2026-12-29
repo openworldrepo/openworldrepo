@@ -1,0 +1,61 @@
+{
+  "id": "owr-010985",
+  "slug": "chen-fu-chen-gang-zhong-shi-ji",
+  "title": {
+    "canonical": "Chen gang zhong shi ji",
+    "lzh": "陳剛中詩集",
+    "zh": "陈刚中诗集"
+  },
+  "author": {
+    "canonical": "Chen Fu (陳孚)",
+    "lzh": "陳孚",
+    "zh": "陈孚"
+  },
+  "aliases": [
+    "Chengang zhong shiji",
+    "Chengangzhongshiji"
+  ],
+  "author_dates": "1240-1303",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0469",
+      "upstream_version": "4f6acf5",
+      "upstream_url": "https://github.com/kanripo/KR4d0469/tree/4f6acf5fda42fc17bf0bb9aa3dc6e634dfd75fdb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0469",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0469/4f6acf5fda42fc17bf0bb9aa3dc6e634dfd75fdb",
+      "size_bytes": 109284,
+      "checksum_sha256": "1513d53183d4a5417d3ba90c33721d29e1323ec3a310dce210894180bc2b5072",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0469_000.txt",
+        "KR4d0469_001.txt",
+        "KR4d0469_002.txt",
+        "KR4d0469_003.txt",
+        "KR4d0469_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

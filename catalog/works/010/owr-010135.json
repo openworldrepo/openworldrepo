@@ -1,0 +1,57 @@
+{
+  "id": "owr-010135",
+  "slug": "wu-jiong-wu-zong-zhi",
+  "title": {
+    "canonical": "Wu zong zhi",
+    "lzh": "五總志",
+    "zh": "五总志"
+  },
+  "author": {
+    "canonical": "Wu Jiong",
+    "lzh": "吳坰",
+    "zh": "吴坰"
+  },
+  "aliases": [
+    "Wuzongzhi"
+  ],
+  "author_dates": "active 1090-1143",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0109",
+      "upstream_version": "241aac7",
+      "upstream_url": "https://github.com/kanripo/KR3j0109/tree/241aac7a9a69e9c26ca72bc54478890bbc92f75e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0109",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0109/241aac7a9a69e9c26ca72bc54478890bbc92f75e",
+      "size_bytes": 35753,
+      "checksum_sha256": "3e95b7a362773cbe2ddbbd52f7688fc6c4f9926f547ac3f950cbe05a484aae38",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0109_000.txt",
+        "KR3j0109_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

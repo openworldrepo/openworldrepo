@@ -1,0 +1,62 @@
+{
+  "id": "owr-012414",
+  "slug": "anonymous-lao-zi-xiang-ming-jing",
+  "title": {
+    "canonical": "Lao zi xiang ming jing",
+    "lzh": "老子像名經",
+    "zh": "老子像名经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Laozi xiang mingjing",
+    "Laozixiangmingjing"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0042",
+      "upstream_version": "5057112",
+      "upstream_url": "https://github.com/kanripo/KR5c0042/tree/505711254b04e56249970571d6065c0f4eff02af",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0042/505711254b04e56249970571d6065c0f4eff02af",
+      "size_bytes": 56006,
+      "checksum_sha256": "7fc52370ee71aae70a92191b7ae4d42066971d85cfb1e32260eeeb133514c54f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0042_000.txt",
+        "KR5c0042_001.txt",
+        "KR5c0042_002.txt",
+        "KR5c0042_003.txt",
+        "KR5c0042_004.txt",
+        "KR5c0042_005.txt",
+        "KR5c0042_006.txt",
+        "KR5c0042_007.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

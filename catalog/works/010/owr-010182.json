@@ -1,0 +1,59 @@
+{
+  "id": "owr-010182",
+  "slug": "feng-shike-yu-hang-za-lu",
+  "title": {
+    "canonical": "Yu hang za lu",
+    "lzh": "雨航雜錄",
+    "zh": "雨航杂录"
+  },
+  "author": {
+    "canonical": "Feng Shike",
+    "lzh": "馮時可",
+    "zh": "冯时可"
+  },
+  "aliases": [
+    "Yuhang zalu",
+    "Yuhangzalu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0156",
+      "upstream_version": "eb5afa2",
+      "upstream_url": "https://github.com/kanripo/KR3j0156/tree/eb5afa20d3dace28a6a24f87a4d72f6b72ec6aaf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0156",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0156/eb5afa20d3dace28a6a24f87a4d72f6b72ec6aaf",
+      "size_bytes": 59602,
+      "checksum_sha256": "a9b5cd837bbeeb3d3d6f541e92022041e3752e9d0093e88f0dc76b76971a0c5a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0156_000.txt",
+        "KR3j0156_001.txt",
+        "KR3j0156_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-010485",
+  "slug": "li-shen-zhui-xi-you-ji",
+  "title": {
+    "canonical": "Zhui xi you ji",
+    "lzh": "追昔遊集",
+    "zh": "追昔游集"
+  },
+  "author": {
+    "canonical": "Li Shen",
+    "lzh": "李紳",
+    "zh": "李绅"
+  },
+  "aliases": [
+    "Zhuixiyouji"
+  ],
+  "author_dates": "died 846",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0066",
+      "upstream_version": "aaad9be",
+      "upstream_url": "https://github.com/kanripo/KR4c0066/tree/aaad9be69c841d8e4664a2090376218ef6267890",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0066",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0066/aaad9be69c841d8e4664a2090376218ef6267890",
+      "size_bytes": 49964,
+      "checksum_sha256": "cc20a3edf55c357c8a2c046ba11b6af2a826b8fcea302fedfba7ad15dce7298f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0066_000.txt",
+        "KR4c0066_001.txt",
+        "KR4c0066_002.txt",
+        "KR4c0066_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "owr-008571",
+  "slug": "yan-ruoqu-shang-shu-gu-wen-shu-zheng",
+  "title": {
+    "canonical": "Shang shu gu wen shu zheng",
+    "lzh": "尚書古文疏證",
+    "zh": "尚书古文疏证"
+  },
+  "author": {
+    "canonical": "Yan Ruoqu",
+    "lzh": "閻若璩",
+    "zh": "阎若璩"
+  },
+  "aliases": [
+    "Shangshu guwen shuzheng",
+    "Shangshuguwenshuzheng"
+  ],
+  "author_dates": "1636-1704",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0048",
+      "upstream_version": "0188f31",
+      "upstream_url": "https://github.com/kanripo/KR1b0048/tree/0188f31f03fb7f090c70cb768893d289566daea6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0048/0188f31f03fb7f090c70cb768893d289566daea6",
+      "size_bytes": 879238,
+      "checksum_sha256": "8015044c2f4dc9441858e690d3383d52bac2832eb81c8e9eb0d9f11018366ffd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0048_000.txt",
+        "KR1b0048_001.txt",
+        "KR1b0048_002.txt",
+        "KR1b0048_003.txt",
+        "KR1b0048_004.txt",
+        "KR1b0048_005.txt",
+        "KR1b0048_006.txt",
+        "KR1b0048_007.txt",
+        "KR1b0048_008.txt",
+        "KR1b0048_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

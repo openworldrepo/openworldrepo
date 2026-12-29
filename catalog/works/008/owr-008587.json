@@ -1,0 +1,58 @@
+{
+  "id": "owr-008587",
+  "slug": "cheng-boyu-mao-shi-zhi-shuo",
+  "title": {
+    "canonical": "Mao shi zhi shuo",
+    "lzh": "毛詩指說",
+    "zh": "毛诗指说"
+  },
+  "author": {
+    "canonical": "Cheng Boyu",
+    "lzh": "成伯璵",
+    "zh": "成伯玙"
+  },
+  "aliases": [
+    "Maoshi zhi shuo",
+    "Maoshizhishuo"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0007",
+      "upstream_version": "61608eb",
+      "upstream_url": "https://github.com/kanripo/KR1c0007/tree/61608eba74e004c5f9f2d236bcb3ecec1c3944da",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0007/61608eba74e004c5f9f2d236bcb3ecec1c3944da",
+      "size_bytes": 21257,
+      "checksum_sha256": "0c48b303cf34f35c569d0f0e03e291fd47bba907671d79c326db9f2febb63b6f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0007_000.txt",
+        "KR1c0007_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

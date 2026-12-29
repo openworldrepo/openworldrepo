@@ -1,0 +1,65 @@
+{
+  "id": "owr-010952",
+  "slug": "liu-shen-gui-yin-wen-ji",
+  "title": {
+    "canonical": "Gui yin wen ji",
+    "lzh": "桂隱文集",
+    "zh": "桂隐文集"
+  },
+  "author": {
+    "canonical": "Liu Shen",
+    "lzh": "劉詵",
+    "zh": "刘诜"
+  },
+  "aliases": [
+    "Guiyin wenji",
+    "Guiyinwenji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0436",
+      "upstream_version": "a22d983",
+      "upstream_url": "https://github.com/kanripo/KR4d0436/tree/a22d983b7f2170e9a0fe93843dac4c50499c5058",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0436",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0436/a22d983b7f2170e9a0fe93843dac4c50499c5058",
+      "size_bytes": 424103,
+      "checksum_sha256": "cd8ab0e0378ed65e69ad4adc992ad0fbf04b0a7e05a8b375d87c096174a469bd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0436_000.txt",
+        "KR4d0436_001.txt",
+        "KR4d0436_002.txt",
+        "KR4d0436_003.txt",
+        "KR4d0436_004.txt",
+        "KR4d0436_005.txt",
+        "KR4d0436_006.txt",
+        "KR4d0436_007.txt",
+        "KR4d0436_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-011639",
+  "slug": "wang-shizhen-yu-yang-shi-hua",
+  "title": {
+    "canonical": "Yu yang shi hua",
+    "lzh": "漁洋詩話",
+    "zh": "渔洋诗话"
+  },
+  "author": {
+    "canonical": "Wang Shizhen (王士禛)",
+    "lzh": "王士禛"
+  },
+  "aliases": [
+    "Yuyang shihua",
+    "Yuyangshihua"
+  ],
+  "author_dates": "1634-1711",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0058",
+      "upstream_version": "cc0dc2f",
+      "upstream_url": "https://github.com/kanripo/KR4i0058/tree/cc0dc2f1db1aeba27065b401cabe700abdf771e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0058",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0058/cc0dc2f1db1aeba27065b401cabe700abdf771e0",
+      "size_bytes": 95967,
+      "checksum_sha256": "359cd7f5487d239db4ba4d56d78b0f4ebaaf111723ebe08fd58eab58d9b0f908",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0058_000.txt",
+        "KR4i0058_001.txt",
+        "KR4i0058_002.txt",
+        "KR4i0058_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

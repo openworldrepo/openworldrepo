@@ -1,0 +1,59 @@
+{
+  "id": "owr-011512",
+  "slug": "anonymous-guang-zhou-si-xian-sheng-shi",
+  "title": {
+    "canonical": "Guang zhou si xian sheng shi",
+    "lzh": "廣州四先生詩",
+    "zh": "广州四先生诗"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Guangzhou si xiansheng shi",
+    "Guangzhousixianshengshi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0096",
+      "upstream_version": "3ef483b",
+      "upstream_url": "https://github.com/kanripo/KR4h0096/tree/3ef483ba158a4ff44990b5dada3bc5bafada5986",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0096",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0096/3ef483ba158a4ff44990b5dada3bc5bafada5986",
+      "size_bytes": 56365,
+      "checksum_sha256": "25268b8b8c7b272f62a546a211726a44ac18a7edfc352df6294713e6c18fc303",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0096_000.txt",
+        "KR4h0096_001.txt",
+        "KR4h0096_002.txt",
+        "KR4h0096_003.txt",
+        "KR4h0096_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

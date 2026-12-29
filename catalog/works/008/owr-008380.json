@@ -1,0 +1,60 @@
+{
+  "id": "owr-008380",
+  "slug": "wu-hang-yi-xuan-ji",
+  "title": {
+    "canonical": "Yi xuan ji",
+    "lzh": "易璇璣",
+    "zh": "易璇玑"
+  },
+  "author": {
+    "canonical": "Wu Hang",
+    "lzh": "吳沆",
+    "zh": "吴沆"
+  },
+  "aliases": [
+    "Yi xuanji",
+    "Yixuanji"
+  ],
+  "author_dates": "active 1146",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0026",
+      "upstream_version": "85e0a7a",
+      "upstream_url": "https://github.com/kanripo/KR1a0026/tree/85e0a7aac7309f0a702a8fb717429539ab10aeca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0026/85e0a7aac7309f0a702a8fb717429539ab10aeca",
+      "size_bytes": 60288,
+      "checksum_sha256": "ab96f6314fafffe9ac6711514983085e99cda328605ad8d3296dcf0dce643b6e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0026_000.txt",
+        "KR1a0026_001.txt",
+        "KR1a0026_002.txt",
+        "KR1a0026_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

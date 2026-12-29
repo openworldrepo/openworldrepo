@@ -1,0 +1,58 @@
+{
+  "id": "owr-009393",
+  "slug": "gao-shiqi-jin-ao-tui-shi-bi-ji",
+  "title": {
+    "canonical": "Jin ao tui shi bi ji",
+    "lzh": "金鰲退食筆記",
+    "zh": "金鳌退食笔记"
+  },
+  "author": {
+    "canonical": "Gao Shiqi",
+    "lzh": "高士奇"
+  },
+  "aliases": [
+    "Jin'ao tuishi biji",
+    "Jin'aotuishibiji"
+  ],
+  "author_dates": "1645-1704",
+  "author_century": 17,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0101",
+      "upstream_version": "746be64",
+      "upstream_url": "https://github.com/kanripo/KR2k0101/tree/746be64a5b17758313f9e578899ef4926983a00e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0101",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0101/746be64a5b17758313f9e578899ef4926983a00e",
+      "size_bytes": 63912,
+      "checksum_sha256": "8f0a1c14d1729cf6461733251238a8eeb4a935debbe4b186eb2fa0c7b3fe26e4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0101_000.txt",
+        "KR2k0101_001.txt",
+        "KR2k0101_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

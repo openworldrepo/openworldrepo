@@ -1,0 +1,60 @@
+{
+  "id": "owr-010517",
+  "slug": "du-xunhe-tang-feng-ji",
+  "title": {
+    "canonical": "Tang feng ji",
+    "lzh": "唐風集",
+    "zh": "唐风集"
+  },
+  "author": {
+    "canonical": "Du Xunhe",
+    "lzh": "杜荀鶴",
+    "zh": "杜荀鹤"
+  },
+  "aliases": [
+    "Tangfengji"
+  ],
+  "author_dates": "846-904",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0099",
+      "upstream_version": "3c1ae4d",
+      "upstream_url": "https://github.com/kanripo/KR4c0099/tree/3c1ae4d267e09ea3f521a3d2647145027bab5e8d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0099",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0099/3c1ae4d267e09ea3f521a3d2647145027bab5e8d",
+      "size_bytes": 63320,
+      "checksum_sha256": "88fd60a3185f480d6347ba20195ad763be44e4e8d2cd23459a9be4304a91d5ed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0099_000.txt",
+        "KR4c0099_001.txt",
+        "KR4c0099_002.txt",
+        "KR4c0099_003.txt",
+        "KR4c0099_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

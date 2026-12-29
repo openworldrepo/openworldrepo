@@ -1,0 +1,63 @@
+{
+  "id": "owr-008668",
+  "slug": "jiang-yong-zhou-li-yi-yi-ju-yao",
+  "title": {
+    "canonical": "Zhou li yi yi ju yao",
+    "lzh": "周禮疑義擧要",
+    "zh": "周礼疑义擧要"
+  },
+  "author": {
+    "canonical": "Jiang Yong",
+    "lzh": "江永"
+  },
+  "aliases": [
+    "Zhouli yiyi ju yao",
+    "Zhouliyiyijuyao"
+  ],
+  "author_dates": "1681-1762",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0024",
+      "upstream_version": "f1f462f",
+      "upstream_url": "https://github.com/kanripo/KR1d0024/tree/f1f462f20a99ea6863971ec557f3b8e5a8db2bfe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0024/f1f462f20a99ea6863971ec557f3b8e5a8db2bfe",
+      "size_bytes": 147423,
+      "checksum_sha256": "3b3e1ab9410f235d8c72cf18aaff7b74bfcfdeb5cc3caf2a2be272441027c7e3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0024_000.txt",
+        "KR1d0024_001.txt",
+        "KR1d0024_002.txt",
+        "KR1d0024_003.txt",
+        "KR1d0024_004.txt",
+        "KR1d0024_005.txt",
+        "KR1d0024_006.txt",
+        "KR1d0024_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

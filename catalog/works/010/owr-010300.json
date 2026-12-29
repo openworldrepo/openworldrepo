@@ -1,0 +1,59 @@
+{
+  "id": "owr-010300",
+  "slug": "zheng-wenbao-nan-tang-jin-shi",
+  "title": {
+    "canonical": "Nan tang jin shi",
+    "lzh": "南唐近事"
+  },
+  "author": {
+    "canonical": "Zheng Wenbao",
+    "lzh": "鄭文寶",
+    "zh": "郑文宝"
+  },
+  "aliases": [
+    "Nantang jinshi",
+    "Nantangjinshi"
+  ],
+  "author_dates": "953-1013",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0022",
+      "upstream_version": "633274d",
+      "upstream_url": "https://github.com/kanripo/KR3l0022/tree/633274d9f06884804b2228a341e4beb0952bbc45",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0022/633274d9f06884804b2228a341e4beb0952bbc45",
+      "size_bytes": 29880,
+      "checksum_sha256": "4b60a292f5d4282010ab6ab27dc2fea81715ecbdc71568e31b61aea8357dfa15",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0022_000.txt",
+        "KR3l0022_001.txt",
+        "KR3l0022_002.txt",
+        "KR3l0022_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

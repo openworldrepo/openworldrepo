@@ -1,0 +1,62 @@
+{
+  "id": "owr-010900",
+  "slug": "wang-yinglin-si-ming-wen-xian-ji",
+  "title": {
+    "canonical": "Si ming wen xian ji",
+    "lzh": "四明文獻集",
+    "zh": "四明文献集"
+  },
+  "author": {
+    "canonical": "Wang Yinglin",
+    "lzh": "王應麟",
+    "zh": "王应麟"
+  },
+  "aliases": [
+    "Siming wenxian ji",
+    "Simingwenxianji"
+  ],
+  "author_dates": "1223-1296",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0382",
+      "upstream_version": "b99bab2",
+      "upstream_url": "https://github.com/kanripo/KR4d0382/tree/b99bab2575f9c021aa6c3f93d6846e76ecac3901",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0382",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0382/b99bab2575f9c021aa6c3f93d6846e76ecac3901",
+      "size_bytes": 193359,
+      "checksum_sha256": "b6dc3c52a46bbdb0b74f4c37620a3812c777e962609eaef31df751623ea46a3e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0382_000.txt",
+        "KR4d0382_001.txt",
+        "KR4d0382_002.txt",
+        "KR4d0382_003.txt",
+        "KR4d0382_004.txt",
+        "KR4d0382_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

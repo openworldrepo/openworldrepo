@@ -1,0 +1,63 @@
+{
+  "id": "owr-011169",
+  "slug": "wang-mian-zhu-zhai-ji",
+  "title": {
+    "canonical": "Zhu zhai ji",
+    "lzh": "竹齋集",
+    "zh": "竹斋集"
+  },
+  "author": {
+    "canonical": "Wang Mian",
+    "lzh": "王冕"
+  },
+  "aliases": [
+    "Zhuzhaiji"
+  ],
+  "author_dates": "1335-1407",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0061",
+      "upstream_version": "09abaaf",
+      "upstream_url": "https://github.com/kanripo/KR4e0061/tree/09abaafa927f21c72b4c5ca5a5ba2a3800ba17e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0061/09abaafa927f21c72b4c5ca5a5ba2a3800ba17e0",
+      "size_bytes": 184962,
+      "checksum_sha256": "f7a38439ccc4a7467f975691f66493ca4ef97adac735ecbaccf09146753fbfe3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0061_000.txt",
+        "KR4e0061_001.txt",
+        "KR4e0061_002.txt",
+        "KR4e0061_003.txt",
+        "KR4e0061_004.txt",
+        "KR4e0061_005.txt",
+        "KR4e0061_006.txt",
+        "KR4e0061_007.txt",
+        "KR4e0061_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

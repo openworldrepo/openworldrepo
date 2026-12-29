@@ -1,0 +1,67 @@
+{
+  "id": "owr-010313",
+  "slug": "wu-chuhou-qing-xiang-za-ji",
+  "title": {
+    "canonical": "Qing xiang za ji",
+    "lzh": "青箱雜記",
+    "zh": "青箱杂记"
+  },
+  "author": {
+    "canonical": "Wu Chuhou",
+    "lzh": "吳處厚",
+    "zh": "吴处厚"
+  },
+  "aliases": [
+    "Qingxiang zaji",
+    "Qingxiangzaji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0035",
+      "upstream_version": "28a865b",
+      "upstream_url": "https://github.com/kanripo/KR3l0035/tree/28a865b372d0ddb0dc97d5085f5f2247cbde7409",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0035/28a865b372d0ddb0dc97d5085f5f2247cbde7409",
+      "size_bytes": 94166,
+      "checksum_sha256": "02bd9eb1396581c82152d204f6edc57270e44a9ee00d3b4f5a1d4c7a75169b66",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0035_000.txt",
+        "KR3l0035_001.txt",
+        "KR3l0035_002.txt",
+        "KR3l0035_003.txt",
+        "KR3l0035_004.txt",
+        "KR3l0035_005.txt",
+        "KR3l0035_006.txt",
+        "KR3l0035_007.txt",
+        "KR3l0035_008.txt",
+        "KR3l0035_009.txt",
+        "KR3l0035_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

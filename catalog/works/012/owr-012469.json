@@ -1,0 +1,60 @@
+{
+  "id": "owr-012469",
+  "slug": "wang-zhen-dao-de-jing-lun-bing-yao-yi-shu",
+  "title": {
+    "canonical": "Dao de jing lun bing yao yi shu",
+    "lzh": "道德經論兵要義述",
+    "zh": "道德经论兵要义述"
+  },
+  "author": {
+    "canonical": "Wang Zhen (王真)",
+    "lzh": "王真"
+  },
+  "aliases": [
+    "Daodejing lunbing yaoyi shu",
+    "Daodejinglunbingyaoyishu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0101",
+      "upstream_version": "7aac4f2",
+      "upstream_url": "https://github.com/kanripo/KR5c0101/tree/7aac4f2ac35eea414228f46869994edd4ec1f1bd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0101",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0101/7aac4f2ac35eea414228f46869994edd4ec1f1bd",
+      "size_bytes": 67531,
+      "checksum_sha256": "a8819def3a5f423c4646be9286f294c3cb4fff5dfaa547a3ab9f61026254e097",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0101_000.txt",
+        "KR5c0101_001.txt",
+        "KR5c0101_002.txt",
+        "KR5c0101_003.txt",
+        "KR5c0101_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

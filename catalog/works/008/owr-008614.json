@@ -1,0 +1,61 @@
+{
+  "id": "owr-008614",
+  "slug": "zhu-shan-shi-jie-yi",
+  "title": {
+    "canonical": "Shi jie yi",
+    "lzh": "詩解頤",
+    "zh": "诗解颐"
+  },
+  "author": {
+    "canonical": "Zhu Shan",
+    "lzh": "朱善"
+  },
+  "aliases": [
+    "Shi jieyi",
+    "Shijieyi"
+  ],
+  "author_dates": "1314-1385",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0034",
+      "upstream_version": "4142c1f",
+      "upstream_url": "https://github.com/kanripo/KR1c0034/tree/4142c1f8f8be64e26bc8d39b4cc44ca373587e36",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0034/4142c1f8f8be64e26bc8d39b4cc44ca373587e36",
+      "size_bytes": 215315,
+      "checksum_sha256": "fbab13d5af04465a7907f146e6dee99e32ca9d5d1e0ccbd55aaa6c6489f5c4cb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0034_000.txt",
+        "KR1c0034_001.txt",
+        "KR1c0034_002.txt",
+        "KR1c0034_003.txt",
+        "KR1c0034_004.txt",
+        "KR1c0034_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

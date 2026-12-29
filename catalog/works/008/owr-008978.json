@@ -1,0 +1,65 @@
+{
+  "id": "owr-008978",
+  "slug": "zhang-yi-guang-ya",
+  "title": {
+    "canonical": "Guang ya",
+    "lzh": "廣雅",
+    "zh": "广雅"
+  },
+  "author": {
+    "canonical": "Zhang Yi",
+    "lzh": "張揖",
+    "zh": "张揖"
+  },
+  "aliases": [
+    "Guangya"
+  ],
+  "author_dates": "active 230",
+  "author_century": 3,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0008",
+      "upstream_version": "8a1c37a",
+      "upstream_url": "https://github.com/kanripo/KR1j0008/tree/8a1c37a8ca5b42f90977a24e5276284a6aa53172",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0008/8a1c37a8ca5b42f90977a24e5276284a6aa53172",
+      "size_bytes": 111082,
+      "checksum_sha256": "b7f0157ff641af9f27ce8d8d4061873c357033068f42ca0079f6af3cd4c40bb7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0008_000.txt",
+        "KR1j0008_001.txt",
+        "KR1j0008_002.txt",
+        "KR1j0008_003.txt",
+        "KR1j0008_004.txt",
+        "KR1j0008_005.txt",
+        "KR1j0008_006.txt",
+        "KR1j0008_007.txt",
+        "KR1j0008_008.txt",
+        "KR1j0008_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "owr-011250",
+  "slug": "shi-jian-xi-cun-ji",
+  "title": {
+    "canonical": "Xi cun ji",
+    "lzh": "西村集"
+  },
+  "author": {
+    "canonical": "Shi Jian (史鑑)",
+    "lzh": "史鑑",
+    "zh": "史鉴"
+  },
+  "aliases": [
+    "Xicun ji",
+    "Xicunji"
+  ],
+  "author_dates": "1434-1496",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0143",
+      "upstream_version": "e85c926",
+      "upstream_url": "https://github.com/kanripo/KR4e0143/tree/e85c9266c49562b4c914b335f4c935e61f982192",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0143",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0143/e85c9266c49562b4c914b335f4c935e61f982192",
+      "size_bytes": 384899,
+      "checksum_sha256": "f32c83ed5211bc2fa30dbe05d11d7f7f348a5453ff7ea79d09df025fc4ca98a7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0143_000.txt",
+        "KR4e0143_001.txt",
+        "KR4e0143_002.txt",
+        "KR4e0143_003.txt",
+        "KR4e0143_004.txt",
+        "KR4e0143_005.txt",
+        "KR4e0143_006.txt",
+        "KR4e0143_007.txt",
+        "KR4e0143_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

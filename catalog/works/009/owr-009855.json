@@ -1,0 +1,58 @@
+{
+  "id": "owr-009855",
+  "slug": "li-zhi-yi-gu-yan-duan",
+  "title": {
+    "canonical": "Yi gu yan duan",
+    "lzh": "益古演段"
+  },
+  "author": {
+    "canonical": "Li Zhi (李治)",
+    "lzh": "李治"
+  },
+  "aliases": [
+    "Yiguyan duan",
+    "Yiguyanduan"
+  ],
+  "author_dates": "1192-1279",
+  "author_century": 13,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0044",
+      "upstream_version": "2a10ee2",
+      "upstream_url": "https://github.com/kanripo/KR3f0044/tree/2a10ee2af95c5160429358ed53c32666711e80cd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0044/2a10ee2af95c5160429358ed53c32666711e80cd",
+      "size_bytes": 118719,
+      "checksum_sha256": "1ebcb2a892d0cd5fc061178f0e147a31de6f4109d4c3f2fcb881ec75d05dcd84",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0044_000.txt",
+        "KR3f0044_001.txt",
+        "KR3f0044_002.txt",
+        "KR3f0044_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

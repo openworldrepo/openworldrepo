@@ -1,0 +1,58 @@
+{
+  "id": "owr-011614",
+  "slug": "yang-wanli-cheng-zhai-shi-hua",
+  "title": {
+    "canonical": "Cheng zhai shi hua",
+    "lzh": "誠齋詩話",
+    "zh": "诚斋诗话"
+  },
+  "author": {
+    "canonical": "Yang Wanli",
+    "lzh": "楊萬里",
+    "zh": "杨万里"
+  },
+  "aliases": [
+    "Chengzhai shihua",
+    "Chengzhaishihua"
+  ],
+  "author_dates": "1124-1206",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0033",
+      "upstream_version": "2f8e751",
+      "upstream_url": "https://github.com/kanripo/KR4i0033/tree/2f8e7519f480cfc53ca9a92bb0f9c135bdc894a0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0033/2f8e7519f480cfc53ca9a92bb0f9c135bdc894a0",
+      "size_bytes": 41754,
+      "checksum_sha256": "c3b20ef18334c8fbda19f3dbce6afb6bb23fe98810e772977aa2b9b88ed9a3f7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0033_000.txt",
+        "KR4i0033_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

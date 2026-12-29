@@ -1,0 +1,57 @@
+{
+  "id": "owr-011432",
+  "slug": "yao-he-ji-xuan-ji",
+  "title": {
+    "canonical": "Ji xuan ji",
+    "lzh": "極玄集",
+    "zh": "极玄集"
+  },
+  "author": {
+    "canonical": "Yao He",
+    "lzh": "姚合"
+  },
+  "aliases": [
+    "Jixuanji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0013",
+      "upstream_version": "0f489f4",
+      "upstream_url": "https://github.com/kanripo/KR4h0013/tree/0f489f485cbcb04b9a3c9c33f8f5846e62e9d005",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0013/0f489f485cbcb04b9a3c9c33f8f5846e62e9d005",
+      "size_bytes": 23163,
+      "checksum_sha256": "823b535dfa924e1f92d2e3faac0a16055a198c628afbc09126f760dfdade4156",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0013_000.txt",
+        "KR4h0013_001.txt",
+        "KR4h0013_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

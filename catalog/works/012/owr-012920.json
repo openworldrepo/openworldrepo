@@ -1,0 +1,62 @@
+{
+  "id": "owr-012920",
+  "slug": "qiu-chuji-pan-xi-ji",
+  "title": {
+    "canonical": "Pan xi ji",
+    "lzh": "磻溪集"
+  },
+  "author": {
+    "canonical": "Qiu Chuji",
+    "lzh": "丘處機",
+    "zh": "丘处机"
+  },
+  "aliases": [
+    "Panxi ji",
+    "Panxiji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0061",
+      "upstream_version": "a8614f1",
+      "upstream_url": "https://github.com/kanripo/KR5e0061/tree/a8614f11a1541170774e1654777ee11203f1f9ff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0061/a8614f11a1541170774e1654777ee11203f1f9ff",
+      "size_bytes": 103183,
+      "checksum_sha256": "ff8bb7d5c7e3ce16d877dd71c1461b5260112342a2ac0bf976c03670e1635182",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0061_000.txt",
+        "KR5e0061_001.txt",
+        "KR5e0061_002.txt",
+        "KR5e0061_003.txt",
+        "KR5e0061_004.txt",
+        "KR5e0061_005.txt",
+        "KR5e0061_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-010355",
+  "slug": "chen-shichong-sui-yin-man-lu",
+  "title": {
+    "canonical": "Sui yin man lu",
+    "lzh": "隨隱漫錄",
+    "zh": "随隐漫录"
+  },
+  "author": {
+    "canonical": "Chen Shichong",
+    "lzh": "陳世崇",
+    "zh": "陈世崇"
+  },
+  "aliases": [
+    "Suiyin manlu",
+    "Suiyinmanlu"
+  ],
+  "author_dates": "active 1263-1281",
+  "author_century": 13,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0077",
+      "upstream_version": "31ae9dd",
+      "upstream_url": "https://github.com/kanripo/KR3l0077/tree/31ae9dd4597fee81ab90f480c8db4e93aa3b4af4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0077",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0077/31ae9dd4597fee81ab90f480c8db4e93aa3b4af4",
+      "size_bytes": 66380,
+      "checksum_sha256": "ebd6790f06d3746f9c5f20b5bffd97ca71b6084380e47a2269793314d0eb4348",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0077_000.txt",
+        "KR3l0077_001.txt",
+        "KR3l0077_002.txt",
+        "KR3l0077_003.txt",
+        "KR3l0077_004.txt",
+        "KR3l0077_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

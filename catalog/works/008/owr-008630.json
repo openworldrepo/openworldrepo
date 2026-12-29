@@ -1,0 +1,63 @@
+{
+  "id": "owr-008630",
+  "slug": "li-guangdi-shi-suo",
+  "title": {
+    "canonical": "Shi suo",
+    "lzh": "詩所",
+    "zh": "诗所"
+  },
+  "author": {
+    "canonical": "Li Guangdi",
+    "lzh": "李光地"
+  },
+  "aliases": [
+    "Shisuo"
+  ],
+  "author_dates": "1642-1718",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0050",
+      "upstream_version": "c0f061c",
+      "upstream_url": "https://github.com/kanripo/KR1c0050/tree/c0f061c7e85f58b86decc96e549076785f8eb752",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0050/c0f061c7e85f58b86decc96e549076785f8eb752",
+      "size_bytes": 310159,
+      "checksum_sha256": "748b1462be15dde9f520d923bc0dbffa7bcf3eefdc16ad0443b4004866336694",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0050_000.txt",
+        "KR1c0050_001.txt",
+        "KR1c0050_002.txt",
+        "KR1c0050_003.txt",
+        "KR1c0050_004.txt",
+        "KR1c0050_005.txt",
+        "KR1c0050_006.txt",
+        "KR1c0050_007.txt",
+        "KR1c0050_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

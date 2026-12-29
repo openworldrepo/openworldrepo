@@ -1,0 +1,58 @@
+{
+  "id": "owr-009769",
+  "slug": "li-gao-pi-wei-lun",
+  "title": {
+    "canonical": "Pi wei lun",
+    "lzh": "脾胃論",
+    "zh": "脾胃论"
+  },
+  "author": {
+    "canonical": "Li Gao",
+    "lzh": "李杲"
+  },
+  "aliases": [
+    "Piweilun"
+  ],
+  "author_dates": "1180-1251",
+  "author_century": 13,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0053",
+      "upstream_version": "30c3923",
+      "upstream_url": "https://github.com/kanripo/KR3e0053/tree/30c39239906ee35ae1f7c49c80f98f1f5a69dfa4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0053/30c39239906ee35ae1f7c49c80f98f1f5a69dfa4",
+      "size_bytes": 129168,
+      "checksum_sha256": "f5f15d46ba846b3779298ea0bd156ada85cfcb958e281f0be6867e4ffce480a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0053_000.txt",
+        "KR3e0053_001.txt",
+        "KR3e0053_002.txt",
+        "KR3e0053_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

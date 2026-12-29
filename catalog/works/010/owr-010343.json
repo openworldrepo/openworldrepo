@@ -1,0 +1,58 @@
+{
+  "id": "owr-010343",
+  "slug": "zhang-zhifu-zhang-shi-ke-shu",
+  "title": {
+    "canonical": "Zhang shi ke shu",
+    "lzh": "張氏可書",
+    "zh": "张氏可书"
+  },
+  "author": {
+    "canonical": "Zhang Zhifu",
+    "lzh": "張知甫",
+    "zh": "张知甫"
+  },
+  "aliases": [
+    "Zhangshi keshu",
+    "Zhangshikeshu"
+  ],
+  "author_dates": "12th century",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0065",
+      "upstream_version": "2c84305",
+      "upstream_url": "https://github.com/kanripo/KR3l0065/tree/2c8430583ebdd900609db6b5ddf45067720f9480",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0065/2c8430583ebdd900609db6b5ddf45067720f9480",
+      "size_bytes": 13892,
+      "checksum_sha256": "b1a088fa0623163f32e878fbf435bfcbd5938daa87d440361188a44df9a3cec1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0065_000.txt",
+        "KR3l0065_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

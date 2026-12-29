@@ -1,0 +1,59 @@
+{
+  "id": "owr-008441",
+  "slug": "qian-yifang-zhou-yi-tu-shuo",
+  "title": {
+    "canonical": "Zhou yi tu shuo",
+    "lzh": "周易圖說",
+    "zh": "周易图说"
+  },
+  "author": {
+    "canonical": "Qian Yifang",
+    "lzh": "錢義方",
+    "zh": "钱义方"
+  },
+  "aliases": [
+    "Zhouyi tushuo",
+    "Zhouyitushuo"
+  ],
+  "author_dates": "active 1346",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0087",
+      "upstream_version": "186ffc2",
+      "upstream_url": "https://github.com/kanripo/KR1a0087/tree/186ffc287eecd394ee1204cfb08deba65fadfe25",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0087",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0087/186ffc287eecd394ee1204cfb08deba65fadfe25",
+      "size_bytes": 40389,
+      "checksum_sha256": "dc791abbe3a4b26d1c174d45cb005cb5fba9d9fa9af4bf7d47b304c59fa18395",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0087_000.txt",
+        "KR1a0087_001.txt",
+        "KR1a0087_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

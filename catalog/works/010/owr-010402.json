@@ -1,0 +1,64 @@
+{
+  "id": "owr-010402",
+  "slug": "wang-yi-chu-ci",
+  "title": {
+    "canonical": "Chu ci",
+    "lzh": "楚辭",
+    "zh": "楚辞"
+  },
+  "author": {
+    "canonical": "Wang Yi",
+    "lzh": "王逸"
+  },
+  "aliases": [
+    "Chuci"
+  ],
+  "author_dates": "active 89-158",
+  "author_century": 2,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4a0001",
+      "upstream_version": "b20545f",
+      "upstream_url": "https://github.com/kanripo/KR4a0001/tree/b20545f0881fc3a969c463050073ef32d6d5e430",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4a/KR4a0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4a0001/b20545f0881fc3a969c463050073ef32d6d5e430",
+      "size_bytes": 203171,
+      "checksum_sha256": "ab5854ff631e552c11f74cba931fb0de2b9d19d7594e53d25d9403ee9c5d45a8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4a0001_001.txt",
+        "KR4a0001_002.txt",
+        "KR4a0001_003.txt",
+        "KR4a0001_004.txt",
+        "KR4a0001_005.txt",
+        "KR4a0001_006.txt",
+        "KR4a0001_007.txt",
+        "KR4a0001_008.txt",
+        "KR4a0001_009.txt",
+        "KR4a0001_010.txt"
+      ],
+      "edition_note": "Thesaurus Linguae Sericae"
+    }
+  ]
+}

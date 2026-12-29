@@ -1,0 +1,61 @@
+{
+  "id": "owr-010844",
+  "slug": "wang-shen-fang-hu-cun-gao",
+  "title": {
+    "canonical": "Fang hu cun gao",
+    "lzh": "方壺存稿",
+    "zh": "方壶存稿"
+  },
+  "author": {
+    "canonical": "Wang Shen (汪莘)",
+    "lzh": "汪莘"
+  },
+  "aliases": [
+    "Fanghu cungao",
+    "Fanghucungao"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0326",
+      "upstream_version": "639c2cf",
+      "upstream_url": "https://github.com/kanripo/KR4d0326/tree/639c2cf722ffa92b7c931514e952f44ef70b6214",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0326",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0326/639c2cf722ffa92b7c931514e952f44ef70b6214",
+      "size_bytes": 45502,
+      "checksum_sha256": "36156188ed0500f053d94d8d54f83deea17396b024d0ef984ddb1a73364fde65",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0326_000.txt",
+        "KR4d0326_001.txt",
+        "KR4d0326_002.txt",
+        "KR4d0326_003.txt",
+        "KR4d0326_004.txt",
+        "KR4d0326_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

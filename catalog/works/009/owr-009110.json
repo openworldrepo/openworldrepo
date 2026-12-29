@@ -1,0 +1,61 @@
+{
+  "id": "owr-009110",
+  "slug": "chen-bangzhan-yuan-shi-ji-shi-ben-mo",
+  "title": {
+    "canonical": "Yuan shi ji shi ben mo",
+    "lzh": "元史紀事本末",
+    "zh": "元史纪事本末"
+  },
+  "author": {
+    "canonical": "Chen Bangzhan",
+    "lzh": "陳邦瞻",
+    "zh": "陈邦瞻"
+  },
+  "aliases": [
+    "Yuan shi jishi benmo",
+    "Yuanshijishibenmo"
+  ],
+  "author_dates": "died 1623",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2c0008",
+      "upstream_version": "bc27ac6",
+      "upstream_url": "https://github.com/kanripo/KR2c0008/tree/bc27ac6d9627f1d981f80c8102987d75242493e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2c/KR2c0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2c0008/bc27ac6d9627f1d981f80c8102987d75242493e0",
+      "size_bytes": 263994,
+      "checksum_sha256": "150a5bdc4a0d795b79a4c2571bf1f019cf8dbb7c0ff4502fe338aec2777b4f6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2c0008_000.txt",
+        "KR2c0008_001.txt",
+        "KR2c0008_002.txt",
+        "KR2c0008_003.txt",
+        "KR2c0008_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

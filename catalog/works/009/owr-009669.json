@@ -1,0 +1,59 @@
+{
+  "id": "owr-009669",
+  "slug": "lu-nan-zhu-zi-chao-shi",
+  "title": {
+    "canonical": "Zhu zi chao shi",
+    "lzh": "朱子抄釋",
+    "zh": "朱子抄释"
+  },
+  "author": {
+    "canonical": "Lü Nan",
+    "lzh": "呂柟",
+    "zh": "吕柟"
+  },
+  "aliases": [
+    "Zhuzi chaoshi",
+    "Zhuzichaoshi"
+  ],
+  "author_dates": "1479-1542",
+  "author_century": 16,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0092",
+      "upstream_version": "b0f9893",
+      "upstream_url": "https://github.com/kanripo/KR3a0092/tree/b0f98932333d471e69feffd3d267584f06604425",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0092",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0092/b0f98932333d471e69feffd3d267584f06604425",
+      "size_bytes": 61868,
+      "checksum_sha256": "4415d97d004641a3dcc777ec0899f964b63f4c15afb899da4003e5355b7a5685",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0092_000.txt",
+        "KR3a0092_001.txt",
+        "KR3a0092_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

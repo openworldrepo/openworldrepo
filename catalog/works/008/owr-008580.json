@@ -1,0 +1,68 @@
+{
+  "id": "owr-008580",
+  "slug": "xu-wenjing-yu-gong-hui-jian",
+  "title": {
+    "canonical": "Yu gong hui jian",
+    "lzh": "禹貢會箋",
+    "zh": "禹贡会笺"
+  },
+  "author": {
+    "canonical": "Xu Wenjing",
+    "lzh": "徐文靖"
+  },
+  "aliases": [
+    "Yu gonghui jian",
+    "Yugonghuijian"
+  ],
+  "author_dates": "1667-1756",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0058",
+      "upstream_version": "7270003",
+      "upstream_url": "https://github.com/kanripo/KR1b0058/tree/7270003ea5852a093363fd80d33ee1db6f121fab",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0058",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0058/7270003ea5852a093363fd80d33ee1db6f121fab",
+      "size_bytes": 255864,
+      "checksum_sha256": "ced090cb73310cb9de0f7cee82e36a52de76604cd0d681cd2ef39f951c5b3f28",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0058_000.txt",
+        "KR1b0058_001.txt",
+        "KR1b0058_002.txt",
+        "KR1b0058_003.txt",
+        "KR1b0058_004.txt",
+        "KR1b0058_005.txt",
+        "KR1b0058_006.txt",
+        "KR1b0058_007.txt",
+        "KR1b0058_008.txt",
+        "KR1b0058_009.txt",
+        "KR1b0058_010.txt",
+        "KR1b0058_011.txt",
+        "KR1b0058_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

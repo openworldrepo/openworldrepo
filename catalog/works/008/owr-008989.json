@@ -1,0 +1,63 @@
+{
+  "id": "owr-008989",
+  "slug": "xu-kai-shuo-wen-jie-zi-zhuan-yun-pu",
+  "title": {
+    "canonical": "Shuo wen jie zi zhuan yun pu",
+    "lzh": "說文解字篆韻譜",
+    "zh": "说文解字篆韵谱"
+  },
+  "author": {
+    "canonical": "Xu Kai",
+    "lzh": "徐鍇",
+    "zh": "徐锴"
+  },
+  "aliases": [
+    "Shuowenjiezi zhuanyunpu",
+    "Shuowenjiezizhuanyunpu"
+  ],
+  "author_dates": "920-974",
+  "author_century": 10,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0021",
+      "upstream_version": "76ca9b1",
+      "upstream_url": "https://github.com/kanripo/KR1j0021/tree/76ca9b106410feebf152f10214b072a366556972",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0021/76ca9b106410feebf152f10214b072a366556972",
+      "size_bytes": 342594,
+      "checksum_sha256": "626bd43f4f63ee7cd88eafb12e1022211d36d2970ce841ba9a22d9484b99ecfe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0021_000.txt",
+        "KR1j0021_001.txt",
+        "KR1j0021_002.txt",
+        "KR1j0021_003.txt",
+        "KR1j0021_004.txt",
+        "KR1j0021_005.txt",
+        "KR1j0021_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-010877",
+  "slug": "xu-fei-mei-wu-ji",
+  "title": {
+    "canonical": "Mei wu ji",
+    "lzh": "梅屋集"
+  },
+  "author": {
+    "canonical": "Xu Fei",
+    "lzh": "許棐",
+    "zh": "许棐"
+  },
+  "aliases": [
+    "Meiwu ji",
+    "Meiwuji"
+  ],
+  "author_dates": "active 1225",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0359",
+      "upstream_version": "7226922",
+      "upstream_url": "https://github.com/kanripo/KR4d0359/tree/7226922f8ca0849ad803226ebe5bab0150e1135f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0359",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0359/7226922f8ca0849ad803226ebe5bab0150e1135f",
+      "size_bytes": 36603,
+      "checksum_sha256": "75e7467e812c7b8773e3c10ba3478846913e9e3cc6b8712adf711b875094ca28",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0359_000.txt",
+        "KR4d0359_001.txt",
+        "KR4d0359_002.txt",
+        "KR4d0359_003.txt",
+        "KR4d0359_004.txt",
+        "KR4d0359_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

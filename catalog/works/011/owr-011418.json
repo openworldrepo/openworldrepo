@@ -1,0 +1,57 @@
+{
+  "id": "owr-011418",
+  "slug": "anonymous-ming-ke-wen-chu-bian",
+  "title": {
+    "canonical": "Ming ke wen chu bian",
+    "lzh": "茗柯文初編",
+    "zh": "茗柯文初编"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Ming kewen chubian",
+    "Mingkewenchubian"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0066",
+      "upstream_version": "af2838f",
+      "upstream_url": "https://github.com/kanripo/KR4f0066/tree/af2838f55d7a9138613a2fcbbf991060cf4d359c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0066",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0066/af2838f55d7a9138613a2fcbbf991060cf4d359c",
+      "size_bytes": 191111,
+      "checksum_sha256": "d6dcb9fe08ef539034f8304baede4ccfa96fb9a994fad0f03f705c544d1c1bda",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0066_000.txt",
+        "KR4f0066_001.txt",
+        "KR4f0066_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

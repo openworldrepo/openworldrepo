@@ -1,0 +1,57 @@
+{
+  "id": "owr-012022",
+  "slug": "anonymous-huang-di-long-shou-jing",
+  "title": {
+    "canonical": "Huang di long shou jing",
+    "lzh": "黃帝龍首經",
+    "zh": "黄帝龙首经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Huangdi longshou jing",
+    "Huangdilongshoujing"
+  ],
+  "author_dates": "Han dynasty",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0295",
+      "upstream_version": "c6903fb",
+      "upstream_url": "https://github.com/kanripo/KR5a0295/tree/c6903fbbd5d1acf3adfaf4fb46bba50e45b8dd35",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0295",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0295/c6903fbbd5d1acf3adfaf4fb46bba50e45b8dd35",
+      "size_bytes": 59261,
+      "checksum_sha256": "f400d0c77b945fbef682abebdfffbd33d78421ef5c656dfbff4b19a8419ae545",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0295_000.txt",
+        "KR5a0295_001.txt",
+        "KR5a0295_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

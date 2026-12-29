@@ -1,0 +1,94 @@
+{
+  "id": "owr-012804",
+  "slug": "qin-qiao-hua-shu",
+  "title": {
+    "canonical": "Hua shu",
+    "lzh": "化書",
+    "zh": "化书"
+  },
+  "author": {
+    "canonical": "Qin Qiao",
+    "lzh": "覃峭"
+  },
+  "aliases": [
+    "Huashu"
+  ],
+  "author_dates": "active ca. 880-950",
+  "author_century": 10,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0067",
+      "upstream_version": "37ef514",
+      "upstream_url": "https://github.com/kanripo/KR5d0067/tree/37ef514b50adc14c1409eddb11e134858d6adf54",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0067",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0067/37ef514b50adc14c1409eddb11e134858d6adf54",
+      "size_bytes": 44456,
+      "checksum_sha256": "ae175d9d9a270c7aa0ef51829466d801c64f4b5c83c549d5a847c095837043e0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0067_000.txt",
+        "KR5d0067_001.txt",
+        "KR5d0067_002.txt",
+        "KR5d0067_003.txt",
+        "KR5d0067_004.txt",
+        "KR5d0067_005.txt",
+        "KR5d0067_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5h0047",
+      "upstream_version": "bc92273",
+      "upstream_url": "https://github.com/kanripo/KR5h0047/tree/bc92273929fe41fdc3b443fa6f1a57da168f8b6e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0047/bc92273929fe41fdc3b443fa6f1a57da168f8b6e",
+      "size_bytes": 45334,
+      "checksum_sha256": "6d97905639b80f41caceaf4994b482d6cc6548796e167caf311cce21140988f5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0047_000.txt",
+        "KR5h0047_001.txt",
+        "KR5h0047_002.txt",
+        "KR5h0047_003.txt",
+        "KR5h0047_004.txt",
+        "KR5h0047_005.txt",
+        "KR5h0047_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

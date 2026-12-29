@@ -1,0 +1,60 @@
+{
+  "id": "owr-008969",
+  "slug": "mao-qiling-jing-shan-yue-lu",
+  "title": {
+    "canonical": "Jing shan yue lu",
+    "lzh": "竟山樂錄",
+    "zh": "竟山乐录"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Jingshanyuelu"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0017",
+      "upstream_version": "97dfe63",
+      "upstream_url": "https://github.com/kanripo/KR1i0017/tree/97dfe63ae0f1fc6a6d91d75ac1e72e00ef1f8c2d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0017/97dfe63ae0f1fc6a6d91d75ac1e72e00ef1f8c2d",
+      "size_bytes": 100299,
+      "checksum_sha256": "78c39d5d350238b1c3a00c9839237ac119da29dfa09d08d4a012133937f352af",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0017_000.txt",
+        "KR1i0017_001.txt",
+        "KR1i0017_002.txt",
+        "KR1i0017_003.txt",
+        "KR1i0017_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

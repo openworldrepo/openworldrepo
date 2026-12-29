@@ -1,0 +1,60 @@
+{
+  "id": "owr-010059",
+  "slug": "qiu-guangting-jian-ming-shu",
+  "title": {
+    "canonical": "Jian ming shu",
+    "lzh": "兼明書",
+    "zh": "兼明书"
+  },
+  "author": {
+    "canonical": "Qiu Guangting",
+    "lzh": "丘光庭"
+  },
+  "aliases": [
+    "Jianmingshu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0029",
+      "upstream_version": "5e771c6",
+      "upstream_url": "https://github.com/kanripo/KR3j0029/tree/5e771c6272a7dc6c623f4031ac4e5e3ddda113bf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0029/5e771c6272a7dc6c623f4031ac4e5e3ddda113bf",
+      "size_bytes": 76045,
+      "checksum_sha256": "08db67d9d026e849609e00e60afe65ea65e28aed42bec91603c1dfa07b7df5f1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0029_000.txt",
+        "KR3j0029_001.txt",
+        "KR3j0029_002.txt",
+        "KR3j0029_003.txt",
+        "KR3j0029_004.txt",
+        "KR3j0029_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

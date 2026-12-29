@@ -1,0 +1,53 @@
+{
+  "id": "owr-010027",
+  "slug": "dai-kaizhi-zhu-pu",
+  "title": {
+    "canonical": "Zhu pu",
+    "lzh": "竹譜",
+    "zh": "竹谱"
+  },
+  "author": {
+    "canonical": "Dai Kaizhi",
+    "lzh": "戴凱之",
+    "zh": "戴凯之"
+  },
+  "aliases": [
+    "Zhupu"
+  ],
+  "author_dates": "5th century",
+  "author_century": 5,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0040",
+      "upstream_version": "1c12e17",
+      "upstream_url": "https://github.com/kanripo/KR3i0040/blob/1c12e1748f7c8234cbe5946cc2f413360b2bba27/KR3i0040_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0040/KR3i0040_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0040/1c12e1748f7c8234cbe5946cc2f413360b2bba27/KR3i0040_000.txt",
+      "size_bytes": 14796,
+      "checksum_sha256": "573d887daa6dd1c19d67b7ebca31943393ccbd4395e87e609593b970fdd42fff",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

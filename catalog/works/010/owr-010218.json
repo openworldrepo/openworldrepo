@@ -1,0 +1,58 @@
+{
+  "id": "owr-010218",
+  "slug": "huan-tan-xin-lun",
+  "title": {
+    "canonical": "Xin lun",
+    "lzh": "新論",
+    "zh": "新论"
+  },
+  "author": {
+    "canonical": "Huan Tan",
+    "lzh": "桓譚",
+    "zh": "桓谭"
+  },
+  "aliases": [
+    "Xinlun"
+  ],
+  "author_dates": "Han dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0192",
+      "upstream_version": "01c0324",
+      "upstream_url": "https://github.com/kanripo/KR3j0192/tree/01c03245becbd9df1b05c51d8542ba89de32c593",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0192",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0192/01c03245becbd9df1b05c51d8542ba89de32c593",
+      "size_bytes": 100474,
+      "checksum_sha256": "8506b4fbd8f0958fb6b8f5f83eb4d12201c9b47fe0295d9246aae082ab4c4411",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0192_001.txt",
+        "KR3j0192_002.txt",
+        "KR3j0192_003.txt"
+      ],
+      "edition_note": "Thesaurus Linguae Sericae"
+    }
+  ]
+}

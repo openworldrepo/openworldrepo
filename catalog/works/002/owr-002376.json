@@ -8,7 +8,8 @@
     "tr": "Dağlar ve Denizler Kitabı"
   },
   "author": {
-    "canonical": "Guo Pu"
+    "canonical": "Guo Pu",
+    "lzh": "郭璞"
   },
   "aliases": [
     "Shanhaijing"
@@ -67,6 +68,51 @@
         "KR3l0090_018.txt"
       ],
       "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5d0054",
+      "upstream_version": "0879034",
+      "upstream_url": "https://github.com/kanripo/KR5d0054/tree/0879034932dfa109b378c3d89338e5d942379843",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0054/0879034932dfa109b378c3d89338e5d942379843",
+      "size_bytes": 208265,
+      "checksum_sha256": "6035e7324891f36d5cb9160f0279fe59e47aee0dd5e4e8e709cde02fc393c4be",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0054_000.txt",
+        "KR5d0054_001.txt",
+        "KR5d0054_002.txt",
+        "KR5d0054_003.txt",
+        "KR5d0054_004.txt",
+        "KR5d0054_005.txt",
+        "KR5d0054_006.txt",
+        "KR5d0054_007.txt",
+        "KR5d0054_008.txt",
+        "KR5d0054_009.txt",
+        "KR5d0054_010.txt",
+        "KR5d0054_011.txt",
+        "KR5d0054_012.txt",
+        "KR5d0054_013.txt",
+        "KR5d0054_014.txt",
+        "KR5d0054_015.txt",
+        "KR5d0054_016.txt",
+        "KR5d0054_017.txt",
+        "KR5d0054_018.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
     }
   ]
 }

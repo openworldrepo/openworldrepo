@@ -1,0 +1,64 @@
+{
+  "id": "owr-010593",
+  "slug": "zhou-dunyi-zhou-yuan-gong-ji",
+  "title": {
+    "canonical": "Zhou yuan gong ji",
+    "lzh": "周元公集"
+  },
+  "author": {
+    "canonical": "Zhou Dunyi",
+    "lzh": "周敦頤",
+    "zh": "周敦颐"
+  },
+  "aliases": [
+    "Zhouyuan gongji",
+    "Zhouyuangongji"
+  ],
+  "author_dates": "1017-1073",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0065",
+      "upstream_version": "d8b26b0",
+      "upstream_url": "https://github.com/kanripo/KR4d0065/tree/d8b26b07a8afd12291be653c2419eb55cd7cbb4e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0065/d8b26b07a8afd12291be653c2419eb55cd7cbb4e",
+      "size_bytes": 167908,
+      "checksum_sha256": "64e61208f831ff643cbc36762e99c58f08d48f0b18dc31762df887dd197193e5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0065_000.txt",
+        "KR4d0065_001.txt",
+        "KR4d0065_002.txt",
+        "KR4d0065_003.txt",
+        "KR4d0065_004.txt",
+        "KR4d0065_005.txt",
+        "KR4d0065_006.txt",
+        "KR4d0065_007.txt",
+        "KR4d0065_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

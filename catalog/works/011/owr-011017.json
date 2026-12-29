@@ -1,0 +1,67 @@
+{
+  "id": "owr-011017",
+  "slug": "huang-jin-wen-xian-ji",
+  "title": {
+    "canonical": "Wen xian ji",
+    "lzh": "文獻集",
+    "zh": "文献集"
+  },
+  "author": {
+    "canonical": "Huang Jin",
+    "lzh": "黃溍",
+    "zh": "黄溍"
+  },
+  "aliases": [
+    "Wenxian ji",
+    "Wenxianji"
+  ],
+  "author_dates": "1277-1357",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0502",
+      "upstream_version": "ebb617b",
+      "upstream_url": "https://github.com/kanripo/KR4d0502/tree/ebb617b6cfd33b9ca610488709b1529396f7c900",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0502",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0502/ebb617b6cfd33b9ca610488709b1529396f7c900",
+      "size_bytes": 910175,
+      "checksum_sha256": "25fdaf73fd27ed49daf9366b6c09db234e1d5cb395694ceac1213e2872ed6b5a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0502_000.txt",
+        "KR4d0502_001.txt",
+        "KR4d0502_002.txt",
+        "KR4d0502_003.txt",
+        "KR4d0502_004.txt",
+        "KR4d0502_005.txt",
+        "KR4d0502_006.txt",
+        "KR4d0502_007.txt",
+        "KR4d0502_008.txt",
+        "KR4d0502_009.txt",
+        "KR4d0502_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

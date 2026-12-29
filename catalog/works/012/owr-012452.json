@@ -1,0 +1,57 @@
+{
+  "id": "owr-012452",
+  "slug": "anonymous-dao-de-zhen-jing-ci-jie",
+  "title": {
+    "canonical": "Dao de zhen jing ci jie",
+    "lzh": "道德真經次解",
+    "zh": "道德真经次解"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Daode zhenjing cijie",
+    "Daodezhenjingcijie"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0082",
+      "upstream_version": "69c2739",
+      "upstream_url": "https://github.com/kanripo/KR5c0082/tree/69c27396faa2b33371c27a64a3d4a68c4897e07c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0082",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0082/69c27396faa2b33371c27a64a3d4a68c4897e07c",
+      "size_bytes": 52919,
+      "checksum_sha256": "774bc92ea9557dc6e013d3f59981be001ebb0624eba3258823c129a8495617ea",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0082_000.txt",
+        "KR5c0082_001.txt",
+        "KR5c0082_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

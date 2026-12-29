@@ -1,0 +1,59 @@
+{
+  "id": "owr-012811",
+  "slug": "wu-yun-zong-xuan-xian-sheng-xuan-gang-lun",
+  "title": {
+    "canonical": "Zong xuan xian sheng xuan gang lun",
+    "lzh": "宗玄先生玄綱論",
+    "zh": "宗玄先生玄纲论"
+  },
+  "author": {
+    "canonical": "Wu Yun",
+    "lzh": "吳筠",
+    "zh": "吴筠"
+  },
+  "aliases": [
+    "Zongxuan xiansheng xuanganglun",
+    "Zongxuanxianshengxuanganglun"
+  ],
+  "author_dates": "died 778",
+  "author_century": 8,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0075",
+      "upstream_version": "b622202",
+      "upstream_url": "https://github.com/kanripo/KR5d0075/tree/b6222025e5d936be36ccf133a22f24093567aa97",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0075",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0075/b6222025e5d936be36ccf133a22f24093567aa97",
+      "size_bytes": 64896,
+      "checksum_sha256": "fd935277e35b05a2364253f3d0d218a38f981482c226fbd5f4c62ffa517086a1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0075_000.txt",
+        "KR5d0075_001.txt",
+        "KR5d0075_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

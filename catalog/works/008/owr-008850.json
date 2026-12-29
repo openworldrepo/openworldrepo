@@ -1,0 +1,59 @@
+{
+  "id": "owr-008850",
+  "slug": "gu-kuiguang-chun-qiu-sui-bi",
+  "title": {
+    "canonical": "Chun qiu sui bi",
+    "lzh": "春秋隨筆",
+    "zh": "春秋随笔"
+  },
+  "author": {
+    "canonical": "Gu Kuiguang",
+    "lzh": "顧奎光",
+    "zh": "顾奎光"
+  },
+  "aliases": [
+    "Chunqiu suibi",
+    "Chunqiusuibi"
+  ],
+  "author_dates": "1719-1764",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0121",
+      "upstream_version": "b3bbac8",
+      "upstream_url": "https://github.com/kanripo/KR1e0121/tree/b3bbac8d1791311fcab88ebab7686d19b3010576",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0121",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0121/b3bbac8d1791311fcab88ebab7686d19b3010576",
+      "size_bytes": 73502,
+      "checksum_sha256": "42ca58b0c069507b09054afd07560cacb2ac2391d5adf7697098cb0ba125e659",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0121_000.txt",
+        "KR1e0121_001.txt",
+        "KR1e0121_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

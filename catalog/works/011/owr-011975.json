@@ -1,0 +1,60 @@
+{
+  "id": "owr-011975",
+  "slug": "wang-jichang-hui-zhen-ji",
+  "title": {
+    "canonical": "Hui zhen ji",
+    "lzh": "會真集",
+    "zh": "会真集"
+  },
+  "author": {
+    "canonical": "Wang Jichang",
+    "lzh": "王吉昌"
+  },
+  "aliases": [
+    "Huizhenji"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0248",
+      "upstream_version": "a974d34",
+      "upstream_url": "https://github.com/kanripo/KR5a0248/tree/a974d3427f8072e94518c19ca0f3c7bc3407137d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0248",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0248/a974d3427f8072e94518c19ca0f3c7bc3407137d",
+      "size_bytes": 68218,
+      "checksum_sha256": "de0b9f2251a5c40074c063b759690485bf4695226219bfd50ee5b88e7f5fceb1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0248_000.txt",
+        "KR5a0248_001.txt",
+        "KR5a0248_002.txt",
+        "KR5a0248_003.txt",
+        "KR5a0248_004.txt",
+        "KR5a0248_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

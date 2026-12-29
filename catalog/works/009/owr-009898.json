@@ -1,0 +1,60 @@
+{
+  "id": "owr-009898",
+  "slug": "yelu-chun-xing-ming-zong-kuo",
+  "title": {
+    "canonical": "Xing ming zong kuo",
+    "lzh": "星命總括",
+    "zh": "星命总括"
+  },
+  "author": {
+    "canonical": "Yelü Chun",
+    "lzh": "耶律純",
+    "zh": "耶律纯"
+  },
+  "aliases": [
+    "Xingming zongkuo",
+    "Xingmingzongkuo"
+  ],
+  "author_dates": "active 984",
+  "author_century": 10,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0039",
+      "upstream_version": "31cc63f",
+      "upstream_url": "https://github.com/kanripo/KR3g0039/tree/31cc63f248e0b6f2ca598c348346c6e3737df3a5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0039/31cc63f248e0b6f2ca598c348346c6e3737df3a5",
+      "size_bytes": 99795,
+      "checksum_sha256": "c01fd41f120927b81ac9ae46c0e707f5afc9259461678fc9641f6c5fd1f6b0bf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0039_000.txt",
+        "KR3g0039_001.txt",
+        "KR3g0039_002.txt",
+        "KR3g0039_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

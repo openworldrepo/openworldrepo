@@ -1,0 +1,59 @@
+{
+  "id": "owr-012759",
+  "slug": "wang-dao-gu-wen-long-hu-jing-zhu-shu",
+  "title": {
+    "canonical": "Gu wen long hu jing zhu shu",
+    "lzh": "古文龍虎經註疏",
+    "zh": "古文龙虎经注疏"
+  },
+  "author": {
+    "canonical": "Wang Dao",
+    "lzh": "王道"
+  },
+  "aliases": [
+    "Guwen longhu jing zhushu",
+    "Guwenlonghujingzhushu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0013",
+      "upstream_version": "2b9d728",
+      "upstream_url": "https://github.com/kanripo/KR5d0013/tree/2b9d728ca26ebe92a9c476c9ffc4381b16faed10",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0013/2b9d728ca26ebe92a9c476c9ffc4381b16faed10",
+      "size_bytes": 76507,
+      "checksum_sha256": "c5b4775ee29b93cffe80441d783fe9a87b908d984e3774d8fcbd4258ca8fb1b2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0013_000.txt",
+        "KR5d0013_001.txt",
+        "KR5d0013_002.txt",
+        "KR5d0013_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

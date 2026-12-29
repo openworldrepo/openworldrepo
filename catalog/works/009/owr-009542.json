@@ -1,0 +1,59 @@
+{
+  "id": "owr-009542",
+  "slug": "yu-song-lan-ting-xu-kao",
+  "title": {
+    "canonical": "Lan ting xu kao",
+    "lzh": "蘭亭續考",
+    "zh": "兰亭续考"
+  },
+  "author": {
+    "canonical": "Yu Song",
+    "lzh": "俞松"
+  },
+  "aliases": [
+    "Lanting xukao",
+    "Lantingxukao"
+  ],
+  "author_dates": "active 1065",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0023",
+      "upstream_version": "f00fcff",
+      "upstream_url": "https://github.com/kanripo/KR2n0023/tree/f00fcff0cddede423bd8862a8e7ea00a7cae132c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0023",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0023/f00fcff0cddede423bd8862a8e7ea00a7cae132c",
+      "size_bytes": 48212,
+      "checksum_sha256": "80ee879c47137432b4f483d9c8435d99fb0ed29082c78b9e531913b3864387da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0023_000.txt",
+        "KR2n0023_001.txt",
+        "KR2n0023_002.txt",
+        "KR2n0023_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

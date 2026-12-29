@@ -1,0 +1,62 @@
+{
+  "id": "owr-010451",
+  "slug": "anonymous-cen-jia-zhou-shi",
+  "title": {
+    "canonical": "Cen jia zhou shi",
+    "lzh": "岑嘉州詩",
+    "zh": "岑嘉州诗"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Cenjiazhou shi",
+    "Cenjiazhoushi"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0029",
+      "upstream_version": "d0ee610",
+      "upstream_url": "https://github.com/kanripo/KR4c0029/tree/d0ee6103bd04c863bed5a1df5ac7f99d2632b54b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0029/d0ee6103bd04c863bed5a1df5ac7f99d2632b54b",
+      "size_bytes": 108157,
+      "checksum_sha256": "fceef8c6c3e8d52ea0a403826368b248ddc3faba1df3b72d3e3095b81f41f471",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0029_000.txt",
+        "KR4c0029_001.txt",
+        "KR4c0029_002.txt",
+        "KR4c0029_003.txt",
+        "KR4c0029_004.txt",
+        "KR4c0029_005.txt",
+        "KR4c0029_006.txt",
+        "KR4c0029_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

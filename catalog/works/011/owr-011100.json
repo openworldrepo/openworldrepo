@@ -1,0 +1,63 @@
+{
+  "id": "owr-011100",
+  "slug": "yang-weizhen-fu-gu-shi-ji",
+  "title": {
+    "canonical": "Fu gu shi ji",
+    "lzh": "復古詩集",
+    "zh": "复古诗集"
+  },
+  "author": {
+    "canonical": "Yang Weizhen",
+    "lzh": "楊維楨",
+    "zh": "杨维桢"
+  },
+  "aliases": [
+    "Fugu shiji",
+    "Fugushiji"
+  ],
+  "author_dates": "1296-1370",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0587",
+      "upstream_version": "126f7b4",
+      "upstream_url": "https://github.com/kanripo/KR4d0587/tree/126f7b4a50e32acc249b0099587eec53ebd015d7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0587",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0587/126f7b4a50e32acc249b0099587eec53ebd015d7",
+      "size_bytes": 30466,
+      "checksum_sha256": "33eda0c6401af628479484c1eb5707addedcea81e9c16bf7c2ab78aee994d7a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0587_000.txt",
+        "KR4d0587_001.txt",
+        "KR4d0587_002.txt",
+        "KR4d0587_003.txt",
+        "KR4d0587_004.txt",
+        "KR4d0587_005.txt",
+        "KR4d0587_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

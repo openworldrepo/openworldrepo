@@ -1,0 +1,57 @@
+{
+  "id": "owr-010849",
+  "slug": "anonymous-san-shan-zheng-ju-shan-xian-sheng-qing-juan-ji",
+  "title": {
+    "canonical": "San shan zheng ju shan xian sheng qing juan ji",
+    "lzh": "三山鄭菊山先生淸雋集",
+    "zh": "三山郑菊山先生淸隽集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Sanshan zhengjushan xiansheng qingjuanji",
+    "Sanshanzhengjushanxianshengqingjuanji",
+    "鄭菊山先生淸雋集"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0331",
+      "upstream_version": "abc3bfc",
+      "upstream_url": "https://github.com/kanripo/KR4d0331/tree/abc3bfccc9f6ad08a3cad30c10f37f003322b6bb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0331",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0331/abc3bfccc9f6ad08a3cad30c10f37f003322b6bb",
+      "size_bytes": 108288,
+      "checksum_sha256": "f82acfffdfd4806b8ea10b042cd3b843e38bd64469cfa7eacb0eeb8e7211dfa5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0331_000.txt",
+        "KR4d0331_001.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

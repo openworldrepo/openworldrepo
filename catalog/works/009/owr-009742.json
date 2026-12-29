@@ -1,0 +1,65 @@
+{
+  "id": "owr-009742",
+  "slug": "pang-anshi-shang-han-zong-bing-lun",
+  "title": {
+    "canonical": "Shang han zong bing lun",
+    "lzh": "傷寒總病論",
+    "zh": "伤寒总病论"
+  },
+  "author": {
+    "canonical": "Pang Anshi",
+    "lzh": "龐安時",
+    "zh": "庞安时"
+  },
+  "aliases": [
+    "Shanghan zongbinglun",
+    "Shanghanzongbinglun"
+  ],
+  "author_dates": "1042-1096",
+  "author_century": 11,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0026",
+      "upstream_version": "6a7470b",
+      "upstream_url": "https://github.com/kanripo/KR3e0026/tree/6a7470bde98e8ae3fa5fec021dd448e5b98ac8ea",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0026/6a7470bde98e8ae3fa5fec021dd448e5b98ac8ea",
+      "size_bytes": 170593,
+      "checksum_sha256": "4fdf2d28d910d16de38f38e54a5637c585cbec5afd8fa8eab6e7c907a59b1358",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0026_000.txt",
+        "KR3e0026_001.txt",
+        "KR3e0026_002.txt",
+        "KR3e0026_003.txt",
+        "KR3e0026_004.txt",
+        "KR3e0026_005.txt",
+        "KR3e0026_006.txt",
+        "KR3e0026_007.txt",
+        "KR3e0026_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

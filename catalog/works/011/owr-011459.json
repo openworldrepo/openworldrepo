@@ -1,0 +1,59 @@
+{
+  "id": "owr-011459",
+  "slug": "lu-zuqian-gu-wen-guan-jian",
+  "title": {
+    "canonical": "Gu wen guan jian",
+    "lzh": "古文關鍵",
+    "zh": "古文关键"
+  },
+  "author": {
+    "canonical": "Lü Zuqian",
+    "lzh": "呂祖謙",
+    "zh": "吕祖谦"
+  },
+  "aliases": [
+    "Guwen guanjian",
+    "Guwenguanjian"
+  ],
+  "author_dates": "1137-1181",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0041",
+      "upstream_version": "42bb675",
+      "upstream_url": "https://github.com/kanripo/KR4h0041/tree/42bb675ca0893d325d39b33a42ef9ce5854715a7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0041",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0041/42bb675ca0893d325d39b33a42ef9ce5854715a7",
+      "size_bytes": 159484,
+      "checksum_sha256": "5727dcd2ccd425f3ebcd6b9948e2d40c5cb743f20262ee34be63b9e770b951de",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0041_000.txt",
+        "KR4h0041_001.txt",
+        "KR4h0041_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

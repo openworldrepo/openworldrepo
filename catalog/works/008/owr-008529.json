@@ -1,0 +1,76 @@
+{
+  "id": "owr-008529",
+  "slug": "su-shi-shu-zhuan",
+  "title": {
+    "canonical": "Shu zhuan",
+    "lzh": "書傳",
+    "zh": "书传"
+  },
+  "author": {
+    "canonical": "Su Shi",
+    "lzh": "蘇軾",
+    "zh": "苏轼"
+  },
+  "aliases": [
+    "Shuzhuan"
+  ],
+  "author_dates": "1036-1101",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0006",
+      "upstream_version": "7d5ad64",
+      "upstream_url": "https://github.com/kanripo/KR1b0006/tree/7d5ad64994215e3261b938cf42743121370c568a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0006/7d5ad64994215e3261b938cf42743121370c568a",
+      "size_bytes": 290372,
+      "checksum_sha256": "2700609babf34a57fc22b1eba00fff035bef9d98fa84dc8ad67b0658d3014403",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0006_000.txt",
+        "KR1b0006_001.txt",
+        "KR1b0006_002.txt",
+        "KR1b0006_003.txt",
+        "KR1b0006_004.txt",
+        "KR1b0006_005.txt",
+        "KR1b0006_006.txt",
+        "KR1b0006_007.txt",
+        "KR1b0006_008.txt",
+        "KR1b0006_009.txt",
+        "KR1b0006_010.txt",
+        "KR1b0006_011.txt",
+        "KR1b0006_012.txt",
+        "KR1b0006_013.txt",
+        "KR1b0006_014.txt",
+        "KR1b0006_015.txt",
+        "KR1b0006_016.txt",
+        "KR1b0006_017.txt",
+        "KR1b0006_018.txt",
+        "KR1b0006_019.txt",
+        "KR1b0006_020.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

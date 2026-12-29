@@ -1,0 +1,68 @@
+{
+  "id": "owr-010479",
+  "slug": "jia-dao-chang-jiang-ji",
+  "title": {
+    "canonical": "Chang jiang ji",
+    "lzh": "長江集",
+    "zh": "长江集"
+  },
+  "author": {
+    "canonical": "Jia Dao",
+    "lzh": "賈島",
+    "zh": "贾岛"
+  },
+  "aliases": [
+    "Changjiang ji",
+    "Changjiangji",
+    "唐賈浪仙長江集"
+  ],
+  "author_dates": "788-843",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0059",
+      "upstream_version": "aadde9b",
+      "upstream_url": "https://github.com/kanripo/KR4c0059/tree/aadde9b667a1d32d8f741a7eeec0f107667999bf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0059/aadde9b667a1d32d8f741a7eeec0f107667999bf",
+      "size_bytes": 81160,
+      "checksum_sha256": "681103213f57b087d907d82149f0d42faac87f40e38f6b57e1fd4079aea5537e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0059_000.txt",
+        "KR4c0059_001.txt",
+        "KR4c0059_002.txt",
+        "KR4c0059_003.txt",
+        "KR4c0059_004.txt",
+        "KR4c0059_005.txt",
+        "KR4c0059_006.txt",
+        "KR4c0059_007.txt",
+        "KR4c0059_008.txt",
+        "KR4c0059_009.txt",
+        "KR4c0059_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

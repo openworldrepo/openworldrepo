@@ -1,0 +1,57 @@
+{
+  "id": "owr-010547",
+  "slug": "yan-shu-yuan-xian-yi-wen",
+  "title": {
+    "canonical": "Yuan xian yi wen",
+    "lzh": "元獻遺文",
+    "zh": "元献遗文"
+  },
+  "author": {
+    "canonical": "Yan Shu",
+    "lzh": "晏殊"
+  },
+  "aliases": [
+    "Yuanxian yiwen",
+    "Yuanxianyiwen"
+  ],
+  "author_dates": "991-1055",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0016",
+      "upstream_version": "0ed94f8",
+      "upstream_url": "https://github.com/kanripo/KR4d0016/tree/0ed94f8022c93a97b86daec3f0f50d25f02ce8b4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0016/0ed94f8022c93a97b86daec3f0f50d25f02ce8b4",
+      "size_bytes": 20265,
+      "checksum_sha256": "fbe874d270008f10477e49c1283c130143668c9dbe0929831fe26c2aef94a1da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0016_000.txt",
+        "KR4d0016_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

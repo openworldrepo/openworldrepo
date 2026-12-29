@@ -1,0 +1,58 @@
+{
+  "id": "owr-009947",
+  "slug": "tang-hou-hua-jian",
+  "title": {
+    "canonical": "Hua jian",
+    "lzh": "畫鑒",
+    "zh": "画鉴"
+  },
+  "author": {
+    "canonical": "Tang Hou",
+    "lzh": "湯垕",
+    "zh": "汤垕"
+  },
+  "aliases": [
+    "Huajian"
+  ],
+  "author_dates": "active 1322",
+  "author_century": 14,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0037",
+      "upstream_version": "2034405",
+      "upstream_url": "https://github.com/kanripo/KR3h0037/tree/20344051982bb5a14505a575d610227fc62aa6f3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0037/20344051982bb5a14505a575d610227fc62aa6f3",
+      "size_bytes": 40030,
+      "checksum_sha256": "13d6ebac3b892d59869f3173c26a9dcd40ee1b9ab483139f303f15a18799f049",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0037_000.txt",
+        "KR3h0037_001.txt",
+        "KR3h0037_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

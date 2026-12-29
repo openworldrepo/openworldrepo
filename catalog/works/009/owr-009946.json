@@ -1,0 +1,65 @@
+{
+  "id": "owr-009946",
+  "slug": "li-kan-zhu-pu",
+  "title": {
+    "canonical": "Zhu pu",
+    "lzh": "竹譜",
+    "zh": "竹谱"
+  },
+  "author": {
+    "canonical": "Li Kan",
+    "lzh": "李衎"
+  },
+  "aliases": [
+    "Zhupu"
+  ],
+  "author_dates": "1245-1320",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0036",
+      "upstream_version": "fa7c399",
+      "upstream_url": "https://github.com/kanripo/KR3h0036/tree/fa7c3994668fa21aabeaf29fd1b23c828d8de830",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0036/fa7c3994668fa21aabeaf29fd1b23c828d8de830",
+      "size_bytes": 113540,
+      "checksum_sha256": "abed609e19714e65c0503453f83e3ae8dcf8e5ade8c8e8d3ea93be35b3c30c8e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0036_000.txt",
+        "KR3h0036_001.txt",
+        "KR3h0036_002.txt",
+        "KR3h0036_003.txt",
+        "KR3h0036_004.txt",
+        "KR3h0036_005.txt",
+        "KR3h0036_006.txt",
+        "KR3h0036_007.txt",
+        "KR3h0036_008.txt",
+        "KR3h0036_009.txt",
+        "KR3h0036_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

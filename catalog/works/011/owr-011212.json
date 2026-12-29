@@ -1,0 +1,61 @@
+{
+  "id": "owr-011212",
+  "slug": "xu-youzhen-wu-gong-ji",
+  "title": {
+    "canonical": "Wu gong ji",
+    "lzh": "武功集"
+  },
+  "author": {
+    "canonical": "Xu Youzhen",
+    "lzh": "徐有貞",
+    "zh": "徐有贞"
+  },
+  "aliases": [
+    "Wugong ji",
+    "Wugongji"
+  ],
+  "author_dates": "1407-1472",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0105",
+      "upstream_version": "e3b31d1",
+      "upstream_url": "https://github.com/kanripo/KR4e0105/tree/e3b31d12cad57222f8547518f38d7981ddeb30c1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0105",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0105/e3b31d12cad57222f8547518f38d7981ddeb30c1",
+      "size_bytes": 464848,
+      "checksum_sha256": "06d5eb69ad155b80ee3cfe7ec582627a1c2eb11e31e026c569ee4754ebb9a949",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0105_000.txt",
+        "KR4e0105_001.txt",
+        "KR4e0105_002.txt",
+        "KR4e0105_003.txt",
+        "KR4e0105_004.txt",
+        "KR4e0105_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

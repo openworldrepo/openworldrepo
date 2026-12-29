@@ -1,0 +1,58 @@
+{
+  "id": "owr-011649",
+  "slug": "zhang-xian-an-lu-ji",
+  "title": {
+    "canonical": "An lu ji",
+    "lzh": "安陸集",
+    "zh": "安陆集"
+  },
+  "author": {
+    "canonical": "Zhang Xian",
+    "lzh": "張先",
+    "zh": "张先"
+  },
+  "aliases": [
+    "Anlu ji",
+    "Anluji"
+  ],
+  "author_dates": "990-1078",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0004",
+      "upstream_version": "9852c39",
+      "upstream_url": "https://github.com/kanripo/KR4j0004/tree/9852c399416da5b92f7704f67c6dc4d3ce911e83",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0004/9852c399416da5b92f7704f67c6dc4d3ce911e83",
+      "size_bytes": 42874,
+      "checksum_sha256": "4bc6514400f09e998af8991b74221484148f3d4dc4f76b60867eb9047b2f89d3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0004_000.txt",
+        "KR4j0004_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

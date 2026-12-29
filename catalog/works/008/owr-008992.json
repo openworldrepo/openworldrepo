@@ -1,0 +1,60 @@
+{
+  "id": "owr-008992",
+  "slug": "zhang-can-wu-jing-wen-zi",
+  "title": {
+    "canonical": "Wu jing wen zi",
+    "lzh": "五經文字",
+    "zh": "五经文字"
+  },
+  "author": {
+    "canonical": "Zhang Can",
+    "lzh": "張參",
+    "zh": "张参"
+  },
+  "aliases": [
+    "Wujing wenzi",
+    "Wujingwenzi"
+  ],
+  "author_dates": "active 776",
+  "author_century": 8,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0024",
+      "upstream_version": "9136d0a",
+      "upstream_url": "https://github.com/kanripo/KR1j0024/tree/9136d0a2339913ef845edf80e2463dcfbb849f71",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0024/9136d0a2339913ef845edf80e2463dcfbb849f71",
+      "size_bytes": 111501,
+      "checksum_sha256": "fd2356883c0e1e5157fbce6470b1159f3f1467fac9d305888c1bd4dbcfe788d7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0024_000.txt",
+        "KR1j0024_001.txt",
+        "KR1j0024_002.txt",
+        "KR1j0024_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

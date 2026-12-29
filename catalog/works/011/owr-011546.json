@@ -1,0 +1,63 @@
+{
+  "id": "owr-011546",
+  "slug": "mei-dingzuo-sui-wen-ji",
+  "title": {
+    "canonical": "Sui wen ji",
+    "lzh": "隋文紀",
+    "zh": "隋文纪"
+  },
+  "author": {
+    "canonical": "Mei Dingzuo",
+    "lzh": "梅鼎祚"
+  },
+  "aliases": [
+    "Suiwenji"
+  ],
+  "author_dates": "1549-1618",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0130",
+      "upstream_version": "b455346",
+      "upstream_url": "https://github.com/kanripo/KR4h0130/tree/b455346e62d141a80cf387c1db646605dff830c7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0130",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0130/b455346e62d141a80cf387c1db646605dff830c7",
+      "size_bytes": 457986,
+      "checksum_sha256": "5c662e843f2bd560c787ad9ffe5f74815cbee2c401b0f697b0ed167f173a37fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0130_000.txt",
+        "KR4h0130_001.txt",
+        "KR4h0130_002.txt",
+        "KR4h0130_003.txt",
+        "KR4h0130_004.txt",
+        "KR4h0130_005.txt",
+        "KR4h0130_006.txt",
+        "KR4h0130_007.txt",
+        "KR4h0130_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

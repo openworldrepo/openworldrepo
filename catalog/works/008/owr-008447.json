@@ -1,0 +1,62 @@
+{
+  "id": "owr-008447",
+  "slug": "cui-xi-du-yi-yu-yan",
+  "title": {
+    "canonical": "Du yi yu yan",
+    "lzh": "讀易餘言",
+    "zh": "读易余言"
+  },
+  "author": {
+    "canonical": "Cui Xi",
+    "lzh": "崔銑",
+    "zh": "崔铣"
+  },
+  "aliases": [
+    "Duyi yuyan",
+    "Duyiyuyan"
+  ],
+  "author_dates": "1478-1541",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0093",
+      "upstream_version": "5e5eb5b",
+      "upstream_url": "https://github.com/kanripo/KR1a0093/tree/5e5eb5b15797dfe653d47c7a1bc1df7d666ac442",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0093",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0093/5e5eb5b15797dfe653d47c7a1bc1df7d666ac442",
+      "size_bytes": 181169,
+      "checksum_sha256": "0a553cdceda8995fadd6c1d8143ae9b7218a4b7d3c633bf660b4eee28a164d8a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0093_000.txt",
+        "KR1a0093_001.txt",
+        "KR1a0093_002.txt",
+        "KR1a0093_003.txt",
+        "KR1a0093_004.txt",
+        "KR1a0093_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

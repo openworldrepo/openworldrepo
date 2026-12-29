@@ -1,0 +1,63 @@
+{
+  "id": "owr-010065",
+  "slug": "zhang-hao-yun-gu-za-ji",
+  "title": {
+    "canonical": "Yun gu za ji",
+    "lzh": "雲谷雜記",
+    "zh": "云谷杂记"
+  },
+  "author": {
+    "canonical": "Zhang Hao",
+    "lzh": "張淏",
+    "zh": "张淏"
+  },
+  "aliases": [
+    "Yungu zaji",
+    "Yunguzaji",
+    "雲谷雜紀"
+  ],
+  "author_dates": "active 1225",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0035",
+      "upstream_version": "ce63d13",
+      "upstream_url": "https://github.com/kanripo/KR3j0035/tree/ce63d13c7c41980bf731f723676009a3d2436c8b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0035/ce63d13c7c41980bf731f723676009a3d2436c8b",
+      "size_bytes": 121318,
+      "checksum_sha256": "e99e7743ad24c0d6c8ee78906c5db1bae01b5575cc17fe7a42a8588ea4939b0b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0035_000.txt",
+        "KR3j0035_001.txt",
+        "KR3j0035_002.txt",
+        "KR3j0035_003.txt",
+        "KR3j0035_004.txt",
+        "KR3j0035_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

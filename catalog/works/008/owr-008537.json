@@ -1,0 +1,64 @@
+{
+  "id": "owr-008537",
+  "slug": "huang-du-shang-shu-shuo",
+  "title": {
+    "canonical": "Shang shu shuo",
+    "lzh": "尚書說",
+    "zh": "尚书说"
+  },
+  "author": {
+    "canonical": "Huang Du",
+    "lzh": "黃度",
+    "zh": "黄度"
+  },
+  "aliases": [
+    "Shangshu shuo",
+    "Shangshushuo"
+  ],
+  "author_dates": "1138-1213",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0014",
+      "upstream_version": "759cdb1",
+      "upstream_url": "https://github.com/kanripo/KR1b0014/tree/759cdb106ce1a16f0b034313136ea45d8043ce74",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0014/759cdb106ce1a16f0b034313136ea45d8043ce74",
+      "size_bytes": 454456,
+      "checksum_sha256": "58ff6940de8e1df30b88f525fde1808e6c0d72dd1a235dcf4b78b9d265b4001b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0014_000.txt",
+        "KR1b0014_001.txt",
+        "KR1b0014_002.txt",
+        "KR1b0014_003.txt",
+        "KR1b0014_004.txt",
+        "KR1b0014_005.txt",
+        "KR1b0014_006.txt",
+        "KR1b0014_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

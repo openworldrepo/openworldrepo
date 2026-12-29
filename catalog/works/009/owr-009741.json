@@ -1,0 +1,60 @@
+{
+  "id": "owr-009741",
+  "slug": "han-zhihe-shang-han-wei-zhi-lun",
+  "title": {
+    "canonical": "Shang han wei zhi lun",
+    "lzh": "傷寒微旨論",
+    "zh": "伤寒微旨论"
+  },
+  "author": {
+    "canonical": "Han Zhihe",
+    "lzh": "韓祗和",
+    "zh": "韩祗和"
+  },
+  "aliases": [
+    "Shanghan weizhi lun",
+    "Shanghanweizhilun"
+  ],
+  "author_dates": "active 1086",
+  "author_century": 11,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0025",
+      "upstream_version": "e939849",
+      "upstream_url": "https://github.com/kanripo/KR3e0025/tree/e9398491a9d5b15980a1d59477919181ac3bc4a0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0025/e9398491a9d5b15980a1d59477919181ac3bc4a0",
+      "size_bytes": 65909,
+      "checksum_sha256": "b0ef19db786b4b5a4129b979b9028e08771576a8d7c2b4a92e9a0523b7175239",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0025_000.txt",
+        "KR3e0025_001.txt",
+        "KR3e0025_002.txt",
+        "KR3e0025_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

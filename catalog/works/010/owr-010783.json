@@ -1,0 +1,63 @@
+{
+  "id": "owr-010783",
+  "slug": "zhao-shankuo-ying-zhai-za-zhu",
+  "title": {
+    "canonical": "Ying zhai za zhu",
+    "lzh": "應齋雜著",
+    "zh": "应斋杂著"
+  },
+  "author": {
+    "canonical": "Zhao Shankuo",
+    "lzh": "趙善括",
+    "zh": "赵善括"
+  },
+  "aliases": [
+    "Yingzhai zazhu",
+    "Yingzhaizazhu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0262",
+      "upstream_version": "c653b89",
+      "upstream_url": "https://github.com/kanripo/KR4d0262/tree/c653b89aa4d496d26800e664047fc53f6eb0989b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0262",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0262/c653b89aa4d496d26800e664047fc53f6eb0989b",
+      "size_bytes": 127920,
+      "checksum_sha256": "ba905682f5b51ae34891ce84f0b858bf944e86bb89fa9a6a1389a043d0e40914",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0262_000.txt",
+        "KR4d0262_001.txt",
+        "KR4d0262_002.txt",
+        "KR4d0262_003.txt",
+        "KR4d0262_004.txt",
+        "KR4d0262_005.txt",
+        "KR4d0262_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

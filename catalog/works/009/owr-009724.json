@@ -1,0 +1,62 @@
+{
+  "id": "owr-009724",
+  "slug": "anonymous-wang-han-lin-ji-zhu-huang-di-ba-shi-yi-nan-jing",
+  "title": {
+    "canonical": "Wang han lin ji zhu huang di ba shi yi nan jing",
+    "lzh": "王翰林集註黃帝八十一難經",
+    "zh": "王翰林集注黄帝八十一难经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Wanghanlin jizhu huangdi bashiyi nanjing",
+    "Wanghanlinjizhuhuangdibashiyinanjing",
+    "王翰林集註黃帝八十一難經五卷"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0003",
+      "upstream_version": "1aefb52",
+      "upstream_url": "https://github.com/kanripo/KR3e0003/tree/1aefb52dd048b5b8cde2f3a03cb1a45b6bad52b4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0003/1aefb52dd048b5b8cde2f3a03cb1a45b6bad52b4",
+      "size_bytes": 209741,
+      "checksum_sha256": "820cc958341346d9b6f97d8e449487a08a8a46e09ff35cc2d9c89cc4770e4771",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0003_000.txt",
+        "KR3e0003_001.txt",
+        "KR3e0003_002.txt",
+        "KR3e0003_003.txt",
+        "KR3e0003_004.txt",
+        "KR3e0003_005.txt",
+        "KR3e0003_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

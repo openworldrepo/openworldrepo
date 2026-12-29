@@ -1,0 +1,58 @@
+{
+  "id": "owr-010310",
+  "slug": "ouyang-xiu-gui-tian-lu",
+  "title": {
+    "canonical": "Gui tian lu",
+    "lzh": "歸田錄",
+    "zh": "归田录"
+  },
+  "author": {
+    "canonical": "Ouyang Xiu",
+    "lzh": "歐陽修",
+    "zh": "欧阳修"
+  },
+  "aliases": [
+    "Guitianlu"
+  ],
+  "author_dates": "1007-1072",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0032",
+      "upstream_version": "b026da1",
+      "upstream_url": "https://github.com/kanripo/KR3l0032/tree/b026da1d7208d1405975f86443cb571aee92b306",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0032/b026da1d7208d1405975f86443cb571aee92b306",
+      "size_bytes": 53759,
+      "checksum_sha256": "ab73fd227eebb0313c257c8e21889bebc8858d39b2c043c55395df4c26044f15",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0032_000.txt",
+        "KR3l0032_001.txt",
+        "KR3l0032_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

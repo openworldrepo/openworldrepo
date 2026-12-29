@@ -1,0 +1,56 @@
+{
+  "id": "owr-011417",
+  "slug": "anonymous-ding-an-wen-ji-bu-bian",
+  "title": {
+    "canonical": "Ding an wen ji bu bian",
+    "lzh": "定盦文集補編",
+    "zh": "定盦文集补编"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Ding an wenji bubian",
+    "Ding'anwenjibubian"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0065",
+      "upstream_version": "7e0de0a",
+      "upstream_url": "https://github.com/kanripo/KR4f0065/tree/7e0de0a32740e7b18122abaa662e34e5050197ee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0065/7e0de0a32740e7b18122abaa662e34e5050197ee",
+      "size_bytes": 100515,
+      "checksum_sha256": "405cabdc43e93f04445d18f658afc2981e67bbe0d205c3b1e84644e6d530c123",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0065_000.txt",
+        "KR4f0065_001.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

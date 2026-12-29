@@ -1,0 +1,55 @@
+{
+  "id": "owr-009593",
+  "slug": "fu-xuan-fu-zi",
+  "title": {
+    "canonical": "Fu zi",
+    "lzh": "傅子"
+  },
+  "author": {
+    "canonical": "Fu Xuan",
+    "lzh": "傅玄"
+  },
+  "aliases": [
+    "Fuzi"
+  ],
+  "author_dates": "217-278",
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0013",
+      "upstream_version": "603dfbc",
+      "upstream_url": "https://github.com/kanripo/KR3a0013/tree/603dfbcf1d03db7f83f0bb2ae9c0b2c5879755b0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0013/603dfbcf1d03db7f83f0bb2ae9c0b2c5879755b0",
+      "size_bytes": 33405,
+      "checksum_sha256": "758c45d92484fcd676d8ad88a1bda68c6b5807fd49f9b8fe2f683bd76cc33632",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0013_000.txt",
+        "KR3a0013_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

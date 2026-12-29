@@ -1,0 +1,59 @@
+{
+  "id": "owr-008721",
+  "slug": "wan-sida-xue-li-zhi-yi",
+  "title": {
+    "canonical": "Xue li zhi yi",
+    "lzh": "學禮質疑",
+    "zh": "学礼质疑"
+  },
+  "author": {
+    "canonical": "Wan Sida",
+    "lzh": "萬斯大",
+    "zh": "万斯大"
+  },
+  "aliases": [
+    "Xueli zhiyi",
+    "Xuelizhiyi"
+  ],
+  "author_dates": "1633-1683",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0080",
+      "upstream_version": "97015c3",
+      "upstream_url": "https://github.com/kanripo/KR1d0080/tree/97015c3e664f4400a0393dc22c780e2c7edfd1da",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0080",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0080/97015c3e664f4400a0393dc22c780e2c7edfd1da",
+      "size_bytes": 99592,
+      "checksum_sha256": "f1ced266d0c8a6a8fe1ab103000f6d0bdd91f8183381e2854860fbdf576db4a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0080_000.txt",
+        "KR1d0080_001.txt",
+        "KR1d0080_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-009234",
+  "slug": "cangzhou-qiaosou-qing-yuan-dang-jin",
+  "title": {
+    "canonical": "Qing yuan dang jin",
+    "lzh": "慶元黨禁",
+    "zh": "庆元党禁"
+  },
+  "author": {
+    "canonical": "Cangzhou Qiaosou",
+    "lzh": "滄州樵叟",
+    "zh": "沧州樵叟"
+  },
+  "aliases": [
+    "Qingyuandangjin"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0027",
+      "upstream_version": "b4bbc5f",
+      "upstream_url": "https://github.com/kanripo/KR2g0027/tree/b4bbc5f63b1d14355cbc549d83042b7cf465d48b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0027/b4bbc5f63b1d14355cbc549d83042b7cf465d48b",
+      "size_bytes": 56117,
+      "checksum_sha256": "a6b78fd9b13784bf571fec4bf872d9a997d6a256de0d408f747b1f7fce8d1a30",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0027_000.txt",
+        "KR2g0027_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "owr-008360",
+  "slug": "wang-bi-zhou-yi-zhu",
+  "title": {
+    "canonical": "Zhou yi zhu",
+    "lzh": "周易註",
+    "zh": "周易注"
+  },
+  "author": {
+    "canonical": "Wang Bi",
+    "lzh": "王弼"
+  },
+  "aliases": [
+    "Zhouyi zhu",
+    "Zhouyizhu",
+    "周易"
+  ],
+  "author_dates": "226-249",
+  "author_century": 3,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0006",
+      "upstream_version": "8356c5f",
+      "upstream_url": "https://github.com/kanripo/KR1a0006/tree/8356c5f570d989f8f204408be3693628b0cced7f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0006/8356c5f570d989f8f204408be3693628b0cced7f",
+      "size_bytes": 221977,
+      "checksum_sha256": "163adb8d56066758e5266c36007eec25a87263b4bce7156a35d239e19fc96d3a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0006_000.txt",
+        "KR1a0006_001.txt",
+        "KR1a0006_002.txt",
+        "KR1a0006_003.txt",
+        "KR1a0006_004.txt",
+        "KR1a0006_005.txt",
+        "KR1a0006_006.txt",
+        "KR1a0006_007.txt",
+        "KR1a0006_008.txt",
+        "KR1a0006_009.txt",
+        "KR1a0006_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

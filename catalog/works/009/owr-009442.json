@@ -1,0 +1,59 @@
+{
+  "id": "owr-009442",
+  "slug": "chen-lunjiong-hai-guo-wen-jian-lu",
+  "title": {
+    "canonical": "Hai guo wen jian lu",
+    "lzh": "海國聞見錄",
+    "zh": "海国闻见录"
+  },
+  "author": {
+    "canonical": "Chen Lunjiong",
+    "lzh": "陳倫炯",
+    "zh": "陈伦炯"
+  },
+  "aliases": [
+    "Haiguo wenjian lu",
+    "Haiguowenjianlu"
+  ],
+  "author_dates": "active 1721-1730",
+  "author_century": 18,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0152",
+      "upstream_version": "ec463a6",
+      "upstream_url": "https://github.com/kanripo/KR2k0152/tree/ec463a6a6fc217739194b55c42fedab8a08f8386",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0152",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0152/ec463a6a6fc217739194b55c42fedab8a08f8386",
+      "size_bytes": 43450,
+      "checksum_sha256": "dca7c2cd4da2364bf97ecee7be768c61ca406a1ff2260990d577cefaf6992a68",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0152_000.txt",
+        "KR2k0152_001.txt",
+        "KR2k0152_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

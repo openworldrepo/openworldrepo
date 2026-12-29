@@ -1,0 +1,100 @@
+{
+  "id": "owr-011189",
+  "slug": "zhang-yuchu-xian-quan-ji",
+  "title": {
+    "canonical": "Xian quan ji",
+    "lzh": "峴泉集",
+    "zh": "岘泉集"
+  },
+  "author": {
+    "canonical": "Zhang Yuchu",
+    "lzh": "張宇初",
+    "zh": "张宇初"
+  },
+  "aliases": [
+    "Xian quanji",
+    "Xianquanji"
+  ],
+  "author_dates": "1361-1410",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0081",
+      "upstream_version": "f566a62",
+      "upstream_url": "https://github.com/kanripo/KR4e0081/tree/f566a624726e760482081d22233423bcdd5ce49a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0081",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0081/f566a624726e760482081d22233423bcdd5ce49a",
+      "size_bytes": 376478,
+      "checksum_sha256": "165f97aa878a0f51f5afbab97eb8055e252fc5932230c24ab88ceaca1e119caf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0081_000.txt",
+        "KR4e0081_001.txt",
+        "KR4e0081_002.txt",
+        "KR4e0081_003.txt",
+        "KR4e0081_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5g0120",
+      "upstream_version": "c7a0324",
+      "upstream_url": "https://github.com/kanripo/KR5g0120/tree/c7a0324ff2becb024a19d0c5fb2c252ba32659a7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0120",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0120/c7a0324ff2becb024a19d0c5fb2c252ba32659a7",
+      "size_bytes": 316800,
+      "checksum_sha256": "b573e5496e6755b11c7726d4199efdd541dd8bf7d3d2230de401c384d0147414",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0120_000.txt",
+        "KR5g0120_001.txt",
+        "KR5g0120_002.txt",
+        "KR5g0120_003.txt",
+        "KR5g0120_004.txt",
+        "KR5g0120_005.txt",
+        "KR5g0120_006.txt",
+        "KR5g0120_007.txt",
+        "KR5g0120_008.txt",
+        "KR5g0120_009.txt",
+        "KR5g0120_010.txt",
+        "KR5g0120_011.txt",
+        "KR5g0120_012.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

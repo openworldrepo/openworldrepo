@@ -1,0 +1,63 @@
+{
+  "id": "owr-008367",
+  "slug": "sima-guang-wen-gong-yi-shuo",
+  "title": {
+    "canonical": "Wen gong yi shuo",
+    "lzh": "溫公易說",
+    "zh": "温公易说"
+  },
+  "author": {
+    "canonical": "Sima Guang",
+    "lzh": "司馬光",
+    "zh": "司马光"
+  },
+  "aliases": [
+    "Wen gongyi shuo",
+    "Wengongyishuo"
+  ],
+  "author_dates": "1019-1086",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0013",
+      "upstream_version": "8f9ebe4",
+      "upstream_url": "https://github.com/kanripo/KR1a0013/tree/8f9ebe4182e20d45a8ae516f0d8ec4829cb266e2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0013/8f9ebe4182e20d45a8ae516f0d8ec4829cb266e2",
+      "size_bytes": 146116,
+      "checksum_sha256": "e06a61a3715b8ee7778e326f57fab7ebcc61e7b25481a1348b0e7b2a791c3473",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0013_000.txt",
+        "KR1a0013_001.txt",
+        "KR1a0013_002.txt",
+        "KR1a0013_003.txt",
+        "KR1a0013_004.txt",
+        "KR1a0013_005.txt",
+        "KR1a0013_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

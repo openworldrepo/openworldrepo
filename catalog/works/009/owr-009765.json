@@ -1,0 +1,62 @@
+{
+  "id": "owr-009765",
+  "slug": "liu-wansu-shang-han-zhi-ge-fang",
+  "title": {
+    "canonical": "Shang han zhi ge fang",
+    "lzh": "傷寒直格方",
+    "zh": "伤寒直格方"
+  },
+  "author": {
+    "canonical": "Liu Wansu",
+    "lzh": "劉完素",
+    "zh": "刘完素"
+  },
+  "aliases": [
+    "Shanghan zhigefang",
+    "Shanghanzhigefang"
+  ],
+  "author_dates": "active 1186",
+  "author_century": 12,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0049",
+      "upstream_version": "ad864d9",
+      "upstream_url": "https://github.com/kanripo/KR3e0049/tree/ad864d9506d01c8a0c3713f86772414f7c37db53",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0049/ad864d9506d01c8a0c3713f86772414f7c37db53",
+      "size_bytes": 153178,
+      "checksum_sha256": "91e0b4fa59611e3885e5b4da5965299c76a729cba1305fc9aee286993f182d06",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0049_000.txt",
+        "KR3e0049_001.txt",
+        "KR3e0049_002.txt",
+        "KR3e0049_003.txt",
+        "KR3e0049_004.txt",
+        "KR3e0049_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

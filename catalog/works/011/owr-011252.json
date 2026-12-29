@@ -1,0 +1,66 @@
+{
+  "id": "owr-011252",
+  "slug": "fang-liangyong-fang-jian-su-wen-ji",
+  "title": {
+    "canonical": "Fang jian su wen ji",
+    "lzh": "方簡肅文集",
+    "zh": "方简肃文集"
+  },
+  "author": {
+    "canonical": "Fang Liangyong",
+    "lzh": "方良永"
+  },
+  "aliases": [
+    "Fangjiansu wenji",
+    "Fangjiansuwenji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0145",
+      "upstream_version": "449672b",
+      "upstream_url": "https://github.com/kanripo/KR4e0145/tree/449672b7f5b08a407b2bdad624adc082e70b5a03",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0145",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0145/449672b7f5b08a407b2bdad624adc082e70b5a03",
+      "size_bytes": 181418,
+      "checksum_sha256": "58c4b4994f9a9460d9419c37293179f02c402f71bfacf4551fc66c0b966ec55d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0145_000.txt",
+        "KR4e0145_001.txt",
+        "KR4e0145_002.txt",
+        "KR4e0145_003.txt",
+        "KR4e0145_004.txt",
+        "KR4e0145_005.txt",
+        "KR4e0145_006.txt",
+        "KR4e0145_007.txt",
+        "KR4e0145_008.txt",
+        "KR4e0145_009.txt",
+        "KR4e0145_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

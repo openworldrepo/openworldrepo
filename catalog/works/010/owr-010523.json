@@ -1,0 +1,65 @@
+{
+  "id": "owr-010523",
+  "slug": "huang-tao-huang-yu-shi-ji",
+  "title": {
+    "canonical": "Huang yu shi ji",
+    "lzh": "黃御史集",
+    "zh": "黄御史集"
+  },
+  "author": {
+    "canonical": "Huang Tao",
+    "lzh": "黃滔",
+    "zh": "黄滔"
+  },
+  "aliases": [
+    "Huangyushi ji",
+    "Huangyushiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0105",
+      "upstream_version": "9438e2f",
+      "upstream_url": "https://github.com/kanripo/KR4c0105/tree/9438e2f85e9a154a78370bad0035b14123f0d679",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0105",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0105/9438e2f85e9a154a78370bad0035b14123f0d679",
+      "size_bytes": 202193,
+      "checksum_sha256": "73fac03a0786e707458b7093ae9141de2fe6391aefbe092769072abb4251f00d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0105_000.txt",
+        "KR4c0105_001.txt",
+        "KR4c0105_002.txt",
+        "KR4c0105_003.txt",
+        "KR4c0105_004.txt",
+        "KR4c0105_005.txt",
+        "KR4c0105_006.txt",
+        "KR4c0105_007.txt",
+        "KR4c0105_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

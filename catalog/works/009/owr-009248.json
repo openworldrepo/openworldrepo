@@ -1,0 +1,60 @@
+{
+  "id": "owr-009248",
+  "slug": "feng-congwu-yuan-ru-kao-lue",
+  "title": {
+    "canonical": "Yuan ru kao lüe",
+    "lzh": "元儒考略"
+  },
+  "author": {
+    "canonical": "Feng Congwu",
+    "lzh": "馮從吾",
+    "zh": "冯从吾"
+  },
+  "aliases": [
+    "Yuanru kaolüe",
+    "Yuanrukaolüe"
+  ],
+  "author_dates": "1556-1627",
+  "author_century": 16,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0041",
+      "upstream_version": "a9c643b",
+      "upstream_url": "https://github.com/kanripo/KR2g0041/tree/a9c643b7c6ca454dbe33131b4b4cfbfa448197a7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0041",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0041/a9c643b7c6ca454dbe33131b4b4cfbfa448197a7",
+      "size_bytes": 84094,
+      "checksum_sha256": "a50b79d6e15052469688aae91d9fd63ea51a2de0a12edbc6ef585bd7479c3439",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0041_000.txt",
+        "KR2g0041_001.txt",
+        "KR2g0041_002.txt",
+        "KR2g0041_003.txt",
+        "KR2g0041_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

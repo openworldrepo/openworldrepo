@@ -1,0 +1,65 @@
+{
+  "id": "owr-009386",
+  "slug": "cheng-dachang-yong-lu",
+  "title": {
+    "canonical": "Yong lu",
+    "lzh": "雍錄",
+    "zh": "雍录"
+  },
+  "author": {
+    "canonical": "Cheng Dachang",
+    "lzh": "程大昌"
+  },
+  "aliases": [
+    "Yonglu"
+  ],
+  "author_dates": "1123-1195",
+  "author_century": 12,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0094",
+      "upstream_version": "137db92",
+      "upstream_url": "https://github.com/kanripo/KR2k0094/tree/137db92b182bc6f91c1b9f471b9f6c2ccf2cc1e7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0094",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0094/137db92b182bc6f91c1b9f471b9f6c2ccf2cc1e7",
+      "size_bytes": 278509,
+      "checksum_sha256": "4997618dd3f560b25717bb957b7be6dceba8be9d01141db0e5e2a1f864c236f9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0094_000.txt",
+        "KR2k0094_001.txt",
+        "KR2k0094_002.txt",
+        "KR2k0094_003.txt",
+        "KR2k0094_004.txt",
+        "KR2k0094_005.txt",
+        "KR2k0094_006.txt",
+        "KR2k0094_007.txt",
+        "KR2k0094_008.txt",
+        "KR2k0094_009.txt",
+        "KR2k0094_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

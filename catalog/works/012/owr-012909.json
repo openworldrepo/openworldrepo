@@ -1,0 +1,59 @@
+{
+  "id": "owr-012909",
+  "slug": "yang-zhizhi-wu-zhai-xian-sheng-wen-ji",
+  "title": {
+    "canonical": "Wu zhai xian sheng wen ji",
+    "lzh": "勿齋先生文集",
+    "zh": "勿斋先生文集"
+  },
+  "author": {
+    "canonical": "Yang Zhizhi",
+    "lzh": "楊至質",
+    "zh": "杨至质"
+  },
+  "aliases": [
+    "Wu zhai xiansheng wenji",
+    "Wuzhaixianshengwenji"
+  ],
+  "author_dates": "active 1228-1252",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0050",
+      "upstream_version": "3d94c10",
+      "upstream_url": "https://github.com/kanripo/KR5e0050/tree/3d94c10850cd777a4fb9131c16523a12f7f9b792",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0050/3d94c10850cd777a4fb9131c16523a12f7f9b792",
+      "size_bytes": 55875,
+      "checksum_sha256": "ccd0ec36077abed14568d559d79e78d51f93df29a41d7e1f263752ba843dbc35",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0050_000.txt",
+        "KR5e0050_001.txt",
+        "KR5e0050_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

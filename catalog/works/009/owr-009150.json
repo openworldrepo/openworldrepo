@@ -1,0 +1,68 @@
+{
+  "id": "owr-009150",
+  "slug": "wu-shidao-zhan-guo-ce-jiao-zhu",
+  "title": {
+    "canonical": "Zhan guo ce jiao zhu",
+    "lzh": "戰國策校注",
+    "zh": "战国策校注"
+  },
+  "author": {
+    "canonical": "Wu Shidao",
+    "lzh": "吳師道",
+    "zh": "吴师道"
+  },
+  "aliases": [
+    "Zhanguoce jiaozhu",
+    "Zhanguocejiaozhu"
+  ],
+  "author_dates": "1283-1344",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0005",
+      "upstream_version": "94dd5c8",
+      "upstream_url": "https://github.com/kanripo/KR2e0005/tree/94dd5c8a4e2d0dbded3778eeab8f079318c7cadb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0005/94dd5c8a4e2d0dbded3778eeab8f079318c7cadb",
+      "size_bytes": 942725,
+      "checksum_sha256": "b1484ce7c122df3c030b7e4b5100c14d49d90491d4f05ce5bac1efb659e2736a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0005_000.txt",
+        "KR2e0005_001.txt",
+        "KR2e0005_002.txt",
+        "KR2e0005_003.txt",
+        "KR2e0005_004.txt",
+        "KR2e0005_005.txt",
+        "KR2e0005_006.txt",
+        "KR2e0005_007.txt",
+        "KR2e0005_008.txt",
+        "KR2e0005_009.txt",
+        "KR2e0005_010.txt",
+        "KR2e0005_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

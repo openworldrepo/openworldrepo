@@ -1,0 +1,62 @@
+{
+  "id": "owr-010477",
+  "slug": "li-guan-li-yuan-bin-wen-bian",
+  "title": {
+    "canonical": "Li yuan bin wen bian",
+    "lzh": "李元賓文編",
+    "zh": "李元宾文编"
+  },
+  "author": {
+    "canonical": "Li Guan",
+    "lzh": "李觀",
+    "zh": "李观"
+  },
+  "aliases": [
+    "Liyuanbin wenbian",
+    "Liyuanbinwenbian"
+  ],
+  "author_dates": "766-794",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0057",
+      "upstream_version": "71902a2",
+      "upstream_url": "https://github.com/kanripo/KR4c0057/tree/71902a212bebde7272fa45c2569aa4e1fc46199d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0057/71902a212bebde7272fa45c2569aa4e1fc46199d",
+      "size_bytes": 90037,
+      "checksum_sha256": "5090d5d7b39ccc74275b998de4a2315d5a7afd0db4f4a72a69b1ab58cb51a592",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0057_000.txt",
+        "KR4c0057_001.txt",
+        "KR4c0057_002.txt",
+        "KR4c0057_003.txt",
+        "KR4c0057_004.txt",
+        "KR4c0057_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-009730",
+  "slug": "sun-simiao-yin-hai-jing-wei",
+  "title": {
+    "canonical": "Yin hai jing wei",
+    "lzh": "銀海精微",
+    "zh": "银海精微"
+  },
+  "author": {
+    "canonical": "Sun Simiao",
+    "lzh": "孫思邈",
+    "zh": "孙思邈"
+  },
+  "aliases": [
+    "Yinhai jingwei",
+    "Yinhaijingwei"
+  ],
+  "author_dates": "581-682",
+  "author_century": 7,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0014",
+      "upstream_version": "71b34e2",
+      "upstream_url": "https://github.com/kanripo/KR3e0014/tree/71b34e2feaac2129e702c5322631b8f1c9199cd2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0014/71b34e2feaac2129e702c5322631b8f1c9199cd2",
+      "size_bytes": 181674,
+      "checksum_sha256": "847166f7879385583d4f899983fe64f7f9f6c369a5b2427eb272b7387ba0e7d0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0014_000.txt",
+        "KR3e0014_001.txt",
+        "KR3e0014_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

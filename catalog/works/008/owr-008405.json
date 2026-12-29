@@ -1,0 +1,61 @@
+{
+  "id": "owr-008405",
+  "slug": "zhao-yifu-yi-tong",
+  "title": {
+    "canonical": "Yi tong",
+    "lzh": "易通"
+  },
+  "author": {
+    "canonical": "Zhao Yifu",
+    "lzh": "趙以夫",
+    "zh": "赵以夫"
+  },
+  "aliases": [
+    "Yitong"
+  ],
+  "author_dates": "died 1256",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0051",
+      "upstream_version": "bb90e13",
+      "upstream_url": "https://github.com/kanripo/KR1a0051/tree/bb90e132771b4d459ad144256c94d6d9d48d53ed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0051/bb90e132771b4d459ad144256c94d6d9d48d53ed",
+      "size_bytes": 221514,
+      "checksum_sha256": "f482e19e6c314de3b0b50a76d32c2c08ce6084e41c26c7dbd744a1ee632e3eb1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0051_000.txt",
+        "KR1a0051_001.txt",
+        "KR1a0051_002.txt",
+        "KR1a0051_003.txt",
+        "KR1a0051_004.txt",
+        "KR1a0051_005.txt",
+        "KR1a0051_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

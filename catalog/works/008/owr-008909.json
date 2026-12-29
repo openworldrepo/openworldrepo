@@ -1,0 +1,60 @@
+{
+  "id": "owr-008909",
+  "slug": "zhang-shi-gui-si-lun-yu-jie",
+  "title": {
+    "canonical": "Gui si lun yu jie",
+    "lzh": "癸巳論語解",
+    "zh": "癸巳论语解"
+  },
+  "author": {
+    "canonical": "Zhang Shi",
+    "lzh": "張栻",
+    "zh": "张栻"
+  },
+  "aliases": [
+    "Guisi lunyu jie",
+    "Guisilunyujie"
+  ],
+  "author_dates": "1133-1180",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0021",
+      "upstream_version": "5b98557",
+      "upstream_url": "https://github.com/kanripo/KR1h0021/tree/5b98557ce3001cab317d3e0b5f0b73c2552d8089",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0021/5b98557ce3001cab317d3e0b5f0b73c2552d8089",
+      "size_bytes": 246711,
+      "checksum_sha256": "e4e4dce55d85fe980c9ca31ab14d7ca7f2b693f307afdbfee2628131c971d30c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0021_000.txt",
+        "KR1h0021_001.txt",
+        "KR1h0021_002.txt",
+        "KR1h0021_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

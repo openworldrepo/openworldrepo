@@ -1,0 +1,58 @@
+{
+  "id": "owr-009571",
+  "slug": "liu-xizhong-tong-jian-wen-yi",
+  "title": {
+    "canonical": "Tong jian wen yi",
+    "lzh": "通鑑問疑",
+    "zh": "通鉴问疑"
+  },
+  "author": {
+    "canonical": "Liu Xizhong",
+    "lzh": "劉羲仲",
+    "zh": "刘羲仲"
+  },
+  "aliases": [
+    "Tongjian wenyi",
+    "Tongjianwenyi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0006",
+      "upstream_version": "bc0cec7",
+      "upstream_url": "https://github.com/kanripo/KR2o0006/tree/bc0cec796846ee1591dedc85db3d8139b4b4fe97",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0006/bc0cec796846ee1591dedc85db3d8139b4b4fe97",
+      "size_bytes": 21876,
+      "checksum_sha256": "f1f54000d49c08501e70ae0e39369b0ede6593f6efa23c55ac175c7be6114c14",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0006_000.txt",
+        "KR2o0006_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

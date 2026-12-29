@@ -1,0 +1,59 @@
+{
+  "id": "owr-013296",
+  "slug": "anonymous-dong-yuan-yu-lu",
+  "title": {
+    "canonical": "Dong yuan yu lu",
+    "lzh": "東園語錄",
+    "zh": "东园语录"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dongyuan yulu",
+    "Dongyuanyulu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0057",
+      "upstream_version": "098997f",
+      "upstream_url": "https://github.com/kanripo/KR5i0057/tree/098997f12ad27e379632948d2c977e8153cc94e9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0057/098997f12ad27e379632948d2c977e8153cc94e9",
+      "size_bytes": 114528,
+      "checksum_sha256": "cdbfd916fc3829b56f1a8d4af06e50551c81555222a5a99ef247968c5cbaffc5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0057_001.txt",
+        "KR5i0057_002.txt",
+        "KR5i0057_003.txt",
+        "KR5i0057_004.txt",
+        "KR5i0057_005.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

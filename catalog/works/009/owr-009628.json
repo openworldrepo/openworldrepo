@@ -1,0 +1,59 @@
+{
+  "id": "owr-009628",
+  "slug": "liu-xun-ming-ben-shi",
+  "title": {
+    "canonical": "Ming ben shi",
+    "lzh": "明本釋",
+    "zh": "明本释"
+  },
+  "author": {
+    "canonical": "Liu Xun (劉荀)",
+    "lzh": "劉荀",
+    "zh": "刘荀"
+  },
+  "aliases": [
+    "Mingbenshi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0050",
+      "upstream_version": "f9380f6",
+      "upstream_url": "https://github.com/kanripo/KR3a0050/tree/f9380f67f9f5c9f159870a7e53b1ff42d8766c54",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0050/f9380f67f9f5c9f159870a7e53b1ff42d8766c54",
+      "size_bytes": 171513,
+      "checksum_sha256": "2092b31589f67ae07631652651a4768216a7c282bd04641c6a1ceb7a2a8dda41",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0050_000.txt",
+        "KR3a0050_001.txt",
+        "KR3a0050_002.txt",
+        "KR3a0050_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

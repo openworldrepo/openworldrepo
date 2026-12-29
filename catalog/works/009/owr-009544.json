@@ -1,0 +1,60 @@
+{
+  "id": "owr-009544",
+  "slug": "wang-xiangzhi-yu-di-bei-ji-mu",
+  "title": {
+    "canonical": "Yu di bei ji mu",
+    "lzh": "輿地碑記目",
+    "zh": "舆地碑记目"
+  },
+  "author": {
+    "canonical": "Wang Xiangzhi",
+    "lzh": "王象之"
+  },
+  "aliases": [
+    "Yudi beiji mu",
+    "Yudibeijimu"
+  ],
+  "author_dates": "active 1221",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0025",
+      "upstream_version": "f05ccfb",
+      "upstream_url": "https://github.com/kanripo/KR2n0025/tree/f05ccfbcaec1f296ad92d33d17336b2bfe8cc99e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0025/f05ccfbcaec1f296ad92d33d17336b2bfe8cc99e",
+      "size_bytes": 201675,
+      "checksum_sha256": "88ee2c903533ed2ea2e972098e0472415e9e59ab783d39f0f27574ac4b9b2a7e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0025_000.txt",
+        "KR2n0025_001.txt",
+        "KR2n0025_002.txt",
+        "KR2n0025_003.txt",
+        "KR2n0025_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

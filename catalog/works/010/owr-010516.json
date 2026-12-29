@@ -1,0 +1,59 @@
+{
+  "id": "owr-010516",
+  "slug": "han-wo-han-nei-han-bie-ji",
+  "title": {
+    "canonical": "Han nei han bie ji",
+    "lzh": "韓內翰別集",
+    "zh": "韩内翰别集"
+  },
+  "author": {
+    "canonical": "Han Wo",
+    "lzh": "韓偓",
+    "zh": "韩偓"
+  },
+  "aliases": [
+    "Hanneihan bieji",
+    "Hanneihanbieji",
+    "玉山樵人集"
+  ],
+  "author_dates": "844-923",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0098",
+      "upstream_version": "2eca5ca",
+      "upstream_url": "https://github.com/kanripo/KR4c0098/tree/2eca5cac6388734084a9ffc4534eb9d801c4057f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0098",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0098/2eca5cac6388734084a9ffc4534eb9d801c4057f",
+      "size_bytes": 61327,
+      "checksum_sha256": "569edb4ccd25d844da2dd77c734e5bdb621e3c2c87473ade2d91fbe60d072df7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0098_001.txt",
+        "KR4c0098_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

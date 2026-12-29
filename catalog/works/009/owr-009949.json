@@ -1,0 +1,62 @@
+{
+  "id": "owr-009949",
+  "slug": "anonymous-tu-hua-kao",
+  "title": {
+    "canonical": "Tu hua kao",
+    "lzh": "圖畫攷",
+    "zh": "图画攷"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Tuhua kao",
+    "Tuhuakao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0039",
+      "upstream_version": "f93bf8e",
+      "upstream_url": "https://github.com/kanripo/KR3h0039/tree/f93bf8ea1a7c293121104b022495e4d5ed0959c7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0039/f93bf8ea1a7c293121104b022495e4d5ed0959c7",
+      "size_bytes": 49459,
+      "checksum_sha256": "a754089f117c53cb685401b74377dca1b6209f98d6b8340d9e2fa2e099f10add",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0039_000.txt",
+        "KR3h0039_001.txt",
+        "KR3h0039_002.txt",
+        "KR3h0039_003.txt",
+        "KR3h0039_004.txt",
+        "KR3h0039_005.txt",
+        "KR3h0039_006.txt",
+        "KR3h0039_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

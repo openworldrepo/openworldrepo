@@ -1,0 +1,71 @@
+{
+  "id": "owr-008378",
+  "slug": "zhu-zhen-han-shang-yi-zhuan",
+  "title": {
+    "canonical": "Han shang yi zhuan",
+    "lzh": "漢上易傳",
+    "zh": "汉上易传"
+  },
+  "author": {
+    "canonical": "Zhu Zhen",
+    "lzh": "朱震"
+  },
+  "aliases": [
+    "Hanshang yizhuan",
+    "Hanshangyizhuan"
+  ],
+  "author_dates": "1072-1138",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0024",
+      "upstream_version": "122876a",
+      "upstream_url": "https://github.com/kanripo/KR1a0024/tree/122876adb0e19b6b951f1c595d9ee22bf0ddde33",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0024/122876adb0e19b6b951f1c595d9ee22bf0ddde33",
+      "size_bytes": 767576,
+      "checksum_sha256": "eeef8097509eeb3e98ae7a21f8d4021dff40f7a6e4aa8e9e750edb429b367b23",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0024_000.txt",
+        "KR1a0024_001.txt",
+        "KR1a0024_002.txt",
+        "KR1a0024_003.txt",
+        "KR1a0024_004.txt",
+        "KR1a0024_005.txt",
+        "KR1a0024_006.txt",
+        "KR1a0024_007.txt",
+        "KR1a0024_008.txt",
+        "KR1a0024_009.txt",
+        "KR1a0024_010.txt",
+        "KR1a0024_011.txt",
+        "KR1a0024_012.txt",
+        "KR1a0024_013.txt",
+        "KR1a0024_014.txt",
+        "KR1a0024_015.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

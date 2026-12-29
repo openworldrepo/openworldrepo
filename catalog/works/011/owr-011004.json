@@ -1,0 +1,64 @@
+{
+  "id": "owr-011004",
+  "slug": "liu-e-wei-shi-ji",
+  "title": {
+    "canonical": "Wei shi ji",
+    "lzh": "惟實集",
+    "zh": "惟实集"
+  },
+  "author": {
+    "canonical": "Liu E",
+    "lzh": "劉鶚",
+    "zh": "刘鹗"
+  },
+  "aliases": [
+    "Weishiji"
+  ],
+  "author_dates": "1290-1364",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0489",
+      "upstream_version": "3c730aa",
+      "upstream_url": "https://github.com/kanripo/KR4d0489/tree/3c730aa1d2082fb146b306ce2c100af1cc7955aa",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0489",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0489/3c730aa1d2082fb146b306ce2c100af1cc7955aa",
+      "size_bytes": 155915,
+      "checksum_sha256": "61105803195697e684c8c4ea86ac24eee2a3d2146275d8701a16d7d4ec709a73",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0489_000.txt",
+        "KR4d0489_001.txt",
+        "KR4d0489_002.txt",
+        "KR4d0489_003.txt",
+        "KR4d0489_004.txt",
+        "KR4d0489_005.txt",
+        "KR4d0489_006.txt",
+        "KR4d0489_007.txt",
+        "KR4d0489_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

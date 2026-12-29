@@ -1,0 +1,60 @@
+{
+  "id": "owr-011192",
+  "slug": "wang-cheng-xu-zhou-ji",
+  "title": {
+    "canonical": "Xu zhou ji",
+    "lzh": "虛舟集",
+    "zh": "虚舟集"
+  },
+  "author": {
+    "canonical": "Wang Cheng (王偁)",
+    "lzh": "王偁"
+  },
+  "aliases": [
+    "Xuzhouji"
+  ],
+  "author_dates": "12th century",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0084",
+      "upstream_version": "ebdca57",
+      "upstream_url": "https://github.com/kanripo/KR4e0084/tree/ebdca57fc53fb66f5672128cffdebe038c010bae",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0084",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0084/ebdca57fc53fb66f5672128cffdebe038c010bae",
+      "size_bytes": 137868,
+      "checksum_sha256": "6a95cf744868aa2d6c9fba5d56e520719545f594ef663af910b0a8d6a3ee85bd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0084_000.txt",
+        "KR4e0084_001.txt",
+        "KR4e0084_002.txt",
+        "KR4e0084_003.txt",
+        "KR4e0084_004.txt",
+        "KR4e0084_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

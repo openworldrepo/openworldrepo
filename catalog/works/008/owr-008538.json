@@ -1,0 +1,60 @@
+{
+  "id": "owr-008538",
+  "slug": "yang-jian-wu-gao-jie",
+  "title": {
+    "canonical": "Wu gao jie",
+    "lzh": "五誥解",
+    "zh": "五诰解"
+  },
+  "author": {
+    "canonical": "Yang Jian",
+    "lzh": "楊簡",
+    "zh": "杨简"
+  },
+  "aliases": [
+    "Wugaojie"
+  ],
+  "author_dates": "1140-1225",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0015",
+      "upstream_version": "e082c7e",
+      "upstream_url": "https://github.com/kanripo/KR1b0015/tree/e082c7e50ed2c6188efe2b7702ed37f91a20e4e8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0015/e082c7e50ed2c6188efe2b7702ed37f91a20e4e8",
+      "size_bytes": 49032,
+      "checksum_sha256": "a9fc9d1927159377a9e74ad5f15a866afc33387c06866dca563d5a257e4d3081",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0015_000.txt",
+        "KR1b0015_001.txt",
+        "KR1b0015_002.txt",
+        "KR1b0015_003.txt",
+        "KR1b0015_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

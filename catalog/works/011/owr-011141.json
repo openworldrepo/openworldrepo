@@ -1,0 +1,61 @@
+{
+  "id": "owr-011141",
+  "slug": "tong-ji-shang-jiong-zhai-ji",
+  "title": {
+    "canonical": "Shang jiong zhai ji",
+    "lzh": "尙絅齋集",
+    "zh": "尙䌹斋集"
+  },
+  "author": {
+    "canonical": "Tong Ji",
+    "lzh": "童冀"
+  },
+  "aliases": [
+    "Shang jiong zhaiji",
+    "Shangjiongzhaiji"
+  ],
+  "author_dates": "active 1376",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0033",
+      "upstream_version": "24d3a63",
+      "upstream_url": "https://github.com/kanripo/KR4e0033/tree/24d3a63658413ad7054cc1f6708143ff1d2fbab5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0033/24d3a63658413ad7054cc1f6708143ff1d2fbab5",
+      "size_bytes": 167083,
+      "checksum_sha256": "90b784c43b10e2bea8bf1b9ae085c9f406c078a5ab1cc02dece6a7db089f48f2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0033_000.txt",
+        "KR4e0033_001.txt",
+        "KR4e0033_002.txt",
+        "KR4e0033_003.txt",
+        "KR4e0033_004.txt",
+        "KR4e0033_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

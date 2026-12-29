@@ -1,0 +1,62 @@
+{
+  "id": "owr-009445",
+  "slug": "cheng-ju-lin-tai-gu-shi",
+  "title": {
+    "canonical": "Lin tai gu shi",
+    "lzh": "麟臺故事",
+    "zh": "麟台故事"
+  },
+  "author": {
+    "canonical": "Cheng Ju",
+    "lzh": "程俱"
+  },
+  "aliases": [
+    "Lin tai gushi",
+    "Lintaigushi",
+    "麟臺故事殘"
+  ],
+  "author_dates": "1078-1144",
+  "author_century": 12,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2l0003",
+      "upstream_version": "f975d95",
+      "upstream_url": "https://github.com/kanripo/KR2l0003/tree/f975d9561f74490bca1aa26b2e1043634dbbf6e7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2l/KR2l0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2l0003/f975d9561f74490bca1aa26b2e1043634dbbf6e7",
+      "size_bytes": 135498,
+      "checksum_sha256": "625a452db29c064de9c19b9b00de9012af61ec7e3c006dec71739b7875158a37",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2l0003_000.txt",
+        "KR2l0003_001.txt",
+        "KR2l0003_002.txt",
+        "KR2l0003_003.txt",
+        "KR2l0003_004.txt",
+        "KR2l0003_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

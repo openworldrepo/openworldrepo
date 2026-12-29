@@ -1,0 +1,57 @@
+{
+  "id": "owr-010397",
+  "slug": "ren-fang-shu-yi-ji",
+  "title": {
+    "canonical": "Shu yi ji",
+    "lzh": "述異記",
+    "zh": "述异记"
+  },
+  "author": {
+    "canonical": "Ren Fang",
+    "lzh": "任昉"
+  },
+  "aliases": [
+    "Shuyiji"
+  ],
+  "author_dates": "460-508",
+  "author_century": 5,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0124",
+      "upstream_version": "b2ef3b2",
+      "upstream_url": "https://github.com/kanripo/KR3l0124/tree/b2ef3b2acb29a427ed9090d402e5cbd935f4e878",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0124",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0124/b2ef3b2acb29a427ed9090d402e5cbd935f4e878",
+      "size_bytes": 44215,
+      "checksum_sha256": "1d6f02ecabb95cc6d5b85a2df376583bce5da315b7984b0b5efa52233f298719",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0124_000.txt",
+        "KR3l0124_001.txt",
+        "KR3l0124_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

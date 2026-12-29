@@ -1,0 +1,59 @@
+{
+  "id": "owr-010422",
+  "slug": "jiang-yan-jiang-wen-tong-ji",
+  "title": {
+    "canonical": "Jiang wen tong ji",
+    "lzh": "江文通集"
+  },
+  "author": {
+    "canonical": "Jiang Yan",
+    "lzh": "江淹"
+  },
+  "aliases": [
+    "Jiangwen tongji",
+    "Jiangwentongji"
+  ],
+  "author_dates": "444-505",
+  "author_century": 5,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0015",
+      "upstream_version": "c79d37e",
+      "upstream_url": "https://github.com/kanripo/KR4b0015/tree/c79d37eee9521f03b073b12650a9b667c44d3e33",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0015/c79d37eee9521f03b073b12650a9b667c44d3e33",
+      "size_bytes": 165821,
+      "checksum_sha256": "0fd7da1abce25427ed96c0b6645212f99a8d675ad6c48d8c97a07d629029ee07",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0015_000.txt",
+        "KR4b0015_001.txt",
+        "KR4b0015_002.txt",
+        "KR4b0015_003.txt",
+        "KR4b0015_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-009001",
+  "slug": "lou-ji-han-li-zi-yuan",
+  "title": {
+    "canonical": "Han li zi yuan",
+    "lzh": "漢隸字源",
+    "zh": "汉隶字源"
+  },
+  "author": {
+    "canonical": "Lou Ji",
+    "lzh": "婁機",
+    "zh": "娄机"
+  },
+  "aliases": [
+    "Hanli ziyuan",
+    "Hanliziyuan"
+  ],
+  "author_dates": "1133-1211",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0033",
+      "upstream_version": "1dbcd57",
+      "upstream_url": "https://github.com/kanripo/KR1j0033/tree/1dbcd577e365636eef169b20a7f87fb5a8d11200",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0033/1dbcd577e365636eef169b20a7f87fb5a8d11200",
+      "size_bytes": 355334,
+      "checksum_sha256": "ff023795d63d195996389ee320cb13d9af355ffcf6cb54b294920b51634fce29",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0033_000.txt",
+        "KR1j0033_001.txt",
+        "KR1j0033_002.txt",
+        "KR1j0033_003.txt",
+        "KR1j0033_004.txt",
+        "KR1j0033_005.txt",
+        "KR1j0033_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-009522",
+  "slug": "you-mao-sui-chu-tang-shu-mu",
+  "title": {
+    "canonical": "Sui chu tang shu mu",
+    "lzh": "遂初堂書目",
+    "zh": "遂初堂书目"
+  },
+  "author": {
+    "canonical": "You Mao",
+    "lzh": "尤袤"
+  },
+  "aliases": [
+    "Sui chutang shumu",
+    "Suichutangshumu"
+  ],
+  "author_dates": "1127-1194",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0003",
+      "upstream_version": "0d822f3",
+      "upstream_url": "https://github.com/kanripo/KR2n0003/tree/0d822f310ac11ad327cdaaee37b93f9a70f06e3b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0003/0d822f310ac11ad327cdaaee37b93f9a70f06e3b",
+      "size_bytes": 82340,
+      "checksum_sha256": "f2314f883aad720e9a27918c1b61ef5a6a4b2a32a2eebb15b376b840a247a17a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0003_000.txt",
+        "KR2n0003_001.txt",
+        "KR2n0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

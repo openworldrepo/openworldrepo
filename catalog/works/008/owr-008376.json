@@ -1,0 +1,66 @@
+{
+  "id": "owr-008376",
+  "slug": "li-guang-du-yi-xiang-shuo",
+  "title": {
+    "canonical": "Du yi xiang shuo",
+    "lzh": "讀易詳說",
+    "zh": "读易详说"
+  },
+  "author": {
+    "canonical": "Li Guang",
+    "lzh": "李光"
+  },
+  "aliases": [
+    "Duyi xiangshuo",
+    "Duyixiangshuo"
+  ],
+  "author_dates": "died 1155",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0022",
+      "upstream_version": "ebe5af3",
+      "upstream_url": "https://github.com/kanripo/KR1a0022/tree/ebe5af367ed98d5cbe45aad9793f3f09a5e5181d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0022/ebe5af367ed98d5cbe45aad9793f3f09a5e5181d",
+      "size_bytes": 377019,
+      "checksum_sha256": "928f703001c6447427beb3a868e1317f087e0109a23125dddc7dc5bee6001ad1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0022_000.txt",
+        "KR1a0022_001.txt",
+        "KR1a0022_002.txt",
+        "KR1a0022_003.txt",
+        "KR1a0022_004.txt",
+        "KR1a0022_005.txt",
+        "KR1a0022_006.txt",
+        "KR1a0022_007.txt",
+        "KR1a0022_008.txt",
+        "KR1a0022_009.txt",
+        "KR1a0022_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

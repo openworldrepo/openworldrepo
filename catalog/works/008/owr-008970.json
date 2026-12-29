@@ -1,0 +1,58 @@
+{
+  "id": "owr-008970",
+  "slug": "li-gong-li-shi-xue-yue-lu",
+  "title": {
+    "canonical": "Li shi xue yue lu",
+    "lzh": "李氏學樂錄",
+    "zh": "李氏学乐录"
+  },
+  "author": {
+    "canonical": "Li Gong (李塨)",
+    "lzh": "李塨"
+  },
+  "aliases": [
+    "Lishi xueyuelu",
+    "Lishixueyuelu"
+  ],
+  "author_dates": "1659-1733",
+  "author_century": 17,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0018",
+      "upstream_version": "31a34f4",
+      "upstream_url": "https://github.com/kanripo/KR1i0018/tree/31a34f4d268cb96c0a333b06f6ca569159beebd6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0018/31a34f4d268cb96c0a333b06f6ca569159beebd6",
+      "size_bytes": 44949,
+      "checksum_sha256": "4d8e32146dd91ac96655e10222d54dfcc40c4f1222462398eb2f4f87aee53c68",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0018_000.txt",
+        "KR1i0018_001.txt",
+        "KR1i0018_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

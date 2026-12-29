@@ -1,0 +1,60 @@
+{
+  "id": "owr-009506",
+  "slug": "dong-wei-jiu-huang-huo-min-shu",
+  "title": {
+    "canonical": "Jiu huang huo min shu",
+    "lzh": "救荒活民書",
+    "zh": "救荒活民书"
+  },
+  "author": {
+    "canonical": "Dong Wei",
+    "lzh": "董煟"
+  },
+  "aliases": [
+    "Jiuhuang huominshu",
+    "Jiuhuanghuominshu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2m0044",
+      "upstream_version": "2eda8e2",
+      "upstream_url": "https://github.com/kanripo/KR2m0044/tree/2eda8e21c2b31ae0bc2723047941c6bf957f1796",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2m/KR2m0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2m0044/2eda8e21c2b31ae0bc2723047941c6bf957f1796",
+      "size_bytes": 154479,
+      "checksum_sha256": "e4491ed0fc0e2bae6eabec5dda3df1bf558b67f99e5cef3a49120bfea9ec6021",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2m0044_000.txt",
+        "KR2m0044_001.txt",
+        "KR2m0044_002.txt",
+        "KR2m0044_003.txt",
+        "KR2m0044_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

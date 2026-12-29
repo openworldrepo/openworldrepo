@@ -1,0 +1,64 @@
+{
+  "id": "owr-008532",
+  "slug": "cheng-dachang-yu-gong-lun",
+  "title": {
+    "canonical": "Yu gong lun",
+    "lzh": "禹貢論",
+    "zh": "禹贡论"
+  },
+  "author": {
+    "canonical": "Cheng Dachang",
+    "lzh": "程大昌"
+  },
+  "aliases": [
+    "Yu gonglun",
+    "Yugonglun"
+  ],
+  "author_dates": "1123-1195",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0009",
+      "upstream_version": "e0b012e",
+      "upstream_url": "https://github.com/kanripo/KR1b0009/tree/e0b012e63d5fdfa24a74b04a92fbb4d55ab9c60e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0009/e0b012e63d5fdfa24a74b04a92fbb4d55ab9c60e",
+      "size_bytes": 194018,
+      "checksum_sha256": "e0fb8f9815ddca6548b3de5752e1fd1d0586474020033b5b5d0ebf67839533b3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0009_000.txt",
+        "KR1b0009_001.txt",
+        "KR1b0009_002.txt",
+        "KR1b0009_003.txt",
+        "KR1b0009_004.txt",
+        "KR1b0009_005.txt",
+        "KR1b0009_006.txt",
+        "KR1b0009_007.txt",
+        "KR1b0009_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

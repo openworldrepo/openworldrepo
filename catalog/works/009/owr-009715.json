@@ -1,0 +1,61 @@
+{
+  "id": "owr-009715",
+  "slug": "chen-fu-nong-shu",
+  "title": {
+    "canonical": "Nong shu",
+    "lzh": "農書",
+    "zh": "农书"
+  },
+  "author": {
+    "canonical": "Chen Fu (陳旉)",
+    "lzh": "陳旉",
+    "zh": "陈旉"
+  },
+  "aliases": [
+    "Nongshu"
+  ],
+  "author_dates": "1076-1154",
+  "author_century": 12,
+  "category": "science",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3d0002",
+      "upstream_version": "7e9ac30",
+      "upstream_url": "https://github.com/kanripo/KR3d0002/tree/7e9ac305d5ab1cf35c325889cf107ab4ca1482cc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3d/KR3d0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3d0002/7e9ac305d5ab1cf35c325889cf107ab4ca1482cc",
+      "size_bytes": 44196,
+      "checksum_sha256": "8651500e7d4fd1eae42aa9fe4c1412ef0af3a257140d91eb0ca71840b17f7b75",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3d0002_000.txt",
+        "KR3d0002_001.txt",
+        "KR3d0002_002.txt",
+        "KR3d0002_003.txt",
+        "KR3d0002_004.txt",
+        "KR3d0002_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

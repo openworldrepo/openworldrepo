@@ -1,0 +1,60 @@
+{
+  "id": "owr-012717",
+  "slug": "li-daoqian-zhong-nan-shan-zu-ting-xian-zhen-nei-zhuan",
+  "title": {
+    "canonical": "Zhong nan shan zu ting xian zhen nei zhuan",
+    "lzh": "終南山祖庭仙真內傳",
+    "zh": "终南山祖庭仙真内传"
+  },
+  "author": {
+    "canonical": "Li Daoqian",
+    "lzh": "李道謙",
+    "zh": "李道谦"
+  },
+  "aliases": [
+    "Zhongnanshan zuting xianzhen neizhuan",
+    "Zhongnanshanzutingxianzhenneizhuan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0355",
+      "upstream_version": "f24d72c",
+      "upstream_url": "https://github.com/kanripo/KR5c0355/tree/f24d72cb05f043a2466bb6d9bf219d431688d4db",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0355",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0355/f24d72cb05f043a2466bb6d9bf219d431688d4db",
+      "size_bytes": 88025,
+      "checksum_sha256": "0e6921580769b178321df9cd31891276b9ee9c2bccae8f72d22eb3fe999d981b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0355_000.txt",
+        "KR5c0355_001.txt",
+        "KR5c0355_002.txt",
+        "KR5c0355_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

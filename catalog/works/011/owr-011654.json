@@ -1,0 +1,58 @@
+{
+  "id": "owr-011654",
+  "slug": "yan-jidao-xiao-shan-ci",
+  "title": {
+    "canonical": "Xiao shan ci",
+    "lzh": "小山詞",
+    "zh": "小山词"
+  },
+  "author": {
+    "canonical": "Yan Jidao",
+    "lzh": "晏幾道",
+    "zh": "晏几道"
+  },
+  "aliases": [
+    "Xiaoshan ci",
+    "Xiaoshanci"
+  ],
+  "author_dates": "ca. 1030-1106",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0010",
+      "upstream_version": "ce0c4b3",
+      "upstream_url": "https://github.com/kanripo/KR4j0010/tree/ce0c4b3374a39d249b4ec08e37128ca074328ce2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0010/ce0c4b3374a39d249b4ec08e37128ca074328ce2",
+      "size_bytes": 52451,
+      "checksum_sha256": "56f816362fc1352fba256d0870ac73f3b9529b2e45cef8404de43a12da1d9f91",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0010_000.txt",
+        "KR4j0010_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

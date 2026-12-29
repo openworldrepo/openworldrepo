@@ -1,0 +1,59 @@
+{
+  "id": "owr-010008",
+  "slug": "huang-ru-pin-cha-yao-lu",
+  "title": {
+    "canonical": "Pin cha yao lu",
+    "lzh": "品茶要錄",
+    "zh": "品茶要录"
+  },
+  "author": {
+    "canonical": "Huang Ru",
+    "lzh": "黃儒",
+    "zh": "黄儒"
+  },
+  "aliases": [
+    "Pincha yaolu",
+    "Pinchayaolu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0021",
+      "upstream_version": "fc8ed60",
+      "upstream_url": "https://github.com/kanripo/KR3i0021/tree/fc8ed60947e70b4dcfa21e8d82ce5b279ef8648d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0021/fc8ed60947e70b4dcfa21e8d82ce5b279ef8648d",
+      "size_bytes": 7704,
+      "checksum_sha256": "1fb046bc2c77e5dd611fe58a061c62534366a130a50eea7a4d6e6111d985467f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0021_000.txt",
+        "KR3i0021_001.txt",
+        "KR3i0021_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

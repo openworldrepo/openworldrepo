@@ -1,0 +1,63 @@
+{
+  "id": "owr-010426",
+  "slug": "xu-ling-xu-xiao-mu-ji-jian-zhu",
+  "title": {
+    "canonical": "Xu xiao mu ji jian zhu",
+    "lzh": "徐孝穆集箋注",
+    "zh": "徐孝穆集笺注"
+  },
+  "author": {
+    "canonical": "Xu Ling",
+    "lzh": "徐陵"
+  },
+  "aliases": [
+    "Xuxiaomuji jianzhu",
+    "Xuxiaomujijianzhu"
+  ],
+  "author_dates": "507-583",
+  "author_century": 6,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0019",
+      "upstream_version": "f9cc664",
+      "upstream_url": "https://github.com/kanripo/KR4b0019/tree/f9cc664c5c237791ccb10f7a9dd380d89a29c9f6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0019/f9cc664c5c237791ccb10f7a9dd380d89a29c9f6",
+      "size_bytes": 445390,
+      "checksum_sha256": "cabb7c11e8be7e7723657038326993188e2ef1ac08e8f8d8830711f90541dc8f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0019_000.txt",
+        "KR4b0019_001.txt",
+        "KR4b0019_002.txt",
+        "KR4b0019_003.txt",
+        "KR4b0019_004.txt",
+        "KR4b0019_005.txt",
+        "KR4b0019_006.txt",
+        "KR4b0019_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

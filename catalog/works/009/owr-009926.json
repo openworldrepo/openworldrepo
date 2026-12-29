@@ -1,0 +1,60 @@
+{
+  "id": "owr-009926",
+  "slug": "huang-xiufu-yi-zhou-ming-hua-lu",
+  "title": {
+    "canonical": "Yi zhou ming hua lu",
+    "lzh": "益州名畫錄",
+    "zh": "益州名画录"
+  },
+  "author": {
+    "canonical": "Huang Xiufu",
+    "lzh": "黃休復",
+    "zh": "黄休复"
+  },
+  "aliases": [
+    "Yizhou minghua lu",
+    "Yizhouminghualu"
+  ],
+  "author_dates": "active 1006",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0016",
+      "upstream_version": "8d4da61",
+      "upstream_url": "https://github.com/kanripo/KR3h0016/tree/8d4da615e31dea9e198be88a500c3d0244f710a2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0016/8d4da615e31dea9e198be88a500c3d0244f710a2",
+      "size_bytes": 57262,
+      "checksum_sha256": "ee2cdbe0928afc4cd38101e280c6f57fa9eb26ceefaeea1be81a5ef7b2c46986",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0016_000.txt",
+        "KR3h0016_001.txt",
+        "KR3h0016_002.txt",
+        "KR3h0016_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

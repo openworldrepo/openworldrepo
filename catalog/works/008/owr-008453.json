@@ -1,0 +1,61 @@
+{
+  "id": "owr-008453",
+  "slug": "chen-shiyuan-yi-xiang-gou-jie",
+  "title": {
+    "canonical": "Yi xiang gou jie",
+    "lzh": "易象鈎解",
+    "zh": "易象钩解"
+  },
+  "author": {
+    "canonical": "Chen Shiyuan",
+    "lzh": "陳士元",
+    "zh": "陈士元"
+  },
+  "aliases": [
+    "Yixiang gou jie",
+    "Yixianggoujie"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0099",
+      "upstream_version": "faf1d18",
+      "upstream_url": "https://github.com/kanripo/KR1a0099/tree/faf1d184734140edbdec5f39a9aed1ef1fbd1ed5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0099",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0099/faf1d184734140edbdec5f39a9aed1ef1fbd1ed5",
+      "size_bytes": 142785,
+      "checksum_sha256": "d174d6ef5c6e2db4e5de2fffbe643ac662591007d259de1bd8a824b87032d332",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0099_000.txt",
+        "KR1a0099_001.txt",
+        "KR1a0099_002.txt",
+        "KR1a0099_003.txt",
+        "KR1a0099_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

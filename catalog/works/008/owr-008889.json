@@ -1,0 +1,61 @@
+{
+  "id": "owr-008889",
+  "slug": "jiang-yong-qun-jing-bu-yi",
+  "title": {
+    "canonical": "Qun jing bu yi",
+    "lzh": "羣經補義",
+    "zh": "群经补义"
+  },
+  "author": {
+    "canonical": "Jiang Yong",
+    "lzh": "江永"
+  },
+  "aliases": [
+    "Qunjing buyi",
+    "Qunjingbuyi"
+  ],
+  "author_dates": "1681-1762",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0028",
+      "upstream_version": "a582606",
+      "upstream_url": "https://github.com/kanripo/KR1g0028/tree/a5826061da1ec4878be5489118eaf7122b1882ed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0028",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0028/a5826061da1ec4878be5489118eaf7122b1882ed",
+      "size_bytes": 120163,
+      "checksum_sha256": "961e097b08c4532f91cef5b0fde1cc4d461df96d8d3dc6a28f0a4cec2614d3b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0028_000.txt",
+        "KR1g0028_001.txt",
+        "KR1g0028_002.txt",
+        "KR1g0028_003.txt",
+        "KR1g0028_004.txt",
+        "KR1g0028_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

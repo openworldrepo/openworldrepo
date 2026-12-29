@@ -1,0 +1,62 @@
+{
+  "id": "owr-011301",
+  "slug": "zhang-yongming-zhang-zhuang-xi-wen-ji",
+  "title": {
+    "canonical": "Zhang zhuang xi wen ji",
+    "lzh": "張莊僖文集",
+    "zh": "张庄僖文集"
+  },
+  "author": {
+    "canonical": "Zhang Yongming",
+    "lzh": "張永明",
+    "zh": "张永明"
+  },
+  "aliases": [
+    "Zhangzhuang xi wenji",
+    "Zhangzhuangxiwenji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0194",
+      "upstream_version": "6a51192",
+      "upstream_url": "https://github.com/kanripo/KR4e0194/tree/6a51192d43d5346e2f05a994e7013db7c84f8bc5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0194",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0194/6a51192d43d5346e2f05a994e7013db7c84f8bc5",
+      "size_bytes": 193832,
+      "checksum_sha256": "fa48c6bffefaa148d40a54f3491fbfa6a1ed805f9b0718b1a019f6ed24518d06",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0194_000.txt",
+        "KR4e0194_001.txt",
+        "KR4e0194_002.txt",
+        "KR4e0194_003.txt",
+        "KR4e0194_004.txt",
+        "KR4e0194_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

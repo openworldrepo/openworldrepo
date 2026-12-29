@@ -1,0 +1,58 @@
+{
+  "id": "owr-010372",
+  "slug": "ban-gu-han-wu-di-nei-zhuan",
+  "title": {
+    "canonical": "Han wu di nei zhuan",
+    "lzh": "漢武帝內傳",
+    "zh": "汉武帝内传"
+  },
+  "author": {
+    "canonical": "Ban Gu",
+    "lzh": "班固"
+  },
+  "aliases": [
+    "Hanwudi neizhuan",
+    "Hanwudineizhuan",
+    "漢武故事"
+  ],
+  "author_dates": "32-92",
+  "author_century": 1,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0096",
+      "upstream_version": "3ed7cc7",
+      "upstream_url": "https://github.com/kanripo/KR3l0096/tree/3ed7cc76151cd0dbf8fc1a1795734bcdce65d2bd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0096",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0096/3ed7cc76151cd0dbf8fc1a1795734bcdce65d2bd",
+      "size_bytes": 14057,
+      "checksum_sha256": "e458a8420237a0a422e29d049238e69d5fcea57f9c0328c1cd8f1a246ba3298c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0096_000.txt",
+        "KR3l0096_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

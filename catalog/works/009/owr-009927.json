@@ -1,0 +1,64 @@
+{
+  "id": "owr-009927",
+  "slug": "guo-ruoxu-tu-hua-jian-wen-zhi",
+  "title": {
+    "canonical": "Tu hua jian wen zhi",
+    "lzh": "圖畫見聞誌",
+    "zh": "图画见闻志"
+  },
+  "author": {
+    "canonical": "Guo Ruoxu",
+    "lzh": "郭若虛",
+    "zh": "郭若虚"
+  },
+  "aliases": [
+    "Tuhua jianwen zhi",
+    "Tuhuajianwenzhi"
+  ],
+  "author_dates": "active 1070-1075",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0017",
+      "upstream_version": "e81d7c2",
+      "upstream_url": "https://github.com/kanripo/KR3h0017/tree/e81d7c20dc667dea9f6fab616e6e2437de0bc3ef",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0017/e81d7c20dc667dea9f6fab616e6e2437de0bc3ef",
+      "size_bytes": 119923,
+      "checksum_sha256": "9fa50a33186d002550e829ba97764109b937de6288a1f91d33e7105a0356a375",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0017_000.txt",
+        "KR3h0017_001.txt",
+        "KR3h0017_002.txt",
+        "KR3h0017_003.txt",
+        "KR3h0017_004.txt",
+        "KR3h0017_005.txt",
+        "KR3h0017_006.txt",
+        "KR3h0017_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

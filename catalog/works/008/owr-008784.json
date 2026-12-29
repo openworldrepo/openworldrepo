@@ -1,0 +1,69 @@
+{
+  "id": "owr-008784",
+  "slug": "chen-shen-du-chun-qiu-bian",
+  "title": {
+    "canonical": "Du chun qiu bian",
+    "lzh": "讀春秋編",
+    "zh": "读春秋编"
+  },
+  "author": {
+    "canonical": "Chen Shen",
+    "lzh": "陳深",
+    "zh": "陈深"
+  },
+  "aliases": [
+    "Du chunqiu bian",
+    "Duchunqiubian"
+  ],
+  "author_dates": "active 1279-1328",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0055",
+      "upstream_version": "cf4d1ec",
+      "upstream_url": "https://github.com/kanripo/KR1e0055/tree/cf4d1ec06b7cf3785522076f8857e92a47b98622",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0055/cf4d1ec06b7cf3785522076f8857e92a47b98622",
+      "size_bytes": 562800,
+      "checksum_sha256": "47910d102e78d9774894edb6877f451922d6ac2234b5cfbbfb57e23c95379f70",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0055_000.txt",
+        "KR1e0055_001.txt",
+        "KR1e0055_002.txt",
+        "KR1e0055_003.txt",
+        "KR1e0055_004.txt",
+        "KR1e0055_005.txt",
+        "KR1e0055_006.txt",
+        "KR1e0055_007.txt",
+        "KR1e0055_008.txt",
+        "KR1e0055_009.txt",
+        "KR1e0055_010.txt",
+        "KR1e0055_011.txt",
+        "KR1e0055_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

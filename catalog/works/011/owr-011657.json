@@ -1,0 +1,57 @@
+{
+  "id": "owr-011657",
+  "slug": "mao-pang-dong-tang-ci",
+  "title": {
+    "canonical": "Dong tang ci",
+    "lzh": "東堂詞",
+    "zh": "东堂词"
+  },
+  "author": {
+    "canonical": "Mao Pang",
+    "lzh": "毛滂"
+  },
+  "aliases": [
+    "Dongtang ci",
+    "Dongtangci"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0014",
+      "upstream_version": "7089038",
+      "upstream_url": "https://github.com/kanripo/KR4j0014/tree/708903826e6fa6eeddfff09099bf9a97464a432a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0014/708903826e6fa6eeddfff09099bf9a97464a432a",
+      "size_bytes": 50205,
+      "checksum_sha256": "28c1a6f8dc162c75c4ec30281f64a1f81bc06f48584f0a6f2e1770dc38018766",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0014_000.txt",
+        "KR4j0014_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

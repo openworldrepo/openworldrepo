@@ -1,0 +1,76 @@
+{
+  "id": "owr-008533",
+  "slug": "shi-hao-shang-shu-jiang-yi",
+  "title": {
+    "canonical": "Shang shu jiang yi",
+    "lzh": "尚書講義",
+    "zh": "尚书讲义"
+  },
+  "author": {
+    "canonical": "Shi Hao",
+    "lzh": "史浩"
+  },
+  "aliases": [
+    "Shangshu jiangyi",
+    "Shangshujiangyi"
+  ],
+  "author_dates": "1106-1194",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0010",
+      "upstream_version": "18db4a9",
+      "upstream_url": "https://github.com/kanripo/KR1b0010/tree/18db4a95f063c80b9a58c7748851fce7575b19ff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0010/18db4a95f063c80b9a58c7748851fce7575b19ff",
+      "size_bytes": 463054,
+      "checksum_sha256": "98372fa2ccb886ecaa2dc9f4841d22e77b54604e7030d4c561c07fa12846fc0c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0010_000.txt",
+        "KR1b0010_001.txt",
+        "KR1b0010_002.txt",
+        "KR1b0010_003.txt",
+        "KR1b0010_004.txt",
+        "KR1b0010_005.txt",
+        "KR1b0010_006.txt",
+        "KR1b0010_007.txt",
+        "KR1b0010_008.txt",
+        "KR1b0010_009.txt",
+        "KR1b0010_010.txt",
+        "KR1b0010_011.txt",
+        "KR1b0010_012.txt",
+        "KR1b0010_013.txt",
+        "KR1b0010_014.txt",
+        "KR1b0010_015.txt",
+        "KR1b0010_016.txt",
+        "KR1b0010_017.txt",
+        "KR1b0010_018.txt",
+        "KR1b0010_019.txt",
+        "KR1b0010_020.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-008511",
+  "slug": "hui-dong-yi-li",
+  "title": {
+    "canonical": "Yi li",
+    "lzh": "易例"
+  },
+  "author": {
+    "canonical": "Hui Dong",
+    "lzh": "惠棟",
+    "zh": "惠栋"
+  },
+  "aliases": [
+    "Yili"
+  ],
+  "author_dates": "1697-1758",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0157",
+      "upstream_version": "0e9cc42",
+      "upstream_url": "https://github.com/kanripo/KR1a0157/tree/0e9cc42e9a299a962f4d82d71a525c7e4831012e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0157",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0157/0e9cc42e9a299a962f4d82d71a525c7e4831012e",
+      "size_bytes": 97153,
+      "checksum_sha256": "38772721ddb640b9701c91d1742f82d1d6d1b419b5ab7fe0be37b4ea819b3908",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0157_000.txt",
+        "KR1a0157_001.txt",
+        "KR1a0157_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

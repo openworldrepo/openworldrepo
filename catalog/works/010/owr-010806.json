@@ -1,0 +1,63 @@
+{
+  "id": "owr-010806",
+  "slug": "zhou-nan-shan-fang-ji",
+  "title": {
+    "canonical": "Shan fang ji",
+    "lzh": "山房集"
+  },
+  "author": {
+    "canonical": "Zhou Nan",
+    "lzh": "周南"
+  },
+  "aliases": [
+    "Shanfang ji",
+    "Shanfangji"
+  ],
+  "author_dates": "1159-1213",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0287",
+      "upstream_version": "d09dc4f",
+      "upstream_url": "https://github.com/kanripo/KR4d0287/tree/d09dc4fae6bb5adcd900730a59bb86c0d01eb0f9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0287",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0287/d09dc4fae6bb5adcd900730a59bb86c0d01eb0f9",
+      "size_bytes": 262529,
+      "checksum_sha256": "e558c2b76ce641f21d4d34a2229e3faeabf692459580805ccdb47ed7deaa190d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0287_000.txt",
+        "KR4d0287_001.txt",
+        "KR4d0287_002.txt",
+        "KR4d0287_003.txt",
+        "KR4d0287_004.txt",
+        "KR4d0287_005.txt",
+        "KR4d0287_006.txt",
+        "KR4d0287_007.txt",
+        "KR4d0287_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

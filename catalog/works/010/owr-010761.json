@@ -1,0 +1,65 @@
+{
+  "id": "owr-010761",
+  "slug": "chen-zao-le-xuan-ji",
+  "title": {
+    "canonical": "Le xuan ji",
+    "lzh": "樂軒集",
+    "zh": "乐轩集"
+  },
+  "author": {
+    "canonical": "Chen Zao (陳藻)",
+    "lzh": "陳藻",
+    "zh": "陈藻"
+  },
+  "aliases": [
+    "Lexuan ji",
+    "Lexuanji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0240",
+      "upstream_version": "98e6ecb",
+      "upstream_url": "https://github.com/kanripo/KR4d0240/tree/98e6ecb0555ecb26e51d38c9d7c8cb7937ea8454",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0240",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0240/98e6ecb0555ecb26e51d38c9d7c8cb7937ea8454",
+      "size_bytes": 164508,
+      "checksum_sha256": "4f354f03624949bce5d5857140b38adbebd3c009bdd2ee7f6efbef9fa715b9f8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0240_000.txt",
+        "KR4d0240_001.txt",
+        "KR4d0240_002.txt",
+        "KR4d0240_003.txt",
+        "KR4d0240_004.txt",
+        "KR4d0240_005.txt",
+        "KR4d0240_006.txt",
+        "KR4d0240_007.txt",
+        "KR4d0240_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

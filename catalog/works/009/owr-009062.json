@@ -1,0 +1,60 @@
+{
+  "id": "owr-009062",
+  "slug": "wu-zhen-wu-dai-shi-zuan-wu",
+  "title": {
+    "canonical": "Wu dai shi zuan wu",
+    "lzh": "五代史纂誤",
+    "zh": "五代史纂误"
+  },
+  "author": {
+    "canonical": "Wu Zhen (吳縝)",
+    "lzh": "吳縝",
+    "zh": "吴缜"
+  },
+  "aliases": [
+    "Wudaishi zuanwu",
+    "Wudaishizuanwu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2a0031",
+      "upstream_version": "854ddfc",
+      "upstream_url": "https://github.com/kanripo/KR2a0031/tree/854ddfc448d0dbf817c89070eac35f129929216d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2a/KR2a0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2a0031/854ddfc448d0dbf817c89070eac35f129929216d",
+      "size_bytes": 62933,
+      "checksum_sha256": "95c73b5d7d407e911aeb88c404deeddeaa181550487104386b6ee5974ff825a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2a0031_000.txt",
+        "KR2a0031_001.txt",
+        "KR2a0031_002.txt",
+        "KR2a0031_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

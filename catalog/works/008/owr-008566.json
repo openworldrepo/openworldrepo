@@ -1,0 +1,61 @@
+{
+  "id": "owr-008566",
+  "slug": "chen-di-shang-shu-shu-yan",
+  "title": {
+    "canonical": "Shang shu shu yan",
+    "lzh": "尚書疏衍",
+    "zh": "尚书疏衍"
+  },
+  "author": {
+    "canonical": "Chen Di (陳第)",
+    "lzh": "陳第",
+    "zh": "陈第"
+  },
+  "aliases": [
+    "Shangshu shuyan",
+    "Shangshushuyan"
+  ],
+  "author_dates": "1541-1617",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0043",
+      "upstream_version": "741c642",
+      "upstream_url": "https://github.com/kanripo/KR1b0043/tree/741c642a8161f286a72d128e9ed81d9f9b0cb4be",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0043/741c642a8161f286a72d128e9ed81d9f9b0cb4be",
+      "size_bytes": 142676,
+      "checksum_sha256": "0c006eb907f167dcf44d3f1aadc4db09ef6253fefdb8122d52b79522e300ce1a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0043_000.txt",
+        "KR1b0043_001.txt",
+        "KR1b0043_002.txt",
+        "KR1b0043_003.txt",
+        "KR1b0043_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

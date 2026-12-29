@@ -1,0 +1,62 @@
+{
+  "id": "owr-011088",
+  "slug": "anonymous-ni-yun-lin-xian-sheng-shi-ji",
+  "title": {
+    "canonical": "Ni yun lin xian sheng shi ji",
+    "lzh": "倪雲林先生詩集",
+    "zh": "倪云林先生诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Niyunlin xiansheng shiji",
+    "Niyunlinxianshengshiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0575",
+      "upstream_version": "f4b6062",
+      "upstream_url": "https://github.com/kanripo/KR4d0575/tree/f4b6062d0cd2a2b48063224f12f7bf23c074e097",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0575",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0575/f4b6062d0cd2a2b48063224f12f7bf23c074e097",
+      "size_bytes": 178392,
+      "checksum_sha256": "4d5b0b17dd730ce7f9250abdc061f9d7ec3604ec0ea7a31bfb221b583f5e7e0c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0575_000.txt",
+        "KR4d0575_001.txt",
+        "KR4d0575_002.txt",
+        "KR4d0575_003.txt",
+        "KR4d0575_004.txt",
+        "KR4d0575_005.txt",
+        "KR4d0575_006.txt",
+        "KR4d0575_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

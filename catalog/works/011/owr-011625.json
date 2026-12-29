@@ -1,0 +1,60 @@
+{
+  "id": "owr-011625",
+  "slug": "fan-xiwen-dui-chuang-ye-yu",
+  "title": {
+    "canonical": "Dui chuang ye yu",
+    "lzh": "對床夜語",
+    "zh": "对床夜语"
+  },
+  "author": {
+    "canonical": "Fan Xiwen",
+    "lzh": "范晞文"
+  },
+  "aliases": [
+    "Duichuangyeyu"
+  ],
+  "author_dates": "active 1266",
+  "author_century": 13,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0044",
+      "upstream_version": "4e73361",
+      "upstream_url": "https://github.com/kanripo/KR4i0044/tree/4e73361f9127e769a9dc9ef7b53539642c1f3716",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0044/4e73361f9127e769a9dc9ef7b53539642c1f3716",
+      "size_bytes": 64926,
+      "checksum_sha256": "4b18329f41b88424f56f1bd0c0ef366ae490b38bc58f6bd4c7515b62aecd111f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0044_000.txt",
+        "KR4i0044_001.txt",
+        "KR4i0044_002.txt",
+        "KR4i0044_003.txt",
+        "KR4i0044_004.txt",
+        "KR4i0044_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

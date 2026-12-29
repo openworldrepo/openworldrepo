@@ -1,0 +1,64 @@
+{
+  "id": "owr-010413",
+  "slug": "ji-kang-ji-zhong-san-ji",
+  "title": {
+    "canonical": "Ji zhong san ji",
+    "lzh": "嵇中散集"
+  },
+  "author": {
+    "canonical": "Ji Kang",
+    "lzh": "嵇康"
+  },
+  "aliases": [
+    "Jizhongsanji"
+  ],
+  "author_dates": "223-262",
+  "author_century": 3,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0005",
+      "upstream_version": "36516a6",
+      "upstream_url": "https://github.com/kanripo/KR4b0005/tree/36516a66cbff27a2e0d47171cccc36cc9b77f522",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0005/36516a66cbff27a2e0d47171cccc36cc9b77f522",
+      "size_bytes": 122090,
+      "checksum_sha256": "cee01fc35af5da780783617f6459d5a3a19a40c430235a325478fd4812b5f067",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0005_000.txt",
+        "KR4b0005_001.txt",
+        "KR4b0005_002.txt",
+        "KR4b0005_003.txt",
+        "KR4b0005_004.txt",
+        "KR4b0005_005.txt",
+        "KR4b0005_006.txt",
+        "KR4b0005_007.txt",
+        "KR4b0005_008.txt",
+        "KR4b0005_009.txt",
+        "KR4b0005_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-009889",
+  "slug": "jing-fang-jing-shi-yi-zhuan",
+  "title": {
+    "canonical": "Jing shi yi zhuan",
+    "lzh": "京氏易傳",
+    "zh": "京氏易传"
+  },
+  "author": {
+    "canonical": "Jing Fang",
+    "lzh": "京房"
+  },
+  "aliases": [
+    "Jingshi yizhuan",
+    "Jingshiyizhuan"
+  ],
+  "author_dates": "77-37 BCE",
+  "author_century": -1,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0030",
+      "upstream_version": "42da545",
+      "upstream_url": "https://github.com/kanripo/KR3g0030/tree/42da545025dbfb453cc7503a5e9793d3a3a09377",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0030/42da545025dbfb453cc7503a5e9793d3a3a09377",
+      "size_bytes": 73039,
+      "checksum_sha256": "9a126c65d3e963e8b93c77ade4a65103b615864f7a90f8b78d4dd1f5abc0977c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0030_000.txt",
+        "KR3g0030_001.txt",
+        "KR3g0030_002.txt",
+        "KR3g0030_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

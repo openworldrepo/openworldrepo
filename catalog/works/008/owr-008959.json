@@ -1,0 +1,62 @@
+{
+  "id": "owr-008959",
+  "slug": "xiong-penglai-se-pu",
+  "title": {
+    "canonical": "Se pu",
+    "lzh": "瑟譜",
+    "zh": "瑟谱"
+  },
+  "author": {
+    "canonical": "Xiong Penglai",
+    "lzh": "熊朋來",
+    "zh": "熊朋来"
+  },
+  "aliases": [
+    "Sepu"
+  ],
+  "author_dates": "1246-1323",
+  "author_century": 13,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0004",
+      "upstream_version": "5ac89a2",
+      "upstream_url": "https://github.com/kanripo/KR1i0004/tree/5ac89a2ac4f389901bb3500b8320ad0e31185ffc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0004/5ac89a2ac4f389901bb3500b8320ad0e31185ffc",
+      "size_bytes": 90571,
+      "checksum_sha256": "0c57f427dd672c580b48828b18e7737c2d30f6ab663184ac539d8c75d13d2330",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0004_000.txt",
+        "KR1i0004_001.txt",
+        "KR1i0004_002.txt",
+        "KR1i0004_003.txt",
+        "KR1i0004_004.txt",
+        "KR1i0004_005.txt",
+        "KR1i0004_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

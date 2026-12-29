@@ -1,0 +1,58 @@
+{
+  "id": "owr-009815",
+  "slug": "xu-dachun-yi-xue-yuan-liu-lun",
+  "title": {
+    "canonical": "Yi xue yuan liu lun",
+    "lzh": "醫學源流論",
+    "zh": "医学源流论"
+  },
+  "author": {
+    "canonical": "Xu Dachun",
+    "lzh": "徐大椿"
+  },
+  "aliases": [
+    "Yixue yuanliu lun",
+    "Yixueyuanliulun"
+  ],
+  "author_dates": "1693-1771",
+  "author_century": 18,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0100",
+      "upstream_version": "43bc8ef",
+      "upstream_url": "https://github.com/kanripo/KR3e0100/tree/43bc8efff322211ffc143a9095061648516625e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0100",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0100/43bc8efff322211ffc143a9095061648516625e4",
+      "size_bytes": 136498,
+      "checksum_sha256": "48899eccd10228ae555b96b5fc3d6150b2843d169ad2bd53452fbdf12d200f70",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0100_000.txt",
+        "KR3e0100_001.txt",
+        "KR3e0100_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

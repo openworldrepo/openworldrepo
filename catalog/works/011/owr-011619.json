@@ -1,0 +1,58 @@
+{
+  "id": "owr-011619",
+  "slug": "zhao-yuyan-yu-shu-tang-shi-hua",
+  "title": {
+    "canonical": "Yu shu tang shi hua",
+    "lzh": "娛書堂詩話",
+    "zh": "娱书堂诗话"
+  },
+  "author": {
+    "canonical": "Zhao Yuyan",
+    "lzh": "趙與虤",
+    "zh": "赵与虤"
+  },
+  "aliases": [
+    "Yushutang shihua",
+    "Yushutangshihua"
+  ],
+  "author_dates": "active 1231",
+  "author_century": 13,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0038",
+      "upstream_version": "5e85de6",
+      "upstream_url": "https://github.com/kanripo/KR4i0038/tree/5e85de6de69b5103ed69237526c2190487318e13",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0038/5e85de6de69b5103ed69237526c2190487318e13",
+      "size_bytes": 43919,
+      "checksum_sha256": "b37ab53c6592fe53d4275391799618b217f7632f86d0422fd9c9e0692a7feb79",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0038_000.txt",
+        "KR4i0038_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

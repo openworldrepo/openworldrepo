@@ -1,0 +1,60 @@
+{
+  "id": "owr-011424",
+  "slug": "fang-hui-wen-xuan-yan-bao-xie-shi-ping",
+  "title": {
+    "canonical": "Wen xuan yan bao xie shi ping",
+    "lzh": "文選顏鮑謝詩評",
+    "zh": "文选颜鲍谢诗评"
+  },
+  "author": {
+    "canonical": "Fang Hui",
+    "lzh": "方回"
+  },
+  "aliases": [
+    "Wenxuan yanbaoxie shiping",
+    "Wenxuanyanbaoxieshiping"
+  ],
+  "author_dates": "born 1227",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0004",
+      "upstream_version": "d874538",
+      "upstream_url": "https://github.com/kanripo/KR4h0004/tree/d8745380c3dbfcd4374939b89e456978bf9f263a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0004/d8745380c3dbfcd4374939b89e456978bf9f263a",
+      "size_bytes": 105438,
+      "checksum_sha256": "c00fc7440357c4cf8feddbf0fc9764ff1d02ff5d28c43fbf0bd4a183262bce6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0004_000.txt",
+        "KR4h0004_001.txt",
+        "KR4h0004_002.txt",
+        "KR4h0004_003.txt",
+        "KR4h0004_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

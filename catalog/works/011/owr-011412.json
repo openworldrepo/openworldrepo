@@ -1,0 +1,58 @@
+{
+  "id": "owr-011412",
+  "slug": "anonymous-shu-xue-nei-pian",
+  "title": {
+    "canonical": "Shu xue nei pian",
+    "lzh": "述學內篇",
+    "zh": "述学内篇"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Shuxue neipian",
+    "Shuxueneipian"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0060",
+      "upstream_version": "021dc05",
+      "upstream_url": "https://github.com/kanripo/KR4f0060/tree/021dc053bd1ccc0e398e12c8f94626bbec889a64",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0060/021dc053bd1ccc0e398e12c8f94626bbec889a64",
+      "size_bytes": 244626,
+      "checksum_sha256": "bdfbc9337692846ee9ce029ee2ceef77ee6d90f7a8c9941db7f932f67b7ba12a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0060_000.txt",
+        "KR4f0060_001.txt",
+        "KR4f0060_002.txt",
+        "KR4f0060_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

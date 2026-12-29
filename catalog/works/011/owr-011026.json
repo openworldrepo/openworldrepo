@@ -1,0 +1,61 @@
+{
+  "id": "owr-011026",
+  "slug": "cheng-duanxue-ji-zhai-ji",
+  "title": {
+    "canonical": "Ji zhai ji",
+    "lzh": "積齋集",
+    "zh": "积斋集"
+  },
+  "author": {
+    "canonical": "Cheng Duanxue",
+    "lzh": "程端學",
+    "zh": "程端学"
+  },
+  "aliases": [
+    "Jizhaiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0511",
+      "upstream_version": "1e18b39",
+      "upstream_url": "https://github.com/kanripo/KR4d0511/tree/1e18b39d2f67d4c54d61b26510652053bb09c5c3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0511",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0511/1e18b39d2f67d4c54d61b26510652053bb09c5c3",
+      "size_bytes": 109371,
+      "checksum_sha256": "584440112dfe3451d147fa9f406e4ab807d437206dde4f22fdcab372e09661c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0511_000.txt",
+        "KR4d0511_001.txt",
+        "KR4d0511_002.txt",
+        "KR4d0511_003.txt",
+        "KR4d0511_004.txt",
+        "KR4d0511_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

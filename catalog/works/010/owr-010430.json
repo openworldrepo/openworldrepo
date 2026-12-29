@@ -1,0 +1,67 @@
+{
+  "id": "owr-010430",
+  "slug": "yang-jiong-ying-chuan-ji",
+  "title": {
+    "canonical": "Ying chuan ji",
+    "lzh": "盈川集"
+  },
+  "author": {
+    "canonical": "Yang Jiong",
+    "lzh": "楊炯",
+    "zh": "杨炯"
+  },
+  "aliases": [
+    "Yingchuanji",
+    "楊盈川集"
+  ],
+  "author_dates": "died 692",
+  "author_century": 7,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0004",
+      "upstream_version": "1cc13f7",
+      "upstream_url": "https://github.com/kanripo/KR4c0004/tree/1cc13f76a09c1dc4ac19a7eb6d78bbc0e3cfd181",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0004/1cc13f76a09c1dc4ac19a7eb6d78bbc0e3cfd181",
+      "size_bytes": 206531,
+      "checksum_sha256": "f63a952e78e5bb6300a6756f4ca0f128553475b6cedbfa3445f29ccf235b6fc6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0004_000.txt",
+        "KR4c0004_001.txt",
+        "KR4c0004_002.txt",
+        "KR4c0004_003.txt",
+        "KR4c0004_004.txt",
+        "KR4c0004_005.txt",
+        "KR4c0004_006.txt",
+        "KR4c0004_007.txt",
+        "KR4c0004_008.txt",
+        "KR4c0004_009.txt",
+        "KR4c0004_010.txt",
+        "KR4c0004_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

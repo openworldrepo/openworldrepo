@@ -1,0 +1,64 @@
+{
+  "id": "owr-008503",
+  "slug": "yan-sisheng-yi-yi-shuo",
+  "title": {
+    "canonical": "Yi yi shuo",
+    "lzh": "易翼說",
+    "zh": "易翼说"
+  },
+  "author": {
+    "canonical": "Yan Sisheng",
+    "lzh": "晏斯盛"
+  },
+  "aliases": [
+    "Yiyi shuo",
+    "Yiyishuo"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0149",
+      "upstream_version": "12d3f6b",
+      "upstream_url": "https://github.com/kanripo/KR1a0149/tree/12d3f6b87f340efbccfc694146ad76a20bb66d7a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0149",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0149/12d3f6b87f340efbccfc694146ad76a20bb66d7a",
+      "size_bytes": 390144,
+      "checksum_sha256": "fe21747387c8505dcc0a7a8f90e8ba406af0acd147125f0609285ff2206317f9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0149_000.txt",
+        "KR1a0149_001.txt",
+        "KR1a0149_002.txt",
+        "KR1a0149_003.txt",
+        "KR1a0149_004.txt",
+        "KR1a0149_005.txt",
+        "KR1a0149_006.txt",
+        "KR1a0149_007.txt",
+        "KR1a0149_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

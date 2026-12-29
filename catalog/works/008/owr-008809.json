@@ -1,0 +1,56 @@
+{
+  "id": "owr-008809",
+  "slug": "gao-gong-chun-qiu-zheng-zhi",
+  "title": {
+    "canonical": "Chun qiu zheng zhi",
+    "lzh": "春秋正旨"
+  },
+  "author": {
+    "canonical": "Gao Gong",
+    "lzh": "高拱"
+  },
+  "aliases": [
+    "Chunqiu zhengzhi",
+    "Chunqiuzhengzhi"
+  ],
+  "author_dates": "1512-1578",
+  "author_century": 16,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0080",
+      "upstream_version": "e76ffa8",
+      "upstream_url": "https://github.com/kanripo/KR1e0080/tree/e76ffa8335cffb3b1458d7832a7e0c4eea9e7554",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0080",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0080/e76ffa8335cffb3b1458d7832a7e0c4eea9e7554",
+      "size_bytes": 21549,
+      "checksum_sha256": "093880a53883cdfa4861f7ecdfd75af0573c1a19365ae0372c79a13f9a4e72aa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0080_000.txt",
+        "KR1e0080_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

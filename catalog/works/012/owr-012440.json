@@ -1,0 +1,61 @@
+{
+  "id": "owr-012440",
+  "slug": "deng-qi-dao-de-zhen-jing-san-jie",
+  "title": {
+    "canonical": "Dao de zhen jing san jie",
+    "lzh": "道德真經三解",
+    "zh": "道德真经三解"
+  },
+  "author": {
+    "canonical": "Deng Qi",
+    "lzh": "鄧錡",
+    "zh": "邓锜"
+  },
+  "aliases": [
+    "Daode zhenjing sanjie",
+    "Daodezhenjingsanjie"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0070",
+      "upstream_version": "b7ec1fc",
+      "upstream_url": "https://github.com/kanripo/KR5c0070/tree/b7ec1fcb065a7fc664308e85a9f906583a2c21f4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0070",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0070/b7ec1fcb065a7fc664308e85a9f906583a2c21f4",
+      "size_bytes": 166845,
+      "checksum_sha256": "4e3d4fbeaa7bd5d563987bca2c481d0a061a16b2678b3251a2e72393c4ad98aa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0070_000.txt",
+        "KR5c0070_001.txt",
+        "KR5c0070_002.txt",
+        "KR5c0070_003.txt",
+        "KR5c0070_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

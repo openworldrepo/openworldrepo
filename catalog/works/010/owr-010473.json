@@ -1,0 +1,66 @@
+{
+  "id": "owr-010473",
+  "slug": "zhang-ji-zhang-si-ye-ji",
+  "title": {
+    "canonical": "Zhang si ye ji",
+    "lzh": "張司業集",
+    "zh": "张司业集"
+  },
+  "author": {
+    "canonical": "Zhang Ji (張籍)",
+    "lzh": "張籍",
+    "zh": "张籍"
+  },
+  "aliases": [
+    "Zhang siye ji",
+    "Zhangsiyeji",
+    "唐張司業詩集"
+  ],
+  "author_dates": "ca. 765-830",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0053",
+      "upstream_version": "2bcf5f8",
+      "upstream_url": "https://github.com/kanripo/KR4c0053/tree/2bcf5f830a853da21d9bfccb8b30bde3862b33c0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0053/2bcf5f830a853da21d9bfccb8b30bde3862b33c0",
+      "size_bytes": 109974,
+      "checksum_sha256": "c919e16a914592f085783f0138dfdff9a8c654ed0857cef0af7332076f50c5f5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0053_000.txt",
+        "KR4c0053_001.txt",
+        "KR4c0053_002.txt",
+        "KR4c0053_003.txt",
+        "KR4c0053_004.txt",
+        "KR4c0053_005.txt",
+        "KR4c0053_006.txt",
+        "KR4c0053_007.txt",
+        "KR4c0053_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

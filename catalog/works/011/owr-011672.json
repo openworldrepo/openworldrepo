@@ -1,0 +1,57 @@
+{
+  "id": "owr-011672",
+  "slug": "zhang-yuangan-lu-chuan-ci",
+  "title": {
+    "canonical": "Lu chuan ci",
+    "lzh": "蘆川詞",
+    "zh": "芦川词"
+  },
+  "author": {
+    "canonical": "Zhang Yuangan",
+    "lzh": "張元幹",
+    "zh": "张元干"
+  },
+  "aliases": [
+    "Luchuanci"
+  ],
+  "author_dates": "1067-1143",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0029",
+      "upstream_version": "0742d00",
+      "upstream_url": "https://github.com/kanripo/KR4j0029/tree/0742d0014828cb221cf6ce41fccc58a0d93b0702",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0029/0742d0014828cb221cf6ce41fccc58a0d93b0702",
+      "size_bytes": 51451,
+      "checksum_sha256": "71ed3172e54bb836db826c81e307f7c35eb8c14ddd1f642f72b2efb215368b56",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0029_000.txt",
+        "KR4j0029_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

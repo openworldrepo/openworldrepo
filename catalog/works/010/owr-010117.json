@@ -1,0 +1,57 @@
+{
+  "id": "owr-010117",
+  "slug": "wang-dechen-zhu-shi",
+  "title": {
+    "canonical": "Zhu shi",
+    "lzh": "麈史"
+  },
+  "author": {
+    "canonical": "Wang Dechen",
+    "lzh": "王得臣"
+  },
+  "aliases": [
+    "Zhushi"
+  ],
+  "author_dates": "born 1036",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0090",
+      "upstream_version": "8c314a6",
+      "upstream_url": "https://github.com/kanripo/KR3j0090/tree/8c314a6e735cc40df5bea11b44174fdfa3d2801e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0090",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0090/8c314a6e735cc40df5bea11b44174fdfa3d2801e",
+      "size_bytes": 108537,
+      "checksum_sha256": "8206395e18b97a92288cd2787ae9e24d82657d7c25493297dc5436d2655486bb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0090_000.txt",
+        "KR3j0090_001.txt",
+        "KR3j0090_002.txt",
+        "KR3j0090_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

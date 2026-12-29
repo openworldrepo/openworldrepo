@@ -1,0 +1,63 @@
+{
+  "id": "owr-008760",
+  "slug": "zhang-daheng-chun-qiu-tong-xun",
+  "title": {
+    "canonical": "Chun qiu tong xun",
+    "lzh": "春秋通訓",
+    "zh": "春秋通训"
+  },
+  "author": {
+    "canonical": "Zhang Daheng",
+    "lzh": "張大亨",
+    "zh": "张大亨"
+  },
+  "aliases": [
+    "Chunqiu tongxun",
+    "Chunqiutongxun"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0031",
+      "upstream_version": "5e33c24",
+      "upstream_url": "https://github.com/kanripo/KR1e0031/tree/5e33c24c81c5ae3ade5a893d00c34fe91942dbb9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0031/5e33c24c81c5ae3ade5a893d00c34fe91942dbb9",
+      "size_bytes": 206740,
+      "checksum_sha256": "222bacbb44cc84eb35ff42b58038f6371cfa3f853b5a03c8b205377880a2c88f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0031_000.txt",
+        "KR1e0031_001.txt",
+        "KR1e0031_002.txt",
+        "KR1e0031_003.txt",
+        "KR1e0031_004.txt",
+        "KR1e0031_005.txt",
+        "KR1e0031_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

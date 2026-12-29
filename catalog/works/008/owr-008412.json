@@ -1,0 +1,67 @@
+{
+  "id": "owr-008412",
+  "slug": "zhao-rumei-zhou-yi-ji-wen",
+  "title": {
+    "canonical": "Zhou yi ji wen",
+    "lzh": "周易輯聞",
+    "zh": "周易辑闻"
+  },
+  "author": {
+    "canonical": "Zhao Rumei",
+    "lzh": "趙汝楳",
+    "zh": "赵汝楳"
+  },
+  "aliases": [
+    "Zhouyi jiwen",
+    "Zhouyijiwen"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0058",
+      "upstream_version": "fc3b83b",
+      "upstream_url": "https://github.com/kanripo/KR1a0058/tree/fc3b83b209ce40754c473573116a2b9cb11b37be",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0058",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0058/fc3b83b209ce40754c473573116a2b9cb11b37be",
+      "size_bytes": 606434,
+      "checksum_sha256": "1ce236bc861efa5ab05032de33c8faba4abb54fb9e745dc118efd5d8af9e41e6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0058_000.txt",
+        "KR1a0058_001.txt",
+        "KR1a0058_002.txt",
+        "KR1a0058_003.txt",
+        "KR1a0058_004.txt",
+        "KR1a0058_005.txt",
+        "KR1a0058_006.txt",
+        "KR1a0058_007.txt",
+        "KR1a0058_008.txt",
+        "KR1a0058_009.txt",
+        "KR1a0058_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

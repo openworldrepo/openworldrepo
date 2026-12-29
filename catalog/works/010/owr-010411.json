@@ -1,0 +1,61 @@
+{
+  "id": "owr-010411",
+  "slug": "cai-yong-cai-zhong-lang-ji",
+  "title": {
+    "canonical": "Cai zhong lang ji",
+    "lzh": "蔡中郎集"
+  },
+  "author": {
+    "canonical": "Cai Yong",
+    "lzh": "蔡邕"
+  },
+  "aliases": [
+    "Caizhonglang ji",
+    "Caizhonglangji"
+  ],
+  "author_dates": "133-192",
+  "author_century": 2,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0002",
+      "upstream_version": "901056a",
+      "upstream_url": "https://github.com/kanripo/KR4b0002/tree/901056a5313796f6756803f705de88d32790b6f1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0002/901056a5313796f6756803f705de88d32790b6f1",
+      "size_bytes": 187367,
+      "checksum_sha256": "1b69b9a2207348f71b40599baa0fc3be325c6b168d4e24260ee4923debce9fcf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0002_000.txt",
+        "KR4b0002_001.txt",
+        "KR4b0002_002.txt",
+        "KR4b0002_003.txt",
+        "KR4b0002_004.txt",
+        "KR4b0002_005.txt",
+        "KR4b0002_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

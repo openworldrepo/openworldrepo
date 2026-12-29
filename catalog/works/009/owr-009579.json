@@ -1,0 +1,62 @@
+{
+  "id": "owr-009579",
+  "slug": "wang-yinglin-tong-jian-da-wen",
+  "title": {
+    "canonical": "Tong jian da wen",
+    "lzh": "通鑑答問",
+    "zh": "通鉴答问"
+  },
+  "author": {
+    "canonical": "Wang Yinglin",
+    "lzh": "王應麟",
+    "zh": "王应麟"
+  },
+  "aliases": [
+    "Tongjian dawen",
+    "Tongjiandawen"
+  ],
+  "author_dates": "1223-1296",
+  "author_century": 13,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0014",
+      "upstream_version": "cd32602",
+      "upstream_url": "https://github.com/kanripo/KR2o0014/tree/cd32602ccdea38ffdfe12e3278f53031c7ecf86a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0014/cd32602ccdea38ffdfe12e3278f53031c7ecf86a",
+      "size_bytes": 203460,
+      "checksum_sha256": "de4eec2386b1ce96098d39804acec5e897e8ed67dc68b1869217bd4573b49350",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0014_000.txt",
+        "KR2o0014_001.txt",
+        "KR2o0014_002.txt",
+        "KR2o0014_003.txt",
+        "KR2o0014_004.txt",
+        "KR2o0014_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

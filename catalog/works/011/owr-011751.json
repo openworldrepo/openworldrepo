@@ -1,0 +1,58 @@
+{
+  "id": "owr-011751",
+  "slug": "anonymous-yuan-shi-wu-lao-chi-shu-yu-pian-zhen-wen-tian-shu-jing",
+  "title": {
+    "canonical": "Yuan shi wu lao chi shu yu pian zhen wen tian shu jing",
+    "lzh": "元始五老赤書玉篇真文天書經",
+    "zh": "元始五老赤书玉篇真文天书经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yuanshi wulao chishuyupian zhenwen tianshu jing",
+    "Yuanshiwulaochishuyupianzhenwentianshujing"
+  ],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0022",
+      "upstream_version": "6eb1ef7",
+      "upstream_url": "https://github.com/kanripo/KR5a0022/tree/6eb1ef785a409799865f535a34bd7c1fb165c07c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0022/6eb1ef785a409799865f535a34bd7c1fb165c07c",
+      "size_bytes": 60562,
+      "checksum_sha256": "7fc49742e32ff6502a9793cda147f6dc72c085d8ce1e7d94ba524c27e7e5f9a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0022_000.txt",
+        "KR5a0022_001.txt",
+        "KR5a0022_002.txt",
+        "KR5a0022_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

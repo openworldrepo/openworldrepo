@@ -1,0 +1,61 @@
+{
+  "id": "owr-011058",
+  "slug": "cheng-tinggui-ju-zhu-xuan-shi-ji",
+  "title": {
+    "canonical": "Ju zhu xuan shi ji",
+    "lzh": "居竹軒詩集",
+    "zh": "居竹轩诗集"
+  },
+  "author": {
+    "canonical": "Cheng Tinggui",
+    "lzh": "成廷珪"
+  },
+  "aliases": [
+    "Juzhuxuan shiji",
+    "Juzhuxuanshiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0543",
+      "upstream_version": "7a8788c",
+      "upstream_url": "https://github.com/kanripo/KR4d0543/tree/7a8788cf2b3c6454a2cf26ecfed9b0a7f9f34961",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0543",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0543/7a8788cf2b3c6454a2cf26ecfed9b0a7f9f34961",
+      "size_bytes": 134160,
+      "checksum_sha256": "62beee5de0f7f6203fa9f1c91f4e02b4b412e32bb24497f7648aebf6cceb7663",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0543_000.txt",
+        "KR4d0543_001.txt",
+        "KR4d0543_002.txt",
+        "KR4d0543_003.txt",
+        "KR4d0543_004.txt",
+        "KR4d0543_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

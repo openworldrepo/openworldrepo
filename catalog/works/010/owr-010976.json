@@ -1,0 +1,62 @@
+{
+  "id": "owr-010976",
+  "slug": "xu-qian-bai-yun-ji",
+  "title": {
+    "canonical": "Bai yun ji",
+    "lzh": "白雲集",
+    "zh": "白云集"
+  },
+  "author": {
+    "canonical": "Xu Qian",
+    "lzh": "許謙",
+    "zh": "许谦"
+  },
+  "aliases": [
+    "Bai yunji",
+    "Baiyunji",
+    "許白雲先生文集"
+  ],
+  "author_dates": "1270-1337",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0460",
+      "upstream_version": "ca358b4",
+      "upstream_url": "https://github.com/kanripo/KR4d0460/tree/ca358b4cf12e4ef20601b52e8f9041c8a4a0e1f0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0460",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0460/ca358b4cf12e4ef20601b52e8f9041c8a4a0e1f0",
+      "size_bytes": 147320,
+      "checksum_sha256": "b63e6ac205e506b4e28f7dcff8f535ec348bc94e6217fc4037102eb02135890f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0460_000.txt",
+        "KR4d0460_001.txt",
+        "KR4d0460_002.txt",
+        "KR4d0460_003.txt",
+        "KR4d0460_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

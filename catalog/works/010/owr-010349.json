@@ -1,0 +1,59 @@
+{
+  "id": "owr-010349",
+  "slug": "chen-changfang-bu-li-ke-tan",
+  "title": {
+    "canonical": "Bu li ke tan",
+    "lzh": "步里客談",
+    "zh": "步里客谈"
+  },
+  "author": {
+    "canonical": "Chen Changfang",
+    "lzh": "陳長方",
+    "zh": "陈长方"
+  },
+  "aliases": [
+    "Buli ketan",
+    "Buliketan"
+  ],
+  "author_dates": "1108-1148",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0071",
+      "upstream_version": "e2f932b",
+      "upstream_url": "https://github.com/kanripo/KR3l0071/tree/e2f932bfae15443170fa3c0e58ca082ad871f720",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0071",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0071/e2f932bfae15443170fa3c0e58ca082ad871f720",
+      "size_bytes": 14407,
+      "checksum_sha256": "3aa0a5b46a28b8586b9067f169e8cc6a4ab73ef9f1ed7d660072e51cbc7a70e4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0071_000.txt",
+        "KR3l0071_001.txt",
+        "KR3l0071_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

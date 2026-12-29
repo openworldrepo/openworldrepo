@@ -1,0 +1,60 @@
+{
+  "id": "owr-011598",
+  "slug": "zhang-biaochen-shan-hu-gou-shi-hua",
+  "title": {
+    "canonical": "Shan hu gou shi hua",
+    "lzh": "珊瑚鉤詩話",
+    "zh": "珊瑚钩诗话"
+  },
+  "author": {
+    "canonical": "Zhang Biaochen",
+    "lzh": "張表臣",
+    "zh": "张表臣"
+  },
+  "aliases": [
+    "Shanhu gou shihua",
+    "Shanhugoushihua"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0017",
+      "upstream_version": "ed214ca",
+      "upstream_url": "https://github.com/kanripo/KR4i0017/tree/ed214caa9018a980e19dbde57535631536bddf1e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0017/ed214caa9018a980e19dbde57535631536bddf1e",
+      "size_bytes": 45257,
+      "checksum_sha256": "c3807b997d0613b76b020fc07b69f60de72acde96668f43b6be942ab33f1e3b2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0017_000.txt",
+        "KR4i0017_001.txt",
+        "KR4i0017_002.txt",
+        "KR4i0017_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

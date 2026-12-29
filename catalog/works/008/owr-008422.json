@@ -1,0 +1,58 @@
+{
+  "id": "owr-008422",
+  "slug": "xu-heng-du-yi-si-yan",
+  "title": {
+    "canonical": "Du yi si yan",
+    "lzh": "讀易私言",
+    "zh": "读易私言"
+  },
+  "author": {
+    "canonical": "Xu Heng",
+    "lzh": "許衡",
+    "zh": "许衡"
+  },
+  "aliases": [
+    "Duyi siyan",
+    "Duyisiyan"
+  ],
+  "author_dates": "1209-1281",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0068",
+      "upstream_version": "e3b4404",
+      "upstream_url": "https://github.com/kanripo/KR1a0068/tree/e3b4404b0e33f3c733353091bbe388386067c1e9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0068",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0068/e3b4404b0e33f3c733353091bbe388386067c1e9",
+      "size_bytes": 14366,
+      "checksum_sha256": "0e5f8e55b42a512283807a4ee45d52c16198de9635d99301157b18c7a2b1e6ac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0068_000.txt",
+        "KR1a0068_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

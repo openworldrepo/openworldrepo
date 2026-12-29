@@ -1,0 +1,68 @@
+{
+  "id": "owr-008446",
+  "slug": "cai-qing-yi-jing-meng-yin",
+  "title": {
+    "canonical": "Yi jing meng yin",
+    "lzh": "易經蒙引",
+    "zh": "易经蒙引"
+  },
+  "author": {
+    "canonical": "Cai Qing",
+    "lzh": "蔡清"
+  },
+  "aliases": [
+    "Yijing mengyin",
+    "Yijingmengyin"
+  ],
+  "author_dates": "1453-1508",
+  "author_century": 15,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0092",
+      "upstream_version": "1ec55dd",
+      "upstream_url": "https://github.com/kanripo/KR1a0092/tree/1ec55ddd7d27600fa3b88a8dad18cf3c8cfb1502",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0092",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0092/1ec55ddd7d27600fa3b88a8dad18cf3c8cfb1502",
+      "size_bytes": 1596658,
+      "checksum_sha256": "cba524a0be2129403e0385fd87682d2ca5fe92ed6d522a9cb9d35143d226c972",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0092_000.txt",
+        "KR1a0092_001.txt",
+        "KR1a0092_002.txt",
+        "KR1a0092_003.txt",
+        "KR1a0092_004.txt",
+        "KR1a0092_005.txt",
+        "KR1a0092_006.txt",
+        "KR1a0092_007.txt",
+        "KR1a0092_008.txt",
+        "KR1a0092_009.txt",
+        "KR1a0092_010.txt",
+        "KR1a0092_011.txt",
+        "KR1a0092_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

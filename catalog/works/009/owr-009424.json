@@ -1,0 +1,59 @@
+{
+  "id": "owr-009424",
+  "slug": "li-e-dong-cheng-za-ji",
+  "title": {
+    "canonical": "Dong cheng za ji",
+    "lzh": "東城雜記",
+    "zh": "东城杂记"
+  },
+  "author": {
+    "canonical": "Li E",
+    "lzh": "厲鶚",
+    "zh": "厉鹗"
+  },
+  "aliases": [
+    "Dongcheng zaji",
+    "Dongchengzaji"
+  ],
+  "author_dates": "1692-1752",
+  "author_century": 18,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0132",
+      "upstream_version": "db16acd",
+      "upstream_url": "https://github.com/kanripo/KR2k0132/tree/db16acda49215373e67840c343552b729bd07949",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0132",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0132/db16acda49215373e67840c343552b729bd07949",
+      "size_bytes": 82775,
+      "checksum_sha256": "b9353f7ad299131b6b1d757c3f7ca13a9183bf8a46da53ccd1d18cbd278da56b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0132_000.txt",
+        "KR2k0132_001.txt",
+        "KR2k0132_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

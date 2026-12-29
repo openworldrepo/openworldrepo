@@ -1,0 +1,59 @@
+{
+  "id": "owr-012922",
+  "slug": "hao-datong-tai-gu-ji",
+  "title": {
+    "canonical": "Tai gu ji",
+    "lzh": "太古集"
+  },
+  "author": {
+    "canonical": "Hao Datong",
+    "lzh": "郝大通"
+  },
+  "aliases": [
+    "Taigu ji",
+    "Taiguji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0063",
+      "upstream_version": "abaeb64",
+      "upstream_url": "https://github.com/kanripo/KR5e0063/tree/abaeb64b21b4ce709ee78c90c64109d6ecfa2706",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0063/abaeb64b21b4ce709ee78c90c64109d6ecfa2706",
+      "size_bytes": 39574,
+      "checksum_sha256": "a6d440aa87ef491c52f9c22eddaffb1b96e3272bcdcda5e6bf642c421a20496f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0063_000.txt",
+        "KR5e0063_001.txt",
+        "KR5e0063_002.txt",
+        "KR5e0063_003.txt",
+        "KR5e0063_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "owr-011216",
+  "slug": "yue-zheng-lei-bo-gao",
+  "title": {
+    "canonical": "Lei bo gao",
+    "lzh": "類博稿",
+    "zh": "类博稿"
+  },
+  "author": {
+    "canonical": "Yue Zheng",
+    "lzh": "岳正"
+  },
+  "aliases": [
+    "Leibogao"
+  ],
+  "author_dates": "1418-1472",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0109",
+      "upstream_version": "aea4acb",
+      "upstream_url": "https://github.com/kanripo/KR4e0109/tree/aea4acb45402bc9e763729e3bc0b208c0df0c5a1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0109",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0109/aea4acb45402bc9e763729e3bc0b208c0df0c5a1",
+      "size_bytes": 220735,
+      "checksum_sha256": "f7ea2f83d35490a945ecb8a83f623414fd6e4e139589cb8227e07fe07ece6f18",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0109_000.txt",
+        "KR4e0109_001.txt",
+        "KR4e0109_002.txt",
+        "KR4e0109_003.txt",
+        "KR4e0109_004.txt",
+        "KR4e0109_005.txt",
+        "KR4e0109_006.txt",
+        "KR4e0109_007.txt",
+        "KR4e0109_008.txt",
+        "KR4e0109_009.txt",
+        "KR4e0109_010.txt",
+        "KR4e0109_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-010828",
+  "slug": "zhao-rusui-ye-gu-shi-gao",
+  "title": {
+    "canonical": "Ye gu shi gao",
+    "lzh": "野谷詩稿",
+    "zh": "野谷诗稿"
+  },
+  "author": {
+    "canonical": "Zhao Rusui",
+    "lzh": "趙汝鐩",
+    "zh": "赵汝𬭼"
+  },
+  "aliases": [
+    "Yegu shigao",
+    "Yegushigao"
+  ],
+  "author_dates": "died 1246",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0310",
+      "upstream_version": "b98c43c",
+      "upstream_url": "https://github.com/kanripo/KR4d0310/tree/b98c43c894bbb78ba3fd8f37919a19528fe68f54",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0310",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0310/b98c43c894bbb78ba3fd8f37919a19528fe68f54",
+      "size_bytes": 72822,
+      "checksum_sha256": "e0e91d55df172e7f9d4266b21adbfb3e494a2d757a8977c254e449fdbcd2f5ba",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0310_000.txt",
+        "KR4d0310_001.txt",
+        "KR4d0310_002.txt",
+        "KR4d0310_003.txt",
+        "KR4d0310_004.txt",
+        "KR4d0310_005.txt",
+        "KR4d0310_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

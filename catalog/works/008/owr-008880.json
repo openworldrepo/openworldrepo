@@ -1,0 +1,60 @@
+{
+  "id": "owr-008880",
+  "slug": "chen-yaowen-jing-dian-ji-yi",
+  "title": {
+    "canonical": "Jing dian ji yi",
+    "lzh": "經典稽疑",
+    "zh": "经典稽疑"
+  },
+  "author": {
+    "canonical": "Chen Yaowen",
+    "lzh": "陳耀文",
+    "zh": "陈耀文"
+  },
+  "aliases": [
+    "Jingdian jiyi",
+    "Jingdianjiyi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0018",
+      "upstream_version": "c8ef473",
+      "upstream_url": "https://github.com/kanripo/KR1g0018/tree/c8ef4732213ffe56f3336b16a153f5762873a315",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0018/c8ef4732213ffe56f3336b16a153f5762873a315",
+      "size_bytes": 163113,
+      "checksum_sha256": "e39a12e9b4e343c3e55537d36dd81403cf5bacb55d624ef9a1ae9e26070acaec",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0018_000.txt",
+        "KR1g0018_001.txt",
+        "KR1g0018_002.txt",
+        "KR1g0018_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

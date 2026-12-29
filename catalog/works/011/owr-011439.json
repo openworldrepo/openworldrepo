@@ -1,0 +1,54 @@
+{
+  "id": "owr-011439",
+  "slug": "anonymous-sou-yu-xiao-ji",
+  "title": {
+    "canonical": "Sou yu xiao ji",
+    "lzh": "搜玉小集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Souyuxiaoji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0020",
+      "upstream_version": "9152160",
+      "upstream_url": "https://github.com/kanripo/KR4h0020/tree/91521604459f21757883b96e73d970b4f97bb4a8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0020/91521604459f21757883b96e73d970b4f97bb4a8",
+      "size_bytes": 21072,
+      "checksum_sha256": "1b7979cfee8c9ec7ddf3d314df7294e757b00b78e3707491096158247648fe17",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0020_000.txt",
+        "KR4h0020_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

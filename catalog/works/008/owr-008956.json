@@ -1,0 +1,60 @@
+{
+  "id": "owr-008956",
+  "slug": "ruan-yi-huang-you-xin-yue-tu-ji",
+  "title": {
+    "canonical": "Huang you xin yue tu ji",
+    "lzh": "皇祐新樂圖記",
+    "zh": "皇祐新乐图记"
+  },
+  "author": {
+    "canonical": "Ruan Yi",
+    "lzh": "阮逸"
+  },
+  "aliases": [
+    "Huang you xinyue tuji",
+    "Huangyouxinyuetuji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0001",
+      "upstream_version": "3ea4988",
+      "upstream_url": "https://github.com/kanripo/KR1i0001/tree/3ea4988043f57e4de920d14da061865793435c9c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0001/3ea4988043f57e4de920d14da061865793435c9c",
+      "size_bytes": 29195,
+      "checksum_sha256": "07abe4f06058a20f7fb6f0a16e08c1fe0f48d9d21eef4ac0b729061c34bed39d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0001_000.txt",
+        "KR1i0001_001.txt",
+        "KR1i0001_002.txt",
+        "KR1i0001_003.txt",
+        "KR1i0001_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

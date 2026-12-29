@@ -1,0 +1,65 @@
+{
+  "id": "owr-010856",
+  "slug": "su-jiong-ling-ran-zhai-shi-ji",
+  "title": {
+    "canonical": "Ling ran zhai shi ji",
+    "lzh": "泠然齋詩集",
+    "zh": "泠然斋诗集"
+  },
+  "author": {
+    "canonical": "Su Jiong",
+    "lzh": "蘇泂",
+    "zh": "苏泂"
+  },
+  "aliases": [
+    "Lingran zhai shiji",
+    "Lingranzhaishiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0338",
+      "upstream_version": "6d3cd7b",
+      "upstream_url": "https://github.com/kanripo/KR4d0338/tree/6d3cd7b70cef20b48cad59d44b70c0e36ae07a53",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0338",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0338/6d3cd7b70cef20b48cad59d44b70c0e36ae07a53",
+      "size_bytes": 151696,
+      "checksum_sha256": "0175ab18f2ea3fdfd8151270d6501e55058f2cbae1e4c89cd9b59b323e60e34e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0338_000.txt",
+        "KR4d0338_001.txt",
+        "KR4d0338_002.txt",
+        "KR4d0338_003.txt",
+        "KR4d0338_004.txt",
+        "KR4d0338_005.txt",
+        "KR4d0338_006.txt",
+        "KR4d0338_007.txt",
+        "KR4d0338_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

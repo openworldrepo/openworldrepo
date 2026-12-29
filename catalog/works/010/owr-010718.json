@@ -1,0 +1,64 @@
+{
+  "id": "owr-010718",
+  "slug": "hu-quan-dan-an-wen-ji",
+  "title": {
+    "canonical": "Dan an wen ji",
+    "lzh": "澹菴文集",
+    "zh": "澹庵文集"
+  },
+  "author": {
+    "canonical": "Hu Quan",
+    "lzh": "胡銓",
+    "zh": "胡铨"
+  },
+  "aliases": [
+    "Dan an wenji",
+    "Dan'anwenji"
+  ],
+  "author_dates": "1102-1180",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0196",
+      "upstream_version": "335a70f",
+      "upstream_url": "https://github.com/kanripo/KR4d0196/tree/335a70f798332ee68563d2f4cab0a53f1b6c2827",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0196",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0196/335a70f798332ee68563d2f4cab0a53f1b6c2827",
+      "size_bytes": 177315,
+      "checksum_sha256": "69466dcaef6c431adaf2c36a560f6c23fa512ac009b7f78a141b66296986f716",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0196_000.txt",
+        "KR4d0196_001.txt",
+        "KR4d0196_002.txt",
+        "KR4d0196_003.txt",
+        "KR4d0196_004.txt",
+        "KR4d0196_005.txt",
+        "KR4d0196_006.txt",
+        "KR4d0196_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

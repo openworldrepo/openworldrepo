@@ -1,0 +1,59 @@
+{
+  "id": "owr-009695",
+  "slug": "lei-hong-du-shu-ou-ji",
+  "title": {
+    "canonical": "Du shu ou ji",
+    "lzh": "讀書偶記",
+    "zh": "读书偶记"
+  },
+  "author": {
+    "canonical": "Lei Hong",
+    "lzh": "雷鈜"
+  },
+  "aliases": [
+    "Dushu ouji",
+    "Dushu'ouji"
+  ],
+  "author_dates": "1697-1760",
+  "author_century": 18,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0118",
+      "upstream_version": "b6b9671",
+      "upstream_url": "https://github.com/kanripo/KR3a0118/tree/b6b96711c5eee59f0bf486b9c25c1cd704a827bf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0118",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0118/b6b96711c5eee59f0bf486b9c25c1cd704a827bf",
+      "size_bytes": 113111,
+      "checksum_sha256": "03e9564fb9a46f87cc34ef4335d50dc13b1d6f4d969c6a32d2b6f3c1979f5a44",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0118_000.txt",
+        "KR3a0118_001.txt",
+        "KR3a0118_002.txt",
+        "KR3a0118_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

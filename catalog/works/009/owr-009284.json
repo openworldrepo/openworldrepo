@@ -1,0 +1,57 @@
+{
+  "id": "owr-009284",
+  "slug": "anonymous-wu-guo-gu-shi",
+  "title": {
+    "canonical": "Wu guo gu shi",
+    "lzh": "五國故事",
+    "zh": "五国故事"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Wuguo gushi",
+    "Wuguogushi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0015",
+      "upstream_version": "6324c85",
+      "upstream_url": "https://github.com/kanripo/KR2i0015/tree/6324c85d8397b2d5c6811b790392d30851d46c1f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0015/6324c85d8397b2d5c6811b790392d30851d46c1f",
+      "size_bytes": 33999,
+      "checksum_sha256": "9111b48e040334d584ac1437069eeead95ea0b716ffc85881332bde4c5138edd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0015_000.txt",
+        "KR2i0015_001.txt",
+        "KR2i0015_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

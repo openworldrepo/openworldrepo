@@ -1,0 +1,63 @@
+{
+  "id": "owr-008845",
+  "slug": "hui-dong-hui-shi-chun-qiu-zuo-zhuan-bu-zhu",
+  "title": {
+    "canonical": "Hui shi chun qiu zuo zhuan bu zhu",
+    "lzh": "惠氏春秋左傳補註",
+    "zh": "惠氏春秋左传补注"
+  },
+  "author": {
+    "canonical": "Hui Dong",
+    "lzh": "惠棟",
+    "zh": "惠栋"
+  },
+  "aliases": [
+    "Huishi chunqiu zuozhuan buzhu",
+    "Huishichunqiuzuozhuanbuzhu"
+  ],
+  "author_dates": "1697-1758",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0116",
+      "upstream_version": "3a3bbb4",
+      "upstream_url": "https://github.com/kanripo/KR1e0116/tree/3a3bbb462a9c39e946f2ff1c4696e5d49d3f9960",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0116",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0116/3a3bbb462a9c39e946f2ff1c4696e5d49d3f9960",
+      "size_bytes": 217415,
+      "checksum_sha256": "78959b3717c22bca79f49a334728e1f2bc148b56349f928ec0514941d5af0fbb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0116_000.txt",
+        "KR1e0116_001.txt",
+        "KR1e0116_002.txt",
+        "KR1e0116_003.txt",
+        "KR1e0116_004.txt",
+        "KR1e0116_005.txt",
+        "KR1e0116_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

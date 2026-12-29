@@ -1,0 +1,58 @@
+{
+  "id": "owr-011021",
+  "slug": "chen-tai-suo-an-yi-ji",
+  "title": {
+    "canonical": "Suo an yi ji",
+    "lzh": "所安遺集",
+    "zh": "所安遗集"
+  },
+  "author": {
+    "canonical": "Chen Tai",
+    "lzh": "陳泰",
+    "zh": "陈泰"
+  },
+  "aliases": [
+    "Suo'an yiji",
+    "Suo'anyiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0506",
+      "upstream_version": "d9021bc",
+      "upstream_url": "https://github.com/kanripo/KR4d0506/tree/d9021bc41eac6c310a21a3fb07748056039057a6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0506",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0506/d9021bc41eac6c310a21a3fb07748056039057a6",
+      "size_bytes": 43247,
+      "checksum_sha256": "b496fa96af71d06ab63efc0877fa5c627059e2547a361e313317f1289bf05c32",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0506_000.txt",
+        "KR4d0506_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

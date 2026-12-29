@@ -1,0 +1,59 @@
+{
+  "id": "owr-010061",
+  "slug": "huang-bosi-dong-guan-yu-lun",
+  "title": {
+    "canonical": "Dong guan yu lun",
+    "lzh": "東觀餘論",
+    "zh": "东观余论"
+  },
+  "author": {
+    "canonical": "Huang Bosi",
+    "lzh": "黃伯思",
+    "zh": "黄伯思"
+  },
+  "aliases": [
+    "Dongguan yulun",
+    "Dongguanyulun"
+  ],
+  "author_dates": "1079-1118",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0031",
+      "upstream_version": "e70def9",
+      "upstream_url": "https://github.com/kanripo/KR3j0031/tree/e70def9f894e4df6d5d845728cb372264a1b4674",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0031/e70def9f894e4df6d5d845728cb372264a1b4674",
+      "size_bytes": 163803,
+      "checksum_sha256": "28ae770a3f3f62e65e06d8b34810a37b3f7f92df4245e9e84ea2eb03a935b294",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0031_000.txt",
+        "KR3j0031_001.txt",
+        "KR3j0031_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

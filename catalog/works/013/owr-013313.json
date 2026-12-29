@@ -1,0 +1,55 @@
+{
+  "id": "owr-013313",
+  "slug": "anonymous-zhen-quan",
+  "title": {
+    "canonical": "Zhen quan",
+    "lzh": "真詮",
+    "zh": "真诠"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zhenquan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0074",
+      "upstream_version": "cb5d689",
+      "upstream_url": "https://github.com/kanripo/KR5i0074/tree/cb5d68954696e696678505a76cd0a6d488c6b8b5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0074/cb5d68954696e696678505a76cd0a6d488c6b8b5",
+      "size_bytes": 72880,
+      "checksum_sha256": "f2125609efcbb4e34805e9b48f3e4abe36e07a31d37206ef430ddda303b983b5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0074_001.txt",
+        "KR5i0074_002.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

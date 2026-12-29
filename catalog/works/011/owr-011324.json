@@ -1,0 +1,61 @@
+{
+  "id": "owr-011324",
+  "slug": "lu-nan-mie-meng-ji",
+  "title": {
+    "canonical": "Mie meng ji",
+    "lzh": "蠛蠓集"
+  },
+  "author": {
+    "canonical": "Lu Nan",
+    "lzh": "盧柟",
+    "zh": "卢柟"
+  },
+  "aliases": [
+    "Miemengji"
+  ],
+  "author_dates": "died ca. 1560",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0217",
+      "upstream_version": "079c69c",
+      "upstream_url": "https://github.com/kanripo/KR4e0217/tree/079c69c4590c7d895fa4f3966b137eb62d7f51fb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0217",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0217/079c69c4590c7d895fa4f3966b137eb62d7f51fb",
+      "size_bytes": 269203,
+      "checksum_sha256": "f50a67fbe2e1f4b53ecb711cd99ce135cab65a702520adc7d90bf74dd03d4642",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0217_000.txt",
+        "KR4e0217_001.txt",
+        "KR4e0217_002.txt",
+        "KR4e0217_003.txt",
+        "KR4e0217_004.txt",
+        "KR4e0217_005.txt",
+        "KR4e0217_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

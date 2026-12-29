@@ -1,0 +1,61 @@
+{
+  "id": "owr-011973",
+  "slug": "li-jianyi-yu-huo-zi-dan-jing-zhi-yao",
+  "title": {
+    "canonical": "Yu huo zi dan jing zhi yao",
+    "lzh": "玉豁子丹經指要",
+    "zh": "玉豁子丹经指要"
+  },
+  "author": {
+    "canonical": "Li Jianyi",
+    "lzh": "李簡易",
+    "zh": "李简易"
+  },
+  "aliases": [
+    "Yu huozi danjing zhiyao",
+    "Yuhuozidanjingzhiyao",
+    "玉谿子丹經指要"
+  ],
+  "author_dates": "active 1264",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0246",
+      "upstream_version": "669a1c1",
+      "upstream_url": "https://github.com/kanripo/KR5a0246/tree/669a1c1a7891ae2177a5656dadc23ca9cf6d6fee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0246",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0246/669a1c1a7891ae2177a5656dadc23ca9cf6d6fee",
+      "size_bytes": 53687,
+      "checksum_sha256": "aae1e01145e89b66a3479295ddb2d8fd3c0915ba7314ff5a5886e980db5ec55b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0246_000.txt",
+        "KR5a0246_001.txt",
+        "KR5a0246_002.txt",
+        "KR5a0246_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

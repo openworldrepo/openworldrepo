@@ -1,0 +1,58 @@
+{
+  "id": "owr-010289",
+  "slug": "cui-lingqin-jiao-fang-ji",
+  "title": {
+    "canonical": "Jiao fang ji",
+    "lzh": "教坊記",
+    "zh": "教坊记"
+  },
+  "author": {
+    "canonical": "Cui Lingqin",
+    "lzh": "崔令欽",
+    "zh": "崔令钦"
+  },
+  "aliases": [
+    "Jiaofang ji",
+    "Jiaofangji"
+  ],
+  "author_dates": "active 749",
+  "author_century": 8,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0011",
+      "upstream_version": "acb8623",
+      "upstream_url": "https://github.com/kanripo/KR3l0011/tree/acb8623802cb41117fa996b51d0c2d00508cccb7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0011/acb8623802cb41117fa996b51d0c2d00508cccb7",
+      "size_bytes": 15663,
+      "checksum_sha256": "0e61fbc20c7ada2dcbe7a8dcf62ce8027bfbd09f140f19280a4f6cae839f2fea",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0011_000.txt",
+        "KR3l0011_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

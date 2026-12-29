@@ -1,0 +1,58 @@
+{
+  "id": "owr-008637",
+  "slug": "hui-zhouti-shi-shuo",
+  "title": {
+    "canonical": "Shi shuo",
+    "lzh": "詩說",
+    "zh": "诗说"
+  },
+  "author": {
+    "canonical": "Hui Zhouti",
+    "lzh": "惠周惕"
+  },
+  "aliases": [
+    "Shishuo"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0057",
+      "upstream_version": "90f841e",
+      "upstream_url": "https://github.com/kanripo/KR1c0057/tree/90f841e8ad325179b409b84a50269e687658dd8b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0057/90f841e8ad325179b409b84a50269e687658dd8b",
+      "size_bytes": 63541,
+      "checksum_sha256": "d8f1a410ffcf9fd46d08774ba1f6a50f4104c9c2764488823af9c9fc09a07138",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0057_000.txt",
+        "KR1c0057_001.txt",
+        "KR1c0057_002.txt",
+        "KR1c0057_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

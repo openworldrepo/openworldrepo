@@ -1,0 +1,57 @@
+{
+  "id": "owr-008407",
+  "slug": "cai-yuan-yi-xiang-yi-yan",
+  "title": {
+    "canonical": "Yi xiang yi yan",
+    "lzh": "易象意言"
+  },
+  "author": {
+    "canonical": "Cai Yuan",
+    "lzh": "蔡淵",
+    "zh": "蔡渊"
+  },
+  "aliases": [
+    "Yixiang yiyan",
+    "Yixiangyiyan"
+  ],
+  "author_dates": "1148-1236",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0053",
+      "upstream_version": "6b12b75",
+      "upstream_url": "https://github.com/kanripo/KR1a0053/tree/6b12b75a952bb1d104bb87e6a98d31fc2eb8935b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0053/6b12b75a952bb1d104bb87e6a98d31fc2eb8935b",
+      "size_bytes": 30684,
+      "checksum_sha256": "9030668fa47a76ab8892a379890b4d3ad5e95e08f6bdae0b48d9345a71abce35",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0053_000.txt",
+        "KR1a0053_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-011416",
+  "slug": "anonymous-ding-an-wen-ji",
+  "title": {
+    "canonical": "Ding an wen ji",
+    "lzh": "定盦文集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Ding an wenji",
+    "Ding'anwenji"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0064",
+      "upstream_version": "7730481",
+      "upstream_url": "https://github.com/kanripo/KR4f0064/tree/7730481a4e4cd5ea6e4393c0313152c0293f0763",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0064",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0064/7730481a4e4cd5ea6e4393c0313152c0293f0763",
+      "size_bytes": 458435,
+      "checksum_sha256": "3951366f6a68a55704eab2d211539bee0b3404fee132f788ad58e64d3ddf470f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0064_000.txt",
+        "KR4f0064_001.txt",
+        "KR4f0064_002.txt",
+        "KR4f0064_003.txt",
+        "KR4f0064_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

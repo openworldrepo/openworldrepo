@@ -1,0 +1,58 @@
+{
+  "id": "owr-010956",
+  "slug": "wang-yi-yu-dou-shan-ren-ji",
+  "title": {
+    "canonical": "Yu dou shan ren ji",
+    "lzh": "玉斗山人集"
+  },
+  "author": {
+    "canonical": "Wang Yi (王奕)",
+    "lzh": "王奕"
+  },
+  "aliases": [
+    "Yu doushan renji",
+    "Yudoushanrenji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0440",
+      "upstream_version": "14278f0",
+      "upstream_url": "https://github.com/kanripo/KR4d0440/tree/14278f0cdacae9b95a68778ef8cd8fe6b283ef6c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0440",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0440/14278f0cdacae9b95a68778ef8cd8fe6b283ef6c",
+      "size_bytes": 58740,
+      "checksum_sha256": "a48502a3aef476dc4dc63d9ce861a1aee67f9f0cb5b8a73752d58d2d63c593bd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0440_000.txt",
+        "KR4d0440_001.txt",
+        "KR4d0440_002.txt",
+        "KR4d0440_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

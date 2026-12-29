@@ -1,0 +1,58 @@
+{
+  "id": "owr-011673",
+  "slug": "han-yu-dong-pu-ci",
+  "title": {
+    "canonical": "Dong pu ci",
+    "lzh": "東浦詞",
+    "zh": "东浦词"
+  },
+  "author": {
+    "canonical": "Han Yu (韓玉)",
+    "lzh": "韓玉",
+    "zh": "韩玉"
+  },
+  "aliases": [
+    "Dongpuci"
+  ],
+  "author_dates": "Jin dynasty (1115-1234)",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0030",
+      "upstream_version": "8e5efe2",
+      "upstream_url": "https://github.com/kanripo/KR4j0030/tree/8e5efe25a6646eef55f94bdf509384aa4490b256",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0030/8e5efe25a6646eef55f94bdf509384aa4490b256",
+      "size_bytes": 13540,
+      "checksum_sha256": "6cd0457363a57904180b05c15ca404459a15ea8bd71b3a4b1434688ff9f761fa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0030_000.txt",
+        "KR4j0030_001.txt",
+        "KR4j0030_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

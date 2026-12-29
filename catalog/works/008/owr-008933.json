@@ -1,0 +1,63 @@
+{
+  "id": "owr-008933",
+  "slug": "lu-nan-si-shu-yin-wen",
+  "title": {
+    "canonical": "Si shu yin wen",
+    "lzh": "四書因問",
+    "zh": "四书因问"
+  },
+  "author": {
+    "canonical": "Lü Nan",
+    "lzh": "呂柟",
+    "zh": "吕柟"
+  },
+  "aliases": [
+    "Sishu yinwen",
+    "Sishuyinwen"
+  ],
+  "author_dates": "1479-1542",
+  "author_century": 16,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0045",
+      "upstream_version": "43b415d",
+      "upstream_url": "https://github.com/kanripo/KR1h0045/tree/43b415d25d4a2b593d036d4d0e3e439bec344777",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0045/43b415d25d4a2b593d036d4d0e3e439bec344777",
+      "size_bytes": 430153,
+      "checksum_sha256": "6b561acd9008c376fa58843098835e82aac9d7dbaa0db18307c7dcedadcf0665",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0045_000.txt",
+        "KR1h0045_001.txt",
+        "KR1h0045_002.txt",
+        "KR1h0045_003.txt",
+        "KR1h0045_004.txt",
+        "KR1h0045_005.txt",
+        "KR1h0045_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "owr-008505",
+  "slug": "wang-youpu-yi-yi-shu-xin",
+  "title": {
+    "canonical": "Yi yi shu xin",
+    "lzh": "易翼述信"
+  },
+  "author": {
+    "canonical": "Wang Youpu",
+    "lzh": "王又樸",
+    "zh": "王又朴"
+  },
+  "aliases": [
+    "Yiyishu xin",
+    "Yiyishuxin"
+  ],
+  "author_dates": "1681-1760",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0151",
+      "upstream_version": "39a8317",
+      "upstream_url": "https://github.com/kanripo/KR1a0151/tree/39a831743411b602848f58dfc65455a9fbed3749",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0151",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0151/39a831743411b602848f58dfc65455a9fbed3749",
+      "size_bytes": 664999,
+      "checksum_sha256": "4316296fd2148b60c5e9f755215e1ff398fd0eb12ec538515af0e6c7b59e47d4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0151_000.txt",
+        "KR1a0151_001.txt",
+        "KR1a0151_002.txt",
+        "KR1a0151_003.txt",
+        "KR1a0151_004.txt",
+        "KR1a0151_005.txt",
+        "KR1a0151_006.txt",
+        "KR1a0151_007.txt",
+        "KR1a0151_008.txt",
+        "KR1a0151_009.txt",
+        "KR1a0151_010.txt",
+        "KR1a0151_011.txt",
+        "KR1a0151_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

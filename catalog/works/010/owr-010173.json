@@ -1,0 +1,59 @@
+{
+  "id": "owr-010173",
+  "slug": "liu-ji-fei-xue-lu",
+  "title": {
+    "canonical": "Fei xue lu",
+    "lzh": "霏雪錄",
+    "zh": "霏雪录"
+  },
+  "author": {
+    "canonical": "Liu Ji (劉績)",
+    "lzh": "劉績",
+    "zh": "刘绩"
+  },
+  "aliases": [
+    "Fei xuelu",
+    "Feixuelu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0147",
+      "upstream_version": "b83e4ea",
+      "upstream_url": "https://github.com/kanripo/KR3j0147/tree/b83e4ea79c5805bf194791995870bdf74855b35d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0147",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0147/b83e4ea79c5805bf194791995870bdf74855b35d",
+      "size_bytes": 80575,
+      "checksum_sha256": "cc48ce17c87c5b6b099ae6398c912e6086a95e789276ee39586ceafa8519f919",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0147_000.txt",
+        "KR3j0147_001.txt",
+        "KR3j0147_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

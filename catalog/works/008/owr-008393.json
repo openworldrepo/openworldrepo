@@ -1,0 +1,61 @@
+{
+  "id": "owr-008393",
+  "slug": "zhao-shanyu-zhao-shi-yi-shuo",
+  "title": {
+    "canonical": "Zhao shi yi shuo",
+    "lzh": "趙氏易說",
+    "zh": "赵氏易说"
+  },
+  "author": {
+    "canonical": "Zhao Shanyu",
+    "lzh": "趙善譽",
+    "zh": "赵善誉"
+  },
+  "aliases": [
+    "Zhaoshiyi shuo",
+    "Zhaoshiyishuo"
+  ],
+  "author_dates": "1143-1189",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0039",
+      "upstream_version": "67615ee",
+      "upstream_url": "https://github.com/kanripo/KR1a0039/tree/67615ee6c816c8c6c53fe55eea1dfd32ff03bd3a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0039/67615ee6c816c8c6c53fe55eea1dfd32ff03bd3a",
+      "size_bytes": 123870,
+      "checksum_sha256": "7f8d9dd90d645c24a23d02fb7547250bfb173187eca4038e1c60257182cd65b5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0039_000.txt",
+        "KR1a0039_001.txt",
+        "KR1a0039_002.txt",
+        "KR1a0039_003.txt",
+        "KR1a0039_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-008687",
+  "slug": "ren-qiyun-gong-shi-kao",
+  "title": {
+    "canonical": "Gong shi kao",
+    "lzh": "宮室考",
+    "zh": "宫室考"
+  },
+  "author": {
+    "canonical": "Ren Qiyun",
+    "lzh": "任啟運",
+    "zh": "任启运"
+  },
+  "aliases": [
+    "Gongshi kao",
+    "Gongshikao"
+  ],
+  "author_dates": "1670-1744",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0045",
+      "upstream_version": "66d61fc",
+      "upstream_url": "https://github.com/kanripo/KR1d0045/tree/66d61fc235373338378a26466f2e614dfeaa306b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0045/66d61fc235373338378a26466f2e614dfeaa306b",
+      "size_bytes": 67471,
+      "checksum_sha256": "a358b27696de5518018e1a496c6578f762489070d4cedd0c33a8bda0735db393",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0045_000.txt",
+        "KR1d0045_001.txt",
+        "KR1d0045_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

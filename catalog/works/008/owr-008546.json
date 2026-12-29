@@ -1,0 +1,59 @@
+{
+  "id": "owr-008546",
+  "slug": "chen-dayou-shu-ji-zhuan-huo-wen",
+  "title": {
+    "canonical": "Shu ji zhuan huo wen",
+    "lzh": "書集傳或問",
+    "zh": "书集传或问"
+  },
+  "author": {
+    "canonical": "Chen Dayou",
+    "lzh": "陳大猷",
+    "zh": "陈大猷"
+  },
+  "aliases": [
+    "Shuji zhuan huo wen",
+    "Shujizhuanhuowen"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0023",
+      "upstream_version": "e1ef57a",
+      "upstream_url": "https://github.com/kanripo/KR1b0023/tree/e1ef57a50a57a6ba59725505f2ed2288d9556b51",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0023",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0023/e1ef57a50a57a6ba59725505f2ed2288d9556b51",
+      "size_bytes": 190558,
+      "checksum_sha256": "58623d4a89df19be9b7ca4d9f7fefeb011b803bf9c3264544d7ac527b9f9e909",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0023_000.txt",
+        "KR1b0023_001.txt",
+        "KR1b0023_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

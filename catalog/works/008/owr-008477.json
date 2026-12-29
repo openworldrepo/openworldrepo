@@ -1,0 +1,63 @@
+{
+  "id": "owr-008477",
+  "slug": "huang-zongxi-yi-xue-xiang-shu-lun",
+  "title": {
+    "canonical": "Yi xue xiang shu lun",
+    "lzh": "易學象數論",
+    "zh": "易学象数论"
+  },
+  "author": {
+    "canonical": "Huang Zongxi",
+    "lzh": "黃宗羲",
+    "zh": "黄宗羲"
+  },
+  "aliases": [
+    "Yixue xiang shulun",
+    "Yixuexiangshulun"
+  ],
+  "author_dates": "1610-1695",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0123",
+      "upstream_version": "44dbac3",
+      "upstream_url": "https://github.com/kanripo/KR1a0123/tree/44dbac30aa43764075f7cf1e1cb1ffd229e62818",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0123",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0123/44dbac30aa43764075f7cf1e1cb1ffd229e62818",
+      "size_bytes": 227666,
+      "checksum_sha256": "4b56042bfbc81bfd1df647e812e1d0d54609357cf879094aa9a572e46f6745fb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0123_000.txt",
+        "KR1a0123_001.txt",
+        "KR1a0123_002.txt",
+        "KR1a0123_003.txt",
+        "KR1a0123_004.txt",
+        "KR1a0123_005.txt",
+        "KR1a0123_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

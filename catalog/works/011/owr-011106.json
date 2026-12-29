@@ -1,0 +1,63 @@
+{
+  "id": "owr-011106",
+  "slug": "anonymous-zhang-guang-bi-shi-ji",
+  "title": {
+    "canonical": "Zhang guang bi shi ji",
+    "lzh": "張光弼詩集",
+    "zh": "张光弼诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zhangguangbi shiji",
+    "Zhangguangbishiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0593",
+      "upstream_version": "8615aa9",
+      "upstream_url": "https://github.com/kanripo/KR4d0593/tree/8615aa92e3eb69d87de4e9677fd8f672aa7210df",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0593",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0593/8615aa92e3eb69d87de4e9677fd8f672aa7210df",
+      "size_bytes": 201560,
+      "checksum_sha256": "1ba4560b2a3c17c59c0f9aad723ccd8054f0df73dab185376041317859f2a616",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0593_000.txt",
+        "KR4d0593_001.txt",
+        "KR4d0593_002.txt",
+        "KR4d0593_003.txt",
+        "KR4d0593_004.txt",
+        "KR4d0593_005.txt",
+        "KR4d0593_006.txt",
+        "KR4d0593_007.txt",
+        "KR4d0593_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "owr-008652",
+  "slug": "zheng-boqian-tai-ping-jing-guo-shu",
+  "title": {
+    "canonical": "Tai ping jing guo shu",
+    "lzh": "太平經國書",
+    "zh": "太平经国书"
+  },
+  "author": {
+    "canonical": "Zheng Boqian",
+    "lzh": "鄭伯謙",
+    "zh": "郑伯谦"
+  },
+  "aliases": [
+    "Taiping jing guoshu",
+    "Taipingjingguoshu"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0008",
+      "upstream_version": "2eac4c4",
+      "upstream_url": "https://github.com/kanripo/KR1d0008/tree/2eac4c42647ec41f5a40b40f7f56c96ff543bc90",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0008/2eac4c42647ec41f5a40b40f7f56c96ff543bc90",
+      "size_bytes": 153923,
+      "checksum_sha256": "1c9cddd54d6654edb61a1f345510d50fcbd1b529202583d763a6d4ae8309dcfa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0008_000.txt",
+        "KR1d0008_001.txt",
+        "KR1d0008_002.txt",
+        "KR1d0008_003.txt",
+        "KR1d0008_004.txt",
+        "KR1d0008_005.txt",
+        "KR1d0008_006.txt",
+        "KR1d0008_007.txt",
+        "KR1d0008_008.txt",
+        "KR1d0008_009.txt",
+        "KR1d0008_010.txt",
+        "KR1d0008_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

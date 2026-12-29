@@ -1,0 +1,57 @@
+{
+  "id": "owr-009624",
+  "slug": "zhu-xi-za-xue-bian",
+  "title": {
+    "canonical": "Za xue bian",
+    "lzh": "雜學辨",
+    "zh": "杂学辨"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Zaxuebian"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0045",
+      "upstream_version": "1eb5aa4",
+      "upstream_url": "https://github.com/kanripo/KR3a0045/tree/1eb5aa480ed869d6e73e15333e3453b404cda71c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0045/1eb5aa480ed869d6e73e15333e3453b404cda71c",
+      "size_bytes": 61111,
+      "checksum_sha256": "20ced59332059d114e8314da68d02a3dfe765435cb462caa500a6dd7f8b294e1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0045_000.txt",
+        "KR3a0045_001.txt",
+        "KR3a0045_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

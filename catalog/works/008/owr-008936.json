@@ -1,0 +1,61 @@
+{
+  "id": "owr-008936",
+  "slug": "chen-shiyuan-meng-zi-za-ji",
+  "title": {
+    "canonical": "Meng zi za ji",
+    "lzh": "孟子雜記",
+    "zh": "孟子杂记"
+  },
+  "author": {
+    "canonical": "Chen Shiyuan",
+    "lzh": "陳士元",
+    "zh": "陈士元"
+  },
+  "aliases": [
+    "Mengzi zaji",
+    "Mengzizaji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0048",
+      "upstream_version": "2f1d97e",
+      "upstream_url": "https://github.com/kanripo/KR1h0048/tree/2f1d97e795dfc119516e55031d106e37299c2e4a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0048/2f1d97e795dfc119516e55031d106e37299c2e4a",
+      "size_bytes": 113688,
+      "checksum_sha256": "bce8af973afb83aa4a352b2d143238937a9774a2e30264b93b9d14d7b2501fa7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0048_000.txt",
+        "KR1h0048_001.txt",
+        "KR1h0048_002.txt",
+        "KR1h0048_003.txt",
+        "KR1h0048_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

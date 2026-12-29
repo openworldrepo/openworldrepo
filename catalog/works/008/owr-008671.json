@@ -1,0 +1,60 @@
+{
+  "id": "owr-008671",
+  "slug": "zhang-chun-yi-li-shi-wu",
+  "title": {
+    "canonical": "Yi li shi wu",
+    "lzh": "儀禮識誤",
+    "zh": "仪礼识误"
+  },
+  "author": {
+    "canonical": "Zhang Chun",
+    "lzh": "張淳",
+    "zh": "张淳"
+  },
+  "aliases": [
+    "Yili shiwu",
+    "Yilishiwu"
+  ],
+  "author_dates": "active 1172",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0029",
+      "upstream_version": "a20eae8",
+      "upstream_url": "https://github.com/kanripo/KR1d0029/tree/a20eae87d033a50f7f63c6c2b688eecc2e5dfe42",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0029/a20eae87d033a50f7f63c6c2b688eecc2e5dfe42",
+      "size_bytes": 53321,
+      "checksum_sha256": "2d07b4a2a4c1652f430ef007fc71c2250f87c55949d14060a091563dfae0a65d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0029_000.txt",
+        "KR1d0029_001.txt",
+        "KR1d0029_002.txt",
+        "KR1d0029_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

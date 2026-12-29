@@ -1,0 +1,68 @@
+{
+  "id": "owr-008475",
+  "slug": "diao-bao-yi-zhuo",
+  "title": {
+    "canonical": "Yi zhuo",
+    "lzh": "易酌"
+  },
+  "author": {
+    "canonical": "Diao Bao",
+    "lzh": "刁包"
+  },
+  "aliases": [
+    "Yizhuo"
+  ],
+  "author_dates": "1603-1669",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0121",
+      "upstream_version": "162a3b4",
+      "upstream_url": "https://github.com/kanripo/KR1a0121/tree/162a3b4e33f880bae94c29a3061c2d94fee043b6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0121",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0121/162a3b4e33f880bae94c29a3061c2d94fee043b6",
+      "size_bytes": 855712,
+      "checksum_sha256": "1f7fd8f1815dad8a051d2377d3a9e79555c619fb63f1acd09af4d1de40487884",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0121_000.txt",
+        "KR1a0121_001.txt",
+        "KR1a0121_002.txt",
+        "KR1a0121_003.txt",
+        "KR1a0121_004.txt",
+        "KR1a0121_005.txt",
+        "KR1a0121_006.txt",
+        "KR1a0121_007.txt",
+        "KR1a0121_008.txt",
+        "KR1a0121_009.txt",
+        "KR1a0121_010.txt",
+        "KR1a0121_011.txt",
+        "KR1a0121_012.txt",
+        "KR1a0121_013.txt",
+        "KR1a0121_014.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

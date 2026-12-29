@@ -1,0 +1,65 @@
+{
+  "id": "owr-010763",
+  "slug": "li-lu-dan-xuan-ji",
+  "title": {
+    "canonical": "Dan xuan ji",
+    "lzh": "澹軒集",
+    "zh": "澹轩集"
+  },
+  "author": {
+    "canonical": "Li Lü",
+    "lzh": "李呂",
+    "zh": "李吕"
+  },
+  "aliases": [
+    "Dan xuanji",
+    "Danxuanji"
+  ],
+  "author_dates": "1122-1198",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0242",
+      "upstream_version": "9608c32",
+      "upstream_url": "https://github.com/kanripo/KR4d0242/tree/9608c322f6fa35477da67fd4fb34a683d2caf0b3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0242",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0242/9608c322f6fa35477da67fd4fb34a683d2caf0b3",
+      "size_bytes": 123432,
+      "checksum_sha256": "07928dbeb89ebdd6e5a80d63507fc3ca2a5cd34f9756fde47fa8f9398fe2184a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0242_000.txt",
+        "KR4d0242_001.txt",
+        "KR4d0242_002.txt",
+        "KR4d0242_003.txt",
+        "KR4d0242_004.txt",
+        "KR4d0242_005.txt",
+        "KR4d0242_006.txt",
+        "KR4d0242_007.txt",
+        "KR4d0242_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

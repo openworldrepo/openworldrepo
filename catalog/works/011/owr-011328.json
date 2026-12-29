@@ -1,0 +1,61 @@
+{
+  "id": "owr-011328",
+  "slug": "yang-yinqiu-lin-gao-wen-ji",
+  "title": {
+    "canonical": "Lin gao wen ji",
+    "lzh": "臨臯文集",
+    "zh": "临臯文集"
+  },
+  "author": {
+    "canonical": "Yang Yinqiu",
+    "lzh": "楊寅秋",
+    "zh": "杨寅秋"
+  },
+  "aliases": [
+    "Lin gao wenji",
+    "Lingaowenji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0221",
+      "upstream_version": "33618b5",
+      "upstream_url": "https://github.com/kanripo/KR4e0221/tree/33618b5d09a7eb37837d6928b012d197dc76c9e5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0221",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0221/33618b5d09a7eb37837d6928b012d197dc76c9e5",
+      "size_bytes": 346651,
+      "checksum_sha256": "e219f2c355e2ef22633678e95ddb58f6fb63ea1f0582ad572e01ea5f2ba6ea52",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0221_000.txt",
+        "KR4e0221_001.txt",
+        "KR4e0221_002.txt",
+        "KR4e0221_003.txt",
+        "KR4e0221_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

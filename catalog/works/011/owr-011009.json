@@ -1,0 +1,62 @@
+{
+  "id": "owr-011009",
+  "slug": "yu-ji-dao-yuan-yi-gao",
+  "title": {
+    "canonical": "Dao yuan yi gao",
+    "lzh": "道園遺稿",
+    "zh": "道园遗稿"
+  },
+  "author": {
+    "canonical": "Yu Ji",
+    "lzh": "虞集"
+  },
+  "aliases": [
+    "Daoyuan yigao",
+    "Daoyuanyigao"
+  ],
+  "author_dates": "1272-1348",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0494",
+      "upstream_version": "914fae1",
+      "upstream_url": "https://github.com/kanripo/KR4d0494/tree/914fae1ffc7c507d5455da726bf2ba37854229fe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0494",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0494/914fae1ffc7c507d5455da726bf2ba37854229fe",
+      "size_bytes": 180648,
+      "checksum_sha256": "4ca1285527767acaa1ff8fffa25593eb53d195a404dc860ae7737af872315af9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0494_000.txt",
+        "KR4d0494_001.txt",
+        "KR4d0494_002.txt",
+        "KR4d0494_003.txt",
+        "KR4d0494_004.txt",
+        "KR4d0494_005.txt",
+        "KR4d0494_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

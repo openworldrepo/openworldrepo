@@ -1,0 +1,66 @@
+{
+  "id": "owr-010022",
+  "slug": "shi-zhu-bai-ju-ji-pu",
+  "title": {
+    "canonical": "Bai ju ji pu",
+    "lzh": "百菊集譜",
+    "zh": "百菊集谱"
+  },
+  "author": {
+    "canonical": "Shi Zhu",
+    "lzh": "史鑄",
+    "zh": "史铸"
+  },
+  "aliases": [
+    "Baijuji pu",
+    "Baijujipu"
+  ],
+  "author_dates": "active 1217",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0035",
+      "upstream_version": "9d9863d",
+      "upstream_url": "https://github.com/kanripo/KR3i0035/tree/9d9863d2a9ce3169a6e707666cea3cc51a28dac7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0035/9d9863d2a9ce3169a6e707666cea3cc51a28dac7",
+      "size_bytes": 135723,
+      "checksum_sha256": "684f637d1d8af722d197d1129114a45d5465cbc61de7d198f8471e9f80ccde43",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0035_000.txt",
+        "KR3i0035_001.txt",
+        "KR3i0035_002.txt",
+        "KR3i0035_003.txt",
+        "KR3i0035_004.txt",
+        "KR3i0035_005.txt",
+        "KR3i0035_006.txt",
+        "KR3i0035_007.txt",
+        "KR3i0035_008.txt",
+        "KR3i0035_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-010004",
+  "slug": "chen-jing-chen-shi-xiang-pu",
+  "title": {
+    "canonical": "Chen shi xiang pu",
+    "lzh": "陳氏香譜",
+    "zh": "陈氏香谱"
+  },
+  "author": {
+    "canonical": "Chen Jing (陳敬)",
+    "lzh": "陳敬",
+    "zh": "陈敬"
+  },
+  "aliases": [
+    "Chenshi xiangpu",
+    "Chenshixiangpu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0016",
+      "upstream_version": "3de9fbd",
+      "upstream_url": "https://github.com/kanripo/KR3i0016/tree/3de9fbdeafaaf591f2b4fc7d539a7ee662afb620",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0016/3de9fbdeafaaf591f2b4fc7d539a7ee662afb620",
+      "size_bytes": 187400,
+      "checksum_sha256": "0bd195e45c26d595816ef3c20224d4d5a73ae6108396944f9d5ef2d57c9f4be0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0016_000.txt",
+        "KR3i0016_001.txt",
+        "KR3i0016_002.txt",
+        "KR3i0016_003.txt",
+        "KR3i0016_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

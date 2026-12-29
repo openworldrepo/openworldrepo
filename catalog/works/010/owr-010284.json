@@ -1,0 +1,59 @@
+{
+  "id": "owr-010284",
+  "slug": "li-zhao-tang-guo-shi-bu",
+  "title": {
+    "canonical": "Tang guo shi bu",
+    "lzh": "唐國史補",
+    "zh": "唐国史补"
+  },
+  "author": {
+    "canonical": "Li Zhao",
+    "lzh": "李肇"
+  },
+  "aliases": [
+    "Tang guoshi bu",
+    "Tangguoshibu"
+  ],
+  "author_dates": "active 819",
+  "author_century": 9,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0006",
+      "upstream_version": "e22ef80",
+      "upstream_url": "https://github.com/kanripo/KR3l0006/tree/e22ef8054845f7026d4e0f557c81383661b45896",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0006/e22ef8054845f7026d4e0f557c81383661b45896",
+      "size_bytes": 76492,
+      "checksum_sha256": "3596a14ed8f4c77d943df99ff573db49118a87c930f6b230a6d598affd2a58cd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0006_000.txt",
+        "KR3l0006_001.txt",
+        "KR3l0006_002.txt",
+        "KR3l0006_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

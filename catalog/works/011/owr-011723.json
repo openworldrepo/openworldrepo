@@ -1,0 +1,59 @@
+{
+  "id": "owr-011723",
+  "slug": "mao-qiling-xi-he-ci-hua",
+  "title": {
+    "canonical": "Xi he ci hua",
+    "lzh": "西河詞話",
+    "zh": "西河词话"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Xihe cihua",
+    "Xihecihua"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0084",
+      "upstream_version": "a8d4bd2",
+      "upstream_url": "https://github.com/kanripo/KR4j0084/tree/a8d4bd2212b1dba3cfb73109ef2063763dcfc215",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0084",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0084/a8d4bd2212b1dba3cfb73109ef2063763dcfc215",
+      "size_bytes": 40264,
+      "checksum_sha256": "5efe76ba17eb812ebef357c36abff53839fc7aadd3bc8ab3b6634ab6188c20df",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0084_000.txt",
+        "KR4j0084_001.txt",
+        "KR4j0084_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

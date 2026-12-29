@@ -1,0 +1,58 @@
+{
+  "id": "owr-010706",
+  "slug": "wu-ke-cang-hai-ju-shi-ji",
+  "title": {
+    "canonical": "Cang hai ju shi ji",
+    "lzh": "藏海居士集"
+  },
+  "author": {
+    "canonical": "Wu Ke",
+    "lzh": "吳可",
+    "zh": "吴可"
+  },
+  "aliases": [
+    "Canghai jushi ji",
+    "Canghaijushiji"
+  ],
+  "author_dates": "active 1125",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0183",
+      "upstream_version": "bff8f0a",
+      "upstream_url": "https://github.com/kanripo/KR4d0183/tree/bff8f0ab491cead1ffdd69aef9e30d7e25c08f0d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0183",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0183/bff8f0ab491cead1ffdd69aef9e30d7e25c08f0d",
+      "size_bytes": 17773,
+      "checksum_sha256": "8a13a9b3c4f4999d62a64acc9f05ae744c51a26d7568dd9f90ad9339245b241b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0183_000.txt",
+        "KR4d0183_001.txt",
+        "KR4d0183_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

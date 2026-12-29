@@ -1,0 +1,61 @@
+{
+  "id": "owr-008748",
+  "slug": "wang-xi-chun-qiu-huang-gang-lun",
+  "title": {
+    "canonical": "Chun qiu huang gang lun",
+    "lzh": "春秋皇綱論",
+    "zh": "春秋皇纲论"
+  },
+  "author": {
+    "canonical": "Wang Xi (王晳)",
+    "lzh": "王晳"
+  },
+  "aliases": [
+    "Chunqiu huangganglun",
+    "Chunqiuhuangganglun"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0019",
+      "upstream_version": "5e5bba5",
+      "upstream_url": "https://github.com/kanripo/KR1e0019/tree/5e5bba5c7e25db5c851c29f2daf6eb2c566eeba5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0019/5e5bba5c7e25db5c851c29f2daf6eb2c566eeba5",
+      "size_bytes": 63952,
+      "checksum_sha256": "2222f400408757b6cbe43175a72332288266ad721df7732f88f2c2857ae7de63",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0019_000.txt",
+        "KR1e0019_001.txt",
+        "KR1e0019_002.txt",
+        "KR1e0019_003.txt",
+        "KR1e0019_004.txt",
+        "KR1e0019_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

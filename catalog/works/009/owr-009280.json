@@ -1,0 +1,58 @@
+{
+  "id": "owr-009280",
+  "slug": "zheng-wenbao-jiang-biao-zhi",
+  "title": {
+    "canonical": "Jiang biao zhi",
+    "lzh": "江表志"
+  },
+  "author": {
+    "canonical": "Zheng Wenbao",
+    "lzh": "鄭文寶",
+    "zh": "郑文宝"
+  },
+  "aliases": [
+    "Jiangbiaozhi"
+  ],
+  "author_dates": "953-1013",
+  "author_century": 10,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0011",
+      "upstream_version": "ed29f4b",
+      "upstream_url": "https://github.com/kanripo/KR2i0011/tree/ed29f4bbb80fd511b52b90196d7a48ea818519b9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0011/ed29f4bbb80fd511b52b90196d7a48ea818519b9",
+      "size_bytes": 28417,
+      "checksum_sha256": "078511d8db0a2f6976559eb8169877d963be276fc464e8a21a0e7eecce691b40",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0011_000.txt",
+        "KR2i0011_001.txt",
+        "KR2i0011_002.txt",
+        "KR2i0011_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

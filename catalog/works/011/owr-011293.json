@@ -1,0 +1,65 @@
+{
+  "id": "owr-011293",
+  "slug": "lu-can-lu-zi-yu-ji",
+  "title": {
+    "canonical": "Lu zi yu ji",
+    "lzh": "陸子餘集",
+    "zh": "陆子余集"
+  },
+  "author": {
+    "canonical": "Lu Can",
+    "lzh": "陸粲",
+    "zh": "陆粲"
+  },
+  "aliases": [
+    "Luzi yuji",
+    "Luziyuji"
+  ],
+  "author_dates": "1494-1551",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0186",
+      "upstream_version": "11b7595",
+      "upstream_url": "https://github.com/kanripo/KR4e0186/tree/11b759538dd8ba2548840c48ae3fd7ad8e01b568",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0186",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0186/11b759538dd8ba2548840c48ae3fd7ad8e01b568",
+      "size_bytes": 252944,
+      "checksum_sha256": "9f128e9d9a5987e369a579cedb2742cc0b222881882999e47cebbb25fa8f6481",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0186_000.txt",
+        "KR4e0186_001.txt",
+        "KR4e0186_002.txt",
+        "KR4e0186_003.txt",
+        "KR4e0186_004.txt",
+        "KR4e0186_005.txt",
+        "KR4e0186_006.txt",
+        "KR4e0186_007.txt",
+        "KR4e0186_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "owr-009931",
+  "slug": "mi-fei-hua-shi",
+  "title": {
+    "canonical": "Hua shi",
+    "lzh": "畫史",
+    "zh": "画史"
+  },
+  "author": {
+    "canonical": "Mi Fei",
+    "lzh": "米芾"
+  },
+  "aliases": [
+    "Huashi"
+  ],
+  "author_dates": "1051-1107",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0021",
+      "upstream_version": "aa38472",
+      "upstream_url": "https://github.com/kanripo/KR3h0021/tree/aa384724c92c76aab6355334ae070fa7ce7030bf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0021/aa384724c92c76aab6355334ae070fa7ce7030bf",
+      "size_bytes": 47594,
+      "checksum_sha256": "3cd193d7f5b39a5c398eb1e0b2e99490a59e1ab196f9208ed83735d4cac605b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0021_000.txt",
+        "KR3h0021_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

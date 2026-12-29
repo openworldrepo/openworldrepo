@@ -1,0 +1,57 @@
+{
+  "id": "owr-009915",
+  "slug": "sun-guoting-shu-pu",
+  "title": {
+    "canonical": "Shu pu",
+    "lzh": "書譜",
+    "zh": "书谱"
+  },
+  "author": {
+    "canonical": "Sun Guoting",
+    "lzh": "孫過庭",
+    "zh": "孙过庭"
+  },
+  "aliases": [
+    "Shupu"
+  ],
+  "author_dates": "active 687",
+  "author_century": 7,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0005",
+      "upstream_version": "bcc8b3c",
+      "upstream_url": "https://github.com/kanripo/KR3h0005/tree/bcc8b3cc2004249f44d99cab9cdde024e03b37e6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0005/bcc8b3cc2004249f44d99cab9cdde024e03b37e6",
+      "size_bytes": 13188,
+      "checksum_sha256": "e17d50e3786a9b57afeef83dc9517b1b3ba8b2f89c52caa6bb36a8c281dea13d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0005_000.txt",
+        "KR3h0005_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

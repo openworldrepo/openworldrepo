@@ -1,0 +1,57 @@
+{
+  "id": "owr-008860",
+  "slug": "shi-zu-yu-ding-xiao-jing-zhu",
+  "title": {
+    "canonical": "Yu ding xiao jing zhu",
+    "lzh": "御定孝經注",
+    "zh": "御定孝经注"
+  },
+  "author": {
+    "canonical": "Shi Zu",
+    "lzh": "世祖"
+  },
+  "aliases": [
+    "Yuding xiaojing zhu",
+    "Yudingxiaojingzhu"
+  ],
+  "author_dates": "1638-1661",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0011",
+      "upstream_version": "ef51cf0",
+      "upstream_url": "https://github.com/kanripo/KR1f0011/tree/ef51cf05530ba0ccb735c6650f9abc64f171a8e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0011/ef51cf05530ba0ccb735c6650f9abc64f171a8e4",
+      "size_bytes": 43091,
+      "checksum_sha256": "07383a73b619641d3b032399a1bee7fa38ba4dfc4dfdb79b0c71d56ec23d51fa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0011_000.txt",
+        "KR1f0011_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

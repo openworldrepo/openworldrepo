@@ -1,0 +1,58 @@
+{
+  "id": "owr-011846",
+  "slug": "shen-yafu-huang-di-yin-fu-jing-zhu",
+  "title": {
+    "canonical": "Huang di yin fu jing zhu",
+    "lzh": "黃帝陰符經註",
+    "zh": "黄帝阴符经注"
+  },
+  "author": {
+    "canonical": "Shen Yafu",
+    "lzh": "沈亞夫",
+    "zh": "沈亚夫"
+  },
+  "aliases": [
+    "Huangdi yinfu jingzhu",
+    "Huangdiyinfujingzhu"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0117",
+      "upstream_version": "505a83b",
+      "upstream_url": "https://github.com/kanripo/KR5a0117/tree/505a83bcca94ced7cc95891b69fc9cfd3d20485e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0117",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0117/505a83bcca94ced7cc95891b69fc9cfd3d20485e",
+      "size_bytes": 6772,
+      "checksum_sha256": "f515860e47875a129c9c795e4951592c848fc14d116438c85c371bc9f3010fab",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0117_000.txt",
+        "KR5a0117_001.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

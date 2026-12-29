@@ -1,0 +1,58 @@
+{
+  "id": "owr-008857",
+  "slug": "wu-cheng-xiao-jing-ding-ben",
+  "title": {
+    "canonical": "Xiao jing ding ben",
+    "lzh": "孝經定本",
+    "zh": "孝经定本"
+  },
+  "author": {
+    "canonical": "Wu Cheng",
+    "lzh": "吳澄",
+    "zh": "吴澄"
+  },
+  "aliases": [
+    "Xiaojing ding ben",
+    "Xiaojingdingben"
+  ],
+  "author_dates": "1249-1331",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0008",
+      "upstream_version": "e33a466",
+      "upstream_url": "https://github.com/kanripo/KR1f0008/tree/e33a46660a20f1fc7c0096286bbea04d6b96bd52",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0008/e33a46660a20f1fc7c0096286bbea04d6b96bd52",
+      "size_bytes": 41118,
+      "checksum_sha256": "add11bfd0b9f6aac75a58a872c9c20afc5d5691fa8eea72d308cf03398aa5f99",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0008_000.txt",
+        "KR1f0008_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

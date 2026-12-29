@@ -1,0 +1,60 @@
+{
+  "id": "owr-013103",
+  "slug": "anonymous-shang-qing-dao-bao-jing",
+  "title": {
+    "canonical": "Shang qing dao bao jing",
+    "lzh": "上清道寶經",
+    "zh": "上清道宝经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Shang qingdao baojing",
+    "Shangqingdaobaojing"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0162",
+      "upstream_version": "311b221",
+      "upstream_url": "https://github.com/kanripo/KR5g0162/tree/311b2218393667b9eb7190c5d9792e76b4612d32",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0162",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0162/311b2218393667b9eb7190c5d9792e76b4612d32",
+      "size_bytes": 175478,
+      "checksum_sha256": "775906834945d0553733bc0783d3720d3a8ffd1d843de4f79700ceb035ed7f56",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0162_000.txt",
+        "KR5g0162_001.txt",
+        "KR5g0162_002.txt",
+        "KR5g0162_003.txt",
+        "KR5g0162_004.txt",
+        "KR5g0162_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

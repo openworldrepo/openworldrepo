@@ -1,0 +1,58 @@
+{
+  "id": "owr-010296",
+  "slug": "yuchi-wo-zhong-chao-gu-shi",
+  "title": {
+    "canonical": "Zhong chao gu shi",
+    "lzh": "中朝故事"
+  },
+  "author": {
+    "canonical": "Yuchi Wo",
+    "lzh": "尉遲偓",
+    "zh": "尉迟偓"
+  },
+  "aliases": [
+    "Zhong chao gushi",
+    "Zhongchaogushi"
+  ],
+  "author_dates": "Southern Tang",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0018",
+      "upstream_version": "d09f6af",
+      "upstream_url": "https://github.com/kanripo/KR3l0018/tree/d09f6affa033d4c7afb85f2bf39ceff4e6a9d5ab",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0018/d09f6affa033d4c7afb85f2bf39ceff4e6a9d5ab",
+      "size_bytes": 25010,
+      "checksum_sha256": "843b20a4ee96b6981e882760c0b7591ee38d44e4b1ac31d1e70c62a44b89e893",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0018_000.txt",
+        "KR3l0018_001.txt",
+        "KR3l0018_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

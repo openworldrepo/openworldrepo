@@ -1,0 +1,61 @@
+{
+  "id": "owr-010848",
+  "slug": "wu-qian-lu-zhai-yi-gao",
+  "title": {
+    "canonical": "Lü zhai yi gao",
+    "lzh": "履齋遺稿",
+    "zh": "履斋遗稿"
+  },
+  "author": {
+    "canonical": "Wu Qian (吳潛)",
+    "lzh": "吳潛",
+    "zh": "吴潜"
+  },
+  "aliases": [
+    "Lüzhai yigao",
+    "Lüzhaiyigao"
+  ],
+  "author_dates": "died 1262",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0330",
+      "upstream_version": "4ce1585",
+      "upstream_url": "https://github.com/kanripo/KR4d0330/tree/4ce15853cdae2677ca2232294d30dd5297329d67",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0330",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0330/4ce15853cdae2677ca2232294d30dd5297329d67",
+      "size_bytes": 93692,
+      "checksum_sha256": "7fa2f84d8321f971424dbc90ac14d906abb259359fd58d4f0391ce67b29ce5d6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0330_000.txt",
+        "KR4d0330_001.txt",
+        "KR4d0330_002.txt",
+        "KR4d0330_003.txt",
+        "KR4d0330_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

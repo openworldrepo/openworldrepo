@@ -1,0 +1,62 @@
+{
+  "id": "owr-010481",
+  "slug": "li-he-jian-zhu-ping-dian-li-chang-ji-ge-shi",
+  "title": {
+    "canonical": "Jian zhu ping dian li chang ji ge shi",
+    "lzh": "箋註評點李長吉歌詩",
+    "zh": "笺注评点李长吉歌诗"
+  },
+  "author": {
+    "canonical": "Li He",
+    "lzh": "李賀",
+    "zh": "李贺"
+  },
+  "aliases": [
+    "Jianzhu pingdian lichangji geshi",
+    "Jianzhupingdianlichangjigeshi"
+  ],
+  "author_dates": "790-816",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0062",
+      "upstream_version": "6e459b2",
+      "upstream_url": "https://github.com/kanripo/KR4c0062/tree/6e459b21d67a08ea5c1c8673e104cdea0b6632ad",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0062",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0062/6e459b21d67a08ea5c1c8673e104cdea0b6632ad",
+      "size_bytes": 177803,
+      "checksum_sha256": "3382b5b0d0d011ad6144fe4148f3714eb05c783180937ac42d362c7209190deb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0062_000.txt",
+        "KR4c0062_001.txt",
+        "KR4c0062_002.txt",
+        "KR4c0062_003.txt",
+        "KR4c0062_004.txt",
+        "KR4c0062_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

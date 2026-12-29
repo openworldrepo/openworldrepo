@@ -1,0 +1,61 @@
+{
+  "id": "owr-010158",
+  "slug": "yu-delin-pei-wei-zhai-ji-wen",
+  "title": {
+    "canonical": "Pei wei zhai ji wen",
+    "lzh": "佩韋齋輯聞",
+    "zh": "佩韦斋辑闻"
+  },
+  "author": {
+    "canonical": "Yu Delin",
+    "lzh": "俞德鄰",
+    "zh": "俞德邻"
+  },
+  "aliases": [
+    "Peiwei zhaijiwen",
+    "Peiweizhaijiwen"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0132",
+      "upstream_version": "7fbe862",
+      "upstream_url": "https://github.com/kanripo/KR3j0132/tree/7fbe862fe572c5c0bf579611644270f8ba18e27f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0132",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0132/7fbe862fe572c5c0bf579611644270f8ba18e27f",
+      "size_bytes": 73406,
+      "checksum_sha256": "1c1bb7fd6586f935ad98ec037fce0bb8b37a060d5e4a43a71e9a050f1840151b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0132_000.txt",
+        "KR3j0132_001.txt",
+        "KR3j0132_002.txt",
+        "KR3j0132_003.txt",
+        "KR3j0132_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

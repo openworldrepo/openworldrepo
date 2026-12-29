@@ -1,0 +1,59 @@
+{
+  "id": "owr-012504",
+  "slug": "he-can-dong-ling-zhen-jing",
+  "title": {
+    "canonical": "Dong ling zhen jing",
+    "lzh": "洞靈真經",
+    "zh": "洞灵真经"
+  },
+  "author": {
+    "canonical": "He Can (何璨)",
+    "lzh": "何璨"
+  },
+  "aliases": [
+    "Dongling zhenjing",
+    "Donglingzhenjing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0141",
+      "upstream_version": "eb97d3b",
+      "upstream_url": "https://github.com/kanripo/KR5c0141/tree/eb97d3b6f3becd094bba8ce73a6f4d839e4fab85",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0141",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0141/eb97d3b6f3becd094bba8ce73a6f4d839e4fab85",
+      "size_bytes": 62148,
+      "checksum_sha256": "3c421b6af0c52b8e659d40b4c4cca97739f6afb2d16d1db6d13a02cb29846aa2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0141_000.txt",
+        "KR5c0141_001.txt",
+        "KR5c0141_002.txt",
+        "KR5c0141_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

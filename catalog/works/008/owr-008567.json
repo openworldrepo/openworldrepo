@@ -1,0 +1,60 @@
+{
+  "id": "owr-008567",
+  "slug": "huang-daozhou-hong-fan-ming-yi",
+  "title": {
+    "canonical": "Hong fan ming yi",
+    "lzh": "洪範明義",
+    "zh": "洪范明义"
+  },
+  "author": {
+    "canonical": "Huang Daozhou",
+    "lzh": "黃道周",
+    "zh": "黄道周"
+  },
+  "aliases": [
+    "Hongfanmingyi"
+  ],
+  "author_dates": "1585-1646",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0044",
+      "upstream_version": "58ce21e",
+      "upstream_url": "https://github.com/kanripo/KR1b0044/tree/58ce21e307523153c0220adfbe8444e9b9e1b887",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0044/58ce21e307523153c0220adfbe8444e9b9e1b887",
+      "size_bytes": 319156,
+      "checksum_sha256": "918377f8e94c42a644f70e1d589353dd22b413bf1c98f259352a861b04ae9f5d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0044_000.txt",
+        "KR1b0044_001.txt",
+        "KR1b0044_002.txt",
+        "KR1b0044_003.txt",
+        "KR1b0044_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

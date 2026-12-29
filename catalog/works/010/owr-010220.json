@@ -1,0 +1,62 @@
+{
+  "id": "owr-010220",
+  "slug": "du-gongzhan-bian-zhu",
+  "title": {
+    "canonical": "Bian zhu",
+    "lzh": "編珠",
+    "zh": "编珠"
+  },
+  "author": {
+    "canonical": "Du Gongzhan",
+    "lzh": "杜公瞻"
+  },
+  "aliases": [
+    "Bianzhu"
+  ],
+  "author_dates": "active 611",
+  "author_century": 7,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0002",
+      "upstream_version": "b70db1e",
+      "upstream_url": "https://github.com/kanripo/KR3k0002/tree/b70db1ef06f5ed3456552d8767c16b6ad22c9892",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0002/b70db1ef06f5ed3456552d8767c16b6ad22c9892",
+      "size_bytes": 156622,
+      "checksum_sha256": "cf5a5ece1724967e15c0989a7240871cea1ddc65f2d4bb549266742bf633578e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0002_000.txt",
+        "KR3k0002_001.txt",
+        "KR3k0002_002.txt",
+        "KR3k0002_003.txt",
+        "KR3k0002_004.txt",
+        "KR3k0002_005.txt",
+        "KR3k0002_006.txt",
+        "KR3k0002_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

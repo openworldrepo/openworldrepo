@@ -1,0 +1,59 @@
+{
+  "id": "owr-010819",
+  "slug": "xue-shishi-gua-lu-ji",
+  "title": {
+    "canonical": "Gua lu ji",
+    "lzh": "瓜廬集",
+    "zh": "瓜庐集"
+  },
+  "author": {
+    "canonical": "Xue Shishi",
+    "lzh": "薛師石",
+    "zh": "薛师石"
+  },
+  "aliases": [
+    "Gualuji"
+  ],
+  "author_dates": "died 1228",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0301",
+      "upstream_version": "b74d8e3",
+      "upstream_url": "https://github.com/kanripo/KR4d0301/tree/b74d8e34d42b82f6ae2dd33cc411f44be47d526d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0301",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0301/b74d8e34d42b82f6ae2dd33cc411f44be47d526d",
+      "size_bytes": 25853,
+      "checksum_sha256": "7c8892c60318e6bdcd75afef5e371c6fd10be0fcdf57c1b9c8826f62a0af25f0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0301_000.txt",
+        "KR4d0301_001.txt",
+        "KR4d0301_002.txt",
+        "KR4d0301_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

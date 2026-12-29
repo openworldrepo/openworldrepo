@@ -1,0 +1,63 @@
+{
+  "id": "owr-010405",
+  "slug": "wu-renjie-li-sao-cao-mu-shu",
+  "title": {
+    "canonical": "Li sao cao mu shu",
+    "lzh": "離騷草木疏",
+    "zh": "离骚草木疏"
+  },
+  "author": {
+    "canonical": "Wu Renjie",
+    "lzh": "吳仁傑",
+    "zh": "吴仁杰"
+  },
+  "aliases": [
+    "Lisao caomu shu",
+    "Lisaocaomushu"
+  ],
+  "author_dates": "born 1137",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4a0005",
+      "upstream_version": "c06d88a",
+      "upstream_url": "https://github.com/kanripo/KR4a0005/tree/c06d88af3a5307e4742b41b723b3638074266829",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4a/KR4a0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4a0005/c06d88af3a5307e4742b41b723b3638074266829",
+      "size_bytes": 78305,
+      "checksum_sha256": "707449fd175fe731f2c44b2c204fc67cdcadc1f0b206aa62956b75237730d688",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4a0005_000.txt",
+        "KR4a0005_001.txt",
+        "KR4a0005_002.txt",
+        "KR4a0005_003.txt",
+        "KR4a0005_004.txt",
+        "KR4a0005_005.txt",
+        "KR4a0005_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

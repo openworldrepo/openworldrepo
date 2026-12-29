@@ -1,0 +1,62 @@
+{
+  "id": "owr-008633",
+  "slug": "mao-qiling-shi-zhuan-shi-shuo-bo-yi",
+  "title": {
+    "canonical": "Shi zhuan shi shuo bo yi",
+    "lzh": "詩傳詩說駁義",
+    "zh": "诗传诗说驳义"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Shizhuan shi shuo boyi",
+    "Shizhuanshishuoboyi"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0053",
+      "upstream_version": "77da0e2",
+      "upstream_url": "https://github.com/kanripo/KR1c0053/tree/77da0e2e9780a74562486ef5149b64780419b359",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0053/77da0e2e9780a74562486ef5149b64780419b359",
+      "size_bytes": 79356,
+      "checksum_sha256": "216f02c870462abb9165c1e85074747da5d549b3a464fec3c3badeb6f6645ed0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0053_000.txt",
+        "KR1c0053_001.txt",
+        "KR1c0053_002.txt",
+        "KR1c0053_003.txt",
+        "KR1c0053_004.txt",
+        "KR1c0053_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

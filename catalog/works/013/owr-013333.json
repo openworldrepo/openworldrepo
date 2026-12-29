@@ -1,0 +1,61 @@
+{
+  "id": "owr-013333",
+  "slug": "anonymous-ya-yi-ji",
+  "title": {
+    "canonical": "Ya yi ji",
+    "lzh": "雅宜集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yayiji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0094",
+      "upstream_version": "bf16fc8",
+      "upstream_url": "https://github.com/kanripo/KR5i0094/tree/bf16fc8d9a5fa49ffc6f192c2b203f82c0abf73f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0094",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0094/bf16fc8d9a5fa49ffc6f192c2b203f82c0abf73f",
+      "size_bytes": 216500,
+      "checksum_sha256": "5a3835c6d52b151a88367488a21fe136423a31c4ff91570f451fd6104347c1b8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0094_001.txt",
+        "KR5i0094_002.txt",
+        "KR5i0094_003.txt",
+        "KR5i0094_004.txt",
+        "KR5i0094_005.txt",
+        "KR5i0094_006.txt",
+        "KR5i0094_007.txt",
+        "KR5i0094_008.txt",
+        "KR5i0094_009.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

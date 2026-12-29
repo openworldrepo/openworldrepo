@@ -1,0 +1,61 @@
+{
+  "id": "owr-008706",
+  "slug": "huang-daozhou-zi-yi-ji-zhuan",
+  "title": {
+    "canonical": "Zi yi ji zhuan",
+    "lzh": "緇衣集傳",
+    "zh": "缁衣集传"
+  },
+  "author": {
+    "canonical": "Huang Daozhou",
+    "lzh": "黃道周",
+    "zh": "黄道周"
+  },
+  "aliases": [
+    "Zi yijizhuan",
+    "Ziyijizhuan"
+  ],
+  "author_dates": "1585-1646",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0065",
+      "upstream_version": "bf029ac",
+      "upstream_url": "https://github.com/kanripo/KR1d0065/tree/bf029acf723cec7de2b01763e2680ae094a14f60",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0065/bf029acf723cec7de2b01763e2680ae094a14f60",
+      "size_bytes": 406583,
+      "checksum_sha256": "4932bc84829546eaded8083ec1bd4735d8125b2d99f86215d25f708c4ae60ea3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0065_000.txt",
+        "KR1d0065_001.txt",
+        "KR1d0065_002.txt",
+        "KR1d0065_003.txt",
+        "KR1d0065_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

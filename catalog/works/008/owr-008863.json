@@ -1,0 +1,59 @@
+{
+  "id": "owr-008863",
+  "slug": "xu-shen-bo-wu-jing-yi-yi",
+  "title": {
+    "canonical": "Bo wu jing yi yi",
+    "lzh": "駁五經異義",
+    "zh": "驳五经异义"
+  },
+  "author": {
+    "canonical": "Xu Shen",
+    "lzh": "許愼",
+    "zh": "许愼"
+  },
+  "aliases": [
+    "Bo wujing yiyi",
+    "Bowujingyiyi"
+  ],
+  "author_dates": "died 120",
+  "author_century": 1,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0001",
+      "upstream_version": "0d87a53",
+      "upstream_url": "https://github.com/kanripo/KR1g0001/tree/0d87a53d188b7010f59e93b87ae55e7aac7ac6a5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0001/0d87a53d188b7010f59e93b87ae55e7aac7ac6a5",
+      "size_bytes": 55178,
+      "checksum_sha256": "6bcda4c9840a025239b5d0137eb53c4380233838bfafc2645645c96677b2e0b2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0001_000.txt",
+        "KR1g0001_001.txt",
+        "KR1g0001_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

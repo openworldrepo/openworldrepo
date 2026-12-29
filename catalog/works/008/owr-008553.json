@@ -1,0 +1,67 @@
+{
+  "id": "owr-008553",
+  "slug": "huang-zhencheng-shang-shu-tong-kao",
+  "title": {
+    "canonical": "Shang shu tong kao",
+    "lzh": "尚書通考",
+    "zh": "尚书通考"
+  },
+  "author": {
+    "canonical": "Huang Zhencheng",
+    "lzh": "黃鎭成",
+    "zh": "黄镇成"
+  },
+  "aliases": [
+    "Shangshu tongkao",
+    "Shangshutongkao"
+  ],
+  "author_dates": "1288-1362",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0030",
+      "upstream_version": "7226f93",
+      "upstream_url": "https://github.com/kanripo/KR1b0030/tree/7226f93015a4473e6451bb8911804baaf18abfc6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0030/7226f93015a4473e6451bb8911804baaf18abfc6",
+      "size_bytes": 375805,
+      "checksum_sha256": "601f904587527c4fb6c4027800ffcf920b3c53ace34aa03d16585411604b8649",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0030_000.txt",
+        "KR1b0030_001.txt",
+        "KR1b0030_002.txt",
+        "KR1b0030_003.txt",
+        "KR1b0030_004.txt",
+        "KR1b0030_005.txt",
+        "KR1b0030_006.txt",
+        "KR1b0030_007.txt",
+        "KR1b0030_008.txt",
+        "KR1b0030_009.txt",
+        "KR1b0030_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

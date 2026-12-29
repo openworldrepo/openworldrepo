@@ -1,0 +1,62 @@
+{
+  "id": "owr-010474",
+  "slug": "huangfu-shi-huang-fu-chi-zheng-ji",
+  "title": {
+    "canonical": "Huang fu chi zheng ji",
+    "lzh": "皇甫持正集"
+  },
+  "author": {
+    "canonical": "Huangfu Shi",
+    "lzh": "皇甫湜"
+  },
+  "aliases": [
+    "Huangfu chizheng ji",
+    "Huangfuchizhengji",
+    "皇甫持正文集"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0054",
+      "upstream_version": "baae492",
+      "upstream_url": "https://github.com/kanripo/KR4c0054/tree/baae492a24a692b906924c0a5a79108e2aa45fe5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0054/baae492a24a692b906924c0a5a79108e2aa45fe5",
+      "size_bytes": 76176,
+      "checksum_sha256": "b0c389d1e198c48b7c14c721696681329943b737421dcbb6328a7ed73f0b7abc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0054_000.txt",
+        "KR4c0054_001.txt",
+        "KR4c0054_002.txt",
+        "KR4c0054_003.txt",
+        "KR4c0054_004.txt",
+        "KR4c0054_005.txt",
+        "KR4c0054_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

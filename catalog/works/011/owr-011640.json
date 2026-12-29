@@ -1,0 +1,58 @@
+{
+  "id": "owr-011640",
+  "slug": "lang-tinghuai-shi-you-shi-zhuan-lu",
+  "title": {
+    "canonical": "Shi you shi zhuan lu",
+    "lzh": "師友詩傳錄",
+    "zh": "师友诗传录"
+  },
+  "author": {
+    "canonical": "Lang Tinghuai",
+    "lzh": "郎廷槐"
+  },
+  "aliases": [
+    "Shiyou shizhuanlu",
+    "Shiyoushizhuanlu"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0059",
+      "upstream_version": "93057e3",
+      "upstream_url": "https://github.com/kanripo/KR4i0059/tree/93057e3d0a3462f3df953ae228a200acba29e052",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0059/93057e3d0a3462f3df953ae228a200acba29e052",
+      "size_bytes": 41802,
+      "checksum_sha256": "99095fdaf9c74e0c0fd5acc46491be7407ed4dd225b9e3f5b98c113de2f083bf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0059_000.txt",
+        "KR4i0059_001.txt",
+        "KR4i0059_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010122",
+  "slug": "chao-shuozhi-chao-shi-ke-yu",
+  "title": {
+    "canonical": "Chao shi ke yu",
+    "lzh": "晁氏客語",
+    "zh": "晁氏客语"
+  },
+  "author": {
+    "canonical": "Chao Shuozhi",
+    "lzh": "晁說之",
+    "zh": "晁说之"
+  },
+  "aliases": [
+    "Chaoshi keyu",
+    "Chaoshikeyu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0096",
+      "upstream_version": "2647cbb",
+      "upstream_url": "https://github.com/kanripo/KR3j0096/tree/2647cbb35da4599f9d486c26872b1796eea9d7ef",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0096",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0096/2647cbb35da4599f9d486c26872b1796eea9d7ef",
+      "size_bytes": 54173,
+      "checksum_sha256": "95c642c30a0c75a032a9276a867d5d3a7d2fc16bafc3bcf367bd45970cf5b971",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0096_000.txt",
+        "KR3j0096_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

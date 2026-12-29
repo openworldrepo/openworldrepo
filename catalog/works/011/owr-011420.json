@@ -1,0 +1,58 @@
+{
+  "id": "owr-011420",
+  "slug": "anonymous-zeng-wen-zheng-gong-shi-ji",
+  "title": {
+    "canonical": "Zeng wen zheng gong shi ji",
+    "lzh": "曾文正公詩集",
+    "zh": "曾文正公诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zengwenzhenggong shiji",
+    "Zengwenzhenggongshiji"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0068",
+      "upstream_version": "ba40497",
+      "upstream_url": "https://github.com/kanripo/KR4f0068/tree/ba404971b45f87793e069d2318caaf74b58c276d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0068",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0068/ba404971b45f87793e069d2318caaf74b58c276d",
+      "size_bytes": 467051,
+      "checksum_sha256": "5d7e74ed18b4625f08cd2c10e5a687ae95b8e79c1c7efe34152cd160cec8bfb8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0068_000.txt",
+        "KR4f0068_001.txt",
+        "KR4f0068_002.txt",
+        "KR4f0068_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "owr-012036",
+  "slug": "zhao-daoyi-li-shi-zhen-xian-ti-dao-tong-jian-hou-ji",
+  "title": {
+    "canonical": "Li shi zhen xian ti dao tong jian hou ji",
+    "lzh": "歷世真仙體道通鑑後集",
+    "zh": "历世真仙体道通鉴后集"
+  },
+  "author": {
+    "canonical": "Zhao Daoyi",
+    "lzh": "趙道一",
+    "zh": "赵道一"
+  },
+  "aliases": [
+    "Lishi zhenxianti dao tongjian houji",
+    "Lishizhenxiantidaotongjianhouji",
+    "曆世真仙體道通鑒後篇"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0310",
+      "upstream_version": "087f642",
+      "upstream_url": "https://github.com/kanripo/KR5a0310/tree/087f642c82bc00db568c630a477b70314a48a443",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0310",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0310/087f642c82bc00db568c630a477b70314a48a443",
+      "size_bytes": 132112,
+      "checksum_sha256": "e4425979793bb883da76a1fdeb13f2a59555b2e82a196582962acc5e16083054",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0310_000.txt",
+        "KR5a0310_001.txt",
+        "KR5a0310_002.txt",
+        "KR5a0310_003.txt",
+        "KR5a0310_004.txt",
+        "KR5a0310_005.txt",
+        "KR5a0310_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

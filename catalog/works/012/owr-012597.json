@@ -1,0 +1,58 @@
+{
+  "id": "owr-012597",
+  "slug": "tao-hongjing-yang-xing-yan-ming-lu",
+  "title": {
+    "canonical": "Yang xing yan ming lu",
+    "lzh": "養性延命錄",
+    "zh": "养性延命录"
+  },
+  "author": {
+    "canonical": "Tao Hongjing",
+    "lzh": "陶弘景"
+  },
+  "aliases": [
+    "Yangxingyan minglu",
+    "Yangxingyanminglu"
+  ],
+  "author_dates": "456-526",
+  "author_century": 5,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0235",
+      "upstream_version": "cd5e205",
+      "upstream_url": "https://github.com/kanripo/KR5c0235/tree/cd5e2052994c1c8f1eda3abb3b4bb88ffbf6823f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0235",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0235/cd5e2052994c1c8f1eda3abb3b4bb88ffbf6823f",
+      "size_bytes": 36818,
+      "checksum_sha256": "cf0190f2174b69b65365f0f83a36877751b84209fa3f80d5e58a6efeac4dc9e1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0235_000.txt",
+        "KR5c0235_001.txt",
+        "KR5c0235_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

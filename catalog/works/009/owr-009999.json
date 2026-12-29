@@ -1,0 +1,57 @@
+{
+  "id": "owr-009999",
+  "slug": "chao-guanyi-mo-jing",
+  "title": {
+    "canonical": "Mo jing",
+    "lzh": "墨經",
+    "zh": "墨经"
+  },
+  "author": {
+    "canonical": "Chao Guanyi",
+    "lzh": "晁貫一",
+    "zh": "晁贯一"
+  },
+  "aliases": [
+    "Mojing"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0011",
+      "upstream_version": "416d969",
+      "upstream_url": "https://github.com/kanripo/KR3i0011/tree/416d9693e1ccc47982f6878e4d4c2aab59cb8a6f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0011/416d9693e1ccc47982f6878e4d4c2aab59cb8a6f",
+      "size_bytes": 11283,
+      "checksum_sha256": "8e54e2e3cb5efbb831595d54538acdb60114781594787c181bf8a5e4705a54da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0011_000.txt",
+        "KR3i0011_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

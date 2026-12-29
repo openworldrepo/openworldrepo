@@ -1,0 +1,60 @@
+{
+  "id": "owr-008404",
+  "slug": "li-xinchuan-bing-zi-xue-yi-bian",
+  "title": {
+    "canonical": "Bing zi xue yi bian",
+    "lzh": "丙子學易編",
+    "zh": "丙子学易编"
+  },
+  "author": {
+    "canonical": "Li Xinchuan",
+    "lzh": "李心傳",
+    "zh": "李心传"
+  },
+  "aliases": [
+    "Bingzi xueyibian",
+    "Bingzixueyibian"
+  ],
+  "author_dates": "1166-1243",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0050",
+      "upstream_version": "5d01e6b",
+      "upstream_url": "https://github.com/kanripo/KR1a0050/tree/5d01e6b7260e3a106d9cfa5750558eb994adeb7a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0050/5d01e6b7260e3a106d9cfa5750558eb994adeb7a",
+      "size_bytes": 36621,
+      "checksum_sha256": "9706302e23a9da7a9f6f94de97fc737a45fc9e8097c29ebf86fe38620500a1bc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0050_000.txt",
+        "KR1a0050_001.txt",
+        "KR1a0050_002.txt",
+        "KR1a0050_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

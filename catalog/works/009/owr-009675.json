@@ -1,0 +1,58 @@
+{
+  "id": "owr-009675",
+  "slug": "liu-zongzhou-ren-pu",
+  "title": {
+    "canonical": "Ren pu",
+    "lzh": "人譜",
+    "zh": "人谱"
+  },
+  "author": {
+    "canonical": "Liu Zongzhou",
+    "lzh": "劉宗周",
+    "zh": "刘宗周"
+  },
+  "aliases": [
+    "Renpu"
+  ],
+  "author_dates": "1578-1645",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0098",
+      "upstream_version": "395bb2a",
+      "upstream_url": "https://github.com/kanripo/KR3a0098/tree/395bb2a2184cb59ca6e92116174750f717d2c903",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0098",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0098/395bb2a2184cb59ca6e92116174750f717d2c903",
+      "size_bytes": 188527,
+      "checksum_sha256": "756f11b4f6564370ecdae18d15639bbbe275214531df5ac7364f24bade751067",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0098_000.txt",
+        "KR3a0098_001.txt",
+        "KR3a0098_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

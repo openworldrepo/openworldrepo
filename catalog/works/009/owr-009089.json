@@ -1,0 +1,61 @@
+{
+  "id": "owr-009089",
+  "slug": "zhang-heng-bian-nian-tong-zai-can",
+  "title": {
+    "canonical": "Bian nian tong zai can",
+    "lzh": "編年通載殘",
+    "zh": "编年通载残"
+  },
+  "author": {
+    "canonical": "Zhang Heng (章衡)",
+    "lzh": "章衡"
+  },
+  "aliases": [
+    "Biannian tongzai can",
+    "Bianniantongzaican",
+    "編年通載"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0027",
+      "upstream_version": "0634f2b",
+      "upstream_url": "https://github.com/kanripo/KR2b0027/tree/0634f2bf79c12d39fb616655170fbd043821f450",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2b/KR2b0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0027/0634f2bf79c12d39fb616655170fbd043821f450",
+      "size_bytes": 15657,
+      "checksum_sha256": "249668e28951012233d3fd400a78e415d863ed61d5ebe332119a38e267ef01d8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0027_000.txt",
+        "KR2b0027_001.txt",
+        "KR2b0027_002.txt",
+        "KR2b0027_003.txt",
+        "KR2b0027_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-008358",
+  "slug": "zheng-xuan-zeng-bu-zheng-shi-zhou-yi",
+  "title": {
+    "canonical": "Zeng bu zheng shi zhou yi",
+    "lzh": "增補鄭氏周易",
+    "zh": "增补郑氏周易"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Zengbu zhengshi zhouyi",
+    "Zengbuzhengshizhouyi"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0004",
+      "upstream_version": "dd27c79",
+      "upstream_url": "https://github.com/kanripo/KR1a0004/tree/dd27c798c63e7c43883378a99ef11f3218ee8d5b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0004/dd27c798c63e7c43883378a99ef11f3218ee8d5b",
+      "size_bytes": 51308,
+      "checksum_sha256": "50594f18e598cb19f4835f77a7bc8d4fdf6850ac99b635bcc0b63c2fd84b0226",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0004_000.txt",
+        "KR1a0004_001.txt",
+        "KR1a0004_002.txt",
+        "KR1a0004_003.txt",
+        "KR1a0004_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

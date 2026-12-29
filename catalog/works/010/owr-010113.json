@@ -1,0 +1,59 @@
+{
+  "id": "owr-010113",
+  "slug": "song-minqiu-chun-ming-tui-chao-lu",
+  "title": {
+    "canonical": "Chun ming tui chao lu",
+    "lzh": "春明退朝錄",
+    "zh": "春明退朝录"
+  },
+  "author": {
+    "canonical": "Song Minqiu",
+    "lzh": "宋敏求"
+  },
+  "aliases": [
+    "Chunming tuichao lu",
+    "Chunmingtuichaolu"
+  ],
+  "author_dates": "1019-1079",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0086",
+      "upstream_version": "6f9ce4a",
+      "upstream_url": "https://github.com/kanripo/KR3j0086/tree/6f9ce4aeded503d3209ec87ab7c22cd9ac059803",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0086",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0086/6f9ce4aeded503d3209ec87ab7c22cd9ac059803",
+      "size_bytes": 69775,
+      "checksum_sha256": "471e345422158bfeea59ce3962ff8f77757caf106f096af0af1df7a74545f889",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0086_000.txt",
+        "KR3j0086_001.txt",
+        "KR3j0086_002.txt",
+        "KR3j0086_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

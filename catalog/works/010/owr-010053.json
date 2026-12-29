@@ -1,0 +1,61 @@
+{
+  "id": "owr-010053",
+  "slug": "gao-gong-ben-yu",
+  "title": {
+    "canonical": "Ben yu",
+    "lzh": "本語",
+    "zh": "本语"
+  },
+  "author": {
+    "canonical": "Gao Gong",
+    "lzh": "高拱"
+  },
+  "aliases": [
+    "Benyu"
+  ],
+  "author_dates": "1512-1578",
+  "author_century": 16,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0022",
+      "upstream_version": "a7ec6cb",
+      "upstream_url": "https://github.com/kanripo/KR3j0022/tree/a7ec6cb30bc22bc837b1c928bfa2772fa115fd9c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0022/a7ec6cb30bc22bc837b1c928bfa2772fa115fd9c",
+      "size_bytes": 118982,
+      "checksum_sha256": "c2c929fb979a6c366d644fa798fd7a9cf231d92fa01cd353621eb90a67361ffb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0022_000.txt",
+        "KR3j0022_001.txt",
+        "KR3j0022_002.txt",
+        "KR3j0022_003.txt",
+        "KR3j0022_004.txt",
+        "KR3j0022_005.txt",
+        "KR3j0022_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

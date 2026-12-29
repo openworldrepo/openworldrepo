@@ -1,0 +1,60 @@
+{
+  "id": "owr-009996",
+  "slug": "gao-shisun-yan-jian",
+  "title": {
+    "canonical": "Yan jian",
+    "lzh": "硯箋",
+    "zh": "砚笺"
+  },
+  "author": {
+    "canonical": "Gao Shisun",
+    "lzh": "高似孫",
+    "zh": "高似孙"
+  },
+  "aliases": [
+    "Yanjian"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0008",
+      "upstream_version": "5c34517",
+      "upstream_url": "https://github.com/kanripo/KR3i0008/tree/5c3451744ebc5f87994e474086b7b69dd3f0afa2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0008/5c3451744ebc5f87994e474086b7b69dd3f0afa2",
+      "size_bytes": 65731,
+      "checksum_sha256": "33efb11e80e891659924d5d7607016a9a46b00b5bc21179a4ae30adb7c11feb7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0008_000.txt",
+        "KR3i0008_001.txt",
+        "KR3i0008_002.txt",
+        "KR3i0008_003.txt",
+        "KR3i0008_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

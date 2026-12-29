@@ -1,0 +1,67 @@
+{
+  "id": "owr-008646",
+  "slug": "han-ying-han-shi-wai-zhuan",
+  "title": {
+    "canonical": "Han shi wai zhuan",
+    "lzh": "韓詩外傳",
+    "zh": "韩诗外传"
+  },
+  "author": {
+    "canonical": "Han Ying",
+    "lzh": "韓嬰",
+    "zh": "韩婴"
+  },
+  "aliases": [
+    "Hanshiwaizhuan",
+    "詩外傳"
+  ],
+  "author_dates": "active 166 BCE",
+  "author_century": -2,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0066",
+      "upstream_version": "bd4a944",
+      "upstream_url": "https://github.com/kanripo/KR1c0066/tree/bd4a94431ef6825b58e8c7afb3321997d34e7d8a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0066",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0066/bd4a94431ef6825b58e8c7afb3321997d34e7d8a",
+      "size_bytes": 175902,
+      "checksum_sha256": "b1e397af5b1073a6f0e09a2cff3811efe357e42633650bc03a4948535f35bce6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0066_000.txt",
+        "KR1c0066_001.txt",
+        "KR1c0066_002.txt",
+        "KR1c0066_003.txt",
+        "KR1c0066_004.txt",
+        "KR1c0066_005.txt",
+        "KR1c0066_006.txt",
+        "KR1c0066_007.txt",
+        "KR1c0066_008.txt",
+        "KR1c0066_009.txt",
+        "KR1c0066_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

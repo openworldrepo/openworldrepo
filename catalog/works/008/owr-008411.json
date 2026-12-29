@@ -1,0 +1,60 @@
+{
+  "id": "owr-008411",
+  "slug": "shui-yuquan-yi-xue-qi-meng-xiao-zhuan",
+  "title": {
+    "canonical": "Yi xue qi meng xiao zhuan",
+    "lzh": "易學啟蒙小傳",
+    "zh": "易学启蒙小传"
+  },
+  "author": {
+    "canonical": "Shui Yuquan",
+    "lzh": "稅與權",
+    "zh": "税与权"
+  },
+  "aliases": [
+    "Yixue qimeng xiaozhuan",
+    "Yixueqimengxiaozhuan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0057",
+      "upstream_version": "5c07c3c",
+      "upstream_url": "https://github.com/kanripo/KR1a0057/tree/5c07c3c7be8167e39cd2d282c93e124267e24098",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0057/5c07c3c7be8167e39cd2d282c93e124267e24098",
+      "size_bytes": 35654,
+      "checksum_sha256": "97a068fe78b501958859e925bd4a3d281a147cc3d75a6d0032c7ca1a963b4827",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0057_000.txt",
+        "KR1a0057_001.txt",
+        "KR1a0057_002.txt",
+        "KR1a0057_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

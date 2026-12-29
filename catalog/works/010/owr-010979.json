@@ -1,0 +1,63 @@
+{
+  "id": "owr-010979",
+  "slug": "hu-bingwen-yun-feng-ji",
+  "title": {
+    "canonical": "Yun feng ji",
+    "lzh": "雲峯集",
+    "zh": "云峰集"
+  },
+  "author": {
+    "canonical": "Hu Bingwen",
+    "lzh": "胡炳文"
+  },
+  "aliases": [
+    "Yunfengji"
+  ],
+  "author_dates": "1250-1333",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0463",
+      "upstream_version": "1a7f0e9",
+      "upstream_url": "https://github.com/kanripo/KR4d0463/tree/1a7f0e908fa1c86aa66754021578097725b81eca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0463",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0463/1a7f0e908fa1c86aa66754021578097725b81eca",
+      "size_bytes": 128838,
+      "checksum_sha256": "e981801f8289e6915960af86f4cba551ea7462d2626d30a5074d25dd55ce5f92",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0463_000.txt",
+        "KR4d0463_001.txt",
+        "KR4d0463_002.txt",
+        "KR4d0463_003.txt",
+        "KR4d0463_004.txt",
+        "KR4d0463_005.txt",
+        "KR4d0463_006.txt",
+        "KR4d0463_007.txt",
+        "KR4d0463_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

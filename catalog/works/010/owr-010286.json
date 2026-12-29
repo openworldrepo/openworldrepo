@@ -1,0 +1,62 @@
+{
+  "id": "owr-010286",
+  "slug": "zhao-lin-yin-hua-lu",
+  "title": {
+    "canonical": "Yin hua lu",
+    "lzh": "因話錄",
+    "zh": "因话录"
+  },
+  "author": {
+    "canonical": "Zhao Lin",
+    "lzh": "趙璘",
+    "zh": "赵璘"
+  },
+  "aliases": [
+    "Yinhualu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0008",
+      "upstream_version": "ca38975",
+      "upstream_url": "https://github.com/kanripo/KR3l0008/tree/ca3897567e0a5c42ce221ec444da81c348aa4b3b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0008/ca3897567e0a5c42ce221ec444da81c348aa4b3b",
+      "size_bytes": 77116,
+      "checksum_sha256": "da48c18b45d35a9aee8ddd30fa02fd089ef9e4aa1a4762fca643ad2405c216ea",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0008_000.txt",
+        "KR3l0008_001.txt",
+        "KR3l0008_002.txt",
+        "KR3l0008_003.txt",
+        "KR3l0008_004.txt",
+        "KR3l0008_005.txt",
+        "KR3l0008_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

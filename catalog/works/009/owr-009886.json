@@ -1,0 +1,56 @@
+{
+  "id": "owr-009886",
+  "slug": "cai-yuanding-fa-wei-lun",
+  "title": {
+    "canonical": "Fa wei lun",
+    "lzh": "發微論",
+    "zh": "发微论"
+  },
+  "author": {
+    "canonical": "Cai Yuanding",
+    "lzh": "蔡元定"
+  },
+  "aliases": [
+    "Faweilun"
+  ],
+  "author_dates": "1135-1198",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0027",
+      "upstream_version": "e2f3743",
+      "upstream_url": "https://github.com/kanripo/KR3g0027/tree/e2f37432da1cd3232c978ee5b853d1dffe4367e6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0027/e2f37432da1cd3232c978ee5b853d1dffe4367e6",
+      "size_bytes": 13646,
+      "checksum_sha256": "a88918ccebb52a0089e43d87ae4c024e703355e8c485ac376c40a1543e25c731",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0027_000.txt",
+        "KR3g0027_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

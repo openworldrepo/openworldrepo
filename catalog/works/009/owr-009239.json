@@ -1,0 +1,64 @@
+{
+  "id": "owr-009239",
+  "slug": "xin-wenfang-tang-cai-zi-zhuan",
+  "title": {
+    "canonical": "Tang cai zi zhuan",
+    "lzh": "唐才子傳",
+    "zh": "唐才子传"
+  },
+  "author": {
+    "canonical": "Xin Wenfang",
+    "lzh": "辛文房"
+  },
+  "aliases": [
+    "Tang caizi zhuan",
+    "Tangcaizizhuan"
+  ],
+  "author_dates": "active 1304",
+  "author_century": 14,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0032",
+      "upstream_version": "a174e1f",
+      "upstream_url": "https://github.com/kanripo/KR2g0032/tree/a174e1fbb3e6b2ead44863719d7e46eade5bb7d8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0032/a174e1fbb3e6b2ead44863719d7e46eade5bb7d8",
+      "size_bytes": 176768,
+      "checksum_sha256": "b9f8686bc0c8f30a30d16c3add4f476ffcb8a72c0757a157649f248653f82357",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0032_000.txt",
+        "KR2g0032_001.txt",
+        "KR2g0032_002.txt",
+        "KR2g0032_003.txt",
+        "KR2g0032_004.txt",
+        "KR2g0032_005.txt",
+        "KR2g0032_006.txt",
+        "KR2g0032_007.txt",
+        "KR2g0032_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

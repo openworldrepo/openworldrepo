@@ -1,0 +1,59 @@
+{
+  "id": "owr-008897",
+  "slug": "han-yu-lun-yu-bi-jie",
+  "title": {
+    "canonical": "Lun yu bi jie",
+    "lzh": "論語筆解",
+    "zh": "论语笔解"
+  },
+  "author": {
+    "canonical": "Han Yu",
+    "lzh": "韓愈",
+    "zh": "韩愈"
+  },
+  "aliases": [
+    "Lunyu bijie",
+    "Lunyubijie"
+  ],
+  "author_dates": "768-824",
+  "author_century": 8,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0008",
+      "upstream_version": "004e3cf",
+      "upstream_url": "https://github.com/kanripo/KR1h0008/tree/004e3cfbd993c8c1a70d7800ddf9ad45b786f5a9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0008/004e3cfbd993c8c1a70d7800ddf9ad45b786f5a9",
+      "size_bytes": 47144,
+      "checksum_sha256": "8686ce2851d384233427b6ed429e8d0bbd24fa192b0cb2ade78e69dfaf645d04",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0008_000.txt",
+        "KR1h0008_001.txt",
+        "KR1h0008_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

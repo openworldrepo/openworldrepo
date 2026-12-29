@@ -1,0 +1,58 @@
+{
+  "id": "owr-010330",
+  "slug": "wang-junyu-guo-lao-tan-yuan",
+  "title": {
+    "canonical": "Guo lao tan yuan",
+    "lzh": "國老談苑",
+    "zh": "国老谈苑"
+  },
+  "author": {
+    "canonical": "Wang Junyu",
+    "lzh": "王君玉"
+  },
+  "aliases": [
+    "Guolao tanyuan",
+    "Guolaotanyuan"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0052",
+      "upstream_version": "f8a7bdb",
+      "upstream_url": "https://github.com/kanripo/KR3l0052/tree/f8a7bdbe38aa8f66d1d785db52492f7b67fafafe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0052/f8a7bdbe38aa8f66d1d785db52492f7b67fafafe",
+      "size_bytes": 26078,
+      "checksum_sha256": "d5c72c620f2d58f06f9aecbc88a7d76491cf9ccf1466d3ad8c266454bd413736",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0052_000.txt",
+        "KR3l0052_001.txt",
+        "KR3l0052_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

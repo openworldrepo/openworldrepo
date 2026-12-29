@@ -1,0 +1,57 @@
+{
+  "id": "owr-008995",
+  "slug": "guo-zhongshu-pei-xi",
+  "title": {
+    "canonical": "Pei xi",
+    "lzh": "佩觽"
+  },
+  "author": {
+    "canonical": "Guo Zhongshu",
+    "lzh": "郭忠恕"
+  },
+  "aliases": [
+    "Peixi"
+  ],
+  "author_dates": "died 977",
+  "author_century": 10,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0027",
+      "upstream_version": "ca92951",
+      "upstream_url": "https://github.com/kanripo/KR1j0027/tree/ca929510d9690ff8a7234db5feb96ef449de4c70",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0027/ca929510d9690ff8a7234db5feb96ef449de4c70",
+      "size_bytes": 84626,
+      "checksum_sha256": "4f845fcf0f4732bf961582ccc29ae2385fd495079e6ed613fedb1282c4281ef9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0027_000.txt",
+        "KR1j0027_001.txt",
+        "KR1j0027_002.txt",
+        "KR1j0027_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

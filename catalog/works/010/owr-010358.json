@@ -1,0 +1,58 @@
+{
+  "id": "owr-010358",
+  "slug": "jiang-zhengzi-shan-fang-sui-bi",
+  "title": {
+    "canonical": "Shan fang sui bi",
+    "lzh": "山房隨筆",
+    "zh": "山房随笔"
+  },
+  "author": {
+    "canonical": "Jiang Zhengzi",
+    "lzh": "蔣正子",
+    "zh": "蒋正子"
+  },
+  "aliases": [
+    "Shanfang suibi",
+    "Shanfangsuibi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0080",
+      "upstream_version": "4c1d7de",
+      "upstream_url": "https://github.com/kanripo/KR3l0080/tree/4c1d7de923c8e3c250fc07690a0b1f633f4a3b1a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0080",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0080/4c1d7de923c8e3c250fc07690a0b1f633f4a3b1a",
+      "size_bytes": 22100,
+      "checksum_sha256": "6d8fa6c777034be7df165b9ad33b46e2215193dcce2a36b5ee15bc6596381db2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0080_000.txt",
+        "KR3l0080_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

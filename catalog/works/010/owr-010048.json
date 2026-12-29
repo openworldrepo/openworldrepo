@@ -1,0 +1,62 @@
+{
+  "id": "owr-010048",
+  "slug": "tan-qiao-hua-shu",
+  "title": {
+    "canonical": "Hua shu",
+    "lzh": "化書",
+    "zh": "化书"
+  },
+  "author": {
+    "canonical": "Tan Qiao",
+    "lzh": "譚峭",
+    "zh": "谭峭"
+  },
+  "aliases": [
+    "Huashu"
+  ],
+  "author_dates": "Southern Tang",
+  "author_century": 10,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0017",
+      "upstream_version": "95a400f",
+      "upstream_url": "https://github.com/kanripo/KR3j0017/tree/95a400f34b2ce3b40c08e605205f38861136cfc3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0017/95a400f34b2ce3b40c08e605205f38861136cfc3",
+      "size_bytes": 43497,
+      "checksum_sha256": "9a1153ae0b0ad316d320b6ddf42f50c6a59925f85ae2f2404619ada5fe61a5a4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0017_000.txt",
+        "KR3j0017_001.txt",
+        "KR3j0017_002.txt",
+        "KR3j0017_003.txt",
+        "KR3j0017_004.txt",
+        "KR3j0017_005.txt",
+        "KR3j0017_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

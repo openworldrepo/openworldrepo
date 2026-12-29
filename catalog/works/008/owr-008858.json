@@ -1,0 +1,58 @@
+{
+  "id": "owr-008858",
+  "slug": "xiang-bin-xiao-jing-shu-zhu",
+  "title": {
+    "canonical": "Xiao jing shu zhu",
+    "lzh": "孝經述註",
+    "zh": "孝经述注"
+  },
+  "author": {
+    "canonical": "Xiang Bin",
+    "lzh": "項霦",
+    "zh": "项霦"
+  },
+  "aliases": [
+    "Xiaojing shuzhu",
+    "Xiaojingshuzhu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0009",
+      "upstream_version": "711b582",
+      "upstream_url": "https://github.com/kanripo/KR1f0009/tree/711b582eda15fdfa2e2c986da17cbe1f969e5914",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0009/711b582eda15fdfa2e2c986da17cbe1f969e5914",
+      "size_bytes": 23811,
+      "checksum_sha256": "368d0b9e8b0219828992810d6433c3f193250190f5f686776a416e4a15396048",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0009_000.txt",
+        "KR1f0009_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

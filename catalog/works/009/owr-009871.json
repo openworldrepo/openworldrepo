@@ -1,0 +1,60 @@
+{
+  "id": "owr-009871",
+  "slug": "cai-shen-hong-fan-huang-ji-nei-pian",
+  "title": {
+    "canonical": "Hong fan huang ji nei pian",
+    "lzh": "洪範皇極內篇",
+    "zh": "洪范皇极内篇"
+  },
+  "author": {
+    "canonical": "Cai Shen (蔡沈)",
+    "lzh": "蔡沈"
+  },
+  "aliases": [
+    "Hongfan huangji neipian",
+    "Hongfanhuangjineipian"
+  ],
+  "author_dates": "1167-1230",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0012",
+      "upstream_version": "dd9c617",
+      "upstream_url": "https://github.com/kanripo/KR3g0012/tree/dd9c617007024568ae4f66e31634ff563a264cab",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0012/dd9c617007024568ae4f66e31634ff563a264cab",
+      "size_bytes": 108796,
+      "checksum_sha256": "92ff776085c106449f29cb9d7af47815255a5ac8454b95bb8c2658c937de50d9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0012_000.txt",
+        "KR3g0012_001.txt",
+        "KR3g0012_002.txt",
+        "KR3g0012_003.txt",
+        "KR3g0012_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

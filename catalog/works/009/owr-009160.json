@@ -1,0 +1,57 @@
+{
+  "id": "owr-009160",
+  "slug": "anonymous-xian-chun-yi-shi",
+  "title": {
+    "canonical": "Xian chun yi shi",
+    "lzh": "咸淳遺事",
+    "zh": "咸淳遗事"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Xianchun yishi",
+    "Xianchunyishi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0015",
+      "upstream_version": "7482b0e",
+      "upstream_url": "https://github.com/kanripo/KR2e0015/tree/7482b0ebadc0b93ea6505f93502d295904bae6ea",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0015/7482b0ebadc0b93ea6505f93502d295904bae6ea",
+      "size_bytes": 72361,
+      "checksum_sha256": "75f9348e90f6ee33d50f6d3afa893cb64b57b89af83206e66417c6b23b8c905b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0015_000.txt",
+        "KR2e0015_001.txt",
+        "KR2e0015_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

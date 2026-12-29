@@ -1,0 +1,61 @@
+{
+  "id": "owr-011201",
+  "slug": "xia-yuanji-zhong-jing-ji",
+  "title": {
+    "canonical": "Zhong jing ji",
+    "lzh": "忠靖集"
+  },
+  "author": {
+    "canonical": "Xia Yuanji",
+    "lzh": "夏原吉"
+  },
+  "aliases": [
+    "Zhongjingji"
+  ],
+  "author_dates": "1366-1430",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0093",
+      "upstream_version": "708e7f3",
+      "upstream_url": "https://github.com/kanripo/KR4e0093/tree/708e7f3b5a9b64fba2c145bee1860289521733ac",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0093",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0093/708e7f3b5a9b64fba2c145bee1860289521733ac",
+      "size_bytes": 175149,
+      "checksum_sha256": "cf3dbd664d29646b093546294542c68e3cb3fa2be77a4275471836dea0b46a20",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0093_000.txt",
+        "KR4e0093_001.txt",
+        "KR4e0093_002.txt",
+        "KR4e0093_003.txt",
+        "KR4e0093_004.txt",
+        "KR4e0093_005.txt",
+        "KR4e0093_006.txt",
+        "KR4e0093_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

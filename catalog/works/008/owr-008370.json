@@ -1,0 +1,61 @@
+{
+  "id": "owr-008370",
+  "slug": "cheng-yi-yi-chuan-yi-zhuan",
+  "title": {
+    "canonical": "Yi chuan yi zhuan",
+    "lzh": "伊川易傳",
+    "zh": "伊川易传"
+  },
+  "author": {
+    "canonical": "Cheng Yi",
+    "lzh": "程頤",
+    "zh": "程颐"
+  },
+  "aliases": [
+    "Yichuan yizhuan",
+    "Yichuanyizhuan"
+  ],
+  "author_dates": "1033-1107",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0016",
+      "upstream_version": "6caf488",
+      "upstream_url": "https://github.com/kanripo/KR1a0016/tree/6caf488397a8175e80757ec186e410a0160e7f67",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0016/6caf488397a8175e80757ec186e410a0160e7f67",
+      "size_bytes": 463850,
+      "checksum_sha256": "f1f831788c38b17b6a3fbde39b731339d3c9330d40b5beffcaaf0fac101f41ee",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0016_000.txt",
+        "KR1a0016_001.txt",
+        "KR1a0016_002.txt",
+        "KR1a0016_003.txt",
+        "KR1a0016_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

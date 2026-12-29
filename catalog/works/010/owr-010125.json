@@ -1,0 +1,59 @@
+{
+  "id": "owr-010125",
+  "slug": "lu-xizhe-lu-shi-za-ji",
+  "title": {
+    "canonical": "Lü shi za ji",
+    "lzh": "呂氏雜記",
+    "zh": "吕氏杂记"
+  },
+  "author": {
+    "canonical": "Lü Xizhe",
+    "lzh": "呂希哲",
+    "zh": "吕希哲"
+  },
+  "aliases": [
+    "Lüshi zaji",
+    "Lüshizaji"
+  ],
+  "author_dates": "active 1089",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0099",
+      "upstream_version": "b03e663",
+      "upstream_url": "https://github.com/kanripo/KR3j0099/tree/b03e663eac46c229208b58d01a74ce91f7fed383",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0099",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0099/b03e663eac46c229208b58d01a74ce91f7fed383",
+      "size_bytes": 58442,
+      "checksum_sha256": "a7250b36825ebe57c6c7b925c7ab09e4b7877681985430d5dcd0873447c0f671",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0099_000.txt",
+        "KR3j0099_001.txt",
+        "KR3j0099_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

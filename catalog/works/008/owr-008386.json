@@ -1,0 +1,61 @@
+{
+  "id": "owr-008386",
+  "slug": "zhu-xi-bie-ben-zhou-yi-ben-yi",
+  "title": {
+    "canonical": "Bie ben zhou yi ben yi",
+    "lzh": "別本周易本義",
+    "zh": "别本周易本义"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Bie ben zhouyi benyi",
+    "Biebenzhouyibenyi",
+    "周易本義"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0032",
+      "upstream_version": "16fb9ef",
+      "upstream_url": "https://github.com/kanripo/KR1a0032/tree/16fb9efd269cd8a2ca682ced0d576d9c72e08125",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0032/16fb9efd269cd8a2ca682ced0d576d9c72e08125",
+      "size_bytes": 226312,
+      "checksum_sha256": "c799afd2cc1775527f8104eadf007b9b57f834193caddf642d9c3b71420a736f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0032_000.txt",
+        "KR1a0032_001.txt",
+        "KR1a0032_002.txt",
+        "KR1a0032_003.txt",
+        "KR1a0032_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

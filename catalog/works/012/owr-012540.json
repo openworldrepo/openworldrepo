@@ -1,0 +1,62 @@
+{
+  "id": "owr-012540",
+  "slug": "zhang-tianyu-xuan-pin-lu",
+  "title": {
+    "canonical": "Xuan pin lu",
+    "lzh": "玄品錄",
+    "zh": "玄品录"
+  },
+  "author": {
+    "canonical": "Zhang Tianyu",
+    "lzh": "張天雨",
+    "zh": "张天雨"
+  },
+  "aliases": [
+    "Xuanpinlu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0178",
+      "upstream_version": "9596224",
+      "upstream_url": "https://github.com/kanripo/KR5c0178/tree/95962242e48a6a33523aeccf9428fd5b01df76d6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0178",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0178/95962242e48a6a33523aeccf9428fd5b01df76d6",
+      "size_bytes": 138553,
+      "checksum_sha256": "17e188e803418beb7142ad3cd516d080396592456b9b440e080c13ece3c90bd3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0178_000.txt",
+        "KR5c0178_001.txt",
+        "KR5c0178_002.txt",
+        "KR5c0178_003.txt",
+        "KR5c0178_004.txt",
+        "KR5c0178_005.txt",
+        "KR5c0178_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

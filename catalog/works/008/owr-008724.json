@@ -1,0 +1,59 @@
+{
+  "id": "owr-008724",
+  "slug": "wang-fu-can-du-li-zhi-yi",
+  "title": {
+    "canonical": "Can du li zhi yi",
+    "lzh": "參讀禮志疑",
+    "zh": "参读礼志疑"
+  },
+  "author": {
+    "canonical": "Wang Fu (汪紱)",
+    "lzh": "汪紱",
+    "zh": "汪绂"
+  },
+  "aliases": [
+    "Candu lizhiyi",
+    "Candulizhiyi"
+  ],
+  "author_dates": "1692-1759",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0083",
+      "upstream_version": "899326b",
+      "upstream_url": "https://github.com/kanripo/KR1d0083/tree/899326b7c5de34441b3718d9b09303b0830de6a1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0083",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0083/899326b7c5de34441b3718d9b09303b0830de6a1",
+      "size_bytes": 153660,
+      "checksum_sha256": "53a3df786573c6e911e00b0b912e27e8234a27ead5c8046b6c50273aa68e8502",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0083_000.txt",
+        "KR1d0083_001.txt",
+        "KR1d0083_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

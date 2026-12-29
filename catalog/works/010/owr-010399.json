@@ -1,0 +1,60 @@
+{
+  "id": "owr-010399",
+  "slug": "anonymous-xu-you-guai-lu",
+  "title": {
+    "canonical": "Xu you guai lu",
+    "lzh": "續幽怪錄",
+    "zh": "续幽怪录"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Xuyou guailu",
+    "Xuyouguailu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0126",
+      "upstream_version": "beb48ea",
+      "upstream_url": "https://github.com/kanripo/KR3l0126/tree/beb48ea0a1ec1135fbc7a75a76428bad1809df00",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0126",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0126/beb48ea0a1ec1135fbc7a75a76428bad1809df00",
+      "size_bytes": 60052,
+      "checksum_sha256": "7cd59c7a73bd65d98b3b63209a976b44c3c03f2145fce84b97852afd1c8f8fcf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0126_000.txt",
+        "KR3l0126_001.txt",
+        "KR3l0126_002.txt",
+        "KR3l0126_003.txt",
+        "KR3l0126_004.txt",
+        "KR3l0126_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

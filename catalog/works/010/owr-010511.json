@@ -1,0 +1,52 @@
+{
+  "id": "owr-010511",
+  "slug": "anonymous-song-zhi-wen-ji",
+  "title": {
+    "canonical": "Song zhi wen ji",
+    "lzh": "宋之問集",
+    "zh": "宋之问集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Songzhiwen ji",
+    "Songzhiwenji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0093",
+      "upstream_version": "c3d201d",
+      "upstream_url": "https://github.com/kanripo/KR4c0093/blob/c3d201d8b6ca991a2ccf484e282a5d3e1e5cbacc/KR4c0093_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0093/KR4c0093_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0093/c3d201d8b6ca991a2ccf484e282a5d3e1e5cbacc/KR4c0093_000.txt",
+      "size_bytes": 48098,
+      "checksum_sha256": "ca90211506a305c9c44dde7724e3f96261bda5d8a43a9a9c47ca762d87be7699",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

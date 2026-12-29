@@ -1,0 +1,59 @@
+{
+  "id": "owr-008667",
+  "slug": "shen-tong-zhou-guan-lu-tian-kao",
+  "title": {
+    "canonical": "Zhou guan lu tian kao",
+    "lzh": "周官祿田考",
+    "zh": "周官禄田考"
+  },
+  "author": {
+    "canonical": "Shen Tong",
+    "lzh": "沈彤"
+  },
+  "aliases": [
+    "Zhou guanlutian kao",
+    "Zhouguanlutiankao"
+  ],
+  "author_dates": "1688-1752",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0023",
+      "upstream_version": "9c9ca6b",
+      "upstream_url": "https://github.com/kanripo/KR1d0023/tree/9c9ca6b89e49a0a7f5a933dc84b72d084774f9ff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0023",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0023/9c9ca6b89e49a0a7f5a933dc84b72d084774f9ff",
+      "size_bytes": 111222,
+      "checksum_sha256": "e834eb877a871e3d1770ef0137a0e5c57362dbb8415b266b3174ec9a7a35572c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0023_000.txt",
+        "KR1d0023_001.txt",
+        "KR1d0023_002.txt",
+        "KR1d0023_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

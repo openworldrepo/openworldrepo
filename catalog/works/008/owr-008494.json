@@ -1,0 +1,64 @@
+{
+  "id": "owr-008494",
+  "slug": "li-gong-zhou-yi-zhuan-zhu",
+  "title": {
+    "canonical": "Zhou yi zhuan zhu",
+    "lzh": "周易傳註",
+    "zh": "周易传注"
+  },
+  "author": {
+    "canonical": "Li Gong (李塨)",
+    "lzh": "李塨"
+  },
+  "aliases": [
+    "Zhouyi zhuanzhu",
+    "Zhouyizhuanzhu"
+  ],
+  "author_dates": "1659-1733",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0140",
+      "upstream_version": "5090d20",
+      "upstream_url": "https://github.com/kanripo/KR1a0140/tree/5090d2029f917aaebff2fcffd7f9ff41f10d4565",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0140",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0140/5090d2029f917aaebff2fcffd7f9ff41f10d4565",
+      "size_bytes": 418762,
+      "checksum_sha256": "b0ac54c2a0d72cc6c83836fafd9512435b8a65b439cfb9a166a198c954e1c976",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0140_000.txt",
+        "KR1a0140_001.txt",
+        "KR1a0140_002.txt",
+        "KR1a0140_003.txt",
+        "KR1a0140_004.txt",
+        "KR1a0140_005.txt",
+        "KR1a0140_006.txt",
+        "KR1a0140_007.txt",
+        "KR1a0140_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

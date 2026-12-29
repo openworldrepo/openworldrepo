@@ -1,0 +1,67 @@
+{
+  "id": "owr-010324",
+  "slug": "wenying-yu-hu-ye-shi",
+  "title": {
+    "canonical": "Yu hu ye shi",
+    "lzh": "玉壺野史",
+    "zh": "玉壶野史"
+  },
+  "author": {
+    "canonical": "Wenying",
+    "lzh": "釋文瑩",
+    "zh": "释文莹"
+  },
+  "aliases": [
+    "Yuhu yeshi",
+    "Yuhuyeshi"
+  ],
+  "author_dates": "10th century",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0046",
+      "upstream_version": "48f5f88",
+      "upstream_url": "https://github.com/kanripo/KR3l0046/tree/48f5f884cf3fcb3fdb0b2a50e426f1acc6eb2a65",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0046",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0046/48f5f884cf3fcb3fdb0b2a50e426f1acc6eb2a65",
+      "size_bytes": 142216,
+      "checksum_sha256": "84321cd568620827c4fb2aaaab8c777cff6024b1d4ee1f59e3b1e6c4ec394819",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0046_000.txt",
+        "KR3l0046_001.txt",
+        "KR3l0046_002.txt",
+        "KR3l0046_003.txt",
+        "KR3l0046_004.txt",
+        "KR3l0046_005.txt",
+        "KR3l0046_006.txt",
+        "KR3l0046_007.txt",
+        "KR3l0046_008.txt",
+        "KR3l0046_009.txt",
+        "KR3l0046_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

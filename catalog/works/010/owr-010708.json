@@ -1,0 +1,64 @@
+{
+  "id": "owr-010708",
+  "slug": "wang-ping-wang-zhu-zuo-ji",
+  "title": {
+    "canonical": "Wang zhu zuo ji",
+    "lzh": "王著作集"
+  },
+  "author": {
+    "canonical": "Wang Ping",
+    "lzh": "王蘋",
+    "zh": "王苹"
+  },
+  "aliases": [
+    "Wang zhuzuo ji",
+    "Wangzhuzuoji"
+  ],
+  "author_dates": "1082-1153",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0185",
+      "upstream_version": "ae9f91c",
+      "upstream_url": "https://github.com/kanripo/KR4d0185/tree/ae9f91c243527d9b02a056652cc0654d48c9fccd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0185",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0185/ae9f91c243527d9b02a056652cc0654d48c9fccd",
+      "size_bytes": 83788,
+      "checksum_sha256": "de390a9b1979c2cc3b4a7fc3ac5d6bf45196f7fdcb8952c2a19861ef434aa422",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0185_000.txt",
+        "KR4d0185_001.txt",
+        "KR4d0185_002.txt",
+        "KR4d0185_003.txt",
+        "KR4d0185_004.txt",
+        "KR4d0185_005.txt",
+        "KR4d0185_006.txt",
+        "KR4d0185_007.txt",
+        "KR4d0185_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

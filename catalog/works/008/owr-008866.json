@@ -1,0 +1,60 @@
+{
+  "id": "owr-008866",
+  "slug": "liu-chang-gong-shi-qi-jing-xiao-zhuan",
+  "title": {
+    "canonical": "Gong shi qi jing xiao zhuan",
+    "lzh": "公是七經小傳",
+    "zh": "公是七经小传"
+  },
+  "author": {
+    "canonical": "Liu Chang (劉敞)",
+    "lzh": "劉敞",
+    "zh": "刘敞"
+  },
+  "aliases": [
+    "Gongshi qijing xiaozhuan",
+    "Gongshiqijingxiaozhuan",
+    "公是先生七經小傳"
+  ],
+  "author_dates": "1019-1068",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0004",
+      "upstream_version": "3b04603",
+      "upstream_url": "https://github.com/kanripo/KR1g0004/tree/3b046039a2e36ec56dbe710de5173f8523c12d93",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0004/3b046039a2e36ec56dbe710de5173f8523c12d93",
+      "size_bytes": 80563,
+      "checksum_sha256": "49152474519112dd7d7c4224df05a10cfdf13a0874bf43be7960fffff39f2c4f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0004_001.txt",
+        "KR1g0004_002.txt",
+        "KR1g0004_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

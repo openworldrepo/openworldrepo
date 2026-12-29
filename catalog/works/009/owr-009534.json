@@ -1,0 +1,67 @@
+{
+  "id": "owr-009534",
+  "slug": "liu-cizhuang-fa-tie-shi-wen",
+  "title": {
+    "canonical": "Fa tie shi wen",
+    "lzh": "法帖釋文",
+    "zh": "法帖释文"
+  },
+  "author": {
+    "canonical": "Liu Cizhuang",
+    "lzh": "劉次莊",
+    "zh": "刘次庄"
+  },
+  "aliases": [
+    "Fatie shiwen",
+    "Fatieshiwen"
+  ],
+  "author_dates": "active 1092-1102",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0015",
+      "upstream_version": "3d4fbc1",
+      "upstream_url": "https://github.com/kanripo/KR2n0015/tree/3d4fbc1d6bd178501ddc5251fed7fdcfb7877601",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0015/3d4fbc1d6bd178501ddc5251fed7fdcfb7877601",
+      "size_bytes": 49999,
+      "checksum_sha256": "7f294f02f3121246d586321844e0b8987bf0f0ebca9ea1ea27ef2ab4bfaea062",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0015_000.txt",
+        "KR2n0015_001.txt",
+        "KR2n0015_002.txt",
+        "KR2n0015_003.txt",
+        "KR2n0015_004.txt",
+        "KR2n0015_005.txt",
+        "KR2n0015_006.txt",
+        "KR2n0015_007.txt",
+        "KR2n0015_008.txt",
+        "KR2n0015_009.txt",
+        "KR2n0015_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

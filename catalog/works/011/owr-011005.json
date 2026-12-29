@@ -1,0 +1,64 @@
+{
+  "id": "owr-011005",
+  "slug": "xiao-ju-qin-zhai-ji",
+  "title": {
+    "canonical": "Qin zhai ji",
+    "lzh": "勤齋集",
+    "zh": "勤斋集"
+  },
+  "author": {
+    "canonical": "Xiao Ju",
+    "lzh": "蕭㪺",
+    "zh": "萧㪺"
+  },
+  "aliases": [
+    "Qinzhaiji"
+  ],
+  "author_dates": "1230-1307",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0490",
+      "upstream_version": "06c3ec3",
+      "upstream_url": "https://github.com/kanripo/KR4d0490/tree/06c3ec3adef2e343b56cccc80c69953e590dc2c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0490",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0490/06c3ec3adef2e343b56cccc80c69953e590dc2c5",
+      "size_bytes": 151167,
+      "checksum_sha256": "0f18b55844c58bc253cc972e15ec6469d68a1f1c9655f428e3a1e93c9ad7d4c4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0490_000.txt",
+        "KR4d0490_001.txt",
+        "KR4d0490_002.txt",
+        "KR4d0490_003.txt",
+        "KR4d0490_004.txt",
+        "KR4d0490_005.txt",
+        "KR4d0490_006.txt",
+        "KR4d0490_007.txt",
+        "KR4d0490_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

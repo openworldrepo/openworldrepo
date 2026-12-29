@@ -1,0 +1,59 @@
+{
+  "id": "owr-008517",
+  "slug": "zheng-xuan-qian-kun-zao-du",
+  "title": {
+    "canonical": "Qian kun zao du",
+    "lzh": "乾坤鑿度",
+    "zh": "乾坤凿度"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Qiankun zaodu",
+    "Qiankunzaodu"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0163",
+      "upstream_version": "cd86730",
+      "upstream_url": "https://github.com/kanripo/KR1a0163/tree/cd867305dfc3950c35b2454d56a48c1b10bc76e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0163",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0163/cd867305dfc3950c35b2454d56a48c1b10bc76e4",
+      "size_bytes": 43018,
+      "checksum_sha256": "2c6eff3255c766eb6096bf0fba23bef937f23f297f9b6f7c6aa145938cb36013",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0163_000.txt",
+        "KR1a0163_001.txt",
+        "KR1a0163_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

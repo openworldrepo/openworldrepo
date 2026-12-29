@@ -1,0 +1,59 @@
+{
+  "id": "owr-009140",
+  "slug": "anonymous-ming-shi-chao-lue-can",
+  "title": {
+    "canonical": "Ming shi chao lüe can",
+    "lzh": "明史鈔略殘",
+    "zh": "明史钞略残"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Mingshi chaolüe can",
+    "Mingshichaolüecan",
+    "明史鈔略"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2d0016",
+      "upstream_version": "7d386d7",
+      "upstream_url": "https://github.com/kanripo/KR2d0016/tree/7d386d73465adb2225d40f49c583b16c2c434450",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2d/KR2d0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2d0016/7d386d73465adb2225d40f49c583b16c2c434450",
+      "size_bytes": 551148,
+      "checksum_sha256": "4dd00d7487476434695a722c28603c74359714bc981538b94bff23bd75c95684",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2d0016_001.txt",
+        "KR2d0016_002.txt",
+        "KR2d0016_003.txt",
+        "KR2d0016_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

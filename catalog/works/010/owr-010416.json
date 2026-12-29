@@ -1,0 +1,65 @@
+{
+  "id": "owr-010416",
+  "slug": "anonymous-jian-zhu-tao-yuan-ming-ji",
+  "title": {
+    "canonical": "Jian zhu tao yuan ming ji",
+    "lzh": "箋註陶淵明集",
+    "zh": "笺注陶渊明集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jianzhu taoyuanming ji",
+    "Jianzhutaoyuanmingji"
+  ],
+  "author_dates": "Jin dynasty (266-420)",
+  "author_century": 4,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0009",
+      "upstream_version": "f1d0fe7",
+      "upstream_url": "https://github.com/kanripo/KR4b0009/tree/f1d0fe73b58a299b520a96d9b7adf7dd76ac7bed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0009/f1d0fe73b58a299b520a96d9b7adf7dd76ac7bed",
+      "size_bytes": 164350,
+      "checksum_sha256": "b5ba0abd4b9951a412290f821097d18a90f4229d2e1b8b18f0688709edde9c45",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0009_000.txt",
+        "KR4b0009_001.txt",
+        "KR4b0009_002.txt",
+        "KR4b0009_003.txt",
+        "KR4b0009_004.txt",
+        "KR4b0009_005.txt",
+        "KR4b0009_006.txt",
+        "KR4b0009_007.txt",
+        "KR4b0009_008.txt",
+        "KR4b0009_009.txt",
+        "KR4b0009_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

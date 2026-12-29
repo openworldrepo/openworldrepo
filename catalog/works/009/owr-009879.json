@@ -1,0 +1,56 @@
+{
+  "id": "owr-009879",
+  "slug": "guo-pu-zang-shu",
+  "title": {
+    "canonical": "Zang shu",
+    "lzh": "葬書",
+    "zh": "葬书"
+  },
+  "author": {
+    "canonical": "Guo Pu",
+    "lzh": "郭璞"
+  },
+  "aliases": [
+    "Zangshu"
+  ],
+  "author_dates": "276-324",
+  "author_century": 3,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0020",
+      "upstream_version": "a226840",
+      "upstream_url": "https://github.com/kanripo/KR3g0020/tree/a226840ad41dc34a98448cbea0229ec2a4687760",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0020/a226840ad41dc34a98448cbea0229ec2a4687760",
+      "size_bytes": 47643,
+      "checksum_sha256": "d786a2df0673f7972d952a424f88ffca43ab3741c7021a05d31966930f616dac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0020_000.txt",
+        "KR3g0020_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-009696",
+  "slug": "gongsun-hong-wo-qi-jing",
+  "title": {
+    "canonical": "Wo qi jing",
+    "lzh": "握奇經",
+    "zh": "握奇经"
+  },
+  "author": {
+    "canonical": "Gongsun Hong",
+    "lzh": "公孫宏",
+    "zh": "公孙宏"
+  },
+  "aliases": [
+    "Woqijing"
+  ],
+  "author_dates": "200-121 BCE",
+  "author_century": -2,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0001",
+      "upstream_version": "3e35961",
+      "upstream_url": "https://github.com/kanripo/KR3b0001/tree/3e3596154397302aea1fcc5bf7868b9a7f0e7a86",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3b/KR3b0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0001/3e3596154397302aea1fcc5bf7868b9a7f0e7a86",
+      "size_bytes": 11016,
+      "checksum_sha256": "80549a65b932a0b2edb78e78513d55467d0924dd67c7402a151bd37336e778c7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0001_000.txt",
+        "KR3b0001_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

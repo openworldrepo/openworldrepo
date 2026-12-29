@@ -1,0 +1,63 @@
+{
+  "id": "owr-012871",
+  "slug": "huang-yuanji-jing-ming-zhong-xiao-quan-shu",
+  "title": {
+    "canonical": "Jing ming zhong xiao quan shu",
+    "lzh": "淨明忠孝全書",
+    "zh": "净明忠孝全书"
+  },
+  "author": {
+    "canonical": "Huang Yuanji",
+    "lzh": "黃元吉",
+    "zh": "黄元吉"
+  },
+  "aliases": [
+    "Jingming zhongxiao quanshu",
+    "Jingmingzhongxiaoquanshu"
+  ],
+  "author_dates": "1271-1325",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0012",
+      "upstream_version": "d651f44",
+      "upstream_url": "https://github.com/kanripo/KR5e0012/tree/d651f445569e744673c0b9a15ae616801600b43a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0012/d651f445569e744673c0b9a15ae616801600b43a",
+      "size_bytes": 108989,
+      "checksum_sha256": "76482e6a5b0e20abb3ba67e03166a2ba74023c313b5fee44af8bcdfcc4cf9e76",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0012_000.txt",
+        "KR5e0012_001.txt",
+        "KR5e0012_002.txt",
+        "KR5e0012_003.txt",
+        "KR5e0012_004.txt",
+        "KR5e0012_005.txt",
+        "KR5e0012_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

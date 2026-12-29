@@ -1,0 +1,58 @@
+{
+  "id": "owr-009354",
+  "slug": "shan-e-wu-zhong-shui-li-shu",
+  "title": {
+    "canonical": "Wu zhong shui li shu",
+    "lzh": "吳中水利書",
+    "zh": "吴中水利书"
+  },
+  "author": {
+    "canonical": "Shan E",
+    "lzh": "單鍔",
+    "zh": "单锷"
+  },
+  "aliases": [
+    "Wuzhong shuili shu",
+    "Wuzhongshuilishu"
+  ],
+  "author_dates": "1031-1110",
+  "author_century": 11,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0061",
+      "upstream_version": "0b04fee",
+      "upstream_url": "https://github.com/kanripo/KR2k0061/tree/0b04feecf852b2ad7526cfaa8fff8f8692e4ecac",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0061/0b04feecf852b2ad7526cfaa8fff8f8692e4ecac",
+      "size_bytes": 27922,
+      "checksum_sha256": "d68665d8808790ab67a34e4158f576ca1e53beb00ebf5721d762574033ec4552",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0061_000.txt",
+        "KR2k0061_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

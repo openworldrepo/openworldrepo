@@ -1,0 +1,59 @@
+{
+  "id": "owr-009228",
+  "slug": "fei-shu-lian-li-zhuan",
+  "title": {
+    "canonical": "Lian li zhuan",
+    "lzh": "廉吏傳",
+    "zh": "廉吏传"
+  },
+  "author": {
+    "canonical": "Fei Shu",
+    "lzh": "費樞",
+    "zh": "费枢"
+  },
+  "aliases": [
+    "Lianli zhuan",
+    "Lianlizhuan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0021",
+      "upstream_version": "6c4c701",
+      "upstream_url": "https://github.com/kanripo/KR2g0021/tree/6c4c7019b44ad40154ff7a2ff7660b7eb7833979",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0021/6c4c7019b44ad40154ff7a2ff7660b7eb7833979",
+      "size_bytes": 119223,
+      "checksum_sha256": "f64c0cec972eb563f9fe305c5f71925bd141f5c3606c79d0c5ad3db6237c49d2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0021_000.txt",
+        "KR2g0021_001.txt",
+        "KR2g0021_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

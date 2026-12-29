@@ -1,0 +1,66 @@
+{
+  "id": "owr-011311",
+  "slug": "yang-wei-cun-jia-shi-gao",
+  "title": {
+    "canonical": "Cun jia shi gao",
+    "lzh": "存家詩稿",
+    "zh": "存家诗稿"
+  },
+  "author": {
+    "canonical": "Yang Wei",
+    "lzh": "楊巍",
+    "zh": "杨巍"
+  },
+  "aliases": [
+    "Cunjia shigao",
+    "Cunjiashigao"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0204",
+      "upstream_version": "08f54c2",
+      "upstream_url": "https://github.com/kanripo/KR4e0204/tree/08f54c2e8be1dd64e2dacef27ead89fdecc7d005",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0204",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0204/08f54c2e8be1dd64e2dacef27ead89fdecc7d005",
+      "size_bytes": 113169,
+      "checksum_sha256": "7e4e0471507693a542372ff7b85b4082d9652cbeaabc22a731bb49fd1e42f8b5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0204_000.txt",
+        "KR4e0204_001.txt",
+        "KR4e0204_002.txt",
+        "KR4e0204_003.txt",
+        "KR4e0204_004.txt",
+        "KR4e0204_005.txt",
+        "KR4e0204_006.txt",
+        "KR4e0204_007.txt",
+        "KR4e0204_008.txt",
+        "KR4e0204_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

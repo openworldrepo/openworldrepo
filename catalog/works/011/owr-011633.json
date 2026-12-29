@@ -1,0 +1,58 @@
+{
+  "id": "owr-011633",
+  "slug": "an-pan-shen-shan-shi-hua",
+  "title": {
+    "canonical": "Shen shan shi hua",
+    "lzh": "頣山詩話",
+    "zh": "頣山诗话"
+  },
+  "author": {
+    "canonical": "An Pan",
+    "lzh": "安磐"
+  },
+  "aliases": [
+    "Shen shan shihua",
+    "Shenshanshihua",
+    "頤山詩話"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0052",
+      "upstream_version": "f16e9d4",
+      "upstream_url": "https://github.com/kanripo/KR4i0052/tree/f16e9d47a02e5008c30f1157fb3347dfc1396cf9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0052/f16e9d47a02e5008c30f1157fb3347dfc1396cf9",
+      "size_bytes": 26340,
+      "checksum_sha256": "f5d625f457713d288ba92735e01722029b3a017ffb36f7199a53e5f29c585713",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0052_000.txt",
+        "KR4i0052_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

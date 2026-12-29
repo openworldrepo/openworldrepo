@@ -1,0 +1,64 @@
+{
+  "id": "owr-010622",
+  "slug": "zhang-shunmin-hua-man-ji",
+  "title": {
+    "canonical": "Hua man ji",
+    "lzh": "畫墁集",
+    "zh": "画墁集"
+  },
+  "author": {
+    "canonical": "Zhang Shunmin",
+    "lzh": "張舜民",
+    "zh": "张舜民"
+  },
+  "aliases": [
+    "Huamanji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0098",
+      "upstream_version": "7e5e35a",
+      "upstream_url": "https://github.com/kanripo/KR4d0098/tree/7e5e35a8fc146aac45e691d6c89b0cb31c871df0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0098",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0098/7e5e35a8fc146aac45e691d6c89b0cb31c871df0",
+      "size_bytes": 98302,
+      "checksum_sha256": "07ea513b0d5c8d43a2c2f60291845752c2427a2612f53ec7aee470723bb0bf0a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0098_000.txt",
+        "KR4d0098_001.txt",
+        "KR4d0098_002.txt",
+        "KR4d0098_003.txt",
+        "KR4d0098_004.txt",
+        "KR4d0098_005.txt",
+        "KR4d0098_006.txt",
+        "KR4d0098_007.txt",
+        "KR4d0098_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

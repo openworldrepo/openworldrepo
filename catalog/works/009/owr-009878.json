@@ -1,0 +1,58 @@
+{
+  "id": "owr-009878",
+  "slug": "huang-di-zhai-jing",
+  "title": {
+    "canonical": "Zhai jing",
+    "lzh": "宅經",
+    "zh": "宅经"
+  },
+  "author": {
+    "canonical": "Huang Di",
+    "lzh": "黃帝",
+    "zh": "黄帝"
+  },
+  "aliases": [
+    "Zhaijing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0019",
+      "upstream_version": "66368be",
+      "upstream_url": "https://github.com/kanripo/KR3g0019/tree/66368bef6dce5fbc855c8fbcdd703846c1cbb514",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0019/66368bef6dce5fbc855c8fbcdd703846c1cbb514",
+      "size_bytes": 19497,
+      "checksum_sha256": "ff5b3ce5e83937f75918a546e4e8bae7b083681b6748d0d4b7f7a6e7d1021665",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0019_000.txt",
+        "KR3g0019_001.txt",
+        "KR3g0019_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

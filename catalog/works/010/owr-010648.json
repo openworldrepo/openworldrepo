@@ -1,0 +1,68 @@
+{
+  "id": "owr-010648",
+  "slug": "xu-han-xiang-ling-wen-ji",
+  "title": {
+    "canonical": "Xiang ling wen ji",
+    "lzh": "襄陵文集"
+  },
+  "author": {
+    "canonical": "Xu Han",
+    "lzh": "許翰",
+    "zh": "许翰"
+  },
+  "aliases": [
+    "Xiangling wenji",
+    "Xianglingwenji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0124",
+      "upstream_version": "47aa00c",
+      "upstream_url": "https://github.com/kanripo/KR4d0124/tree/47aa00cebbb91e08f043a74b81833bb2cb4cb267",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0124",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0124/47aa00cebbb91e08f043a74b81833bb2cb4cb267",
+      "size_bytes": 208131,
+      "checksum_sha256": "a2598521ec47a5466a85d53ef478dff2c733a22111ba16d51daff8af12c4ca2f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0124_000.txt",
+        "KR4d0124_001.txt",
+        "KR4d0124_002.txt",
+        "KR4d0124_003.txt",
+        "KR4d0124_004.txt",
+        "KR4d0124_005.txt",
+        "KR4d0124_006.txt",
+        "KR4d0124_007.txt",
+        "KR4d0124_008.txt",
+        "KR4d0124_009.txt",
+        "KR4d0124_010.txt",
+        "KR4d0124_011.txt",
+        "KR4d0124_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

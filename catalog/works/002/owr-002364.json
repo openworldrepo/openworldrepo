@@ -7,7 +7,8 @@
     "lzh": "鬼谷子"
   },
   "author": {
-    "canonical": "Guiguzi"
+    "canonical": "Guiguzi",
+    "lzh": "鬼谷子"
   },
   "aliases": [
     "Guiguzi"
@@ -49,6 +50,36 @@
         "KR3j0008_001.txt"
       ],
       "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5d0048",
+      "upstream_version": "02fee05",
+      "upstream_url": "https://github.com/kanripo/KR5d0048/tree/02fee0522f543a3a1f93cce536c3cb279ac39bdc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0048/02fee0522f543a3a1f93cce536c3cb279ac39bdc",
+      "size_bytes": 81817,
+      "checksum_sha256": "c08696af2538cf26b769b5b45f9703b99ec8b22dc333ec3b4382d5edca6a3e86",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0048_000.txt",
+        "KR5d0048_001.txt",
+        "KR5d0048_002.txt",
+        "KR5d0048_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
     }
   ]
 }

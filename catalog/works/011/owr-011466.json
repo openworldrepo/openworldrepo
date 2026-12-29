@@ -1,0 +1,61 @@
+{
+  "id": "owr-011466",
+  "slug": "tang-han-miao-jue-gu-jin",
+  "title": {
+    "canonical": "Miao jue gu jin",
+    "lzh": "妙絕古今",
+    "zh": "妙绝古今"
+  },
+  "author": {
+    "canonical": "Tang Han",
+    "lzh": "湯漢",
+    "zh": "汤汉"
+  },
+  "aliases": [
+    "Miaojuegujin"
+  ],
+  "author_dates": "active 1252-1257",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0050",
+      "upstream_version": "c973405",
+      "upstream_url": "https://github.com/kanripo/KR4h0050/tree/c97340505ac24ed100e32347eb2254a1a209d7ea",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0050/c97340505ac24ed100e32347eb2254a1a209d7ea",
+      "size_bytes": 167781,
+      "checksum_sha256": "7af8d150c3ac1d30e858e4988e63d582a84eaa7abe37e00c1b6d2de8632a6eb9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0050_000.txt",
+        "KR4h0050_001.txt",
+        "KR4h0050_002.txt",
+        "KR4h0050_003.txt",
+        "KR4h0050_004.txt",
+        "KR4h0050_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

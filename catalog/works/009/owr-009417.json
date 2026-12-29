@@ -1,0 +1,61 @@
+{
+  "id": "owr-009417",
+  "slug": "tu-benjun-min-zhong-hai-cuo-shu",
+  "title": {
+    "canonical": "Min zhong hai cuo shu",
+    "lzh": "閩中海錯疏",
+    "zh": "闽中海错疏"
+  },
+  "author": {
+    "canonical": "Tu Benjun",
+    "lzh": "屠本畯"
+  },
+  "aliases": [
+    "Min zhonghai cuoshu",
+    "Minzhonghaicuoshu"
+  ],
+  "author_dates": "active 1596",
+  "author_century": 16,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0125",
+      "upstream_version": "8eb0f80",
+      "upstream_url": "https://github.com/kanripo/KR2k0125/tree/8eb0f80bdcc08b0b0c1d8a32fc5bb219dbf4957f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0125",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0125/8eb0f80bdcc08b0b0c1d8a32fc5bb219dbf4957f",
+      "size_bytes": 43831,
+      "checksum_sha256": "2eee60cda9072dcbeedbc04e226d204a6c1194981c8ebda063a25064ec4bf7cc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0125_000.txt",
+        "KR2k0125_001.txt",
+        "KR2k0125_002.txt",
+        "KR2k0125_003.txt",
+        "KR2k0125_004.txt",
+        "KR2k0125_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

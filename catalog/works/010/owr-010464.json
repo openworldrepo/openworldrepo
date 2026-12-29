@@ -1,0 +1,66 @@
+{
+  "id": "owr-010464",
+  "slug": "zhu-xi-yuan-ben-han-ji-kao-yi",
+  "title": {
+    "canonical": "Yuan ben han ji kao yi",
+    "lzh": "原本韓集考異",
+    "zh": "原本韩集考异"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Yuanben hanji kaoyi",
+    "Yuanbenhanjikaoyi"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0043",
+      "upstream_version": "6ab4713",
+      "upstream_url": "https://github.com/kanripo/KR4c0043/tree/6ab4713f58cf2d5f11efc242d0df96b077d8aef8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0043/6ab4713f58cf2d5f11efc242d0df96b077d8aef8",
+      "size_bytes": 419563,
+      "checksum_sha256": "f2a4606a640156f203a2d19c8a47c88ba15c28d86b3da1c250b6179725a97699",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0043_000.txt",
+        "KR4c0043_001.txt",
+        "KR4c0043_002.txt",
+        "KR4c0043_003.txt",
+        "KR4c0043_004.txt",
+        "KR4c0043_005.txt",
+        "KR4c0043_006.txt",
+        "KR4c0043_007.txt",
+        "KR4c0043_008.txt",
+        "KR4c0043_009.txt",
+        "KR4c0043_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

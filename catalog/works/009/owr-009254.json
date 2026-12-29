@@ -1,0 +1,64 @@
+{
+  "id": "owr-009254",
+  "slug": "sun-qifeng-zhong-zhou-ren-wu-kao",
+  "title": {
+    "canonical": "Zhong zhou ren wu kao",
+    "lzh": "中州人物考"
+  },
+  "author": {
+    "canonical": "Sun Qifeng",
+    "lzh": "孫奇逢",
+    "zh": "孙奇逢"
+  },
+  "aliases": [
+    "Zhongzhou renwu kao",
+    "Zhongzhourenwukao"
+  ],
+  "author_dates": "1584-1675",
+  "author_century": 17,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0047",
+      "upstream_version": "d9d856b",
+      "upstream_url": "https://github.com/kanripo/KR2g0047/tree/d9d856b6d84216b86b4ab767d546008830cc0a6e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0047/d9d856b6d84216b86b4ab767d546008830cc0a6e",
+      "size_bytes": 337663,
+      "checksum_sha256": "3bde515ac74f76538e1b32a23b3eaa87070ebbda159bb2afa80aaa3f16291cb2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0047_000.txt",
+        "KR2g0047_001.txt",
+        "KR2g0047_002.txt",
+        "KR2g0047_003.txt",
+        "KR2g0047_004.txt",
+        "KR2g0047_005.txt",
+        "KR2g0047_006.txt",
+        "KR2g0047_007.txt",
+        "KR2g0047_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-009560",
+  "slug": "ye-feng-song-yang-shi-ke-ji-ji",
+  "title": {
+    "canonical": "Song yang shi ke ji ji",
+    "lzh": "嵩陽石刻集記",
+    "zh": "嵩阳石刻集记"
+  },
+  "author": {
+    "canonical": "Ye Feng",
+    "lzh": "葉封",
+    "zh": "叶封"
+  },
+  "aliases": [
+    "Songyang shike jiji",
+    "Songyangshikejiji"
+  ],
+  "author_dates": "1623-1687",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0041",
+      "upstream_version": "dd79b0c",
+      "upstream_url": "https://github.com/kanripo/KR2n0041/tree/dd79b0c21568e38386d7580376c4c56258933fb2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0041",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0041/dd79b0c21568e38386d7580376c4c56258933fb2",
+      "size_bytes": 140529,
+      "checksum_sha256": "7bda93fa2d6ea40d779e227d6a315de09cb28b7db006d5da01a04d14ab1d3485",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0041_000.txt",
+        "KR2n0041_001.txt",
+        "KR2n0041_002.txt",
+        "KR2n0041_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

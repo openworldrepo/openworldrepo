@@ -1,0 +1,67 @@
+{
+  "id": "owr-011438",
+  "slug": "wei-hu-cai-diao-ji",
+  "title": {
+    "canonical": "Cai diao ji",
+    "lzh": "才調集",
+    "zh": "才调集"
+  },
+  "author": {
+    "canonical": "Wei Hu",
+    "lzh": "韋縠",
+    "zh": "韦縠"
+  },
+  "aliases": [
+    "Cai diaoji",
+    "Caidiaoji"
+  ],
+  "author_dates": "10th century",
+  "author_century": 10,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0019",
+      "upstream_version": "a34a3f0",
+      "upstream_url": "https://github.com/kanripo/KR4h0019/tree/a34a3f0de92a07e7129381ea5670bee81df82df6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0019/a34a3f0de92a07e7129381ea5670bee81df82df6",
+      "size_bytes": 259808,
+      "checksum_sha256": "878654bd411995ae5b91365b19776f7e8b0528bfba7639218e909049e31d36ff",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0019_000.txt",
+        "KR4h0019_001.txt",
+        "KR4h0019_002.txt",
+        "KR4h0019_003.txt",
+        "KR4h0019_004.txt",
+        "KR4h0019_005.txt",
+        "KR4h0019_006.txt",
+        "KR4h0019_007.txt",
+        "KR4h0019_008.txt",
+        "KR4h0019_009.txt",
+        "KR4h0019_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

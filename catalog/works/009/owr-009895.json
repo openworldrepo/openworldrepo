@@ -1,0 +1,59 @@
+{
+  "id": "owr-009895",
+  "slug": "tanying-luo-lu-zi-fu-zhu",
+  "title": {
+    "canonical": "Luo lu zi fu zhu",
+    "lzh": "珞琭子賦註",
+    "zh": "珞琭子赋注"
+  },
+  "author": {
+    "canonical": "Tanying",
+    "lzh": "釋曇瑩",
+    "zh": "释昙莹"
+  },
+  "aliases": [
+    "Luo lu zi fuzhu",
+    "Luoluzifuzhu"
+  ],
+  "author_dates": "active 1127",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0036",
+      "upstream_version": "f9605c2",
+      "upstream_url": "https://github.com/kanripo/KR3g0036/tree/f9605c2c80ce8360b58ea07f6571b74ac5bfdfdd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0036/f9605c2c80ce8360b58ea07f6571b74ac5bfdfdd",
+      "size_bytes": 104099,
+      "checksum_sha256": "abd1a21083dc2afedec853fd865c94f770a33bb2d5b552c046a4dbe5818c8667",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0036_000.txt",
+        "KR3g0036_001.txt",
+        "KR3g0036_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

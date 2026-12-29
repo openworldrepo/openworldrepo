@@ -1,0 +1,60 @@
+{
+  "id": "owr-009766",
+  "slug": "zhang-yuansu-bao-ming-ji",
+  "title": {
+    "canonical": "Bao ming ji",
+    "lzh": "保命集"
+  },
+  "author": {
+    "canonical": "Zhang Yuansu",
+    "lzh": "張元素",
+    "zh": "张元素"
+  },
+  "aliases": [
+    "Baoming ji",
+    "Baomingji",
+    "病機氣宜保命集"
+  ],
+  "author_dates": "Jin dynasty (1115-1234)",
+  "author_century": 12,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0050",
+      "upstream_version": "7bbcaa7",
+      "upstream_url": "https://github.com/kanripo/KR3e0050/tree/7bbcaa77ec04047c4d46066d5bfac5e83b30fb4d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0050/7bbcaa77ec04047c4d46066d5bfac5e83b30fb4d",
+      "size_bytes": 188849,
+      "checksum_sha256": "7eb6d05508ffcebbcfb46e5ad69a7643efbc61eacfc50a98ff20ef9adf27c65f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0050_000.txt",
+        "KR3e0050_001.txt",
+        "KR3e0050_002.txt",
+        "KR3e0050_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

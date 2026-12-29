@@ -1,0 +1,61 @@
+{
+  "id": "owr-011901",
+  "slug": "qin-zhi-an-jin-lian-zheng-zong-ji",
+  "title": {
+    "canonical": "Jin lian zheng zong ji",
+    "lzh": "金蓮正宗記",
+    "zh": "金莲正宗记"
+  },
+  "author": {
+    "canonical": "Qin Zhi'an",
+    "lzh": "秦志安"
+  },
+  "aliases": [
+    "Jinlian zhengzong ji",
+    "Jinlianzhengzongji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0174",
+      "upstream_version": "afb8559",
+      "upstream_url": "https://github.com/kanripo/KR5a0174/tree/afb855948429820b269286a5cd26d435b291f486",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0174",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0174/afb855948429820b269286a5cd26d435b291f486",
+      "size_bytes": 72464,
+      "checksum_sha256": "a1fcf692ec3f497781ffd0486be860805d2fe5ddfd6161abdc78cabde71b3859",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0174_000.txt",
+        "KR5a0174_001.txt",
+        "KR5a0174_002.txt",
+        "KR5a0174_003.txt",
+        "KR5a0174_004.txt",
+        "KR5a0174_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-012435",
+  "slug": "heshang-gong-dao-de-zhen-jing-zhu",
+  "title": {
+    "canonical": "Dao de zhen jing zhu",
+    "lzh": "道德真經註",
+    "zh": "道德真经注"
+  },
+  "author": {
+    "canonical": "Heshang Gong",
+    "lzh": "河上公"
+  },
+  "aliases": [
+    "Daode zhenjing zhu",
+    "Daodezhenjingzhu"
+  ],
+  "author_dates": "Later Han dynasty",
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0065",
+      "upstream_version": "735c2ce",
+      "upstream_url": "https://github.com/kanripo/KR5c0065/tree/735c2ce80584a6a90003fa6388d3cbfc15484da2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0065/735c2ce80584a6a90003fa6388d3cbfc15484da2",
+      "size_bytes": 72134,
+      "checksum_sha256": "2419ba1dc154a01149c5c8a37b237fc305523b97354d8639ecafd48c86ce7b8e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0065_000.txt",
+        "KR5c0065_001.txt",
+        "KR5c0065_002.txt",
+        "KR5c0065_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

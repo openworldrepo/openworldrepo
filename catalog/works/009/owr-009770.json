@@ -1,0 +1,59 @@
+{
+  "id": "owr-009770",
+  "slug": "li-gao-lan-shi-mi-cang",
+  "title": {
+    "canonical": "Lan shi mi cang",
+    "lzh": "蘭室祕藏",
+    "zh": "兰室秘藏"
+  },
+  "author": {
+    "canonical": "Li Gao",
+    "lzh": "李杲"
+  },
+  "aliases": [
+    "Lanshi micang",
+    "Lanshimicang"
+  ],
+  "author_dates": "1180-1251",
+  "author_century": 13,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0054",
+      "upstream_version": "a82cc39",
+      "upstream_url": "https://github.com/kanripo/KR3e0054/tree/a82cc393f577de26b19715a46400b66a6f82cf63",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0054/a82cc393f577de26b19715a46400b66a6f82cf63",
+      "size_bytes": 189989,
+      "checksum_sha256": "f0af3d324f7260395403033e38c19c3809f614d9a4b2886bcebbb7c46037ec4f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0054_000.txt",
+        "KR3e0054_001.txt",
+        "KR3e0054_002.txt",
+        "KR3e0054_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

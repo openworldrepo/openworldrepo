@@ -1,0 +1,66 @@
+{
+  "id": "owr-010431",
+  "slug": "lu-zhaolin-lu-sheng-zhi-ji",
+  "title": {
+    "canonical": "Lu sheng zhi ji",
+    "lzh": "盧昇之集",
+    "zh": "卢升之集"
+  },
+  "author": {
+    "canonical": "Lu Zhaolin",
+    "lzh": "盧照鄰",
+    "zh": "卢照邻"
+  },
+  "aliases": [
+    "Lusheng zhiji",
+    "Lushengzhiji",
+    "幽憂子集"
+  ],
+  "author_dates": "ca. 641-680",
+  "author_century": 7,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0005",
+      "upstream_version": "d1344d1",
+      "upstream_url": "https://github.com/kanripo/KR4c0005/tree/d1344d1bb00c5f7ff44ba425ecc0b9a6d287a2f3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0005/d1344d1bb00c5f7ff44ba425ecc0b9a6d287a2f3",
+      "size_bytes": 101318,
+      "checksum_sha256": "efb9fbba99771fff6da4d468721423b6855de0fe7ce7dc4ffb8ea9401977ca76",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0005_000.txt",
+        "KR4c0005_001.txt",
+        "KR4c0005_002.txt",
+        "KR4c0005_003.txt",
+        "KR4c0005_004.txt",
+        "KR4c0005_005.txt",
+        "KR4c0005_006.txt",
+        "KR4c0005_007.txt",
+        "KR4c0005_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

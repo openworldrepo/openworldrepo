@@ -1,0 +1,66 @@
+{
+  "id": "owr-009041",
+  "slug": "gu-yanwu-shi-ben-yin",
+  "title": {
+    "canonical": "Shi ben yin",
+    "lzh": "詩本音",
+    "zh": "诗本音"
+  },
+  "author": {
+    "canonical": "Gu Yanwu",
+    "lzh": "顧炎武",
+    "zh": "顾炎武"
+  },
+  "aliases": [
+    "Shibenyin"
+  ],
+  "author_dates": "1613-1682",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0079",
+      "upstream_version": "57cc89e",
+      "upstream_url": "https://github.com/kanripo/KR1j0079/tree/57cc89ecc3717deaf573a5602c4fb287a64d00dd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0079",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0079/57cc89ecc3717deaf573a5602c4fb287a64d00dd",
+      "size_bytes": 232851,
+      "checksum_sha256": "eeec5c22c90e23fd64b131c1563f801542a5b10ebbc2b1c150d946c22c0eebda",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0079_000.txt",
+        "KR1j0079_001.txt",
+        "KR1j0079_002.txt",
+        "KR1j0079_003.txt",
+        "KR1j0079_004.txt",
+        "KR1j0079_005.txt",
+        "KR1j0079_006.txt",
+        "KR1j0079_007.txt",
+        "KR1j0079_008.txt",
+        "KR1j0079_009.txt",
+        "KR1j0079_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

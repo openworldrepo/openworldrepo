@@ -1,0 +1,56 @@
+{
+  "id": "owr-009994",
+  "slug": "anonymous-duan-xi-yan-pu",
+  "title": {
+    "canonical": "Duan xi yan pu",
+    "lzh": "端溪硯譜",
+    "zh": "端溪砚谱"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Duanxiyan pu",
+    "Duanxiyanpu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0006",
+      "upstream_version": "480adf6",
+      "upstream_url": "https://github.com/kanripo/KR3i0006/tree/480adf6b5a0229fc74f487b09db068fd7ff3ebe1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0006/480adf6b5a0229fc74f487b09db068fd7ff3ebe1",
+      "size_bytes": 7234,
+      "checksum_sha256": "59def3b6f700984c4c711ab87c03438b8a0b79f97d068a748b01f8c36e27d286",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0006_000.txt",
+        "KR3i0006_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

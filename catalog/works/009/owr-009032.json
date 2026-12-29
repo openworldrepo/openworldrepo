@@ -1,0 +1,63 @@
+{
+  "id": "owr-009032",
+  "slug": "yang-shen-gu-yin-cong-mu",
+  "title": {
+    "canonical": "Gu yin cong mu",
+    "lzh": "古音叢目",
+    "zh": "古音丛目"
+  },
+  "author": {
+    "canonical": "Yang Shen",
+    "lzh": "楊愼",
+    "zh": "杨愼"
+  },
+  "aliases": [
+    "Guyin congmu",
+    "Guyincongmu"
+  ],
+  "author_dates": "1488-1559",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0069",
+      "upstream_version": "23e7390",
+      "upstream_url": "https://github.com/kanripo/KR1j0069/tree/23e73907c5eb26aaabd80b918ff8cf228cce1a81",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0069",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0069/23e73907c5eb26aaabd80b918ff8cf228cce1a81",
+      "size_bytes": 290650,
+      "checksum_sha256": "776df651d31f8eee3aa860d111bc8e9adf7afded35b8578fb1cdf3abe21f7f5b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0069_000.txt",
+        "KR1j0069_001.txt",
+        "KR1j0069_002.txt",
+        "KR1j0069_003.txt",
+        "KR1j0069_004.txt",
+        "KR1j0069_005.txt",
+        "KR1j0069_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

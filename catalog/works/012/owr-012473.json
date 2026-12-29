@@ -1,0 +1,58 @@
+{
+  "id": "owr-012473",
+  "slug": "xue-zhixuan-dao-de-zhen-jing-cang-shi-zuan-wei-shou-chao",
+  "title": {
+    "canonical": "Dao de zhen jing cang shi zuan wei shou chao",
+    "lzh": "道德真經藏室纂微手鈔",
+    "zh": "道德真经藏室纂微手钞"
+  },
+  "author": {
+    "canonical": "Xue Zhixuan",
+    "lzh": "薛致玄"
+  },
+  "aliases": [
+    "Daode zhenjing cangshi zuan weishou chao",
+    "Daodezhenjingcangshizuanweishouchao",
+    "道德真經藏室篡微手鈔"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0105",
+      "upstream_version": "4ffe519",
+      "upstream_url": "https://github.com/kanripo/KR5c0105/tree/4ffe519a1b0ad1e1dc736c225e81f3763afa3d85",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0105",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0105/4ffe519a1b0ad1e1dc736c225e81f3763afa3d85",
+      "size_bytes": 48699,
+      "checksum_sha256": "d50590cbe5aaf2c99a96d46692688951ac589a3b25de6be8a659845f776772a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0105_000.txt",
+        "KR5c0105_001.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

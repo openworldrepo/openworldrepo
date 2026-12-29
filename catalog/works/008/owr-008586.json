@@ -1,0 +1,59 @@
+{
+  "id": "owr-008586",
+  "slug": "lu-ji-lu-shi-shi-shu-guang-yao",
+  "title": {
+    "canonical": "Lu shi shi shu guang yao",
+    "lzh": "陸氏詩疏廣要",
+    "zh": "陆氏诗疏广要"
+  },
+  "author": {
+    "canonical": "Lu Ji (陸璣)",
+    "lzh": "陸璣",
+    "zh": "陆玑"
+  },
+  "aliases": [
+    "Lushi shi shuguangyao",
+    "Lushishishuguangyao"
+  ],
+  "author_dates": "Three Kingdoms",
+  "author_century": 3,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0006",
+      "upstream_version": "764689d",
+      "upstream_url": "https://github.com/kanripo/KR1c0006/tree/764689d7dc3a9cd2331e4bf678af8edd033dd817",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0006/764689d7dc3a9cd2331e4bf678af8edd033dd817",
+      "size_bytes": 302882,
+      "checksum_sha256": "8f118e9bd26d61c79a7092b02f8a629b0b72b4363188c472fc41c105940ac365",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0006_000.txt",
+        "KR1c0006_001.txt",
+        "KR1c0006_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

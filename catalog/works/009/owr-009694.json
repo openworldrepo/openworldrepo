@@ -1,0 +1,60 @@
+{
+  "id": "owr-009694",
+  "slug": "lu-longqi-song-yang-chao-cun",
+  "title": {
+    "canonical": "Song yang chao cun",
+    "lzh": "松陽鈔存",
+    "zh": "松阳钞存"
+  },
+  "author": {
+    "canonical": "Lu Longqi",
+    "lzh": "陸隴其",
+    "zh": "陆陇其"
+  },
+  "aliases": [
+    "Songyang chaocun",
+    "Songyangchaocun"
+  ],
+  "author_dates": "1630-1693",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0117",
+      "upstream_version": "4c120da",
+      "upstream_url": "https://github.com/kanripo/KR3a0117/tree/4c120dae509c3b132c207cbe83b20f35ab0f8d22",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0117",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0117/4c120dae509c3b132c207cbe83b20f35ab0f8d22",
+      "size_bytes": 72081,
+      "checksum_sha256": "c115eec882b8a9db28981165222fe648b7cb7a1c131a0917b3bf6a60c970d9cf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0117_000.txt",
+        "KR3a0117_001.txt",
+        "KR3a0117_002.txt",
+        "KR3a0117_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

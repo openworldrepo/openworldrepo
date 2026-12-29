@@ -1,0 +1,58 @@
+{
+  "id": "owr-009808",
+  "slug": "zhang-deng-shang-han-she-jian",
+  "title": {
+    "canonical": "Shang han she jian",
+    "lzh": "傷寒舌鑑",
+    "zh": "伤寒舌鉴"
+  },
+  "author": {
+    "canonical": "Zhang Deng",
+    "lzh": "張登",
+    "zh": "张登"
+  },
+  "aliases": [
+    "Shanghan shejian",
+    "Shanghanshejian"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0093",
+      "upstream_version": "655bff1",
+      "upstream_url": "https://github.com/kanripo/KR3e0093/tree/655bff12b90d5ec97d9bdc7bd6123d3786f1dda0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0093",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0093/655bff12b90d5ec97d9bdc7bd6123d3786f1dda0",
+      "size_bytes": 8176,
+      "checksum_sha256": "b7e95d923d1b966247647c8b79140cb662d002cf695571d3b4ebc2e572a3d15d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0093_000.txt",
+        "KR3e0093_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

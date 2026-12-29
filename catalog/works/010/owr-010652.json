@@ -1,0 +1,61 @@
+{
+  "id": "owr-010652",
+  "slug": "liu-anjie-liu-zuo-shi-ji",
+  "title": {
+    "canonical": "Liu zuo shi ji",
+    "lzh": "劉左史集",
+    "zh": "刘左史集"
+  },
+  "author": {
+    "canonical": "Liu Anjie",
+    "lzh": "劉安節",
+    "zh": "刘安节"
+  },
+  "aliases": [
+    "Liuzuoshi ji",
+    "Liuzuoshiji"
+  ],
+  "author_dates": "1068-1116",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0128",
+      "upstream_version": "0f2510d",
+      "upstream_url": "https://github.com/kanripo/KR4d0128/tree/0f2510d9db9da31a00e7d8740a669df5667367ff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0128",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0128/0f2510d9db9da31a00e7d8740a669df5667367ff",
+      "size_bytes": 111385,
+      "checksum_sha256": "de50f330b123ea2f01d57adb8b10a4716c52e4d1264a0ba0957042504f1e75db",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0128_000.txt",
+        "KR4d0128_001.txt",
+        "KR4d0128_002.txt",
+        "KR4d0128_003.txt",
+        "KR4d0128_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

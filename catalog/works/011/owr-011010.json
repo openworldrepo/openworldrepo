@@ -1,0 +1,65 @@
+{
+  "id": "owr-011010",
+  "slug": "yang-dai-yang-zhong-hong-ji",
+  "title": {
+    "canonical": "Yang zhong hong ji",
+    "lzh": "楊仲弘集",
+    "zh": "杨仲弘集"
+  },
+  "author": {
+    "canonical": "Yang Dai",
+    "lzh": "楊戴",
+    "zh": "杨戴"
+  },
+  "aliases": [
+    "Yangzhonghongji",
+    "翰林楊仲弘詩"
+  ],
+  "author_dates": "1271-1323",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0495",
+      "upstream_version": "0d38c69",
+      "upstream_url": "https://github.com/kanripo/KR4d0495/tree/0d38c69860ed49fefa7325e75691b0499de26e9f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0495",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0495/0d38c69860ed49fefa7325e75691b0499de26e9f",
+      "size_bytes": 121160,
+      "checksum_sha256": "df71ecfef3039b945be2511db0151b6adf5751ae8e04bb054e8a7608f7ee54c6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0495_000.txt",
+        "KR4d0495_001.txt",
+        "KR4d0495_002.txt",
+        "KR4d0495_003.txt",
+        "KR4d0495_004.txt",
+        "KR4d0495_005.txt",
+        "KR4d0495_006.txt",
+        "KR4d0495_007.txt",
+        "KR4d0495_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

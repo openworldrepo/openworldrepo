@@ -1,0 +1,57 @@
+{
+  "id": "owr-008397",
+  "slug": "lu-zuqian-gu-zhou-yi",
+  "title": {
+    "canonical": "Gu zhou yi",
+    "lzh": "古周易"
+  },
+  "author": {
+    "canonical": "Lü Zuqian",
+    "lzh": "呂祖謙",
+    "zh": "吕祖谦"
+  },
+  "aliases": [
+    "Gu zhouyi",
+    "Guzhouyi"
+  ],
+  "author_dates": "1137-1181",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0043",
+      "upstream_version": "8481b57",
+      "upstream_url": "https://github.com/kanripo/KR1a0043/tree/8481b5738e64891d0028de8e3f534b6847a0a158",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0043/8481b5738e64891d0028de8e3f534b6847a0a158",
+      "size_bytes": 49109,
+      "checksum_sha256": "ebd1a8e38d4d0b3da2a908234828b7e4406c32db45445b5ff29ad3dccd117a7f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0043_000.txt",
+        "KR1a0043_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

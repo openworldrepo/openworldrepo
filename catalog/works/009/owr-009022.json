@@ -1,0 +1,61 @@
+{
+  "id": "owr-009022",
+  "slug": "wu-yu-yun-bu",
+  "title": {
+    "canonical": "Yun bu",
+    "lzh": "韻補",
+    "zh": "韵补"
+  },
+  "author": {
+    "canonical": "Wu Yu (吳棫)",
+    "lzh": "吳棫",
+    "zh": "吴棫"
+  },
+  "aliases": [
+    "Yunbu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0059",
+      "upstream_version": "a3c9cbc",
+      "upstream_url": "https://github.com/kanripo/KR1j0059/tree/a3c9cbc3d32d04e3ab06d9e1373c05436b23f7ce",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0059/a3c9cbc3d32d04e3ab06d9e1373c05436b23f7ce",
+      "size_bytes": 297748,
+      "checksum_sha256": "4941b448d62a386fd821be9a395dd95e19fd400d681a81803458cf24cd9a0ece",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0059_000.txt",
+        "KR1j0059_001.txt",
+        "KR1j0059_002.txt",
+        "KR1j0059_003.txt",
+        "KR1j0059_004.txt",
+        "KR1j0059_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

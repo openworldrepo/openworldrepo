@@ -1,0 +1,58 @@
+{
+  "id": "owr-011160",
+  "slug": "dong-ji-xi-jiao-xiao-duan-ji",
+  "title": {
+    "canonical": "Xi jiao xiao duan ji",
+    "lzh": "西郊笑端集"
+  },
+  "author": {
+    "canonical": "Dong Ji (董紀)",
+    "lzh": "董紀",
+    "zh": "董纪"
+  },
+  "aliases": [
+    "Xijiao xiao duanji",
+    "Xijiaoxiaoduanji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0052",
+      "upstream_version": "53b5cb8",
+      "upstream_url": "https://github.com/kanripo/KR4e0052/tree/53b5cb80dee8109d4dd565952a1804c429ce1737",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0052/53b5cb80dee8109d4dd565952a1804c429ce1737",
+      "size_bytes": 133394,
+      "checksum_sha256": "722ccfe0329c7a3c4cb1b6baaf7ef7cacdd60796ab34c6ce8436a10b34071777",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0052_000.txt",
+        "KR4e0052_001.txt",
+        "KR4e0052_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

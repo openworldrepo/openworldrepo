@@ -1,0 +1,59 @@
+{
+  "id": "owr-009434",
+  "slug": "huang-zhong-hai-yu",
+  "title": {
+    "canonical": "Hai yu",
+    "lzh": "海語",
+    "zh": "海语"
+  },
+  "author": {
+    "canonical": "Huang Zhong",
+    "lzh": "黃衷",
+    "zh": "黄衷"
+  },
+  "aliases": [
+    "Haiyu"
+  ],
+  "author_dates": "1474-1553",
+  "author_century": 16,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0144",
+      "upstream_version": "439662c",
+      "upstream_url": "https://github.com/kanripo/KR2k0144/tree/439662c9e65bfd3b744d053daca76cc737ccc3f5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0144",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0144/439662c9e65bfd3b744d053daca76cc737ccc3f5",
+      "size_bytes": 47658,
+      "checksum_sha256": "ddacd53bcf49b2b054382e61e376ebaeafae13c54f999dec008d4b502e18a9ef",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0144_000.txt",
+        "KR2k0144_001.txt",
+        "KR2k0144_002.txt",
+        "KR2k0144_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

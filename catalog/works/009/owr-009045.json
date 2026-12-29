@@ -1,0 +1,58 @@
+{
+  "id": "owr-009045",
+  "slug": "gu-yanwu-yun-bu-zheng",
+  "title": {
+    "canonical": "Yun bu zheng",
+    "lzh": "韻補正",
+    "zh": "韵补正"
+  },
+  "author": {
+    "canonical": "Gu Yanwu",
+    "lzh": "顧炎武",
+    "zh": "顾炎武"
+  },
+  "aliases": [
+    "Yun buzheng",
+    "Yunbuzheng"
+  ],
+  "author_dates": "1613-1682",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0083",
+      "upstream_version": "cdcfa0e",
+      "upstream_url": "https://github.com/kanripo/KR1j0083/tree/cdcfa0ebbafb5c92f3f71e44f2542956b3a426e8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0083",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0083/cdcfa0ebbafb5c92f3f71e44f2542956b3a426e8",
+      "size_bytes": 28347,
+      "checksum_sha256": "b0e66126876df0f3b2b84f766cf164b94c1f51f92bd6f5e3f6532e3ed9be5010",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0083_000.txt",
+        "KR1j0083_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

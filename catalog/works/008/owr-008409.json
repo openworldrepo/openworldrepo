@@ -1,0 +1,59 @@
+{
+  "id": "owr-008409",
+  "slug": "zheng-ruxie-yi-yi-zhuan",
+  "title": {
+    "canonical": "Yi yi zhuan",
+    "lzh": "易翼傳",
+    "zh": "易翼传"
+  },
+  "author": {
+    "canonical": "Zheng Ruxie",
+    "lzh": "鄭汝諧",
+    "zh": "郑汝谐"
+  },
+  "aliases": [
+    "Yiyizhuan"
+  ],
+  "author_dates": "active 1194",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0055",
+      "upstream_version": "d0a1f8b",
+      "upstream_url": "https://github.com/kanripo/KR1a0055/tree/d0a1f8b3fe80d6816a47db650c8a606edd8d8fb1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0055/d0a1f8b3fe80d6816a47db650c8a606edd8d8fb1",
+      "size_bytes": 199652,
+      "checksum_sha256": "f0cbf69d42d7a98a21ecb3ba08793f06a51ffeceea4011204e1f4a1ab4f06eb7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0055_000.txt",
+        "KR1a0055_001.txt",
+        "KR1a0055_002.txt",
+        "KR1a0055_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

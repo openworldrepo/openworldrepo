@@ -1,0 +1,59 @@
+{
+  "id": "owr-009551",
+  "slug": "zhao-jun-jin-shi-lin-shi-di-kao",
+  "title": {
+    "canonical": "Jin shi lin shi di kao",
+    "lzh": "金石林時地考",
+    "zh": "金石林时地考"
+  },
+  "author": {
+    "canonical": "Zhao Jun",
+    "lzh": "趙均",
+    "zh": "赵均"
+  },
+  "aliases": [
+    "Jin shilin shidikao",
+    "Jinshilinshidikao"
+  ],
+  "author_dates": "1591-1640",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0032",
+      "upstream_version": "1c76033",
+      "upstream_url": "https://github.com/kanripo/KR2n0032/tree/1c760332f22879c4dd69b68cc5ed5864433b786b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0032/1c760332f22879c4dd69b68cc5ed5864433b786b",
+      "size_bytes": 51689,
+      "checksum_sha256": "6c77c4127aca26579cedef3199af683fc1181e0e5b8d3b56bc857ff7f3cb127a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0032_000.txt",
+        "KR2n0032_001.txt",
+        "KR2n0032_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

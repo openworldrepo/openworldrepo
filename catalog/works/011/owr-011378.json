@@ -1,0 +1,65 @@
+{
+  "id": "owr-011378",
+  "slug": "yu-chenglong-yu-qing-duan-zheng-shu",
+  "title": {
+    "canonical": "Yu qing duan zheng shu",
+    "lzh": "于清端政書",
+    "zh": "于清端政书"
+  },
+  "author": {
+    "canonical": "Yu Chenglong",
+    "lzh": "于成龍",
+    "zh": "于成龙"
+  },
+  "aliases": [
+    "Yu qingduan zhengshu",
+    "Yuqingduanzhengshu"
+  ],
+  "author_dates": "1638-1700",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0026",
+      "upstream_version": "c16532f",
+      "upstream_url": "https://github.com/kanripo/KR4f0026/tree/c16532fe4ddcf04ead461c539148640be3063695",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0026/c16532fe4ddcf04ead461c539148640be3063695",
+      "size_bytes": 486787,
+      "checksum_sha256": "d7f85156f1daa4eaa9aa72bff236b95309f1bec0b7577d23791253a74b0079ef",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0026_000.txt",
+        "KR4f0026_001.txt",
+        "KR4f0026_002.txt",
+        "KR4f0026_003.txt",
+        "KR4f0026_004.txt",
+        "KR4f0026_005.txt",
+        "KR4f0026_006.txt",
+        "KR4f0026_007.txt",
+        "KR4f0026_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

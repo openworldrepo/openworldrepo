@@ -1,0 +1,66 @@
+{
+  "id": "owr-008975",
+  "slug": "xing-bing-er-ya-shu",
+  "title": {
+    "canonical": "Er ya shu",
+    "lzh": "爾雅疏",
+    "zh": "尔雅疏"
+  },
+  "author": {
+    "canonical": "Xing Bing",
+    "lzh": "邢昺"
+  },
+  "aliases": [
+    "Erya shu",
+    "Eryashu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0003",
+      "upstream_version": "95b6cd9",
+      "upstream_url": "https://github.com/kanripo/KR1j0003/tree/95b6cd9a05e1e5815f75ba959326d480e51f5cc1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0003/95b6cd9a05e1e5815f75ba959326d480e51f5cc1",
+      "size_bytes": 401473,
+      "checksum_sha256": "792e2a6a169e92aaa69322dd80f532844f000736a967ac78535d591c436c1f6b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0003_000.txt",
+        "KR1j0003_001.txt",
+        "KR1j0003_002.txt",
+        "KR1j0003_003.txt",
+        "KR1j0003_004.txt",
+        "KR1j0003_005.txt",
+        "KR1j0003_006.txt",
+        "KR1j0003_007.txt",
+        "KR1j0003_008.txt",
+        "KR1j0003_009.txt",
+        "KR1j0003_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

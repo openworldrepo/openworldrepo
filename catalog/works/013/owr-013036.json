@@ -1,0 +1,60 @@
+{
+  "id": "owr-013036",
+  "slug": "wang-qinruo-yi-sheng-bao-de-zhuan",
+  "title": {
+    "canonical": "Yi sheng bao de zhuan",
+    "lzh": "翊聖保德傳",
+    "zh": "翊圣保德传"
+  },
+  "author": {
+    "canonical": "Wang Qinruo",
+    "lzh": "王欽若",
+    "zh": "王钦若"
+  },
+  "aliases": [
+    "Yi sheng baode zhuan",
+    "Yishengbaodezhuan"
+  ],
+  "author_dates": "died 1025",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0094",
+      "upstream_version": "32a687f",
+      "upstream_url": "https://github.com/kanripo/KR5g0094/tree/32a687f92de2685593e741fc11ee2cb74682852f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0094",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0094/32a687f92de2685593e741fc11ee2cb74682852f",
+      "size_bytes": 34219,
+      "checksum_sha256": "127d2a1be2026befc8d9228de61ba520f22b1413531050f40de6197ea6f8b2e8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0094_000.txt",
+        "KR5g0094_001.txt",
+        "KR5g0094_002.txt",
+        "KR5g0094_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

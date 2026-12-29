@@ -1,0 +1,60 @@
+{
+  "id": "owr-010895",
+  "slug": "wu-xichou-lan-gao-ji",
+  "title": {
+    "canonical": "Lan gao ji",
+    "lzh": "蘭臯集",
+    "zh": "兰臯集"
+  },
+  "author": {
+    "canonical": "Wu Xichou",
+    "lzh": "吳錫疇",
+    "zh": "吴锡畴"
+  },
+  "aliases": [
+    "Langaoji",
+    "蘭皋集"
+  ],
+  "author_dates": "1215-1276",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0377",
+      "upstream_version": "bef51ad",
+      "upstream_url": "https://github.com/kanripo/KR4d0377/tree/bef51ad2c3865b0cc69bdef998c821e7404416a5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0377",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0377/bef51ad2c3865b0cc69bdef998c821e7404416a5",
+      "size_bytes": 27507,
+      "checksum_sha256": "5d444b799d45b766e65398f77877626d8d8d48c62cf5192b22bb5ac8273beb9e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0377_000.txt",
+        "KR4d0377_001.txt",
+        "KR4d0377_002.txt",
+        "KR4d0377_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

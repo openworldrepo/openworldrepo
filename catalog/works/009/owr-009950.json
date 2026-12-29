@@ -1,0 +1,64 @@
+{
+  "id": "owr-009950",
+  "slug": "sheng-ximing-fa-shu-kao",
+  "title": {
+    "canonical": "Fa shu kao",
+    "lzh": "法書考",
+    "zh": "法书考"
+  },
+  "author": {
+    "canonical": "Sheng Ximing",
+    "lzh": "盛熙明"
+  },
+  "aliases": [
+    "Fashu kao",
+    "Fashukao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0040",
+      "upstream_version": "c1ecf2a",
+      "upstream_url": "https://github.com/kanripo/KR3h0040/tree/c1ecf2af6ed1277e5bee93cf38e79ea06cb06863",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0040/c1ecf2af6ed1277e5bee93cf38e79ea06cb06863",
+      "size_bytes": 102260,
+      "checksum_sha256": "225cdbda641e23fa95023fa0aaefd4757ddf4794bc1a600a7a06537df344ddc0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0040_001.txt",
+        "KR3h0040_002.txt",
+        "KR3h0040_003.txt",
+        "KR3h0040_004.txt",
+        "KR3h0040_005.txt",
+        "KR3h0040_006.txt",
+        "KR3h0040_007.txt",
+        "KR3h0040_008.txt",
+        "KR3h0040_009.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

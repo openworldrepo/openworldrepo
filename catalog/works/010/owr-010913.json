@@ -1,0 +1,64 @@
+{
+  "id": "owr-010913",
+  "slug": "xiong-he-wu-xuan-ji",
+  "title": {
+    "canonical": "Wu xuan ji",
+    "lzh": "勿軒集",
+    "zh": "勿轩集"
+  },
+  "author": {
+    "canonical": "Xiong He",
+    "lzh": "熊禾"
+  },
+  "aliases": [
+    "Wu xuanji",
+    "Wuxuanji"
+  ],
+  "author_dates": "1247-1312",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0396",
+      "upstream_version": "468d0d0",
+      "upstream_url": "https://github.com/kanripo/KR4d0396/tree/468d0d00c4fa43339afcdd4a1a1b74ca3830a494",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0396",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0396/468d0d00c4fa43339afcdd4a1a1b74ca3830a494",
+      "size_bytes": 152912,
+      "checksum_sha256": "835832875b4fc6d6de63c7ff6644eb73483defc0f0595bb3d06d2ce65edd8992",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0396_000.txt",
+        "KR4d0396_001.txt",
+        "KR4d0396_002.txt",
+        "KR4d0396_003.txt",
+        "KR4d0396_004.txt",
+        "KR4d0396_005.txt",
+        "KR4d0396_006.txt",
+        "KR4d0396_007.txt",
+        "KR4d0396_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

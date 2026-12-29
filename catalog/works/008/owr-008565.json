@@ -1,0 +1,58 @@
+{
+  "id": "owr-008565",
+  "slug": "chen-taijiao-shang-shu-zhu-kao",
+  "title": {
+    "canonical": "Shang shu zhu kao",
+    "lzh": "尚書注考",
+    "zh": "尚书注考"
+  },
+  "author": {
+    "canonical": "Chen Taijiao",
+    "lzh": "陳泰交",
+    "zh": "陈泰交"
+  },
+  "aliases": [
+    "Shangshu zhukao",
+    "Shangshuzhukao"
+  ],
+  "author_dates": "16th century",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0042",
+      "upstream_version": "a34e371",
+      "upstream_url": "https://github.com/kanripo/KR1b0042/tree/a34e371ea5ab5f75ce7f3d111d16a2134baa615e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0042/a34e371ea5ab5f75ce7f3d111d16a2134baa615e",
+      "size_bytes": 37247,
+      "checksum_sha256": "54d5c9574ae728486ae721251a4da67ca5b2af641e3059dc510a66a60123449d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0042_000.txt",
+        "KR1b0042_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

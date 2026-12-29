@@ -1,0 +1,65 @@
+{
+  "id": "owr-009626",
+  "slug": "liu-qingzhi-jie-zi-tong-lu",
+  "title": {
+    "canonical": "Jie zi tong lu",
+    "lzh": "戒子通錄",
+    "zh": "戒子通录"
+  },
+  "author": {
+    "canonical": "Liu Qingzhi",
+    "lzh": "劉清之",
+    "zh": "刘清之"
+  },
+  "aliases": [
+    "Jiezi tonglu",
+    "Jiezitonglu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0048",
+      "upstream_version": "09c60dc",
+      "upstream_url": "https://github.com/kanripo/KR3a0048/tree/09c60dc31cf0339d4ef4bbd43ad06188402bc48f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0048/09c60dc31cf0339d4ef4bbd43ad06188402bc48f",
+      "size_bytes": 228347,
+      "checksum_sha256": "b64e2d8f78fd6ecccbfe14c8899c9738897291a0483cabdd7a3ceb9a09f42a0e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0048_000.txt",
+        "KR3a0048_001.txt",
+        "KR3a0048_002.txt",
+        "KR3a0048_003.txt",
+        "KR3a0048_004.txt",
+        "KR3a0048_005.txt",
+        "KR3a0048_006.txt",
+        "KR3a0048_007.txt",
+        "KR3a0048_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

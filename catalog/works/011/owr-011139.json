@@ -1,0 +1,63 @@
+{
+  "id": "owr-011139",
+  "slug": "sun-zuo-cang-luo-ji",
+  "title": {
+    "canonical": "Cang luo ji",
+    "lzh": "滄螺集",
+    "zh": "沧螺集"
+  },
+  "author": {
+    "canonical": "Sun Zuo",
+    "lzh": "孫作",
+    "zh": "孙作"
+  },
+  "aliases": [
+    "Cangluoji"
+  ],
+  "author_dates": "born ca. 1321",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0031",
+      "upstream_version": "85ab527",
+      "upstream_url": "https://github.com/kanripo/KR4e0031/tree/85ab5277b99d27dfc70ca4132be5023747721f6f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0031/85ab5277b99d27dfc70ca4132be5023747721f6f",
+      "size_bytes": 74184,
+      "checksum_sha256": "f813a11a3530bffe71835dab5d1964d22ad971eb54bd5796ad9d6bdcc621715e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0031_000.txt",
+        "KR4e0031_001.txt",
+        "KR4e0031_002.txt",
+        "KR4e0031_003.txt",
+        "KR4e0031_004.txt",
+        "KR4e0031_005.txt",
+        "KR4e0031_006.txt",
+        "KR4e0031_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

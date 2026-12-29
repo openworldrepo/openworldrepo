@@ -1,0 +1,63 @@
+{
+  "id": "owr-011248",
+  "slug": "zou-zhi-li-zhai-yi-wen",
+  "title": {
+    "canonical": "Li zhai yi wen",
+    "lzh": "立齋遺文",
+    "zh": "立斋遗文"
+  },
+  "author": {
+    "canonical": "Zou Zhi",
+    "lzh": "鄒智",
+    "zh": "邹智"
+  },
+  "aliases": [
+    "Lizhai yiwen",
+    "Lizhaiyiwen"
+  ],
+  "author_dates": "1466-1491",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0141",
+      "upstream_version": "d5b8b47",
+      "upstream_url": "https://github.com/kanripo/KR4e0141/tree/d5b8b476b20675202adf4923b15927ab6bf67d87",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0141",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0141/d5b8b476b20675202adf4923b15927ab6bf67d87",
+      "size_bytes": 105502,
+      "checksum_sha256": "39e71ad0122ad1b557ca34abfdbb71532d41c86404f637c4f57e669cfaa60518",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0141_000.txt",
+        "KR4e0141_001.txt",
+        "KR4e0141_002.txt",
+        "KR4e0141_003.txt",
+        "KR4e0141_004.txt",
+        "KR4e0141_005.txt",
+        "KR4e0141_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

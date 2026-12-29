@@ -1,0 +1,65 @@
+{
+  "id": "owr-008435",
+  "slug": "li-jian-xue-yi-ji",
+  "title": {
+    "canonical": "Xue yi ji",
+    "lzh": "學易記",
+    "zh": "学易记"
+  },
+  "author": {
+    "canonical": "Li Jian",
+    "lzh": "李簡",
+    "zh": "李简"
+  },
+  "aliases": [
+    "Xueyiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0081",
+      "upstream_version": "d946900",
+      "upstream_url": "https://github.com/kanripo/KR1a0081/tree/d9469006d6a195714ac409af8aca8e7eeff42ed2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0081",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0081/d9469006d6a195714ac409af8aca8e7eeff42ed2",
+      "size_bytes": 599325,
+      "checksum_sha256": "ced4da939229f504c42455c56af18ae7712fae0697e701c8bcf9695332e31275",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0081_000.txt",
+        "KR1a0081_001.txt",
+        "KR1a0081_002.txt",
+        "KR1a0081_003.txt",
+        "KR1a0081_004.txt",
+        "KR1a0081_005.txt",
+        "KR1a0081_006.txt",
+        "KR1a0081_007.txt",
+        "KR1a0081_008.txt",
+        "KR1a0081_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "owr-008573",
+  "slug": "zhu-heling-shang-shu-pi-zhuan",
+  "title": {
+    "canonical": "Shang shu pi zhuan",
+    "lzh": "尚書埤傳",
+    "zh": "尚书埤传"
+  },
+  "author": {
+    "canonical": "Zhu Heling",
+    "lzh": "朱鶴齡",
+    "zh": "朱鹤龄"
+  },
+  "aliases": [
+    "Shangshu pizhuan",
+    "Shangshupizhuan"
+  ],
+  "author_dates": "1606-1683",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0051",
+      "upstream_version": "30cb64c",
+      "upstream_url": "https://github.com/kanripo/KR1b0051/tree/30cb64c58af1db0d9ed38e48084010677178449c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0051/30cb64c58af1db0d9ed38e48084010677178449c",
+      "size_bytes": 617124,
+      "checksum_sha256": "99294d217ff0c024adef9ffd86ee4147db601c1a6c605b46316eea327360d600",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0051_000.txt",
+        "KR1b0051_001.txt",
+        "KR1b0051_002.txt",
+        "KR1b0051_003.txt",
+        "KR1b0051_004.txt",
+        "KR1b0051_005.txt",
+        "KR1b0051_006.txt",
+        "KR1b0051_007.txt",
+        "KR1b0051_008.txt",
+        "KR1b0051_009.txt",
+        "KR1b0051_010.txt",
+        "KR1b0051_011.txt",
+        "KR1b0051_012.txt",
+        "KR1b0051_013.txt",
+        "KR1b0051_014.txt",
+        "KR1b0051_015.txt",
+        "KR1b0051_016.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

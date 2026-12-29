@@ -1,0 +1,59 @@
+{
+  "id": "owr-012158",
+  "slug": "tao-hongjing-deng-zhen-yin-jue",
+  "title": {
+    "canonical": "Deng zhen yin jue",
+    "lzh": "登真隱訣",
+    "zh": "登真隐诀"
+  },
+  "author": {
+    "canonical": "Tao Hongjing",
+    "lzh": "陶弘景"
+  },
+  "aliases": [
+    "Dengzhen yinjue",
+    "Dengzhenyinjue"
+  ],
+  "author_dates": "456-526",
+  "author_century": 5,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5b0105",
+      "upstream_version": "bbe430f",
+      "upstream_url": "https://github.com/kanripo/KR5b0105/tree/bbe430f1401c651bae4254aafa7c08faac5410b9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5b/KR5b0105",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5b0105/bbe430f1401c651bae4254aafa7c08faac5410b9",
+      "size_bytes": 90741,
+      "checksum_sha256": "1e1c64e93d317788fa0f2b057e9884115ab42d9036840aa15a4aa6e5367ece69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5b0105_000.txt",
+        "KR5b0105_001.txt",
+        "KR5b0105_002.txt",
+        "KR5b0105_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

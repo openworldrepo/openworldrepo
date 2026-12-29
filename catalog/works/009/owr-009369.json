@@ -1,0 +1,61 @@
+{
+  "id": "owr-009369",
+  "slug": "jin-fu-zhi-he-zou-ji-shu",
+  "title": {
+    "canonical": "Zhi he zou ji shu",
+    "lzh": "治河奏績書",
+    "zh": "治河奏绩书"
+  },
+  "author": {
+    "canonical": "Jin Fu",
+    "lzh": "靳輔",
+    "zh": "靳辅"
+  },
+  "aliases": [
+    "Zhihe zouji shu",
+    "Zhihezoujishu"
+  ],
+  "author_dates": "1633-1692",
+  "author_century": 17,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0076",
+      "upstream_version": "f825bbf",
+      "upstream_url": "https://github.com/kanripo/KR2k0076/tree/f825bbfb16d854111b613816aac329702aa46ce1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0076",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0076/f825bbfb16d854111b613816aac329702aa46ce1",
+      "size_bytes": 314897,
+      "checksum_sha256": "1fad78d4f7b6db5cabf1e2b53ea78c53ca6bef40c1679d48f44c38520b0ac51e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0076_000.txt",
+        "KR2k0076_001.txt",
+        "KR2k0076_002.txt",
+        "KR2k0076_003.txt",
+        "KR2k0076_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

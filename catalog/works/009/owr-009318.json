@@ -1,0 +1,65 @@
+{
+  "id": "owr-009318",
+  "slug": "feng-fujing-chang-guo-zhou-tu-zhi",
+  "title": {
+    "canonical": "Chang guo zhou tu zhi",
+    "lzh": "昌國州圖志",
+    "zh": "昌国州图志"
+  },
+  "author": {
+    "canonical": "Feng Fujing (馮福京)",
+    "lzh": "馮福京",
+    "zh": "冯福京"
+  },
+  "aliases": [
+    "Changguozhou tuzhi",
+    "Changguozhoutuzhi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0024",
+      "upstream_version": "eff5047",
+      "upstream_url": "https://github.com/kanripo/KR2k0024/tree/eff50477d727c94b303557b5b43f07357107875b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0024/eff50477d727c94b303557b5b43f07357107875b",
+      "size_bytes": 103017,
+      "checksum_sha256": "9d1c031745957134e301a70b0a0b6718afd65d5b2586e8aefbdebe69222bb8a6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0024_000.txt",
+        "KR2k0024_001.txt",
+        "KR2k0024_002.txt",
+        "KR2k0024_003.txt",
+        "KR2k0024_004.txt",
+        "KR2k0024_005.txt",
+        "KR2k0024_006.txt",
+        "KR2k0024_007.txt",
+        "KR2k0024_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-010971",
+  "slug": "wei-chu-qing-ya-ji",
+  "title": {
+    "canonical": "Qing ya ji",
+    "lzh": "青崖集"
+  },
+  "author": {
+    "canonical": "Wei Chu",
+    "lzh": "魏初"
+  },
+  "aliases": [
+    "Qingyaji"
+  ],
+  "author_dates": "active 1260-1290",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0455",
+      "upstream_version": "531193f",
+      "upstream_url": "https://github.com/kanripo/KR4d0455/tree/531193f803a6ba1e154ac109405b669e058ce4cc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0455",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0455/531193f803a6ba1e154ac109405b669e058ce4cc",
+      "size_bytes": 186314,
+      "checksum_sha256": "52f80fc69aa5c623108f8cbff7a915185da31022f9be2944e04b99f28818e69a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0455_000.txt",
+        "KR4d0455_001.txt",
+        "KR4d0455_002.txt",
+        "KR4d0455_003.txt",
+        "KR4d0455_004.txt",
+        "KR4d0455_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

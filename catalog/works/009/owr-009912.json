@@ -1,0 +1,52 @@
+{
+  "id": "owr-009912",
+  "slug": "yu-jianwu-shu-pin",
+  "title": {
+    "canonical": "Shu pin",
+    "lzh": "書品",
+    "zh": "书品"
+  },
+  "author": {
+    "canonical": "Yu Jianwu",
+    "lzh": "庾肩吾"
+  },
+  "aliases": [
+    "Shupin"
+  ],
+  "author_dates": "active 531-550",
+  "author_century": 6,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0002",
+      "upstream_version": "8a70842",
+      "upstream_url": "https://github.com/kanripo/KR3h0002/blob/8a708422df1d23ddb4312695da8a2d1ec8ba198e/KR3h0002_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0002/KR3h0002_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0002/8a708422df1d23ddb4312695da8a2d1ec8ba198e/KR3h0002_000.txt",
+      "size_bytes": 9051,
+      "checksum_sha256": "968d4a399fa98ef14d926b61e863ef7629c186b151322702175bcfdf9f3e4f56",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

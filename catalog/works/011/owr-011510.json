@@ -1,0 +1,62 @@
+{
+  "id": "owr-011510",
+  "slug": "liu-zijian-ya-song-zheng-yin",
+  "title": {
+    "canonical": "Ya song zheng yin",
+    "lzh": "雅頌正音",
+    "zh": "雅颂正音"
+  },
+  "author": {
+    "canonical": "Liu Zijian",
+    "lzh": "劉仔肩",
+    "zh": "刘仔肩"
+  },
+  "aliases": [
+    "Yasong zhengyin",
+    "Yasongzhengyin"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0094",
+      "upstream_version": "89e6cd4",
+      "upstream_url": "https://github.com/kanripo/KR4h0094/tree/89e6cd4176340aaa43214add75260b6e21bc7ace",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0094",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0094/89e6cd4176340aaa43214add75260b6e21bc7ace",
+      "size_bytes": 101535,
+      "checksum_sha256": "ada2d71e324d87b002eaa48bce9474b61b3878f917318952367dff2518441a65",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0094_000.txt",
+        "KR4h0094_001.txt",
+        "KR4h0094_002.txt",
+        "KR4h0094_003.txt",
+        "KR4h0094_004.txt",
+        "KR4h0094_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

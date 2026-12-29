@@ -1,0 +1,59 @@
+{
+  "id": "owr-009605",
+  "slug": "cao-duan-tong-shu-shu-jie",
+  "title": {
+    "canonical": "Tong shu shu jie",
+    "lzh": "通書述解",
+    "zh": "通书述解"
+  },
+  "author": {
+    "canonical": "Cao Duan",
+    "lzh": "曹端"
+  },
+  "aliases": [
+    "Tongshu shujie",
+    "Tongshushujie"
+  ],
+  "author_dates": "1376-1434",
+  "author_century": 15,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0025",
+      "upstream_version": "1f86dde",
+      "upstream_url": "https://github.com/kanripo/KR3a0025/tree/1f86ddeb2da768655a5cd53ce50f8447064b39b0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0025/1f86ddeb2da768655a5cd53ce50f8447064b39b0",
+      "size_bytes": 84848,
+      "checksum_sha256": "75de2047f872bcf76ba9cca56c9d1b2fd99e203da19d8885d480a9dd4f94dc93",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0025_000.txt",
+        "KR3a0025_001.txt",
+        "KR3a0025_002.txt",
+        "KR3a0025_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

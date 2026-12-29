@@ -1,0 +1,66 @@
+{
+  "id": "owr-012468",
+  "slug": "wei-dayou-dao-de-zhen-jing-ji-yi",
+  "title": {
+    "canonical": "Dao de zhen jing ji yi",
+    "lzh": "道德真經集義",
+    "zh": "道德真经集义"
+  },
+  "author": {
+    "canonical": "Wei Dayou",
+    "lzh": "危大有"
+  },
+  "aliases": [
+    "Daode zhenjing jiyi",
+    "Daodezhenjingjiyi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0100",
+      "upstream_version": "a2781a8",
+      "upstream_url": "https://github.com/kanripo/KR5c0100/tree/a2781a8775029071c67e2bfc5769c7a2baefb5c3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0100",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0100/a2781a8775029071c67e2bfc5769c7a2baefb5c3",
+      "size_bytes": 301602,
+      "checksum_sha256": "23d64bea13a572126e015c8678e4bc0e27e2b7b1b6889a1cd821383c2b42b8ab",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0100_000.txt",
+        "KR5c0100_001.txt",
+        "KR5c0100_002.txt",
+        "KR5c0100_003.txt",
+        "KR5c0100_004.txt",
+        "KR5c0100_005.txt",
+        "KR5c0100_006.txt",
+        "KR5c0100_007.txt",
+        "KR5c0100_008.txt",
+        "KR5c0100_009.txt",
+        "KR5c0100_010.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "owr-009535",
+  "slug": "zhai-qinian-zhou-shi",
+  "title": {
+    "canonical": "Zhou shi",
+    "lzh": "籀史"
+  },
+  "author": {
+    "canonical": "Zhai Qinian",
+    "lzh": "翟耆年"
+  },
+  "aliases": [
+    "Zhoushi"
+  ],
+  "author_dates": "active 1142",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0016",
+      "upstream_version": "4a84368",
+      "upstream_url": "https://github.com/kanripo/KR2n0016/tree/4a84368f992b20d3081885889adc349b6baf3437",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0016/4a84368f992b20d3081885889adc349b6baf3437",
+      "size_bytes": 32629,
+      "checksum_sha256": "b3da7e71283602697a44152e7eddab38b79813773b4f914615e058e04510b7b8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0016_000.txt",
+        "KR2n0016_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

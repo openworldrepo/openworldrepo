@@ -1,0 +1,63 @@
+{
+  "id": "owr-008551",
+  "slug": "xu-qian-du-shu-cong-shuo",
+  "title": {
+    "canonical": "Du shu cong shuo",
+    "lzh": "讀書叢說",
+    "zh": "读书丛说"
+  },
+  "author": {
+    "canonical": "Xu Qian",
+    "lzh": "許謙",
+    "zh": "许谦"
+  },
+  "aliases": [
+    "Dushu congshuo",
+    "Dushucongshuo"
+  ],
+  "author_dates": "1270-1337",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0028",
+      "upstream_version": "38e31ec",
+      "upstream_url": "https://github.com/kanripo/KR1b0028/tree/38e31ec8ed206c548926517d3eb7e99bb4f9cd31",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0028",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0028/38e31ec8ed206c548926517d3eb7e99bb4f9cd31",
+      "size_bytes": 145377,
+      "checksum_sha256": "03ecf383c78cfe326ef29fe28fb0c144eadfb3ce5781b09f5ca23746b49b2118",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0028_000.txt",
+        "KR1b0028_001.txt",
+        "KR1b0028_002.txt",
+        "KR1b0028_003.txt",
+        "KR1b0028_004.txt",
+        "KR1b0028_005.txt",
+        "KR1b0028_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

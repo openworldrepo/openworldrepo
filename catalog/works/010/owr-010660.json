@@ -1,0 +1,61 @@
+{
+  "id": "owr-010660",
+  "slug": "yang-shi-gui-shan-xian-sheng-yu-lu",
+  "title": {
+    "canonical": "Gui shan xian sheng yu lu",
+    "lzh": "龜山先生語錄",
+    "zh": "龟山先生语录"
+  },
+  "author": {
+    "canonical": "Yang Shi",
+    "lzh": "楊時",
+    "zh": "杨时"
+  },
+  "aliases": [
+    "Guishan xiansheng yulu",
+    "Guishanxianshengyulu"
+  ],
+  "author_dates": "1053-1135",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0137",
+      "upstream_version": "8ee86d2",
+      "upstream_url": "https://github.com/kanripo/KR4d0137/tree/8ee86d25136df722988d5e3db99635059d0a74cb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0137",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0137/8ee86d25136df722988d5e3db99635059d0a74cb",
+      "size_bytes": 136319,
+      "checksum_sha256": "a35562dc0044d4d391cb9020bfd385b57b0c56f43467de2efac2c751c2ec0881",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0137_000.txt",
+        "KR4d0137_001.txt",
+        "KR4d0137_002.txt",
+        "KR4d0137_003.txt",
+        "KR4d0137_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

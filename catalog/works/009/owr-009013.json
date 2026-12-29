@@ -1,0 +1,67 @@
+{
+  "id": "owr-009013",
+  "slug": "jiao-hong-su-shu-kan-wu",
+  "title": {
+    "canonical": "Su shu kan wu",
+    "lzh": "俗書刋誤",
+    "zh": "俗书刋误"
+  },
+  "author": {
+    "canonical": "Jiao Hong (焦竑)",
+    "lzh": "焦竑"
+  },
+  "aliases": [
+    "Su shukan wu",
+    "Sushukanwu"
+  ],
+  "author_dates": "1541-1620",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0046",
+      "upstream_version": "b018426",
+      "upstream_url": "https://github.com/kanripo/KR1j0046/tree/b0184266762195d78e9858644a7612e14caf8d60",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0046",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0046/b0184266762195d78e9858644a7612e14caf8d60",
+      "size_bytes": 90664,
+      "checksum_sha256": "c820797e6195394548c014110346cfc84ae9a38425e84451bc96517620f7b59b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0046_000.txt",
+        "KR1j0046_001.txt",
+        "KR1j0046_002.txt",
+        "KR1j0046_003.txt",
+        "KR1j0046_004.txt",
+        "KR1j0046_005.txt",
+        "KR1j0046_006.txt",
+        "KR1j0046_007.txt",
+        "KR1j0046_008.txt",
+        "KR1j0046_009.txt",
+        "KR1j0046_010.txt",
+        "KR1j0046_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

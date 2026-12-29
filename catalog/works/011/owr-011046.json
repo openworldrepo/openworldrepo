@@ -1,0 +1,60 @@
+{
+  "id": "owr-011046",
+  "slug": "li-xiaoguang-wu-feng-ji",
+  "title": {
+    "canonical": "Wu feng ji",
+    "lzh": "五峰集"
+  },
+  "author": {
+    "canonical": "Li Xiaoguang",
+    "lzh": "李孝光"
+  },
+  "aliases": [
+    "Wufeng ji",
+    "Wufengji"
+  ],
+  "author_dates": "1297-1348",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0531",
+      "upstream_version": "6c7306e",
+      "upstream_url": "https://github.com/kanripo/KR4d0531/tree/6c7306ec599c35edf0d2bfe5358ce10db8f3c194",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0531",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0531/6c7306ec599c35edf0d2bfe5358ce10db8f3c194",
+      "size_bytes": 340983,
+      "checksum_sha256": "f0e12a72f1f34f2d09d28dd9f97006c09cf38a25736f3842a6351ab2f8a9a97e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0531_000.txt",
+        "KR4d0531_001.txt",
+        "KR4d0531_002.txt",
+        "KR4d0531_003.txt",
+        "KR4d0531_004.txt",
+        "KR4d0531_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

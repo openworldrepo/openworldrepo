@@ -1,0 +1,62 @@
+{
+  "id": "owr-008572",
+  "slug": "mao-qiling-shang-shu-guang-ting-lu",
+  "title": {
+    "canonical": "Shang shu guang ting lu",
+    "lzh": "尚書廣聽錄",
+    "zh": "尚书广听录"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Shangshu guangtinglu",
+    "Shangshuguangtinglu"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0050",
+      "upstream_version": "9bf8168",
+      "upstream_url": "https://github.com/kanripo/KR1b0050/tree/9bf816818d66dff19bceba116d218cae2f26033a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0050/9bf816818d66dff19bceba116d218cae2f26033a",
+      "size_bytes": 111371,
+      "checksum_sha256": "47d408961aa63b008e46a05d381a6531d657b69a170808d1313a93badd608e95",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0050_000.txt",
+        "KR1b0050_001.txt",
+        "KR1b0050_002.txt",
+        "KR1b0050_003.txt",
+        "KR1b0050_004.txt",
+        "KR1b0050_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

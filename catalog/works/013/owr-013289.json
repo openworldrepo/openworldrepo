@@ -1,0 +1,59 @@
+{
+  "id": "owr-013289",
+  "slug": "anonymous-lu-di-shi-ji",
+  "title": {
+    "canonical": "Lü di shi ji",
+    "lzh": "呂帝詩集",
+    "zh": "吕帝诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Lüdi shiji",
+    "Lüdishiji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0050",
+      "upstream_version": "93ec353",
+      "upstream_url": "https://github.com/kanripo/KR5i0050/tree/93ec35344b306c0aa839032ebfab51b8052cd4e9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0050/93ec35344b306c0aa839032ebfab51b8052cd4e9",
+      "size_bytes": 232287,
+      "checksum_sha256": "944ce2c40ffbac38b4a95f8476b35c1518b71568b74dd56a6da9c464b8e1efac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0050_001.txt",
+        "KR5i0050_002.txt",
+        "KR5i0050_003.txt",
+        "KR5i0050_004.txt",
+        "KR5i0050_005.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-010967",
+  "slug": "yang-hongdao-xiao-heng-ji",
+  "title": {
+    "canonical": "Xiao heng ji",
+    "lzh": "小亨集"
+  },
+  "author": {
+    "canonical": "Yang Hongdao",
+    "lzh": "楊弘道",
+    "zh": "杨弘道"
+  },
+  "aliases": [
+    "Xiaohengji"
+  ],
+  "author_dates": "active 1234",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0451",
+      "upstream_version": "8fd4f59",
+      "upstream_url": "https://github.com/kanripo/KR4d0451/tree/8fd4f59dcf1d786db500f94475debf56e59537af",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0451",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0451/8fd4f59dcf1d786db500f94475debf56e59537af",
+      "size_bytes": 107924,
+      "checksum_sha256": "77afb7409d8c161f4d10eff2d52485c9a48db11dd1959a4cf36b2ec5ae61b20e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0451_000.txt",
+        "KR4d0451_001.txt",
+        "KR4d0451_002.txt",
+        "KR4d0451_003.txt",
+        "KR4d0451_004.txt",
+        "KR4d0451_005.txt",
+        "KR4d0451_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

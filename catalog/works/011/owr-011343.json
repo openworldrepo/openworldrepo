@@ -1,0 +1,60 @@
+{
+  "id": "owr-011343",
+  "slug": "sun-chuanting-bai-gu-ji",
+  "title": {
+    "canonical": "Bai gu ji",
+    "lzh": "白谷集"
+  },
+  "author": {
+    "canonical": "Sun Chuanting",
+    "lzh": "孫傳庭",
+    "zh": "孙传庭"
+  },
+  "aliases": [
+    "Baiguji"
+  ],
+  "author_dates": "1593-1634",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0236",
+      "upstream_version": "2c21ef5",
+      "upstream_url": "https://github.com/kanripo/KR4e0236/tree/2c21ef5a4e809cd3d7cb6384b9b8d7e3d42cffe8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0236",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0236/2c21ef5a4e809cd3d7cb6384b9b8d7e3d42cffe8",
+      "size_bytes": 367188,
+      "checksum_sha256": "4197aa636a852eff027a9c1b6db3fba3e1346cd71f5ccccaa4816b0addb583a6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0236_000.txt",
+        "KR4e0236_001.txt",
+        "KR4e0236_002.txt",
+        "KR4e0236_003.txt",
+        "KR4e0236_004.txt",
+        "KR4e0236_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

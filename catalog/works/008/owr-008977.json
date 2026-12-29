@@ -1,0 +1,60 @@
+{
+  "id": "owr-008977",
+  "slug": "zheng-qiao-er-ya-zhu",
+  "title": {
+    "canonical": "Er ya zhu",
+    "lzh": "爾雅註",
+    "zh": "尔雅注"
+  },
+  "author": {
+    "canonical": "Zheng Qiao",
+    "lzh": "鄭樵",
+    "zh": "郑樵"
+  },
+  "aliases": [
+    "Erya zhu",
+    "Eryazhu"
+  ],
+  "author_dates": "1104-1162",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0005",
+      "upstream_version": "ad17619",
+      "upstream_url": "https://github.com/kanripo/KR1j0005/tree/ad1761915d294cf0cf69af8234029aeb2a0bfe71",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0005/ad1761915d294cf0cf69af8234029aeb2a0bfe71",
+      "size_bytes": 125696,
+      "checksum_sha256": "253c0dc347e43ffa4907e7b73b6e9e14b27c97337d856527ac7ad364fca96c3d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0005_000.txt",
+        "KR1j0005_001.txt",
+        "KR1j0005_002.txt",
+        "KR1j0005_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

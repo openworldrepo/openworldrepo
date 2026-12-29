@@ -1,0 +1,61 @@
+{
+  "id": "owr-011002",
+  "slug": "wang-jie-wen-zhong-ji",
+  "title": {
+    "canonical": "Wen zhong ji",
+    "lzh": "文忠集"
+  },
+  "author": {
+    "canonical": "Wang Jie (王結)",
+    "lzh": "王結",
+    "zh": "王结"
+  },
+  "aliases": [
+    "Wenzhongji"
+  ],
+  "author_dates": "1275-1336",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0487",
+      "upstream_version": "e4b15d9",
+      "upstream_url": "https://github.com/kanripo/KR4d0487/tree/e4b15d93f219ad5dd87e85f38f3973a355b642b8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0487",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0487/e4b15d93f219ad5dd87e85f38f3973a355b642b8",
+      "size_bytes": 119274,
+      "checksum_sha256": "95f7371c6cbe565479373c5a10091a8ab9e6336d0f9164d96125b91942d38c78",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0487_000.txt",
+        "KR4d0487_001.txt",
+        "KR4d0487_002.txt",
+        "KR4d0487_003.txt",
+        "KR4d0487_004.txt",
+        "KR4d0487_005.txt",
+        "KR4d0487_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

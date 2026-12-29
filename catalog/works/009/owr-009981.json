@@ -1,0 +1,58 @@
+{
+  "id": "owr-009981",
+  "slug": "jiang-ji-chuan-shen-mi-yao",
+  "title": {
+    "canonical": "Chuan shen mi yao",
+    "lzh": "傳神祕要",
+    "zh": "传神秘要"
+  },
+  "author": {
+    "canonical": "Jiang Ji",
+    "lzh": "蔣驥",
+    "zh": "蒋骥"
+  },
+  "aliases": [
+    "Chuan shenmi yao",
+    "Chuanshenmiyao"
+  ],
+  "author_dates": "active 1707-1727",
+  "author_century": 18,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0072",
+      "upstream_version": "6106a4f",
+      "upstream_url": "https://github.com/kanripo/KR3h0072/tree/6106a4f15460859f9c038d0762dcb8a19f0856c4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0072/6106a4f15460859f9c038d0762dcb8a19f0856c4",
+      "size_bytes": 15427,
+      "checksum_sha256": "560f03e928ace33a9517c54ce0e4b3556d6c3890adc172bbe65073dca3bc6f38",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0072_000.txt",
+        "KR3h0072_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

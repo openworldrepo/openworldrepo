@@ -1,0 +1,60 @@
+{
+  "id": "owr-010346",
+  "slug": "zhuang-chuo-ji-lei-bian",
+  "title": {
+    "canonical": "Ji lei bian",
+    "lzh": "雞肋編",
+    "zh": "鸡肋编"
+  },
+  "author": {
+    "canonical": "Zhuang Chuo",
+    "lzh": "莊綽",
+    "zh": "庄绰"
+  },
+  "aliases": [
+    "Jilei bian",
+    "Jileibian"
+  ],
+  "author_dates": "active 1080-1140",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0068",
+      "upstream_version": "a60d3bf",
+      "upstream_url": "https://github.com/kanripo/KR3l0068/tree/a60d3bf15b5715d28bd213934bfe39ecb1d9281a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0068",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0068/a60d3bf15b5715d28bd213934bfe39ecb1d9281a",
+      "size_bytes": 176892,
+      "checksum_sha256": "02023337bf591421831612e7908d23128d612aee2fac41e4957a536a1b2b876e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0068_000.txt",
+        "KR3l0068_001.txt",
+        "KR3l0068_002.txt",
+        "KR3l0068_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

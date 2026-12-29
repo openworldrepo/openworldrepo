@@ -1,0 +1,65 @@
+{
+  "id": "owr-009987",
+  "slug": "lu-zhen-xuan-de-ding-yi-pu",
+  "title": {
+    "canonical": "Xuan de ding yi pu",
+    "lzh": "宣德鼎彝譜",
+    "zh": "宣德鼎彝谱"
+  },
+  "author": {
+    "canonical": "Lü Zhen",
+    "lzh": "呂震",
+    "zh": "吕震"
+  },
+  "aliases": [
+    "Xuande dingyipu",
+    "Xuandedingyipu"
+  ],
+  "author_dates": "active 1386-1428",
+  "author_century": 15,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0088",
+      "upstream_version": "45d7f9a",
+      "upstream_url": "https://github.com/kanripo/KR3h0088/tree/45d7f9a7d2382bf148fc36efd31d9580c68e678e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0088/45d7f9a7d2382bf148fc36efd31d9580c68e678e",
+      "size_bytes": 91570,
+      "checksum_sha256": "9a998a48ec215d54013160beca4137ddf8f3c8ae93d488da057a86cc6a35b914",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0088_000.txt",
+        "KR3h0088_001.txt",
+        "KR3h0088_002.txt",
+        "KR3h0088_003.txt",
+        "KR3h0088_004.txt",
+        "KR3h0088_005.txt",
+        "KR3h0088_006.txt",
+        "KR3h0088_007.txt",
+        "KR3h0088_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-009035",
+  "slug": "chen-di-qu-song-gu-yin-yi",
+  "title": {
+    "canonical": "Qu song gu yin yi",
+    "lzh": "屈宋古音義",
+    "zh": "屈宋古音义"
+  },
+  "author": {
+    "canonical": "Chen Di (陳第)",
+    "lzh": "陳第",
+    "zh": "陈第"
+  },
+  "aliases": [
+    "Qusong guyin yi",
+    "Qusongguyinyi"
+  ],
+  "author_dates": "1541-1617",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0073",
+      "upstream_version": "e1e8c20",
+      "upstream_url": "https://github.com/kanripo/KR1j0073/tree/e1e8c20e28f277318b101adbb9f8c695bd03b065",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0073/e1e8c20e28f277318b101adbb9f8c695bd03b065",
+      "size_bytes": 184972,
+      "checksum_sha256": "77cdb20e8d39fc889cb15d75db5d554b47f9796ec1bbe0aab416b0ff3972aad3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0073_000.txt",
+        "KR1j0073_001.txt",
+        "KR1j0073_002.txt",
+        "KR1j0073_003.txt",
+        "KR1j0073_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

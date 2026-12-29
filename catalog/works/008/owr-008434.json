@@ -1,0 +1,60 @@
+{
+  "id": "owr-008434",
+  "slug": "zhang-li-da-yi-xiang-shu-gou-shen-tu",
+  "title": {
+    "canonical": "Da yi xiang shu gou shen tu",
+    "lzh": "大易象數鈎深圖",
+    "zh": "大易象数钩深图"
+  },
+  "author": {
+    "canonical": "Zhang Li (張理)",
+    "lzh": "張理",
+    "zh": "张理"
+  },
+  "aliases": [
+    "Dayixiang shugou shentu",
+    "Dayixiangshugoushentu"
+  ],
+  "author_dates": "active 1314-1364",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0080",
+      "upstream_version": "a55a529",
+      "upstream_url": "https://github.com/kanripo/KR1a0080/tree/a55a5298a58f87272de79e12bcff7593d328bd5e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0080",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0080/a55a5298a58f87272de79e12bcff7593d328bd5e",
+      "size_bytes": 56842,
+      "checksum_sha256": "f8ee86994a74458b1ff8ec6e96c3e67216236c663814b9eca674ee6282eb1054",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0080_000.txt",
+        "KR1a0080_001.txt",
+        "KR1a0080_002.txt",
+        "KR1a0080_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

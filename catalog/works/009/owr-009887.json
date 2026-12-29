@@ -1,0 +1,59 @@
+{
+  "id": "owr-009887",
+  "slug": "dongfang-shuo-ling-qi-jing",
+  "title": {
+    "canonical": "Ling qi jing",
+    "lzh": "靈棋經",
+    "zh": "灵棋经"
+  },
+  "author": {
+    "canonical": "Dongfang Shuo",
+    "lzh": "東方朔",
+    "zh": "东方朔"
+  },
+  "aliases": [
+    "Lingqijing"
+  ],
+  "author_dates": "154-93 BCE",
+  "author_century": -2,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0028",
+      "upstream_version": "2382d7d",
+      "upstream_url": "https://github.com/kanripo/KR3g0028/tree/2382d7d1e2b822a5a8f974b26d6e786b9c8add7d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0028",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0028/2382d7d1e2b822a5a8f974b26d6e786b9c8add7d",
+      "size_bytes": 135969,
+      "checksum_sha256": "2ae7ff947c2d7dd90aee0ce550a53541a5dd922a5b0755167ca4d5e5cbecbb53",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0028_000.txt",
+        "KR3g0028_001.txt",
+        "KR3g0028_002.txt",
+        "KR3g0028_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

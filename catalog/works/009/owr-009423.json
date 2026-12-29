@@ -1,0 +1,65 @@
+{
+  "id": "owr-009423",
+  "slug": "huang-shujing-tai-hai-shi-cha-lu",
+  "title": {
+    "canonical": "Tai hai shi cha lu",
+    "lzh": "臺海使槎錄",
+    "zh": "台海使槎录"
+  },
+  "author": {
+    "canonical": "Huang Shujing",
+    "lzh": "黃叔璥",
+    "zh": "黄叔璥"
+  },
+  "aliases": [
+    "Taihai shi cha lu",
+    "Taihaishichalu"
+  ],
+  "author_dates": "1666-1742",
+  "author_century": 18,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0131",
+      "upstream_version": "d09d492",
+      "upstream_url": "https://github.com/kanripo/KR2k0131/tree/d09d492f426dc372a2ea10620f858eeb1eb0de57",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0131",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0131/d09d492f426dc372a2ea10620f858eeb1eb0de57",
+      "size_bytes": 251678,
+      "checksum_sha256": "ae4138ead7e5a29adfa6bf7a73869fbf4ebbf2fdec9cd436d356e0a4c34c5f86",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0131_000.txt",
+        "KR2k0131_001.txt",
+        "KR2k0131_002.txt",
+        "KR2k0131_003.txt",
+        "KR2k0131_004.txt",
+        "KR2k0131_005.txt",
+        "KR2k0131_006.txt",
+        "KR2k0131_007.txt",
+        "KR2k0131_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

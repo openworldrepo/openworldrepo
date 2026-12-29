@@ -1,0 +1,61 @@
+{
+  "id": "owr-009692",
+  "slug": "lu-longqi-du-zhu-sui-bi",
+  "title": {
+    "canonical": "Du zhu sui bi",
+    "lzh": "讀朱隨筆",
+    "zh": "读朱随笔"
+  },
+  "author": {
+    "canonical": "Lu Longqi",
+    "lzh": "陸隴其",
+    "zh": "陆陇其"
+  },
+  "aliases": [
+    "Du zhu suibi",
+    "Duzhusuibi"
+  ],
+  "author_dates": "1630-1693",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0115",
+      "upstream_version": "fea9af8",
+      "upstream_url": "https://github.com/kanripo/KR3a0115/tree/fea9af8cfc9597dfaaa637cc1501636002d14276",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0115",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0115/fea9af8cfc9597dfaaa637cc1501636002d14276",
+      "size_bytes": 162637,
+      "checksum_sha256": "f5941c0e55e5c3f517707ee9d9205005ea4339b07336ec60e26980a1fe89fc7e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0115_000.txt",
+        "KR3a0115_001.txt",
+        "KR3a0115_002.txt",
+        "KR3a0115_003.txt",
+        "KR3a0115_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

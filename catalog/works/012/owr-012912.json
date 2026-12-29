@@ -1,0 +1,57 @@
+{
+  "id": "owr-012912",
+  "slug": "li-xiansheng-wu-zhen-ji",
+  "title": {
+    "canonical": "Wu zhen ji",
+    "lzh": "悟真集"
+  },
+  "author": {
+    "canonical": "Li Xiansheng",
+    "lzh": "李先生"
+  },
+  "aliases": [
+    "Wu zhenji",
+    "Wuzhenji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0053",
+      "upstream_version": "fd6dab2",
+      "upstream_url": "https://github.com/kanripo/KR5e0053/tree/fd6dab21f35135bbe66a258d0189c6f1d4969312",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0053/fd6dab21f35135bbe66a258d0189c6f1d4969312",
+      "size_bytes": 34466,
+      "checksum_sha256": "8b582dfe022a7ff8faf60b2f00cdafed2079a404a21f7c92673fc68c7c855c24",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0053_000.txt",
+        "KR5e0053_001.txt",
+        "KR5e0053_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

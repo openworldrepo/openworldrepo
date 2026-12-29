@@ -1,0 +1,62 @@
+{
+  "id": "owr-011146",
+  "slug": "anonymous-jing-ju-ji",
+  "title": {
+    "canonical": "Jing ju ji",
+    "lzh": "靜居集",
+    "zh": "静居集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jingjuji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0038",
+      "upstream_version": "e212583",
+      "upstream_url": "https://github.com/kanripo/KR4e0038/tree/e212583526bca47696e5deabb9a867d96e993a52",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0038/e212583526bca47696e5deabb9a867d96e993a52",
+      "size_bytes": 197975,
+      "checksum_sha256": "a5877c53c5873ddcd6f4c64c11dad93fb150151889d493b05ea21c2d7dcc6905",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0038_000.txt",
+        "KR4e0038_001.txt",
+        "KR4e0038_002.txt",
+        "KR4e0038_003.txt",
+        "KR4e0038_004.txt",
+        "KR4e0038_005.txt",
+        "KR4e0038_006.txt",
+        "KR4e0038_007.txt",
+        "KR4e0038_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

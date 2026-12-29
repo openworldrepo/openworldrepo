@@ -1,0 +1,64 @@
+{
+  "id": "owr-008715",
+  "slug": "jiang-yong-li-ji-xun-yi-ze-yan",
+  "title": {
+    "canonical": "Li ji xun yi ze yan",
+    "lzh": "禮記訓義擇言",
+    "zh": "礼记训义择言"
+  },
+  "author": {
+    "canonical": "Jiang Yong",
+    "lzh": "江永"
+  },
+  "aliases": [
+    "Liji xunyize yan",
+    "Lijixunyizeyan"
+  ],
+  "author_dates": "1681-1762",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0074",
+      "upstream_version": "ab07466",
+      "upstream_url": "https://github.com/kanripo/KR1d0074/tree/ab07466c33caf6724119d2c2b39c450f99f8f07e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0074/ab07466c33caf6724119d2c2b39c450f99f8f07e",
+      "size_bytes": 228005,
+      "checksum_sha256": "a6bc63a2b173a7414ffa700859114c11cbd6badeada0e7a2a0acefbb64e60ca5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0074_000.txt",
+        "KR1d0074_001.txt",
+        "KR1d0074_002.txt",
+        "KR1d0074_003.txt",
+        "KR1d0074_004.txt",
+        "KR1d0074_005.txt",
+        "KR1d0074_006.txt",
+        "KR1d0074_007.txt",
+        "KR1d0074_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-013148",
+  "slug": "anonymous-da-sheng-miao-lin-jing",
+  "title": {
+    "canonical": "Da sheng miao lin jing",
+    "lzh": "大乘妙林經",
+    "zh": "大乘妙林经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dasheng miaolinjing",
+    "Dashengmiaolinjing"
+  ],
+  "author_dates": "early Tang dynasty",
+  "author_century": 7,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0207",
+      "upstream_version": "866758a",
+      "upstream_url": "https://github.com/kanripo/KR5g0207/tree/866758ac284d2d0e308b3f21e1e777f4eef98104",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0207",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0207/866758ac284d2d0e308b3f21e1e777f4eef98104",
+      "size_bytes": 66708,
+      "checksum_sha256": "3bff64ef946a8edff04fb3fb9692a91c9337384a9811edf42cdb266690c9f989",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0207_000.txt",
+        "KR5g0207_001.txt",
+        "KR5g0207_002.txt",
+        "KR5g0207_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "owr-009740",
+  "slug": "liu-wenshu-su-wen-ru-shi-yun-qi-lun-ao",
+  "title": {
+    "canonical": "Su wen ru shi yun qi lun ao",
+    "lzh": "素問入式運氣論奧",
+    "zh": "素问入式运气论奥"
+  },
+  "author": {
+    "canonical": "Liu Wenshu",
+    "lzh": "劉溫舒",
+    "zh": "刘温舒"
+  },
+  "aliases": [
+    "Suwen rushi yunqi lun'ao",
+    "Suwenrushiyunqilun'ao"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0024",
+      "upstream_version": "6692235",
+      "upstream_url": "https://github.com/kanripo/KR3e0024/tree/66922357200d5b9f51dd3c472ed9f9bf2e05b5e5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0024/66922357200d5b9f51dd3c472ed9f9bf2e05b5e5",
+      "size_bytes": 134087,
+      "checksum_sha256": "92bcd2ccd255a6599e832b1e32309a769e37b22865c1ad7cffc7771ed6f973e0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0024_000.txt",
+        "KR3e0024_001.txt",
+        "KR3e0024_002.txt",
+        "KR3e0024_003.txt",
+        "KR3e0024_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5d0044",
+      "upstream_version": "b6ac225",
+      "upstream_url": "https://github.com/kanripo/KR5d0044/tree/b6ac225d93c585339902f86d9c8e707e1a13e722",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0044/b6ac225d93c585339902f86d9c8e707e1a13e722",
+      "size_bytes": 67471,
+      "checksum_sha256": "7167cc495c8ba0116c3f167c4f462cf671177910e2642d7da651374ccf68b28a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0044_000.txt",
+        "KR5d0044_001.txt",
+        "KR5d0044_002.txt",
+        "KR5d0044_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

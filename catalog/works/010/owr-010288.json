@@ -1,0 +1,56 @@
+{
+  "id": "owr-010288",
+  "slug": "anonymous-da-tang-zhuan-zai",
+  "title": {
+    "canonical": "Da tang zhuan zai",
+    "lzh": "大唐傳載",
+    "zh": "大唐传载"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Datang zhuanzai",
+    "Datangzhuanzai"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0010",
+      "upstream_version": "72a1023",
+      "upstream_url": "https://github.com/kanripo/KR3l0010/tree/72a1023b4e8d435e86c1a27af62882470aada031",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0010/72a1023b4e8d435e86c1a27af62882470aada031",
+      "size_bytes": 26128,
+      "checksum_sha256": "05f4cc44da8f510e05c2546a84542426d8bf9b93bef80acdae1cd9321ecf9f6b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0010_000.txt",
+        "KR3l0010_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

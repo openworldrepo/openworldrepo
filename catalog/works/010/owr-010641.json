@@ -1,0 +1,61 @@
+{
+  "id": "owr-010641",
+  "slug": "wu-zeli-bei-hu-ji",
+  "title": {
+    "canonical": "Bei hu ji",
+    "lzh": "北湖集"
+  },
+  "author": {
+    "canonical": "Wu Zeli",
+    "lzh": "吳則禮",
+    "zh": "吴则礼"
+  },
+  "aliases": [
+    "Beihu ji",
+    "Beihuji"
+  ],
+  "author_dates": "died 1121",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0117",
+      "upstream_version": "dbeee2c",
+      "upstream_url": "https://github.com/kanripo/KR4d0117/tree/dbeee2c9a447fbec3fd217b5f5cb5c6568a3c542",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0117",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0117/dbeee2c9a447fbec3fd217b5f5cb5c6568a3c542",
+      "size_bytes": 100884,
+      "checksum_sha256": "d9d202a7f68c07f0c05ecf6a72ee1a4a67bde922a4f71c03f96fb94be2afbfb1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0117_000.txt",
+        "KR4d0117_001.txt",
+        "KR4d0117_002.txt",
+        "KR4d0117_003.txt",
+        "KR4d0117_004.txt",
+        "KR4d0117_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-008384",
+  "slug": "cheng-jiong-zhou-yi-gu-zhan-fa",
+  "title": {
+    "canonical": "Zhou yi gu zhan fa",
+    "lzh": "周易古占法"
+  },
+  "author": {
+    "canonical": "Cheng Jiong",
+    "lzh": "程迥"
+  },
+  "aliases": [
+    "Zhouyi guzhanfa",
+    "Zhouyiguzhanfa"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0030",
+      "upstream_version": "65f1522",
+      "upstream_url": "https://github.com/kanripo/KR1a0030/tree/65f1522014f1b742cd90650c3875dd79ef9a467e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0030/65f1522014f1b742cd90650c3875dd79ef9a467e",
+      "size_bytes": 44762,
+      "checksum_sha256": "c63256e87cc1ac39d0af0422ba4b3b2325a435600554afe6a6221122fd0aaf51",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0030_000.txt",
+        "KR1a0030_001.txt",
+        "KR1a0030_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

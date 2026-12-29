@@ -1,0 +1,58 @@
+{
+  "id": "owr-011427",
+  "slug": "yuan-jie-qie-zhong-ji",
+  "title": {
+    "canonical": "Qie zhong ji",
+    "lzh": "篋中集",
+    "zh": "箧中集"
+  },
+  "author": {
+    "canonical": "Yuan Jie",
+    "lzh": "元結",
+    "zh": "元结"
+  },
+  "aliases": [
+    "Qie zhongji",
+    "Qiezhongji"
+  ],
+  "author_dates": "723-772",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0008",
+      "upstream_version": "c89ef61",
+      "upstream_url": "https://github.com/kanripo/KR4h0008/tree/c89ef614e7a68f713b67782898c3b37c53dca949",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0008/c89ef614e7a68f713b67782898c3b37c53dca949",
+      "size_bytes": 10920,
+      "checksum_sha256": "6b1ade879e39f992256b5970208111fabf70a3544ff16f4aaf927955e563022d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0008_000.txt",
+        "KR4h0008_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

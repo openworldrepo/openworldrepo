@@ -1,0 +1,63 @@
+{
+  "id": "owr-009956",
+  "slug": "sun-kuang-shu-hua-ba-ba",
+  "title": {
+    "canonical": "Shu hua ba ba",
+    "lzh": "書畫跋跋",
+    "zh": "书画跋跋"
+  },
+  "author": {
+    "canonical": "Sun Kuang",
+    "lzh": "孫鑛",
+    "zh": "孙鑛"
+  },
+  "aliases": [
+    "Shuhua baba",
+    "Shuhuababa"
+  ],
+  "author_dates": "born 1542",
+  "author_century": 16,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0047",
+      "upstream_version": "a3f94a4",
+      "upstream_url": "https://github.com/kanripo/KR3h0047/tree/a3f94a4ec603d081b3715560438c36361b64423d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0047/a3f94a4ec603d081b3715560438c36361b64423d",
+      "size_bytes": 345605,
+      "checksum_sha256": "5b1ffe70fbc5f0f636230911553d34b021eba6bbe61da911eb2bbcc626cfab5e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0047_000.txt",
+        "KR3h0047_001.txt",
+        "KR3h0047_002.txt",
+        "KR3h0047_003.txt",
+        "KR3h0047_004.txt",
+        "KR3h0047_005.txt",
+        "KR3h0047_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

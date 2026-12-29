@@ -1,0 +1,60 @@
+{
+  "id": "owr-010544",
+  "slug": "lin-bu-lin-he-jing-ji",
+  "title": {
+    "canonical": "Lin he jing ji",
+    "lzh": "林和靖集"
+  },
+  "author": {
+    "canonical": "Lin Bu",
+    "lzh": "林逋"
+  },
+  "aliases": [
+    "Linhejing ji",
+    "Linhejingji",
+    "林和靖先生詩集"
+  ],
+  "author_dates": "967-1028",
+  "author_century": 10,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0013",
+      "upstream_version": "2608faa",
+      "upstream_url": "https://github.com/kanripo/KR4d0013/tree/2608faa462ece14d6a81eff259fea99a33cd0b41",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0013/2608faa462ece14d6a81eff259fea99a33cd0b41",
+      "size_bytes": 57136,
+      "checksum_sha256": "3e1db99d27a5166427a87ca1236d7bba785eb10f830ab39ebb03add4ee0bccf5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0013_000.txt",
+        "KR4d0013_001.txt",
+        "KR4d0013_002.txt",
+        "KR4d0013_003.txt",
+        "KR4d0013_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-011886",
+  "slug": "anonymous-zhou-yi-tu",
+  "title": {
+    "canonical": "Zhou yi tu",
+    "lzh": "周易圖",
+    "zh": "周易图"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zhouyi tu",
+    "Zhouyitu"
+  ],
+  "author_dates": "Southern Song dynasty",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0158",
+      "upstream_version": "7520a8d",
+      "upstream_url": "https://github.com/kanripo/KR5a0158/tree/7520a8dd8e03972cf0845ae9421dc6f374d56430",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0158",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0158/7520a8dd8e03972cf0845ae9421dc6f374d56430",
+      "size_bytes": 65736,
+      "checksum_sha256": "22b934e768768de9222a9076e602ec5da0c1e807f665b9a8f7bab73716308adc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0158_000.txt",
+        "KR5a0158_001.txt",
+        "KR5a0158_002.txt",
+        "KR5a0158_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-008730",
+  "slug": "zhu-xi-jia-li",
+  "title": {
+    "canonical": "Jia li",
+    "lzh": "家禮",
+    "zh": "家礼"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Jiali"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0089",
+      "upstream_version": "ab6ca81",
+      "upstream_url": "https://github.com/kanripo/KR1d0089/tree/ab6ca81f080e256ae415989714265deddba4b120",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0089",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0089/ab6ca81f080e256ae415989714265deddba4b120",
+      "size_bytes": 145473,
+      "checksum_sha256": "f2b0156679203b11938bb02b806a3f9e010fecd040b8370eed9d0b3fd95e4edc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0089_000.txt",
+        "KR1d0089_001.txt",
+        "KR1d0089_002.txt",
+        "KR1d0089_003.txt",
+        "KR1d0089_004.txt",
+        "KR1d0089_005.txt",
+        "KR1d0089_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

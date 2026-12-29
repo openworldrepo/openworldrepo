@@ -1,0 +1,60 @@
+{
+  "id": "owr-010114",
+  "slug": "song-qi-song-jing-wen-bi-ji",
+  "title": {
+    "canonical": "Song jing wen bi ji",
+    "lzh": "宋景文筆記",
+    "zh": "宋景文笔记"
+  },
+  "author": {
+    "canonical": "Song Qi",
+    "lzh": "宋祁"
+  },
+  "aliases": [
+    "Songjingwen biji",
+    "Songjingwenbiji"
+  ],
+  "author_dates": "978-1061",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0087",
+      "upstream_version": "8799027",
+      "upstream_url": "https://github.com/kanripo/KR3j0087/tree/87990272f8ffb54ef2b8685b5610e7a602d7d381",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0087",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0087/87990272f8ffb54ef2b8685b5610e7a602d7d381",
+      "size_bytes": 40729,
+      "checksum_sha256": "4afcc1d1ce90fe7e326d82ca740b3fffcba1d31141a38414ffca956b0c446a7d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0087_000.txt",
+        "KR3j0087_001.txt",
+        "KR3j0087_002.txt",
+        "KR3j0087_003.txt",
+        "KR3j0087_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

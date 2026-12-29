@@ -1,0 +1,64 @@
+{
+  "id": "owr-011093",
+  "slug": "wang-kekuan-huan-gu-ji",
+  "title": {
+    "canonical": "Huan gu ji",
+    "lzh": "環谷集",
+    "zh": "环谷集"
+  },
+  "author": {
+    "canonical": "Wang Kekuan",
+    "lzh": "汪克寬",
+    "zh": "汪克宽"
+  },
+  "aliases": [
+    "Huanguji"
+  ],
+  "author_dates": "1304-1372",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0580",
+      "upstream_version": "2f7b14b",
+      "upstream_url": "https://github.com/kanripo/KR4d0580/tree/2f7b14b7849d42fc5e8e202515395ce644a6072b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0580",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0580/2f7b14b7849d42fc5e8e202515395ce644a6072b",
+      "size_bytes": 160388,
+      "checksum_sha256": "8fe398aff587d42f1695c9b6d1e450399ebb04fe852da9d044a1e4c1e2dd59b5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0580_000.txt",
+        "KR4d0580_001.txt",
+        "KR4d0580_002.txt",
+        "KR4d0580_003.txt",
+        "KR4d0580_004.txt",
+        "KR4d0580_005.txt",
+        "KR4d0580_006.txt",
+        "KR4d0580_007.txt",
+        "KR4d0580_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

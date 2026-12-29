@@ -1,0 +1,61 @@
+{
+  "id": "owr-012369",
+  "slug": "anonymous-chi-song-zi-zhang-li",
+  "title": {
+    "canonical": "Chi song zi zhang li",
+    "lzh": "赤松子章曆",
+    "zh": "赤松子章历"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Chisong zizhangli",
+    "Chisongzizhangli"
+  ],
+  "author_dates": "Six Dynasties",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5b0320",
+      "upstream_version": "a8836a6",
+      "upstream_url": "https://github.com/kanripo/KR5b0320/tree/a8836a61b5712c8f1bbb2e8c36117aa0b6e930c6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5b/KR5b0320",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5b0320/a8836a61b5712c8f1bbb2e8c36117aa0b6e930c6",
+      "size_bytes": 175772,
+      "checksum_sha256": "a17a97b304fc5ff5dfa0ba05cb59318b93a275845f3bb121dc8aafbb21c4e259",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5b0320_000.txt",
+        "KR5b0320_001.txt",
+        "KR5b0320_002.txt",
+        "KR5b0320_003.txt",
+        "KR5b0320_004.txt",
+        "KR5b0320_005.txt",
+        "KR5b0320_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

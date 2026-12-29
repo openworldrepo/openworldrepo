@@ -1,0 +1,60 @@
+{
+  "id": "owr-011428",
+  "slug": "yin-fan-he-yue-ying-ling-ji",
+  "title": {
+    "canonical": "He yue ying ling ji",
+    "lzh": "河嶽英靈集",
+    "zh": "河岳英灵集"
+  },
+  "author": {
+    "canonical": "Yin Fan",
+    "lzh": "殷璠"
+  },
+  "aliases": [
+    "Heyue yingling ji",
+    "Heyueyinglingji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0009",
+      "upstream_version": "0c09264",
+      "upstream_url": "https://github.com/kanripo/KR4h0009/tree/0c0926467cc1eba3ec4bfc1182d4412adf1c7b42",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0009/0c0926467cc1eba3ec4bfc1182d4412adf1c7b42",
+      "size_bytes": 95923,
+      "checksum_sha256": "f035091e314df1e6514731bb41e4f01b3898d9032338949d39bfd174fc7d15fa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0009_000.txt",
+        "KR4h0009_001.txt",
+        "KR4h0009_002.txt",
+        "KR4h0009_003.txt",
+        "KR4h0009_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

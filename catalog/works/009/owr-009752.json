@@ -1,0 +1,66 @@
+{
+  "id": "owr-009752",
+  "slug": "zhang-gao-yi-shuo",
+  "title": {
+    "canonical": "Yi shuo",
+    "lzh": "醫說",
+    "zh": "医说"
+  },
+  "author": {
+    "canonical": "Zhang Gao",
+    "lzh": "張杲",
+    "zh": "张杲"
+  },
+  "aliases": [
+    "Yishuo"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0036",
+      "upstream_version": "0f3d779",
+      "upstream_url": "https://github.com/kanripo/KR3e0036/tree/0f3d779cadc8f22688defab984a087169a9eae03",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0036/0f3d779cadc8f22688defab984a087169a9eae03",
+      "size_bytes": 412357,
+      "checksum_sha256": "bd29c5dd23bccf111f9f9709cca8ce88838b2bbca1ef0c5efc7461d36889a4bf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0036_000.txt",
+        "KR3e0036_001.txt",
+        "KR3e0036_002.txt",
+        "KR3e0036_003.txt",
+        "KR3e0036_004.txt",
+        "KR3e0036_005.txt",
+        "KR3e0036_006.txt",
+        "KR3e0036_007.txt",
+        "KR3e0036_008.txt",
+        "KR3e0036_009.txt",
+        "KR3e0036_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

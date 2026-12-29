@@ -1,0 +1,62 @@
+{
+  "id": "owr-008836",
+  "slug": "zhang-shangyuan-san-zhuan-zhe-zhu",
+  "title": {
+    "canonical": "San zhuan zhe zhu",
+    "lzh": "三傳折諸",
+    "zh": "三传折诸"
+  },
+  "author": {
+    "canonical": "Zhang Shangyuan",
+    "lzh": "張尚瑗",
+    "zh": "张尚瑗"
+  },
+  "aliases": [
+    "Sanzhuanzhe zhu",
+    "Sanzhuanzhezhu"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0107",
+      "upstream_version": "753dec7",
+      "upstream_url": "https://github.com/kanripo/KR1e0107/tree/753dec76b6ef9b33f8749cd6a7f02390ea5d1dc6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0107",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0107/753dec76b6ef9b33f8749cd6a7f02390ea5d1dc6",
+      "size_bytes": 304235,
+      "checksum_sha256": "d52a81269b95d0dfddcbfed5543947946860241a8b289c792cd537429bbbb3a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0107_000.txt",
+        "KR1e0107_001.txt",
+        "KR1e0107_002.txt",
+        "KR1e0107_003.txt",
+        "KR1e0107_004.txt",
+        "KR1e0107_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

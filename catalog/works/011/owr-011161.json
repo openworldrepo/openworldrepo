@@ -1,0 +1,63 @@
+{
+  "id": "owr-011161",
+  "slug": "li-ye-cao-ge-shi-ji",
+  "title": {
+    "canonical": "Cao ge shi ji",
+    "lzh": "草閣詩集",
+    "zh": "草阁诗集"
+  },
+  "author": {
+    "canonical": "Li Ye",
+    "lzh": "李曄",
+    "zh": "李晔"
+  },
+  "aliases": [
+    "Caoge shiji",
+    "Caogeshiji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0053",
+      "upstream_version": "c04f53b",
+      "upstream_url": "https://github.com/kanripo/KR4e0053/tree/c04f53b75651b14cf6da9d515b35214750515cf4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0053/c04f53b75651b14cf6da9d515b35214750515cf4",
+      "size_bytes": 166784,
+      "checksum_sha256": "08c8983db802fa3d8db1085ac760fbcafe4bbc873950a45258dd9afec4f99870",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0053_000.txt",
+        "KR4e0053_001.txt",
+        "KR4e0053_002.txt",
+        "KR4e0053_003.txt",
+        "KR4e0053_004.txt",
+        "KR4e0053_005.txt",
+        "KR4e0053_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010047",
+  "slug": "luo-yin-liang-tong-shu",
+  "title": {
+    "canonical": "Liang tong shu",
+    "lzh": "兩同書",
+    "zh": "两同书"
+  },
+  "author": {
+    "canonical": "Luo Yin",
+    "lzh": "羅隱",
+    "zh": "罗隐"
+  },
+  "aliases": [
+    "Liangtongshu"
+  ],
+  "author_dates": "833-909",
+  "author_century": 9,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0016",
+      "upstream_version": "ba81bdf",
+      "upstream_url": "https://github.com/kanripo/KR3j0016/tree/ba81bdf8fdb74119edbd1c020702b3b0ca89c7fc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0016/ba81bdf8fdb74119edbd1c020702b3b0ca89c7fc",
+      "size_bytes": 26696,
+      "checksum_sha256": "889d7f298a2c38cb27ad72d03495a69eebda60503c4b8c992c87c2ef0ba5bfaf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0016_000.txt",
+        "KR3j0016_001.txt",
+        "KR3j0016_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

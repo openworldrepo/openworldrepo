@@ -1,0 +1,56 @@
+{
+  "id": "owr-013280",
+  "slug": "anonymous-tai-shang-ling-bao-jing-ming-zong-jiao-lu",
+  "title": {
+    "canonical": "Tai shang ling bao jing ming zong jiao lu",
+    "lzh": "太上靈寶淨明宗教錄",
+    "zh": "太上灵宝净明宗教录"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Tai shanglingbao jingming zongjiao lu",
+    "Taishanglingbaojingmingzongjiaolu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0041",
+      "upstream_version": "f8ac70d",
+      "upstream_url": "https://github.com/kanripo/KR5i0041/tree/f8ac70db9ed06d6b18d2bc51f916ad6c058b4176",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0041",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0041/f8ac70db9ed06d6b18d2bc51f916ad6c058b4176",
+      "size_bytes": 71669,
+      "checksum_sha256": "9b32ececbd286ac10abafe41235bd3580584b10046a4556d38e97056cfa56f0d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0041_001.txt",
+        "KR5i0041_002.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

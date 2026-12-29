@@ -1,0 +1,65 @@
+{
+  "id": "owr-011241",
+  "slug": "liang-chu-yu-zhou-yi-gao",
+  "title": {
+    "canonical": "Yu zhou yi gao",
+    "lzh": "鬱洲遺稿",
+    "zh": "郁洲遗稿"
+  },
+  "author": {
+    "canonical": "Liang Chu",
+    "lzh": "梁儲",
+    "zh": "梁储"
+  },
+  "aliases": [
+    "Yuzhou yigao",
+    "Yuzhouyigao"
+  ],
+  "author_dates": "1451-1527",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0134",
+      "upstream_version": "96ae132",
+      "upstream_url": "https://github.com/kanripo/KR4e0134/tree/96ae132c715244e21fe1381998299eacb6737cd1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0134",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0134/96ae132c715244e21fe1381998299eacb6737cd1",
+      "size_bytes": 163075,
+      "checksum_sha256": "f06f5990a75fbfdb3e9c69dee382bce1388b03e76d6e26ede0490f11a773a2b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0134_000.txt",
+        "KR4e0134_001.txt",
+        "KR4e0134_002.txt",
+        "KR4e0134_003.txt",
+        "KR4e0134_004.txt",
+        "KR4e0134_005.txt",
+        "KR4e0134_006.txt",
+        "KR4e0134_007.txt",
+        "KR4e0134_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

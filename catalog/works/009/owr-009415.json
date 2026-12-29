@@ -1,0 +1,57 @@
+{
+  "id": "owr-009415",
+  "slug": "gao-deji-ping-jiang-ji-shi",
+  "title": {
+    "canonical": "Ping jiang ji shi",
+    "lzh": "平江記事",
+    "zh": "平江记事"
+  },
+  "author": {
+    "canonical": "Gao Deji",
+    "lzh": "高德基"
+  },
+  "aliases": [
+    "Pingjiang jishi",
+    "Pingjiangjishi"
+  ],
+  "author_dates": "14th century",
+  "author_century": 14,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0123",
+      "upstream_version": "9212b42",
+      "upstream_url": "https://github.com/kanripo/KR2k0123/tree/9212b42aaf5252007cf47b3ccb7a45537a820970",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0123",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0123/9212b42aaf5252007cf47b3ccb7a45537a820970",
+      "size_bytes": 21825,
+      "checksum_sha256": "b0cb3d00237c6d5dca47be7a118f6cac0edf7121e4c51ae5bc3d3e8854dc8ba6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0123_000.txt",
+        "KR2k0123_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

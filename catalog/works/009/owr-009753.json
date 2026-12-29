@@ -1,0 +1,64 @@
+{
+  "id": "owr-009753",
+  "slug": "wang-zhizhong-zhen-jiu-zi-sheng-jing",
+  "title": {
+    "canonical": "Zhen jiu zi sheng jing",
+    "lzh": "鍼灸資生經",
+    "zh": "针灸资生经"
+  },
+  "author": {
+    "canonical": "Wang Zhizhong",
+    "lzh": "王執中",
+    "zh": "王执中"
+  },
+  "aliases": [
+    "Zhenjiu zishengjing",
+    "Zhenjiuzishengjing"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0037",
+      "upstream_version": "4aa847e",
+      "upstream_url": "https://github.com/kanripo/KR3e0037/tree/4aa847e6228f4d9e15db50ce9372a303278a7895",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0037/4aa847e6228f4d9e15db50ce9372a303278a7895",
+      "size_bytes": 402876,
+      "checksum_sha256": "5fb2f8ba7b5c4c08eb6a420140c184fd9067481a236702de85ed0072faed4c40",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0037_000.txt",
+        "KR3e0037_001.txt",
+        "KR3e0037_002.txt",
+        "KR3e0037_003.txt",
+        "KR3e0037_004.txt",
+        "KR3e0037_005.txt",
+        "KR3e0037_006.txt",
+        "KR3e0037_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

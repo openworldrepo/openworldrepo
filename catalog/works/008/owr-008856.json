@@ -1,0 +1,57 @@
+{
+  "id": "owr-008856",
+  "slug": "dong-ding-xiao-jing-da-yi",
+  "title": {
+    "canonical": "Xiao jing da yi",
+    "lzh": "孝經大義",
+    "zh": "孝经大义"
+  },
+  "author": {
+    "canonical": "Dong Ding",
+    "lzh": "董鼎"
+  },
+  "aliases": [
+    "Xiaojing dayi",
+    "Xiaojingdayi"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0007",
+      "upstream_version": "12d8fb0",
+      "upstream_url": "https://github.com/kanripo/KR1f0007/tree/12d8fb03efbf56c716ebf02fa55eaca289684bde",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0007/12d8fb03efbf56c716ebf02fa55eaca289684bde",
+      "size_bytes": 52744,
+      "checksum_sha256": "0a2f5fe133cbb93899c1106018d062f3da06bb51fc2569aa5923891812d0eff3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0007_000.txt",
+        "KR1f0007_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

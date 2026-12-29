@@ -1,0 +1,66 @@
+{
+  "id": "owr-008369",
+  "slug": "su-shi-dong-po-yi-zhuan",
+  "title": {
+    "canonical": "Dong po yi zhuan",
+    "lzh": "東坡易傳",
+    "zh": "东坡易传"
+  },
+  "author": {
+    "canonical": "Su Shi",
+    "lzh": "蘇軾",
+    "zh": "苏轼"
+  },
+  "aliases": [
+    "Dongpo yizhuan",
+    "Dongpoyizhuan"
+  ],
+  "author_dates": "1036-1101",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0015",
+      "upstream_version": "71c7f14",
+      "upstream_url": "https://github.com/kanripo/KR1a0015/tree/71c7f140f0070e5d4b5547749bf78337237932a7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0015/71c7f140f0070e5d4b5547749bf78337237932a7",
+      "size_bytes": 279490,
+      "checksum_sha256": "f4d089ca661ce933b59f230eee55cb9e418235f0f648435f30fdc128350b5f31",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0015_000.txt",
+        "KR1a0015_001.txt",
+        "KR1a0015_002.txt",
+        "KR1a0015_003.txt",
+        "KR1a0015_004.txt",
+        "KR1a0015_005.txt",
+        "KR1a0015_006.txt",
+        "KR1a0015_007.txt",
+        "KR1a0015_008.txt",
+        "KR1a0015_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

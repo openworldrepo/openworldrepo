@@ -1,0 +1,67 @@
+{
+  "id": "owr-008868",
+  "slug": "yang-jia-liu-jing-tu",
+  "title": {
+    "canonical": "Liu jing tu",
+    "lzh": "六經圖",
+    "zh": "六经图"
+  },
+  "author": {
+    "canonical": "Yang Jia",
+    "lzh": "楊甲",
+    "zh": "杨甲"
+  },
+  "aliases": [
+    "Liujing tu",
+    "Liujingtu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0006",
+      "upstream_version": "349e48d",
+      "upstream_url": "https://github.com/kanripo/KR1g0006/tree/349e48d87b343a52afacade803c4ee6890ba3002",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0006/349e48d87b343a52afacade803c4ee6890ba3002",
+      "size_bytes": 188244,
+      "checksum_sha256": "8d7017f882c40f4db8c1f7888d09ea91ca70c538f00e44b6581b90fd0cfde8b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0006_000.txt",
+        "KR1g0006_001.txt",
+        "KR1g0006_002.txt",
+        "KR1g0006_003.txt",
+        "KR1g0006_004.txt",
+        "KR1g0006_005.txt",
+        "KR1g0006_006.txt",
+        "KR1g0006_007.txt",
+        "KR1g0006_008.txt",
+        "KR1g0006_009.txt",
+        "KR1g0006_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

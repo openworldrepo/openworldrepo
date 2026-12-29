@@ -1,0 +1,63 @@
+{
+  "id": "owr-010101",
+  "slug": "yan-ruoqu-qian-qiu-zha-ji",
+  "title": {
+    "canonical": "Qian qiu zha ji",
+    "lzh": "潛邱劄記",
+    "zh": "潜邱劄记"
+  },
+  "author": {
+    "canonical": "Yan Ruoqu",
+    "lzh": "閻若璩",
+    "zh": "阎若璩"
+  },
+  "aliases": [
+    "Qianqiu zhaji",
+    "Qianqiuzhaji"
+  ],
+  "author_dates": "1636-1704",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0072",
+      "upstream_version": "e083fe1",
+      "upstream_url": "https://github.com/kanripo/KR3j0072/tree/e083fe1789dd2538744a228a120237abe28c7eff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0072/e083fe1789dd2538744a228a120237abe28c7eff",
+      "size_bytes": 374719,
+      "checksum_sha256": "1b3529925a0c706f1e299b18b400010be634e746ef9859fb2fd8d9f28bc72348",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0072_000.txt",
+        "KR3j0072_001.txt",
+        "KR3j0072_002.txt",
+        "KR3j0072_003.txt",
+        "KR3j0072_004.txt",
+        "KR3j0072_005.txt",
+        "KR3j0072_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

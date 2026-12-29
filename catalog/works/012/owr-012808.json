@@ -1,0 +1,58 @@
+{
+  "id": "owr-012808",
+  "slug": "wang-hui-xuan-zhu-lu",
+  "title": {
+    "canonical": "Xuan zhu lu",
+    "lzh": "玄珠錄",
+    "zh": "玄珠录"
+  },
+  "author": {
+    "canonical": "Wang Hui",
+    "lzh": "王暉",
+    "zh": "王晖"
+  },
+  "aliases": [
+    "Xuanzhulu"
+  ],
+  "author_dates": "626-697",
+  "author_century": 7,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0071",
+      "upstream_version": "ce73d62",
+      "upstream_url": "https://github.com/kanripo/KR5d0071/tree/ce73d62809e6de4ebe666ad22ba4eb12c81e3dc8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0071",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0071/ce73d62809e6de4ebe666ad22ba4eb12c81e3dc8",
+      "size_bytes": 43376,
+      "checksum_sha256": "e2abf93e24920da83bbbca2951888684c164f0f96a5b1938cc364dab1c3864aa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0071_000.txt",
+        "KR5d0071_001.txt",
+        "KR5d0071_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

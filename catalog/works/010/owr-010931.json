@@ -1,0 +1,59 @@
+{
+  "id": "owr-010931",
+  "slug": "jin-luxiang-ren-shan-wen-ji",
+  "title": {
+    "canonical": "Ren shan wen ji",
+    "lzh": "仁山文集"
+  },
+  "author": {
+    "canonical": "Jin Lüxiang",
+    "lzh": "金履祥"
+  },
+  "aliases": [
+    "Renshan wenji",
+    "Renshanwenji"
+  ],
+  "author_dates": "1232-1303",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0414",
+      "upstream_version": "fedce5e",
+      "upstream_url": "https://github.com/kanripo/KR4d0414/tree/fedce5ed2d2c521edca31c728fbbd079d10f2bf7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0414",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0414/fedce5ed2d2c521edca31c728fbbd079d10f2bf7",
+      "size_bytes": 98372,
+      "checksum_sha256": "3197dd4b14e98804c7438ac817a747920cb6b41fd34446bbdf8b14a5b76cda96",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0414_000.txt",
+        "KR4d0414_001.txt",
+        "KR4d0414_002.txt",
+        "KR4d0414_003.txt",
+        "KR4d0414_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

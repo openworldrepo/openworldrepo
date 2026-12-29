@@ -1,0 +1,58 @@
+{
+  "id": "owr-010655",
+  "slug": "hong-peng-hong-gui-fu-ji",
+  "title": {
+    "canonical": "Hong gui fu ji",
+    "lzh": "洪龜父集",
+    "zh": "洪龟父集"
+  },
+  "author": {
+    "canonical": "Hong Peng",
+    "lzh": "洪朋"
+  },
+  "aliases": [
+    "Honggui fuji",
+    "Hongguifuji"
+  ],
+  "author_dates": "active 1095",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0131",
+      "upstream_version": "7705d1e",
+      "upstream_url": "https://github.com/kanripo/KR4d0131/tree/7705d1ecfeb8d37fba0d480787399fa217f57d53",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0131",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0131/7705d1ecfeb8d37fba0d480787399fa217f57d53",
+      "size_bytes": 42760,
+      "checksum_sha256": "70d755ac1fd08dab52fa4f2a06984ad0c3aa48cce35d313338ff502684249401",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0131_000.txt",
+        "KR4d0131_001.txt",
+        "KR4d0131_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

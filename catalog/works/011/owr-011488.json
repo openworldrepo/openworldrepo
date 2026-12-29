@@ -1,0 +1,57 @@
+{
+  "id": "owr-011488",
+  "slug": "du-ben-gu-yin",
+  "title": {
+    "canonical": "Gu yin",
+    "lzh": "谷音"
+  },
+  "author": {
+    "canonical": "Du Ben",
+    "lzh": "杜本"
+  },
+  "aliases": [
+    "Guyin"
+  ],
+  "author_dates": "1276-1350",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0072",
+      "upstream_version": "c55f0fa",
+      "upstream_url": "https://github.com/kanripo/KR4h0072/tree/c55f0fa0ecd470a0a23254a21351097e58d6ed23",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0072/c55f0fa0ecd470a0a23254a21351097e58d6ed23",
+      "size_bytes": 29616,
+      "checksum_sha256": "dc946da2f88c138f4941b80ab32f4c78516e6b38a61f95bd6529fd0309aa66d4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0072_000.txt",
+        "KR4h0072_001.txt",
+        "KR4h0072_002.txt",
+        "KR4h0072_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

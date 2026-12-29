@@ -1,0 +1,65 @@
+{
+  "id": "owr-008792",
+  "slug": "wang-yuanjie-chun-qiu-yan-yi",
+  "title": {
+    "canonical": "Chun qiu yan yi",
+    "lzh": "春秋讞義",
+    "zh": "春秋谳义"
+  },
+  "author": {
+    "canonical": "Wang Yuanjie",
+    "lzh": "王元杰"
+  },
+  "aliases": [
+    "Chunqiu yan yi",
+    "Chunqiuyanyi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0063",
+      "upstream_version": "c3bec61",
+      "upstream_url": "https://github.com/kanripo/KR1e0063/tree/c3bec61b8f39b9f229a27a98e9fc3aca1ffeb5a8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0063/c3bec61b8f39b9f229a27a98e9fc3aca1ffeb5a8",
+      "size_bytes": 278509,
+      "checksum_sha256": "5f378764a74d533fceb325747ff93ec3ccb6984d0b898581abe7be1dc69ed53e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0063_000.txt",
+        "KR1e0063_001.txt",
+        "KR1e0063_002.txt",
+        "KR1e0063_003.txt",
+        "KR1e0063_004.txt",
+        "KR1e0063_005.txt",
+        "KR1e0063_006.txt",
+        "KR1e0063_007.txt",
+        "KR1e0063_008.txt",
+        "KR1e0063_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "owr-008749",
+  "slug": "anonymous-chun-qiu-tong-yi",
+  "title": {
+    "canonical": "Chun qiu tong yi",
+    "lzh": "春秋通義",
+    "zh": "春秋通义"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Chunqiu tongyi",
+    "Chunqiutongyi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0020",
+      "upstream_version": "46fbbc3",
+      "upstream_url": "https://github.com/kanripo/KR1e0020/tree/46fbbc3ce899651451f4d7e3128c36e23dff9adc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0020/46fbbc3ce899651451f4d7e3128c36e23dff9adc",
+      "size_bytes": 18744,
+      "checksum_sha256": "f506c19455cf7617035d3db3e4b3f26d54c2e036dc6542cad2ee099266f8a387",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0020_000.txt",
+        "KR1e0020_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

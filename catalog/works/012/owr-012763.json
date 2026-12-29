@@ -1,0 +1,58 @@
+{
+  "id": "owr-012763",
+  "slug": "anonymous-zhou-yi-can-tong-qi-zhu",
+  "title": {
+    "canonical": "Zhou yi can tong qi zhu",
+    "lzh": "周易參同契注",
+    "zh": "周易参同契注"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zhouyi cantong qizhu",
+    "Zhouyicantongqizhu"
+  ],
+  "author_dates": null,
+  "author_century": 12,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0017",
+      "upstream_version": "10c8744",
+      "upstream_url": "https://github.com/kanripo/KR5d0017/tree/10c8744407ec8a6fd1dd8642ec00ffaf7185b0e6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0017/10c8744407ec8a6fd1dd8642ec00ffaf7185b0e6",
+      "size_bytes": 68827,
+      "checksum_sha256": "1bda4e794e5346b80fc477a22695102f35f6d51e36918947ee97a75eb57f2483",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0017_000.txt",
+        "KR5d0017_001.txt",
+        "KR5d0017_002.txt",
+        "KR5d0017_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

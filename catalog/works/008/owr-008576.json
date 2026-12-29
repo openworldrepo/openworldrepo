@@ -1,0 +1,61 @@
+{
+  "id": "owr-008576",
+  "slug": "hu-wei-hong-fan-zheng-lun",
+  "title": {
+    "canonical": "Hong fan zheng lun",
+    "lzh": "洪範正論",
+    "zh": "洪范正论"
+  },
+  "author": {
+    "canonical": "Hu Wei",
+    "lzh": "胡渭"
+  },
+  "aliases": [
+    "Hongfan zhenglun",
+    "Hongfanzhenglun"
+  ],
+  "author_dates": "1633-1714",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0054",
+      "upstream_version": "023b36a",
+      "upstream_url": "https://github.com/kanripo/KR1b0054/tree/023b36a8bd108f81ee3adc1e0b2938dd57533667",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0054/023b36a8bd108f81ee3adc1e0b2938dd57533667",
+      "size_bytes": 203878,
+      "checksum_sha256": "007c1909c852163d62f5e0b098046c78d3e745624de698db3d2e2d963ad91a58",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0054_000.txt",
+        "KR1b0054_001.txt",
+        "KR1b0054_002.txt",
+        "KR1b0054_003.txt",
+        "KR1b0054_004.txt",
+        "KR1b0054_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010917",
+  "slug": "dong-sigao-xi-hu-bai-yong",
+  "title": {
+    "canonical": "Xi hu bai yong",
+    "lzh": "西湖百詠",
+    "zh": "西湖百咏"
+  },
+  "author": {
+    "canonical": "Dong Sigao",
+    "lzh": "董嗣杲"
+  },
+  "aliases": [
+    "Xihu baiyong",
+    "Xihubaiyong"
+  ],
+  "author_dates": "active 1274",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0400",
+      "upstream_version": "538782c",
+      "upstream_url": "https://github.com/kanripo/KR4d0400/tree/538782c1130ac96f4e3d56498a18e8de63deb827",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0400",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0400/538782c1130ac96f4e3d56498a18e8de63deb827",
+      "size_bytes": 66395,
+      "checksum_sha256": "d43443f541d59e08541d74a4035ec1def43f6fb44e8a7b8614015db852460e07",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0400_000.txt",
+        "KR4d0400_001.txt",
+        "KR4d0400_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

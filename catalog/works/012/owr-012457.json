@@ -1,0 +1,61 @@
+{
+  "id": "owr-012457",
+  "slug": "du-daojian-dao-de-xuan-jing-yuan-zhi",
+  "title": {
+    "canonical": "Dao de xuan jing yuan zhi",
+    "lzh": "道德玄經原旨",
+    "zh": "道德玄经原旨"
+  },
+  "author": {
+    "canonical": "Du Daojian",
+    "lzh": "杜道堅",
+    "zh": "杜道坚"
+  },
+  "aliases": [
+    "Daode xuanjing yuanzhi",
+    "Daodexuanjingyuanzhi"
+  ],
+  "author_dates": "1237-1318",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0089",
+      "upstream_version": "1a6dce9",
+      "upstream_url": "https://github.com/kanripo/KR5c0089/tree/1a6dce99a57b3afc2967471a6621271b1c21be4c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0089",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0089/1a6dce99a57b3afc2967471a6621271b1c21be4c",
+      "size_bytes": 111280,
+      "checksum_sha256": "9b708906d32f1683c2f65e8ade4578dc7f2dc2d94f67a63807a61f9037c64707",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0089_000.txt",
+        "KR5c0089_001.txt",
+        "KR5c0089_002.txt",
+        "KR5c0089_003.txt",
+        "KR5c0089_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

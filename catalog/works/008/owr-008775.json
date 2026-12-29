@@ -1,0 +1,60 @@
+{
+  "id": "owr-008775",
+  "slug": "dai-xi-chun-qiu-jiang-yi",
+  "title": {
+    "canonical": "Chun qiu jiang yi",
+    "lzh": "春秋講義",
+    "zh": "春秋讲义"
+  },
+  "author": {
+    "canonical": "Dai Xi",
+    "lzh": "戴溪"
+  },
+  "aliases": [
+    "Chunqiu jiangyi",
+    "Chunqiujiangyi"
+  ],
+  "author_dates": "active 1178-1215",
+  "author_century": 12,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0046",
+      "upstream_version": "11e46e1",
+      "upstream_url": "https://github.com/kanripo/KR1e0046/tree/11e46e167e0ad5fab0ad7fe3f4a20b14719e88c8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0046",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0046/11e46e167e0ad5fab0ad7fe3f4a20b14719e88c8",
+      "size_bytes": 300128,
+      "checksum_sha256": "0de08d83d090170155658d74044115fd9a1be86d978c8a0b508414bcb3dbe81f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0046_000.txt",
+        "KR1e0046_001.txt",
+        "KR1e0046_002.txt",
+        "KR1e0046_003.txt",
+        "KR1e0046_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

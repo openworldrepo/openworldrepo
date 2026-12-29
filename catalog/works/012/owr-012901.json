@@ -1,0 +1,64 @@
+{
+  "id": "owr-012901",
+  "slug": "ji-zhizhen-yun-shan-ji",
+  "title": {
+    "canonical": "Yun shan ji",
+    "lzh": "雲山集",
+    "zh": "云山集"
+  },
+  "author": {
+    "canonical": "Ji Zhizhen",
+    "lzh": "姬志真"
+  },
+  "aliases": [
+    "Yunshan ji",
+    "Yunshanji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0042",
+      "upstream_version": "28e276c",
+      "upstream_url": "https://github.com/kanripo/KR5e0042/tree/28e276ca843f91285bf9d26798457732faee0674",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0042/28e276ca843f91285bf9d26798457732faee0674",
+      "size_bytes": 163033,
+      "checksum_sha256": "ae97acbd0325d8e279b7e7982202170aef62f589a63f51ca2fe8973da7536083",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0042_000.txt",
+        "KR5e0042_001.txt",
+        "KR5e0042_002.txt",
+        "KR5e0042_003.txt",
+        "KR5e0042_004.txt",
+        "KR5e0042_005.txt",
+        "KR5e0042_006.txt",
+        "KR5e0042_007.txt",
+        "KR5e0042_008.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

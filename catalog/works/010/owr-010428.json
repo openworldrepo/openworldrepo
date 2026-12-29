@@ -1,0 +1,60 @@
+{
+  "id": "owr-010428",
+  "slug": "hanshan-han-shan-shi-ji",
+  "title": {
+    "canonical": "Han shan shi ji",
+    "lzh": "寒山詩集",
+    "zh": "寒山诗集"
+  },
+  "author": {
+    "canonical": "Hanshan",
+    "lzh": "釋寒山",
+    "zh": "释寒山"
+  },
+  "aliases": [
+    "Hanshan shiji",
+    "Hanshanshiji",
+    "寒山子詩集"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0002",
+      "upstream_version": "3ec6928",
+      "upstream_url": "https://github.com/kanripo/KR4c0002/tree/3ec69286b95cc24c541f925ffa72350e8cceb839",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0002/3ec69286b95cc24c541f925ffa72350e8cceb839",
+      "size_bytes": 62826,
+      "checksum_sha256": "c87bd821e455024c2a023548e74c65fb87c19019f332e7b067d679013c4b91ec",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0002_000.txt",
+        "KR4c0002_001.txt",
+        "KR4c0002_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

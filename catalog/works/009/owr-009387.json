@@ -1,0 +1,64 @@
+{
+  "id": "owr-009387",
+  "slug": "deng-mu-dong-xiao-tu-zhi",
+  "title": {
+    "canonical": "Dong xiao tu zhi",
+    "lzh": "洞霄圖志",
+    "zh": "洞霄图志"
+  },
+  "author": {
+    "canonical": "Deng Mu",
+    "lzh": "鄧牧",
+    "zh": "邓牧"
+  },
+  "aliases": [
+    "Dongxiao tuzhi",
+    "Dongxiaotuzhi"
+  ],
+  "author_dates": "1247-1306",
+  "author_century": 13,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0095",
+      "upstream_version": "daf9386",
+      "upstream_url": "https://github.com/kanripo/KR2k0095/tree/daf9386d02bf77f3962991a9c4e18e4063d461b4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0095",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0095/daf9386d02bf77f3962991a9c4e18e4063d461b4",
+      "size_bytes": 117788,
+      "checksum_sha256": "6fa85957619a7d1aebc97e230a933dc530658a9ab7eef2da7dc6c4ad6981995c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0095_000.txt",
+        "KR2k0095_001.txt",
+        "KR2k0095_002.txt",
+        "KR2k0095_003.txt",
+        "KR2k0095_004.txt",
+        "KR2k0095_005.txt",
+        "KR2k0095_006.txt",
+        "KR2k0095_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

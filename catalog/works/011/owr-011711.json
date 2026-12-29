@@ -1,0 +1,59 @@
+{
+  "id": "owr-011711",
+  "slug": "anonymous-cao-tang-shi-yu",
+  "title": {
+    "canonical": "Cao tang shi yu",
+    "lzh": "草堂詩餘",
+    "zh": "草堂诗余"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Caotang shiyu",
+    "Caotangshiyu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0070",
+      "upstream_version": "3b3f5dd",
+      "upstream_url": "https://github.com/kanripo/KR4j0070/tree/3b3f5ddba5a55969e60ee8958ab2c3ae79389b9b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0070",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0070/3b3f5ddba5a55969e60ee8958ab2c3ae79389b9b",
+      "size_bytes": 171876,
+      "checksum_sha256": "149d4269f7f50723e91e3ec658b65ea525ab34ff19ed57243125afdada454d58",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0070_000.txt",
+        "KR4j0070_001.txt",
+        "KR4j0070_002.txt",
+        "KR4j0070_003.txt",
+        "KR4j0070_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

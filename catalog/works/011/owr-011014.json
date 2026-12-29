@@ -1,0 +1,66 @@
+{
+  "id": "owr-011014",
+  "slug": "ding-fu-gui-ting-ji",
+  "title": {
+    "canonical": "Gui ting ji",
+    "lzh": "檜亭集",
+    "zh": "桧亭集"
+  },
+  "author": {
+    "canonical": "Ding Fu",
+    "lzh": "丁復",
+    "zh": "丁复"
+  },
+  "aliases": [
+    "Guitingji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0499",
+      "upstream_version": "44066b9",
+      "upstream_url": "https://github.com/kanripo/KR4d0499/tree/44066b9b48bb0fb17b3ce6d527169944ce6aa3d1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0499",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0499/44066b9b48bb0fb17b3ce6d527169944ce6aa3d1",
+      "size_bytes": 99545,
+      "checksum_sha256": "68453c2b2db98b36f96b4095b5264aa237390363e99432b45b017eeca3c58abb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0499_000.txt",
+        "KR4d0499_001.txt",
+        "KR4d0499_002.txt",
+        "KR4d0499_003.txt",
+        "KR4d0499_004.txt",
+        "KR4d0499_005.txt",
+        "KR4d0499_006.txt",
+        "KR4d0499_007.txt",
+        "KR4d0499_008.txt",
+        "KR4d0499_009.txt",
+        "KR4d0499_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

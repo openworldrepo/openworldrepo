@@ -1,0 +1,59 @@
+{
+  "id": "owr-008745",
+  "slug": "feng-jixian-chun-qiu-ming-hao-gui-yi-tu",
+  "title": {
+    "canonical": "Chun qiu ming hao gui yi tu",
+    "lzh": "春秋名號歸一圖",
+    "zh": "春秋名号归一图"
+  },
+  "author": {
+    "canonical": "Feng Jixian",
+    "lzh": "馮繼先",
+    "zh": "冯继先"
+  },
+  "aliases": [
+    "Chunqiu minghao guiyitu",
+    "Chunqiuminghaoguiyitu"
+  ],
+  "author_dates": "Later Shu",
+  "author_century": 10,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0016",
+      "upstream_version": "2ff5264",
+      "upstream_url": "https://github.com/kanripo/KR1e0016/tree/2ff5264c739c081ac0e21150c910f7e098fba23b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0016/2ff5264c739c081ac0e21150c910f7e098fba23b",
+      "size_bytes": 74268,
+      "checksum_sha256": "aa9644bf60aed7c5eb23f16cc761752abfb152eb87e77f9da20e244c7554bf16",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0016_000.txt",
+        "KR1e0016_001.txt",
+        "KR1e0016_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

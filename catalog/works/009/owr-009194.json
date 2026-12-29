@@ -1,0 +1,61 @@
+{
+  "id": "owr-009194",
+  "slug": "xia-yan-nan-gong-zou-gao",
+  "title": {
+    "canonical": "Nan gong zou gao",
+    "lzh": "南宮奏稿",
+    "zh": "南宫奏稿"
+  },
+  "author": {
+    "canonical": "Xia Yan",
+    "lzh": "夏言"
+  },
+  "aliases": [
+    "Nangong zougao",
+    "Nangongzougao"
+  ],
+  "author_dates": "1482-1548",
+  "author_century": 16,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2f0027",
+      "upstream_version": "8b2e805",
+      "upstream_url": "https://github.com/kanripo/KR2f0027/tree/8b2e8051c741d6ed1fb5a9a8f80bd3b5708dac4e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2f/KR2f0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2f0027/8b2e8051c741d6ed1fb5a9a8f80bd3b5708dac4e",
+      "size_bytes": 314110,
+      "checksum_sha256": "6f0e17b572d2876c95aeb60234bca43f2ff42cc8514ca7787307681a895b3046",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2f0027_000.txt",
+        "KR2f0027_001.txt",
+        "KR2f0027_002.txt",
+        "KR2f0027_003.txt",
+        "KR2f0027_004.txt",
+        "KR2f0027_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

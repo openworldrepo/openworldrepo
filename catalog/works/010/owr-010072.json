@@ -1,0 +1,59 @@
+{
+  "id": "owr-010072",
+  "slug": "gong-yizheng-jie-yin-bi-ji",
+  "title": {
+    "canonical": "Jie yin bi ji",
+    "lzh": "芥隱筆記",
+    "zh": "芥隐笔记"
+  },
+  "author": {
+    "canonical": "Gong Yizheng",
+    "lzh": "龔頤正",
+    "zh": "龚颐正"
+  },
+  "aliases": [
+    "Jieyin biji",
+    "Jieyinbiji"
+  ],
+  "author_dates": "active 1187-1201",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0043",
+      "upstream_version": "eb4969f",
+      "upstream_url": "https://github.com/kanripo/KR3j0043/tree/eb4969f10e8b78d6fa4afdf38b5412c4a5d51734",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0043/eb4969f10e8b78d6fa4afdf38b5412c4a5d51734",
+      "size_bytes": 40992,
+      "checksum_sha256": "f12711bec5f59b30b1de1c0273587a635e9d3b7117d90a48258d04e91c33eab2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0043_000.txt",
+        "KR3j0043_001.txt",
+        "KR3j0043_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

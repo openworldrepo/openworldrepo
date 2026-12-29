@@ -1,0 +1,55 @@
+{
+  "id": "owr-010876",
+  "slug": "song-boren-xi-cheng-ji",
+  "title": {
+    "canonical": "Xi cheng ji",
+    "lzh": "西塍集"
+  },
+  "author": {
+    "canonical": "Song Boren",
+    "lzh": "宋伯仁"
+  },
+  "aliases": [
+    "Xichengji"
+  ],
+  "author_dates": "active 1237-1261",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0358",
+      "upstream_version": "3348f8e",
+      "upstream_url": "https://github.com/kanripo/KR4d0358/tree/3348f8e537e0cdf44fe3e9d03dc18bfca5f3a45f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0358",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0358/3348f8e537e0cdf44fe3e9d03dc18bfca5f3a45f",
+      "size_bytes": 16763,
+      "checksum_sha256": "33d557827bcd8a4d18c42a7addda042b3926106b0198c336c384ad7bccb43320",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0358_000.txt",
+        "KR4d0358_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

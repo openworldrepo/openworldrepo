@@ -1,0 +1,58 @@
+{
+  "id": "owr-008820",
+  "slug": "wang-jiezhi-chun-qiu-si-zhuan-zhi",
+  "title": {
+    "canonical": "Chun qiu si zhuan zhi",
+    "lzh": "春秋四傳質",
+    "zh": "春秋四传质"
+  },
+  "author": {
+    "canonical": "Wang Jiezhi",
+    "lzh": "王介之"
+  },
+  "aliases": [
+    "Chunqiu si zhuanzhi",
+    "Chunqiusizhuanzhi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0091",
+      "upstream_version": "1150949",
+      "upstream_url": "https://github.com/kanripo/KR1e0091/tree/1150949139f42d327b91e3a717571aa7df6db253",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0091",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0091/1150949139f42d327b91e3a717571aa7df6db253",
+      "size_bytes": 198626,
+      "checksum_sha256": "4e6029191430e4303c9d66e9914c0736a547bceb71c8a22c6584f0682663834f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0091_000.txt",
+        "KR1e0091_001.txt",
+        "KR1e0091_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

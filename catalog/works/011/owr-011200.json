@@ -1,0 +1,57 @@
+{
+  "id": "owr-011200",
+  "slug": "huang-huai-sheng-qian-ji",
+  "title": {
+    "canonical": "Sheng qian ji",
+    "lzh": "省愆集"
+  },
+  "author": {
+    "canonical": "Huang Huai",
+    "lzh": "黃淮",
+    "zh": "黄淮"
+  },
+  "aliases": [
+    "Shengqianji"
+  ],
+  "author_dates": "1367-1449",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0092",
+      "upstream_version": "8277b64",
+      "upstream_url": "https://github.com/kanripo/KR4e0092/tree/8277b64584d234f1cd0d1be4574c0a7363aa3e4d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0092",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0092/8277b64584d234f1cd0d1be4574c0a7363aa3e4d",
+      "size_bytes": 82205,
+      "checksum_sha256": "9b9624703ff8b09f78a871c896ff59c27bf7c76140e6cfd01fb13926b2000678",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0092_000.txt",
+        "KR4e0092_001.txt",
+        "KR4e0092_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

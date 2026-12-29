@@ -1,0 +1,59 @@
+{
+  "id": "owr-009482",
+  "slug": "wei-hong-han-guan-jiu-yi",
+  "title": {
+    "canonical": "Han guan jiu yi",
+    "lzh": "漢官舊儀",
+    "zh": "汉官旧仪"
+  },
+  "author": {
+    "canonical": "Wei Hong",
+    "lzh": "衞宏"
+  },
+  "aliases": [
+    "Hanguan jiuyi",
+    "Hanguanjiuyi"
+  ],
+  "author_dates": "1th century",
+  "author_century": 1,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2m0020",
+      "upstream_version": "40af64d",
+      "upstream_url": "https://github.com/kanripo/KR2m0020/tree/40af64d94e3f0923defcdcbfcc1229979baccd1a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2m/KR2m0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2m0020/40af64d94e3f0923defcdcbfcc1229979baccd1a",
+      "size_bytes": 36943,
+      "checksum_sha256": "570044f6040b68f8e3377722425af9365bcdf70f272851637ed7c42041267fa5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2m0020_000.txt",
+        "KR2m0020_001.txt",
+        "KR2m0020_002.txt",
+        "KR2m0020_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

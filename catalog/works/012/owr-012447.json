@@ -1,0 +1,58 @@
+{
+  "id": "owr-012447",
+  "slug": "xu-dachun-dao-de-jing-zhu",
+  "title": {
+    "canonical": "Dao de jing zhu",
+    "lzh": "道德經註",
+    "zh": "道德经注"
+  },
+  "author": {
+    "canonical": "Xu Dachun",
+    "lzh": "徐大椿"
+  },
+  "aliases": [
+    "Daodejing zhu",
+    "Daodejingzhu"
+  ],
+  "author_dates": "1693-1771",
+  "author_century": 18,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0077",
+      "upstream_version": "7df8b3b",
+      "upstream_url": "https://github.com/kanripo/KR5c0077/tree/7df8b3bf11fc1356d7f20f461cbce6da28a9d298",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0077",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0077/7df8b3bf11fc1356d7f20f461cbce6da28a9d298",
+      "size_bytes": 72788,
+      "checksum_sha256": "733b41a65dd457c90251fc47d37b829649bb57e21234b72321f36f1197e74687",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0077_000.txt",
+        "KR5c0077_001.txt",
+        "KR5c0077_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

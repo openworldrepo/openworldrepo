@@ -1,0 +1,57 @@
+{
+  "id": "owr-010884",
+  "slug": "wen-tianxiang-wen-xin-guo-ji-du-shi",
+  "title": {
+    "canonical": "Wen xin guo ji du shi",
+    "lzh": "文信國集杜詩",
+    "zh": "文信国集杜诗"
+  },
+  "author": {
+    "canonical": "Wen Tianxiang",
+    "lzh": "文天祥"
+  },
+  "aliases": [
+    "Wenxinguo jidushi",
+    "Wenxinguojidushi"
+  ],
+  "author_dates": "1236-1282",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0366",
+      "upstream_version": "8e1e2b2",
+      "upstream_url": "https://github.com/kanripo/KR4d0366/tree/8e1e2b2e1b2721d78e6aafe8164f6c7b60c299b1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0366",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0366/8e1e2b2e1b2721d78e6aafe8164f6c7b60c299b1",
+      "size_bytes": 67463,
+      "checksum_sha256": "cdfd1db860353ae89a9427acd15ca09cac24a3dec69b2dc512cf3ebb6ea5c46f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0366_000.txt",
+        "KR4d0366_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-011634",
+  "slug": "yang-shen-shi-hua-bu-yi",
+  "title": {
+    "canonical": "Shi hua bu yi",
+    "lzh": "詩話補遺",
+    "zh": "诗话补遗"
+  },
+  "author": {
+    "canonical": "Yang Shen",
+    "lzh": "楊愼",
+    "zh": "杨愼"
+  },
+  "aliases": [
+    "Shihua buyi",
+    "Shihuabuyi"
+  ],
+  "author_dates": "1488-1559",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0053",
+      "upstream_version": "b4aebe3",
+      "upstream_url": "https://github.com/kanripo/KR4i0053/tree/b4aebe34399d59f0527206b9ecefc7f284e021f8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0053/b4aebe34399d59f0527206b9ecefc7f284e021f8",
+      "size_bytes": 65965,
+      "checksum_sha256": "5d3fa454feabebf4f2fedc1965080fe5fc80c7f1319f2a576e5d62053f935c8c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0053_000.txt",
+        "KR4i0053_001.txt",
+        "KR4i0053_002.txt",
+        "KR4i0053_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

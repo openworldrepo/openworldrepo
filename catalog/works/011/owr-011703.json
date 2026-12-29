@@ -1,0 +1,59 @@
+{
+  "id": "owr-011703",
+  "slug": "cao-zhenji-ke-xue-ci",
+  "title": {
+    "canonical": "Ke xue ci",
+    "lzh": "珂雪詞",
+    "zh": "珂雪词"
+  },
+  "author": {
+    "canonical": "Cao Zhenji",
+    "lzh": "曹貞吉",
+    "zh": "曹贞吉"
+  },
+  "aliases": [
+    "Ke xueci",
+    "Kexueci"
+  ],
+  "author_dates": "1634-1698",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0061",
+      "upstream_version": "5c8cb23",
+      "upstream_url": "https://github.com/kanripo/KR4j0061/tree/5c8cb2320124504eac6b1aa58416995e79ecf595",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0061/5c8cb2320124504eac6b1aa58416995e79ecf595",
+      "size_bytes": 83161,
+      "checksum_sha256": "8eb850f734e5f70e9da5273b58addea29e26e9dd3cd2801110241c166b714c84",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0061_000.txt",
+        "KR4j0061_001.txt",
+        "KR4j0061_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

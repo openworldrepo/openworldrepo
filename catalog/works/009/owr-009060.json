@@ -1,0 +1,63 @@
+{
+  "id": "owr-009060",
+  "slug": "hang-shijun-san-guo-zhi-bu-zhu",
+  "title": {
+    "canonical": "San guo zhi bu zhu",
+    "lzh": "三國志補注",
+    "zh": "三国志补注"
+  },
+  "author": {
+    "canonical": "Hang Shijun",
+    "lzh": "杭世駿",
+    "zh": "杭世骏"
+  },
+  "aliases": [
+    "Sanguozhi buzhu",
+    "Sanguozhibuzhu"
+  ],
+  "author_dates": "1696-1773",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2a0014",
+      "upstream_version": "f74735d",
+      "upstream_url": "https://github.com/kanripo/KR2a0014/tree/f74735d7c66fa5a9f88b1e65c23c8626ad348c03",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2a/KR2a0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2a0014/f74735d7c66fa5a9f88b1e65c23c8626ad348c03",
+      "size_bytes": 172141,
+      "checksum_sha256": "5d3854ce7495d31bcee197a4f2321ee8af58e2da7fc55b8cf92f095dcc4a9598",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2a0014_000.txt",
+        "KR2a0014_001.txt",
+        "KR2a0014_002.txt",
+        "KR2a0014_003.txt",
+        "KR2a0014_004.txt",
+        "KR2a0014_005.txt",
+        "KR2a0014_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

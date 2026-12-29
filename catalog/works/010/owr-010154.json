@@ -1,0 +1,59 @@
+{
+  "id": "owr-010154",
+  "slug": "zhang-duanyi-gui-er-ji",
+  "title": {
+    "canonical": "Gui er ji",
+    "lzh": "貴耳集",
+    "zh": "贵耳集"
+  },
+  "author": {
+    "canonical": "Zhang Duanyi",
+    "lzh": "張端義",
+    "zh": "张端义"
+  },
+  "aliases": [
+    "Gui'erji"
+  ],
+  "author_dates": "active 1241-1248",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0128",
+      "upstream_version": "647f6ec",
+      "upstream_url": "https://github.com/kanripo/KR3j0128/tree/647f6ecb7458c0f46177aa3731a4368e7e8326f3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0128",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0128/647f6ecb7458c0f46177aa3731a4368e7e8326f3",
+      "size_bytes": 118370,
+      "checksum_sha256": "15c235e8effcf9b8a00634b2b083761e5f3598b3ac6dda727cd50e692bcdc3e5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0128_000.txt",
+        "KR3j0128_001.txt",
+        "KR3j0128_002.txt",
+        "KR3j0128_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

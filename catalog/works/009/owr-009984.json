@@ -1,0 +1,59 @@
+{
+  "id": "owr-009984",
+  "slug": "wang-qiu-xiao-tang-ji-gu-lu",
+  "title": {
+    "canonical": "Xiao tang ji gu lu",
+    "lzh": "嘯堂集古錄",
+    "zh": "啸堂集古录"
+  },
+  "author": {
+    "canonical": "Wang Qiu",
+    "lzh": "王俅"
+  },
+  "aliases": [
+    "Xiaotang ji gulu",
+    "Xiaotangjigulu"
+  ],
+  "author_dates": "12th century",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0085",
+      "upstream_version": "7f7c028",
+      "upstream_url": "https://github.com/kanripo/KR3h0085/tree/7f7c0288c7e418723fe78b26ecd972ad00acbb24",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0085",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0085/7f7c0288c7e418723fe78b26ecd972ad00acbb24",
+      "size_bytes": 9472,
+      "checksum_sha256": "2e0988565249414e2f050faa496449c1a62554ff889b22a2e6374c769da277f3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0085_000.txt",
+        "KR3h0085_001.txt",
+        "KR3h0085_002.txt",
+        "KR3h0085_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

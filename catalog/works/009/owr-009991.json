@@ -1,0 +1,56 @@
+{
+  "id": "owr-009991",
+  "slug": "mi-fei-yan-shi",
+  "title": {
+    "canonical": "Yan shi",
+    "lzh": "硯史",
+    "zh": "砚史"
+  },
+  "author": {
+    "canonical": "Mi Fei",
+    "lzh": "米芾"
+  },
+  "aliases": [
+    "Yanshi"
+  ],
+  "author_dates": "1051-1107",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0003",
+      "upstream_version": "13ba2b6",
+      "upstream_url": "https://github.com/kanripo/KR3i0003/tree/13ba2b694f3fb3b76ab579dd55cb8332fb3b0c9b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0003/13ba2b694f3fb3b76ab579dd55cb8332fb3b0c9b",
+      "size_bytes": 16908,
+      "checksum_sha256": "94b5e90d53671fc431784f0692ef0efcd120a286ba0f2bb53d9d1ec1373bfb60",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0003_000.txt",
+        "KR3i0003_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

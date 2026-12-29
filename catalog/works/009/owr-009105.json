@@ -1,0 +1,63 @@
+{
+  "id": "owr-009105",
+  "slug": "zhang-chong-chun-qiu-zuo-zhuan-shi-lei-shi-mo",
+  "title": {
+    "canonical": "Chun qiu zuo zhuan shi lei shi mo",
+    "lzh": "春秋左傳事類始末",
+    "zh": "春秋左传事类始末"
+  },
+  "author": {
+    "canonical": "Zhang Chong",
+    "lzh": "章沖",
+    "zh": "章冲"
+  },
+  "aliases": [
+    "Chunqiu zuozhuan shilei shimo",
+    "Chunqiuzuozhuanshileishimo"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2c0003",
+      "upstream_version": "12929d8",
+      "upstream_url": "https://github.com/kanripo/KR2c0003/tree/12929d8d494036774fe0d11f33a5418c1d3b91f6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2c/KR2c0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2c0003/12929d8d494036774fe0d11f33a5418c1d3b91f6",
+      "size_bytes": 561678,
+      "checksum_sha256": "230b08903f50731df86da4ee344f4c15bda934a08ebe51466f938ec1cf86ed5e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2c0003_000.txt",
+        "KR2c0003_001.txt",
+        "KR2c0003_002.txt",
+        "KR2c0003_003.txt",
+        "KR2c0003_004.txt",
+        "KR2c0003_005.txt",
+        "KR2c0003_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010825",
+  "slug": "zhou-wenpu-fang-quan-shi-ji",
+  "title": {
+    "canonical": "Fang quan shi ji",
+    "lzh": "方泉詩集",
+    "zh": "方泉诗集"
+  },
+  "author": {
+    "canonical": "Zhou Wenpu",
+    "lzh": "周文璞"
+  },
+  "aliases": [
+    "Fangquan shiji",
+    "Fangquanshiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0307",
+      "upstream_version": "38085cc",
+      "upstream_url": "https://github.com/kanripo/KR4d0307/tree/38085ccf7233682c6c7ca7146af18670d2808d40",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0307",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0307/38085ccf7233682c6c7ca7146af18670d2808d40",
+      "size_bytes": 60250,
+      "checksum_sha256": "7a0794ede58f4f57b44207c16abae7b68c12d8ffe2303e94583aa97d115e5e08",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0307_000.txt",
+        "KR4d0307_001.txt",
+        "KR4d0307_002.txt",
+        "KR4d0307_003.txt",
+        "KR4d0307_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

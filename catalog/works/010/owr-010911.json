@@ -1,0 +1,62 @@
+{
+  "id": "owr-010911",
+  "slug": "huang-zhongyuan-si-ru-ji",
+  "title": {
+    "canonical": "Si ru ji",
+    "lzh": "四如集"
+  },
+  "author": {
+    "canonical": "Huang Zhongyuan",
+    "lzh": "黃仲元",
+    "zh": "黄仲元"
+  },
+  "aliases": [
+    "Siruji",
+    "莆陽黄仲元四如先生文藁"
+  ],
+  "author_dates": "1231-1312",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0394",
+      "upstream_version": "d50b089",
+      "upstream_url": "https://github.com/kanripo/KR4d0394/tree/d50b089cbf43db02796d7410a775a129f3c8fcfe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0394",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0394/d50b089cbf43db02796d7410a775a129f3c8fcfe",
+      "size_bytes": 232935,
+      "checksum_sha256": "56da66a79e1d5c9fa95dae7606e288441a56c53264408f63b77af8603287076c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0394_000.txt",
+        "KR4d0394_001.txt",
+        "KR4d0394_002.txt",
+        "KR4d0394_003.txt",
+        "KR4d0394_004.txt",
+        "KR4d0394_005.txt",
+        "KR4d0394_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

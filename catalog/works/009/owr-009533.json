@@ -1,0 +1,60 @@
+{
+  "id": "owr-009533",
+  "slug": "huang-bosi-fa-tie-kan-wu",
+  "title": {
+    "canonical": "Fa tie kan wu",
+    "lzh": "法帖刋誤",
+    "zh": "法帖刋误"
+  },
+  "author": {
+    "canonical": "Huang Bosi",
+    "lzh": "黃伯思",
+    "zh": "黄伯思"
+  },
+  "aliases": [
+    "Fatie kanwu",
+    "Fatiekanwu"
+  ],
+  "author_dates": "1079-1118",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0014",
+      "upstream_version": "7561c25",
+      "upstream_url": "https://github.com/kanripo/KR2n0014/tree/7561c2524942e9e550f7e197dad1af3cd06ddeca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0014/7561c2524942e9e550f7e197dad1af3cd06ddeca",
+      "size_bytes": 32279,
+      "checksum_sha256": "70a30f33ac094bc2da1f9ecb9ec457af116f54c2bb5df98c44587b927c535e99",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0014_000.txt",
+        "KR2n0014_001.txt",
+        "KR2n0014_002.txt",
+        "KR2n0014_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

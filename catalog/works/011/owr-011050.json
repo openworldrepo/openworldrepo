@@ -1,0 +1,63 @@
+{
+  "id": "owr-011050",
+  "slug": "zhang-zhongshen-zi-yuan-shi-ji",
+  "title": {
+    "canonical": "Zi yuan shi ji",
+    "lzh": "子淵詩集",
+    "zh": "子渊诗集"
+  },
+  "author": {
+    "canonical": "Zhang Zhongshen",
+    "lzh": "張仲深",
+    "zh": "张仲深"
+  },
+  "aliases": [
+    "Ziyuan shiji",
+    "Ziyuanshiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0535",
+      "upstream_version": "e62283d",
+      "upstream_url": "https://github.com/kanripo/KR4d0535/tree/e62283d9e2c2f767cfa4a3c4346be2665a98a357",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0535",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0535/e62283d9e2c2f767cfa4a3c4346be2665a98a357",
+      "size_bytes": 84100,
+      "checksum_sha256": "371940c2da1bf7bd4be74fe59aa8d982493b21ebfdfaf0543bdfcf83bd653212",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0535_000.txt",
+        "KR4d0535_001.txt",
+        "KR4d0535_002.txt",
+        "KR4d0535_003.txt",
+        "KR4d0535_004.txt",
+        "KR4d0535_005.txt",
+        "KR4d0535_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

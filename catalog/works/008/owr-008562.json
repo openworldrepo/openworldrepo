@@ -1,0 +1,63 @@
+{
+  "id": "owr-008562",
+  "slug": "ma-mingheng-shang-shu-yi-yi",
+  "title": {
+    "canonical": "Shang shu yi yi",
+    "lzh": "尚書疑義",
+    "zh": "尚书疑义"
+  },
+  "author": {
+    "canonical": "Ma Mingheng",
+    "lzh": "馬明衡",
+    "zh": "马明衡"
+  },
+  "aliases": [
+    "Shangshu yiyi",
+    "Shangshuyiyi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0039",
+      "upstream_version": "ed509f2",
+      "upstream_url": "https://github.com/kanripo/KR1b0039/tree/ed509f22efc88ade568970403b5fefd51c684103",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0039/ed509f22efc88ade568970403b5fefd51c684103",
+      "size_bytes": 250618,
+      "checksum_sha256": "4553cc0363d7352a3bb0b3dc2d42cf8daa5748b873ad841fb34336ba272ab002",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0039_000.txt",
+        "KR1b0039_001.txt",
+        "KR1b0039_002.txt",
+        "KR1b0039_003.txt",
+        "KR1b0039_004.txt",
+        "KR1b0039_005.txt",
+        "KR1b0039_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

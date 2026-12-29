@@ -1,0 +1,58 @@
+{
+  "id": "owr-012455",
+  "slug": "anonymous-dao-de-zhen-jing-jie",
+  "title": {
+    "canonical": "Dao de zhen jing jie",
+    "lzh": "道德真經解",
+    "zh": "道德真经解"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Daode zhenjing jie",
+    "Daodezhenjingjie"
+  ],
+  "author_dates": "Southern Song dynasty",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0087",
+      "upstream_version": "33b28f9",
+      "upstream_url": "https://github.com/kanripo/KR5c0087/tree/33b28f927dc4d6e07cd537a8157f1b632388748f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0087",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0087/33b28f927dc4d6e07cd537a8157f1b632388748f",
+      "size_bytes": 115809,
+      "checksum_sha256": "abfec46cc4ebc67b7e29ea985061bbfb3ed7a2a1b209a43a0c915cceb0d74635",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0087_000.txt",
+        "KR5c0087_001.txt",
+        "KR5c0087_002.txt",
+        "KR5c0087_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

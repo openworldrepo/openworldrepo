@@ -1,0 +1,57 @@
+{
+  "id": "owr-010029",
+  "slug": "chen-renyu-jun-pu",
+  "title": {
+    "canonical": "Jun pu",
+    "lzh": "菌譜",
+    "zh": "菌谱"
+  },
+  "author": {
+    "canonical": "Chen Renyu",
+    "lzh": "陳仁玉",
+    "zh": "陈仁玉"
+  },
+  "aliases": [
+    "Junpu"
+  ],
+  "author_dates": "active 1245",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0042",
+      "upstream_version": "6c2e78f",
+      "upstream_url": "https://github.com/kanripo/KR3i0042/tree/6c2e78f41d6432b7f55c84bfd752413eb6f2be50",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0042/6c2e78f41d6432b7f55c84bfd752413eb6f2be50",
+      "size_bytes": 3340,
+      "checksum_sha256": "5a5eb2ed3ff76063f2d18f5649707636f088aaee0e06e944768b89254f8bac92",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0042_000.txt",
+        "KR3i0042_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

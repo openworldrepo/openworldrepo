@@ -1,0 +1,66 @@
+{
+  "id": "owr-009706",
+  "slug": "tang-shunzhi-wu-bian",
+  "title": {
+    "canonical": "Wu bian",
+    "lzh": "武編",
+    "zh": "武编"
+  },
+  "author": {
+    "canonical": "Tang Shunzhi",
+    "lzh": "唐順之",
+    "zh": "唐顺之"
+  },
+  "aliases": [
+    "Wubian"
+  ],
+  "author_dates": "1507-1560",
+  "author_century": 16,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0016",
+      "upstream_version": "8865bda",
+      "upstream_url": "https://github.com/kanripo/KR3b0016/tree/8865bda92ab3057c2004e79fe70056ef41eac445",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3b/KR3b0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0016/8865bda92ab3057c2004e79fe70056ef41eac445",
+      "size_bytes": 940193,
+      "checksum_sha256": "d6f196911529c6db019bedaec4ec9e4e6056a83ba72ed144b48c055804e46661",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0016_000.txt",
+        "KR3b0016_001.txt",
+        "KR3b0016_002.txt",
+        "KR3b0016_003.txt",
+        "KR3b0016_004.txt",
+        "KR3b0016_005.txt",
+        "KR3b0016_006.txt",
+        "KR3b0016_007.txt",
+        "KR3b0016_008.txt",
+        "KR3b0016_009.txt",
+        "KR3b0016_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-010318",
+  "slug": "kong-pingzhong-tan-yuan",
+  "title": {
+    "canonical": "Tan yuan",
+    "lzh": "談苑",
+    "zh": "谈苑"
+  },
+  "author": {
+    "canonical": "Kong Pingzhong",
+    "lzh": "孔平仲"
+  },
+  "aliases": [
+    "Tanyuan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0040",
+      "upstream_version": "dab827c",
+      "upstream_url": "https://github.com/kanripo/KR3l0040/tree/dab827ce4ed8710682c0ca7f18256d5c8dd15473",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0040/dab827ce4ed8710682c0ca7f18256d5c8dd15473",
+      "size_bytes": 68737,
+      "checksum_sha256": "f9d9f50aa6f3ed337c095f10c8a4a02733c0e4b022d40f94b60e9b24c707092d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0040_000.txt",
+        "KR3l0040_001.txt",
+        "KR3l0040_002.txt",
+        "KR3l0040_003.txt",
+        "KR3l0040_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

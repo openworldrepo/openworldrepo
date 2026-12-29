@@ -1,0 +1,66 @@
+{
+  "id": "owr-010415",
+  "slug": "lu-yun-lu-shi-long-wen-ji",
+  "title": {
+    "canonical": "Lu shi long wen ji",
+    "lzh": "陸士龍文集",
+    "zh": "陆士龙文集"
+  },
+  "author": {
+    "canonical": "Lu Yun",
+    "lzh": "陸雲",
+    "zh": "陆云"
+  },
+  "aliases": [
+    "Lushilong wenji",
+    "Lushilongwenji"
+  ],
+  "author_dates": "262-303",
+  "author_century": 3,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0007",
+      "upstream_version": "9bfa5c7",
+      "upstream_url": "https://github.com/kanripo/KR4b0007/tree/9bfa5c7aea23c92dd0955b1aef08d09bd1e978bd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0007/9bfa5c7aea23c92dd0955b1aef08d09bd1e978bd",
+      "size_bytes": 139055,
+      "checksum_sha256": "82ae86ad6fa9c256e743f4e95642ad40478c6fc123fc41e2b7502e04fbc74a3c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0007_001.txt",
+        "KR4b0007_002.txt",
+        "KR4b0007_003.txt",
+        "KR4b0007_004.txt",
+        "KR4b0007_005.txt",
+        "KR4b0007_006.txt",
+        "KR4b0007_007.txt",
+        "KR4b0007_008.txt",
+        "KR4b0007_009.txt",
+        "KR4b0007_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

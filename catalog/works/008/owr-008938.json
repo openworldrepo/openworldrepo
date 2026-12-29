@@ -1,0 +1,59 @@
+{
+  "id": "owr-008938",
+  "slug": "zhou-zongjian-lun-yu-shang",
+  "title": {
+    "canonical": "Lun yu shang",
+    "lzh": "論語商",
+    "zh": "论语商"
+  },
+  "author": {
+    "canonical": "Zhou Zongjian",
+    "lzh": "周宗建"
+  },
+  "aliases": [
+    "Lunyu shang",
+    "Lunyushang"
+  ],
+  "author_dates": "1582-1626",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0050",
+      "upstream_version": "88e1c71",
+      "upstream_url": "https://github.com/kanripo/KR1h0050/tree/88e1c712b7c8c56cd488dd8d2340176f091f7c73",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0050/88e1c712b7c8c56cd488dd8d2340176f091f7c73",
+      "size_bytes": 140674,
+      "checksum_sha256": "0d93095fbff96ad66a5288ea034e9dadb899ede320d82738b694a0a54a81731a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0050_000.txt",
+        "KR1h0050_001.txt",
+        "KR1h0050_002.txt",
+        "KR1h0050_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

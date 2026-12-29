@@ -1,0 +1,59 @@
+{
+  "id": "owr-011972",
+  "slug": "qiu-chuji-da-dan-zhi-zhi",
+  "title": {
+    "canonical": "Da dan zhi zhi",
+    "lzh": "大丹直指"
+  },
+  "author": {
+    "canonical": "Qiu Chuji",
+    "lzh": "丘處機",
+    "zh": "丘处机"
+  },
+  "aliases": [
+    "Da dan zhizhi",
+    "Dadanzhizhi",
+    "太丹直指"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0245",
+      "upstream_version": "b6d70e4",
+      "upstream_url": "https://github.com/kanripo/KR5a0245/tree/b6d70e4678fea9e014e755034deff025427e1ba6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0245",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0245/b6d70e4678fea9e014e755034deff025427e1ba6",
+      "size_bytes": 35554,
+      "checksum_sha256": "119acba9a8b01e3de357a5d7d36fb85e8902ba2d089902b69994177e93899a5a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0245_000.txt",
+        "KR5a0245_001.txt",
+        "KR5a0245_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

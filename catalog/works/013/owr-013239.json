@@ -1,0 +1,64 @@
+{
+  "id": "owr-013239",
+  "slug": "jiao-hong-zhuang-zi-yi",
+  "title": {
+    "canonical": "Zhuang zi yi",
+    "lzh": "莊子翼",
+    "zh": "庄子翼"
+  },
+  "author": {
+    "canonical": "Jiao Hong (焦竤)",
+    "lzh": "焦竤"
+  },
+  "aliases": [
+    "Zhuangzi yi",
+    "Zhuangziyi"
+  ],
+  "author_dates": "1541-1620",
+  "author_century": 16,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0057",
+      "upstream_version": "3fcdeea",
+      "upstream_url": "https://github.com/kanripo/KR5h0057/tree/3fcdeea190d037289ace241b2bd5037ad73d343e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0057/3fcdeea190d037289ace241b2bd5037ad73d343e",
+      "size_bytes": 462452,
+      "checksum_sha256": "0d155c7f6edfdbf021ab32b27e203e2a9e07afa9db63fa490beec0144aefe093",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0057_000.txt",
+        "KR5h0057_001.txt",
+        "KR5h0057_002.txt",
+        "KR5h0057_003.txt",
+        "KR5h0057_004.txt",
+        "KR5h0057_005.txt",
+        "KR5h0057_006.txt",
+        "KR5h0057_007.txt",
+        "KR5h0057_008.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

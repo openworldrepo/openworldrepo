@@ -1,0 +1,62 @@
+{
+  "id": "owr-011279",
+  "slug": "xia-shangpu-dong-yan-ji",
+  "title": {
+    "canonical": "Dong yan ji",
+    "lzh": "東巖集",
+    "zh": "东岩集"
+  },
+  "author": {
+    "canonical": "Xia Shangpu",
+    "lzh": "夏尙樸",
+    "zh": "夏尙朴"
+  },
+  "aliases": [
+    "Dongyanji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0172",
+      "upstream_version": "c16f160",
+      "upstream_url": "https://github.com/kanripo/KR4e0172/tree/c16f16007ba11e85a954558ced4b785e3fed7fc0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0172",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0172/c16f16007ba11e85a954558ced4b785e3fed7fc0",
+      "size_bytes": 109726,
+      "checksum_sha256": "73c2fc792429a86f870a28d29039d67c225b4679e72307149df74c72ed585a15",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0172_000.txt",
+        "KR4e0172_001.txt",
+        "KR4e0172_002.txt",
+        "KR4e0172_003.txt",
+        "KR4e0172_004.txt",
+        "KR4e0172_005.txt",
+        "KR4e0172_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

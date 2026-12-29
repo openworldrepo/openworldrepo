@@ -1,0 +1,60 @@
+{
+  "id": "owr-010354",
+  "slug": "zhou-mi-gui-xin-za-zhi",
+  "title": {
+    "canonical": "Gui xin za zhi",
+    "lzh": "癸辛雜識",
+    "zh": "癸辛杂识"
+  },
+  "author": {
+    "canonical": "Zhou Mi",
+    "lzh": "周密"
+  },
+  "aliases": [
+    "Gui xinzazhi",
+    "Guixinzazhi"
+  ],
+  "author_dates": "1232-1308",
+  "author_century": 13,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0076",
+      "upstream_version": "5f0f087",
+      "upstream_url": "https://github.com/kanripo/KR3l0076/tree/5f0f0874db9f12b835ab1a8be1ddae26403f1c2c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0076",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0076/5f0f0874db9f12b835ab1a8be1ddae26403f1c2c",
+      "size_bytes": 313886,
+      "checksum_sha256": "3829ca5bd8edc98e053afa02d46612a7aeb748753fc46faa293a5c3b8c64f8ec",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0076_000.txt",
+        "KR3l0076_001.txt",
+        "KR3l0076_002.txt",
+        "KR3l0076_003.txt",
+        "KR3l0076_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

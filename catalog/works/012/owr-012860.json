@@ -1,0 +1,65 @@
+{
+  "id": "owr-012860",
+  "slug": "anonymous-tai-ping-jing-chao",
+  "title": {
+    "canonical": "Tai ping jing chao",
+    "lzh": "太平經鈔",
+    "zh": "太平经钞"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Taiping jingchao",
+    "Taipingjingchao"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0001",
+      "upstream_version": "827d005",
+      "upstream_url": "https://github.com/kanripo/KR5e0001/tree/827d005c2ca5a3b06f46bc830d49c1fc0551b5af",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0001/827d005c2ca5a3b06f46bc830d49c1fc0551b5af",
+      "size_bytes": 235125,
+      "checksum_sha256": "df3ef0597f17650d3d153cf5bd253a848e316eb1271af4a589efc03a0ed4dc27",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0001_000.txt",
+        "KR5e0001_001.txt",
+        "KR5e0001_002.txt",
+        "KR5e0001_003.txt",
+        "KR5e0001_004.txt",
+        "KR5e0001_005.txt",
+        "KR5e0001_006.txt",
+        "KR5e0001_007.txt",
+        "KR5e0001_008.txt",
+        "KR5e0001_009.txt",
+        "KR5e0001_010.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

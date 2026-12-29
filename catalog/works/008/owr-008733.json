@@ -1,0 +1,62 @@
+{
+  "id": "owr-008733",
+  "slug": "mao-qiling-bian-ding-ji-li-tong-su-pu",
+  "title": {
+    "canonical": "Bian ding ji li tong su pu",
+    "lzh": "辨定祭禮通俗譜",
+    "zh": "辨定祭礼通俗谱"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Bianding jili tongsu pu",
+    "Biandingjilitongsupu"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0092",
+      "upstream_version": "fc6c13b",
+      "upstream_url": "https://github.com/kanripo/KR1d0092/tree/fc6c13bf83d75b958af8ea319e94570d3641f49f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0092",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0092/fc6c13bf83d75b958af8ea319e94570d3641f49f",
+      "size_bytes": 113706,
+      "checksum_sha256": "006091ba1d7063815343ddfa501a5f1579324eb416736ea24edf22039a5bf1ab",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0092_000.txt",
+        "KR1d0092_001.txt",
+        "KR1d0092_002.txt",
+        "KR1d0092_003.txt",
+        "KR1d0092_004.txt",
+        "KR1d0092_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

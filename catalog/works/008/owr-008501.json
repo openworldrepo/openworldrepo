@@ -1,0 +1,58 @@
+{
+  "id": "owr-008501",
+  "slug": "yan-sisheng-xue-yi-chu-jin",
+  "title": {
+    "canonical": "Xue yi chu jin",
+    "lzh": "學易初津",
+    "zh": "学易初津"
+  },
+  "author": {
+    "canonical": "Yan Sisheng",
+    "lzh": "晏斯盛"
+  },
+  "aliases": [
+    "Xueyi chujin",
+    "Xueyichujin"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0147",
+      "upstream_version": "5219684",
+      "upstream_url": "https://github.com/kanripo/KR1a0147/tree/521968476023b63b0149cc125987b54fd999c7d7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0147",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0147/521968476023b63b0149cc125987b54fd999c7d7",
+      "size_bytes": 102744,
+      "checksum_sha256": "d15c118253c23a8dc5801679f2990fa4ae588f097b77ec74db4d3cae3e84bcdc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0147_000.txt",
+        "KR1a0147_001.txt",
+        "KR1a0147_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

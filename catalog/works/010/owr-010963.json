@@ -1,0 +1,62 @@
+{
+  "id": "owr-010963",
+  "slug": "qiu-yuan-jin-yuan-ji",
+  "title": {
+    "canonical": "Jin yuan ji",
+    "lzh": "金淵集",
+    "zh": "金渊集"
+  },
+  "author": {
+    "canonical": "Qiu Yuan",
+    "lzh": "仇遠",
+    "zh": "仇远"
+  },
+  "aliases": [
+    "Jinyuanji"
+  ],
+  "author_dates": "born 1261",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0447",
+      "upstream_version": "0d52566",
+      "upstream_url": "https://github.com/kanripo/KR4d0447/tree/0d5256656f4685e5c65bf1e819be6fe996d61166",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0447",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0447/0d5256656f4685e5c65bf1e819be6fe996d61166",
+      "size_bytes": 104070,
+      "checksum_sha256": "149d834cddad58dd83e63a62517f2dfe4c36ce66e7f3e59add61362f5fb0dd96",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0447_000.txt",
+        "KR4d0447_001.txt",
+        "KR4d0447_002.txt",
+        "KR4d0447_003.txt",
+        "KR4d0447_004.txt",
+        "KR4d0447_005.txt",
+        "KR4d0447_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

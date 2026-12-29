@@ -1,0 +1,63 @@
+{
+  "id": "owr-008877",
+  "slug": "jiang-tisheng-wu-jing-li-ce",
+  "title": {
+    "canonical": "Wu jing li ce",
+    "lzh": "五經蠡測",
+    "zh": "五经蠡测"
+  },
+  "author": {
+    "canonical": "Jiang Tisheng",
+    "lzh": "蔣悌生",
+    "zh": "蒋悌生"
+  },
+  "aliases": [
+    "Wujing lice",
+    "Wujinglice"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0015",
+      "upstream_version": "1632d32",
+      "upstream_url": "https://github.com/kanripo/KR1g0015/tree/1632d32cf0884f3e349a7be10e82058027cfef6e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0015/1632d32cf0884f3e349a7be10e82058027cfef6e",
+      "size_bytes": 264959,
+      "checksum_sha256": "f35760a1cd6e2fe031cdf3e753539fd449cd9d3b9cb828cc151c9a538b442f5d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0015_000.txt",
+        "KR1g0015_001.txt",
+        "KR1g0015_002.txt",
+        "KR1g0015_003.txt",
+        "KR1g0015_004.txt",
+        "KR1g0015_005.txt",
+        "KR1g0015_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

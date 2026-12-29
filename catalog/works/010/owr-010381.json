@@ -1,0 +1,60 @@
+{
+  "id": "owr-010381",
+  "slug": "su-e-du-yang-za-bian",
+  "title": {
+    "canonical": "Du yang za bian",
+    "lzh": "杜陽雜編",
+    "zh": "杜阳杂编"
+  },
+  "author": {
+    "canonical": "Su E",
+    "lzh": "蘇鶚",
+    "zh": "苏鹗"
+  },
+  "aliases": [
+    "Duyang zabian",
+    "Duyangzabian"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0106",
+      "upstream_version": "0404a53",
+      "upstream_url": "https://github.com/kanripo/KR3l0106/tree/0404a531afc797a60daf98f76ad7ff0fa8282652",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0106",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0106/0404a531afc797a60daf98f76ad7ff0fa8282652",
+      "size_bytes": 57268,
+      "checksum_sha256": "26fd04e404eccd8396126728ee3eea68ad0997db35a71e0d5c2b0b005226980e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0106_000.txt",
+        "KR3l0106_001.txt",
+        "KR3l0106_002.txt",
+        "KR3l0106_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

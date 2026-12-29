@@ -1,0 +1,59 @@
+{
+  "id": "owr-010903",
+  "slug": "chai-wang-qiu-tang-ji",
+  "title": {
+    "canonical": "Qiu tang ji",
+    "lzh": "秋堂集"
+  },
+  "author": {
+    "canonical": "Chai Wang",
+    "lzh": "柴望"
+  },
+  "aliases": [
+    "Qiutang ji",
+    "Qiutangji"
+  ],
+  "author_dates": "1212-1280",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0386",
+      "upstream_version": "3c18259",
+      "upstream_url": "https://github.com/kanripo/KR4d0386/tree/3c1825952c6e8b342f59419a22181606e2889412",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0386",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0386/3c1825952c6e8b342f59419a22181606e2889412",
+      "size_bytes": 33796,
+      "checksum_sha256": "f769149546eacc5e19cb2ba3c17c97555ebe9774c685ea6b255e7840729e1823",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0386_000.txt",
+        "KR4d0386_001.txt",
+        "KR4d0386_002.txt",
+        "KR4d0386_003.txt",
+        "KR4d0386_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

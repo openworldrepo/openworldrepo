@@ -1,0 +1,60 @@
+{
+  "id": "owr-008847",
+  "slug": "jiang-yong-chun-qiu-di-li-kao-shi",
+  "title": {
+    "canonical": "Chun qiu di li kao shi",
+    "lzh": "春秋地理考實",
+    "zh": "春秋地理考实"
+  },
+  "author": {
+    "canonical": "Jiang Yong",
+    "lzh": "江永"
+  },
+  "aliases": [
+    "Chunqiu dili kaoshi",
+    "Chunqiudilikaoshi"
+  ],
+  "author_dates": "1681-1762",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0118",
+      "upstream_version": "5e2cf80",
+      "upstream_url": "https://github.com/kanripo/KR1e0118/tree/5e2cf80683a308059945ce7bf767ead41e3940da",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0118",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0118/5e2cf80683a308059945ce7bf767ead41e3940da",
+      "size_bytes": 294785,
+      "checksum_sha256": "ab1fa8e5489bd05899faf1f649337ffa28d5c4b43733ddaf443d85e46ff6ceab",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0118_000.txt",
+        "KR1e0118_001.txt",
+        "KR1e0118_002.txt",
+        "KR1e0118_003.txt",
+        "KR1e0118_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

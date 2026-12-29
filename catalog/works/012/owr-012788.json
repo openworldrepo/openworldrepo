@@ -1,0 +1,63 @@
+{
+  "id": "owr-012788",
+  "slug": "li-jiong-huang-di-ba-shi-yi-nan-jing-zuan-tu-ju-jie",
+  "title": {
+    "canonical": "Huang di ba shi yi nan jing zuan tu ju jie",
+    "lzh": "黃帝八十一難經纂圖句解",
+    "zh": "黄帝八十一难经纂图句解"
+  },
+  "author": {
+    "canonical": "Li Jiong",
+    "lzh": "李駉",
+    "zh": "李𬳶"
+  },
+  "aliases": [
+    "Huangdi bashiyi nanjing zuan tuju jie",
+    "Huangdibashiyinanjingzuantujujie"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0047",
+      "upstream_version": "b4d128d",
+      "upstream_url": "https://github.com/kanripo/KR5d0047/tree/b4d128d7ff37dd2f2c19b7687b9db716dae00d14",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0047/b4d128d7ff37dd2f2c19b7687b9db716dae00d14",
+      "size_bytes": 165453,
+      "checksum_sha256": "b02e55501d9183dd205cf98d498206603f72d571cf91016dd83b74b60ba0e045",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0047_001.txt",
+        "KR5d0047_002.txt",
+        "KR5d0047_003.txt",
+        "KR5d0047_004.txt",
+        "KR5d0047_005.txt",
+        "KR5d0047_006.txt",
+        "KR5d0047_007.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

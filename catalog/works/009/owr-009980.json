@@ -1,0 +1,59 @@
+{
+  "id": "owr-009980",
+  "slug": "zou-yigui-xiao-shan-hua-pu",
+  "title": {
+    "canonical": "Xiao shan hua pu",
+    "lzh": "小山畫譜",
+    "zh": "小山画谱"
+  },
+  "author": {
+    "canonical": "Zou Yigui",
+    "lzh": "鄒一桂",
+    "zh": "邹一桂"
+  },
+  "aliases": [
+    "Xiaoshan huapu",
+    "Xiaoshanhuapu"
+  ],
+  "author_dates": "1686-1772",
+  "author_century": 18,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0071",
+      "upstream_version": "063c94c",
+      "upstream_url": "https://github.com/kanripo/KR3h0071/tree/063c94c41d2bc2a727a4fc0d209938b694f11da8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0071",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0071/063c94c41d2bc2a727a4fc0d209938b694f11da8",
+      "size_bytes": 65025,
+      "checksum_sha256": "0af44e839f7bca27a6249250735f432789310a262906004c4f87b00e4e853486",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0071_000.txt",
+        "KR3h0071_001.txt",
+        "KR3h0071_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

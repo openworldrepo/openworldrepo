@@ -1,0 +1,72 @@
+{
+  "id": "owr-008457",
+  "slug": "pan-shizao-du-yi-shu",
+  "title": {
+    "canonical": "Du yi shu",
+    "lzh": "讀易述",
+    "zh": "读易述"
+  },
+  "author": {
+    "canonical": "Pan Shizao",
+    "lzh": "潘士藻"
+  },
+  "aliases": [
+    "Duyishu"
+  ],
+  "author_dates": "1537-1600",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0103",
+      "upstream_version": "427163c",
+      "upstream_url": "https://github.com/kanripo/KR1a0103/tree/427163cdf641244d8f3ddeca866765925e93e396",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0103",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0103/427163cdf641244d8f3ddeca866765925e93e396",
+      "size_bytes": 1108195,
+      "checksum_sha256": "9bbe424ed48cc27bf631c71b5e872c518ccdff8079f08cf9a3e7cc82ec2b20e9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0103_000.txt",
+        "KR1a0103_001.txt",
+        "KR1a0103_002.txt",
+        "KR1a0103_003.txt",
+        "KR1a0103_004.txt",
+        "KR1a0103_005.txt",
+        "KR1a0103_006.txt",
+        "KR1a0103_007.txt",
+        "KR1a0103_008.txt",
+        "KR1a0103_009.txt",
+        "KR1a0103_010.txt",
+        "KR1a0103_011.txt",
+        "KR1a0103_012.txt",
+        "KR1a0103_013.txt",
+        "KR1a0103_014.txt",
+        "KR1a0103_015.txt",
+        "KR1a0103_016.txt",
+        "KR1a0103_017.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

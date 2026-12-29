@@ -1,0 +1,59 @@
+{
+  "id": "owr-012436",
+  "slug": "chen-xianggu-dao-de-zhen-jing-jie",
+  "title": {
+    "canonical": "Dao de zhen jing jie",
+    "lzh": "道德真經解",
+    "zh": "道德真经解"
+  },
+  "author": {
+    "canonical": "Chen Xianggu",
+    "lzh": "陳象古",
+    "zh": "陈象古"
+  },
+  "aliases": [
+    "Daode zhenjing jie",
+    "Daodezhenjingjie"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0066",
+      "upstream_version": "cfef281",
+      "upstream_url": "https://github.com/kanripo/KR5c0066/tree/cfef2818c24f24ee4aff8f0f04e2bc7f3dfa6835",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0066",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0066/cfef2818c24f24ee4aff8f0f04e2bc7f3dfa6835",
+      "size_bytes": 60235,
+      "checksum_sha256": "4500f5e3b6f10e9038a6e4d9ae1780cd94062bd54f09a8a4a461406e51226324",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0066_000.txt",
+        "KR5c0066_001.txt",
+        "KR5c0066_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

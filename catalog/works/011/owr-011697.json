@@ -1,0 +1,58 @@
+{
+  "id": "owr-011697",
+  "slug": "shi-dazu-mei-xi-ci",
+  "title": {
+    "canonical": "Mei xi ci",
+    "lzh": "梅溪詞",
+    "zh": "梅溪词"
+  },
+  "author": {
+    "canonical": "Shi Dazu",
+    "lzh": "史達祖",
+    "zh": "史达祖"
+  },
+  "aliases": [
+    "Meixici"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0055",
+      "upstream_version": "094002d",
+      "upstream_url": "https://github.com/kanripo/KR4j0055/tree/094002d746e9c73025cbc39e60c5ede9603ea08b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0055/094002d746e9c73025cbc39e60c5ede9603ea08b",
+      "size_bytes": 39674,
+      "checksum_sha256": "0572700b571c9b338f0e53514dba71db6a60b6ab808db62d7f7a87ef0809aa61",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0055_000.txt",
+        "KR4j0055_001.txt",
+        "KR4j0055_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-009004",
+  "slug": "xingjun-long-kan-shou-jian",
+  "title": {
+    "canonical": "Long kan shou jian",
+    "lzh": "龍龕手鑑",
+    "zh": "龙龛手鉴"
+  },
+  "author": {
+    "canonical": "Xingjun",
+    "lzh": "釋行均",
+    "zh": "释行均"
+  },
+  "aliases": [
+    "Longkan shoujian",
+    "Longkanshoujian"
+  ],
+  "author_dates": "10th century",
+  "author_century": 10,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0036",
+      "upstream_version": "fdfcba6",
+      "upstream_url": "https://github.com/kanripo/KR1j0036/tree/fdfcba6e6bdf38f2d05c84be89dc6876d43262e1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0036/fdfcba6e6bdf38f2d05c84be89dc6876d43262e1",
+      "size_bytes": 478036,
+      "checksum_sha256": "0cb97353f90c0e27b25c6d2a7f4c7f1a7b1011d96f540e254a812c83a4f8f1fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0036_000.txt",
+        "KR1j0036_001.txt",
+        "KR1j0036_002.txt",
+        "KR1j0036_003.txt",
+        "KR1j0036_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

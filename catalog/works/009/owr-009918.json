@@ -1,0 +1,67 @@
+{
+  "id": "owr-009918",
+  "slug": "zhang-yanyuan-fa-shu-yao-lu",
+  "title": {
+    "canonical": "Fa shu yao lu",
+    "lzh": "法書要錄",
+    "zh": "法书要录"
+  },
+  "author": {
+    "canonical": "Zhang Yanyuan",
+    "lzh": "張彥遠",
+    "zh": "张彦远"
+  },
+  "aliases": [
+    "Fashu yaolu",
+    "Fashuyaolu"
+  ],
+  "author_dates": "9th century",
+  "author_century": 9,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0008",
+      "upstream_version": "dc1a766",
+      "upstream_url": "https://github.com/kanripo/KR3h0008/tree/dc1a7668606d57f92c07059b77385c67a8795803",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0008/dc1a7668606d57f92c07059b77385c67a8795803",
+      "size_bytes": 357202,
+      "checksum_sha256": "92462bc5ed24afe4cbb1046359c6a45e6ecc4d0eabcde15e713f5e595587c3db",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0008_000.txt",
+        "KR3h0008_001.txt",
+        "KR3h0008_002.txt",
+        "KR3h0008_003.txt",
+        "KR3h0008_004.txt",
+        "KR3h0008_005.txt",
+        "KR3h0008_006.txt",
+        "KR3h0008_007.txt",
+        "KR3h0008_008.txt",
+        "KR3h0008_009.txt",
+        "KR3h0008_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

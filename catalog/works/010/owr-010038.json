@@ -1,0 +1,84 @@
+{
+  "id": "owr-010038",
+  "slug": "yu-xiong-yu-zi",
+  "title": {
+    "canonical": "Yu zi",
+    "lzh": "鬻子"
+  },
+  "author": {
+    "canonical": "Yu Xiong",
+    "lzh": "鬻熊"
+  },
+  "aliases": [
+    "Yuzi"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0001",
+      "upstream_version": "f09dedf",
+      "upstream_url": "https://github.com/kanripo/KR3j0001/tree/f09dedfff80bb1c0f5cb1b6f7c05889fa2833eba",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0001/f09dedfff80bb1c0f5cb1b6f7c05889fa2833eba",
+      "size_bytes": 26691,
+      "checksum_sha256": "142e92af8c175144100c09f9458970da16cb096f277a80dff8d84d7b03c06fc4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0001_000.txt",
+        "KR3j0001_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5f0005",
+      "upstream_version": "8f81552",
+      "upstream_url": "https://github.com/kanripo/KR5f0005/tree/8f8155245a5c7bbff780971371d4c383150f4fa3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5f/KR5f0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5f0005/8f8155245a5c7bbff780971371d4c383150f4fa3",
+      "size_bytes": 24598,
+      "checksum_sha256": "b139d349463ac9ecb6ad3a6c496eb288c587dbbc23246d100f35e0428b24c014",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5f0005_000.txt",
+        "KR5f0005_001.txt",
+        "KR5f0005_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

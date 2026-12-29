@@ -1,0 +1,59 @@
+{
+  "id": "owr-009404",
+  "slug": "zhang-dunyi-liu-chao-shi-ji-bian-lei",
+  "title": {
+    "canonical": "Liu chao shi ji bian lei",
+    "lzh": "六朝事迹編類",
+    "zh": "六朝事迹编类"
+  },
+  "author": {
+    "canonical": "Zhang Dunyi",
+    "lzh": "張敦頤",
+    "zh": "张敦颐"
+  },
+  "aliases": [
+    "Liuchao shiji bianlei",
+    "Liuchaoshijibianlei"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0112",
+      "upstream_version": "fd15aa1",
+      "upstream_url": "https://github.com/kanripo/KR2k0112/tree/fd15aa1189a3b261b762eec414898fcfaa96a533",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0112",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0112/fd15aa1189a3b261b762eec414898fcfaa96a533",
+      "size_bytes": 135272,
+      "checksum_sha256": "67eea939a09848d1e3ab146275570ae355d4547c83ce1424d1f18341c001ad52",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0112_000.txt",
+        "KR2k0112_001.txt",
+        "KR2k0112_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

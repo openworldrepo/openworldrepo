@@ -1,0 +1,63 @@
+{
+  "id": "owr-008690",
+  "slug": "shen-tong-yi-li-xiao-shu",
+  "title": {
+    "canonical": "Yi li xiao shu",
+    "lzh": "儀禮小疏",
+    "zh": "仪礼小疏"
+  },
+  "author": {
+    "canonical": "Shen Tong",
+    "lzh": "沈彤"
+  },
+  "aliases": [
+    "Yili xiaoshu",
+    "Yilixiaoshu"
+  ],
+  "author_dates": "1688-1752",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0048",
+      "upstream_version": "f064cdd",
+      "upstream_url": "https://github.com/kanripo/KR1d0048/tree/f064cdd340d1e4a34bc78997a3d414537fd93264",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0048/f064cdd340d1e4a34bc78997a3d414537fd93264",
+      "size_bytes": 177547,
+      "checksum_sha256": "e7d75bf6d4455df2cef581db2fd42a06f2a65a810f9ac2a163a8196951de643c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0048_000.txt",
+        "KR1d0048_001.txt",
+        "KR1d0048_002.txt",
+        "KR1d0048_003.txt",
+        "KR1d0048_004.txt",
+        "KR1d0048_005.txt",
+        "KR1d0048_006.txt",
+        "KR1d0048_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

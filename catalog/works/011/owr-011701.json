@@ -1,0 +1,60 @@
+{
+  "id": "owr-011701",
+  "slug": "bai-pu-tian-lai-ji",
+  "title": {
+    "canonical": "Tian lai ji",
+    "lzh": "天籟集",
+    "zh": "天籁集"
+  },
+  "author": {
+    "canonical": "Bai Pu",
+    "lzh": "白樸",
+    "zh": "白朴"
+  },
+  "aliases": [
+    "Tianlai ji",
+    "Tianlaiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0059",
+      "upstream_version": "bf1d560",
+      "upstream_url": "https://github.com/kanripo/KR4j0059/tree/bf1d560dd82fb26fa813cecfcae2da8d3925457a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0059/bf1d560dd82fb26fa813cecfcae2da8d3925457a",
+      "size_bytes": 49235,
+      "checksum_sha256": "31d779ab1adf21fecb52f3a33463f7e57d12a0d6ad081bf3bbf46dd9016c0f11",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0059_000.txt",
+        "KR4j0059_001.txt",
+        "KR4j0059_002.txt",
+        "KR4j0059_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

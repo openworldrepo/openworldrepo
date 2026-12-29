@@ -1,0 +1,61 @@
+{
+  "id": "owr-009304",
+  "slug": "zhu-zhangwen-wu-jun-tu-jing-xu-ji",
+  "title": {
+    "canonical": "Wu jun tu jing xu ji",
+    "lzh": "吳郡圖經續記",
+    "zh": "吴郡图经续记"
+  },
+  "author": {
+    "canonical": "Zhu Zhangwen",
+    "lzh": "朱長文",
+    "zh": "朱长文"
+  },
+  "aliases": [
+    "Wujun tujingxu ji",
+    "Wujuntujingxuji"
+  ],
+  "author_dates": "1041-1100",
+  "author_century": 11,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0010",
+      "upstream_version": "9699035",
+      "upstream_url": "https://github.com/kanripo/KR2k0010/tree/9699035324675e3f40b72fcb96a7b48c3497edf8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0010/9699035324675e3f40b72fcb96a7b48c3497edf8",
+      "size_bytes": 102358,
+      "checksum_sha256": "529104a7e9b508de1f46993bc66764c05d45aa65f29acaedd987d04a2a1c5e2b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0010_000.txt",
+        "KR2k0010_001.txt",
+        "KR2k0010_002.txt",
+        "KR2k0010_003.txt",
+        "KR2k0010_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

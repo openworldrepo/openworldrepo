@@ -1,0 +1,67 @@
+{
+  "id": "owr-009077",
+  "slug": "liu-shu-zi-zhi-tong-jian-wai-ji",
+  "title": {
+    "canonical": "Zi zhi tong jian wai ji",
+    "lzh": "資治通鑑外紀",
+    "zh": "资治通鉴外纪"
+  },
+  "author": {
+    "canonical": "Liu Shu",
+    "lzh": "劉恕",
+    "zh": "刘恕"
+  },
+  "aliases": [
+    "Zizhitongjian waiji",
+    "Zizhitongjianwaiji"
+  ],
+  "author_dates": "1032-1078",
+  "author_century": 11,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0015",
+      "upstream_version": "8635345",
+      "upstream_url": "https://github.com/kanripo/KR2b0015/tree/863534563f411ebb21fee7aff70eb0b2f43c9f17",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2b/KR2b0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0015/863534563f411ebb21fee7aff70eb0b2f43c9f17",
+      "size_bytes": 390590,
+      "checksum_sha256": "b01db988799bc67092633031f24b800ed1a8269fc16814fff3f19019d2ddf326",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0015_000.txt",
+        "KR2b0015_001.txt",
+        "KR2b0015_002.txt",
+        "KR2b0015_003.txt",
+        "KR2b0015_004.txt",
+        "KR2b0015_005.txt",
+        "KR2b0015_006.txt",
+        "KR2b0015_007.txt",
+        "KR2b0015_008.txt",
+        "KR2b0015_009.txt",
+        "KR2b0015_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

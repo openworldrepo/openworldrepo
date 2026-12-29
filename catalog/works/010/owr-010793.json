@@ -1,0 +1,59 @@
+{
+  "id": "owr-010793",
+  "slug": "liu-yingshi-yi-an-ju-shi-ji",
+  "title": {
+    "canonical": "Yi an ju shi ji",
+    "lzh": "頤菴居士集",
+    "zh": "颐庵居士集"
+  },
+  "author": {
+    "canonical": "Liu Yingshi",
+    "lzh": "劉應時",
+    "zh": "刘应时"
+  },
+  "aliases": [
+    "Yi'an jushi ji",
+    "Yi'anjushiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0272",
+      "upstream_version": "e1185ca",
+      "upstream_url": "https://github.com/kanripo/KR4d0272/tree/e1185caab1394b961044f0d79e0518c941ce219c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0272",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0272/e1185caab1394b961044f0d79e0518c941ce219c",
+      "size_bytes": 22224,
+      "checksum_sha256": "2e13dd96ae3f6ec5d50f6dab54fc02d3e9b80cc5d47f0e99b339d4c010d22f12",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0272_000.txt",
+        "KR4d0272_001.txt",
+        "KR4d0272_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

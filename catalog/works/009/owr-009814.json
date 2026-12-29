@@ -1,0 +1,58 @@
+{
+  "id": "owr-009814",
+  "slug": "xu-dachun-shang-han-lei-fang",
+  "title": {
+    "canonical": "Shang han lei fang",
+    "lzh": "傷寒類方",
+    "zh": "伤寒类方"
+  },
+  "author": {
+    "canonical": "Xu Dachun",
+    "lzh": "徐大椿"
+  },
+  "aliases": [
+    "Shanghan leifang",
+    "Shanghanleifang"
+  ],
+  "author_dates": "1693-1771",
+  "author_century": 18,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0099",
+      "upstream_version": "fcee8f1",
+      "upstream_url": "https://github.com/kanripo/KR3e0099/tree/fcee8f1ad8c2799af58f1942e1a2d8b7d489f078",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0099",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0099/fcee8f1ad8c2799af58f1942e1a2d8b7d489f078",
+      "size_bytes": 125820,
+      "checksum_sha256": "4cc63c2f85fea6093e7c9cb9f15f29658d0b6e52b8cd1832601c1eafc60126d6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0099_000.txt",
+        "KR3e0099_001.txt",
+        "KR3e0099_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

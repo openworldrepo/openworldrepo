@@ -1,0 +1,66 @@
+{
+  "id": "owr-008492",
+  "slug": "hu-wei-yi-tu-ming-bian",
+  "title": {
+    "canonical": "Yi tu ming bian",
+    "lzh": "易圖明辨",
+    "zh": "易图明辨"
+  },
+  "author": {
+    "canonical": "Hu Wei",
+    "lzh": "胡渭"
+  },
+  "aliases": [
+    "Yitu mingbian",
+    "Yitumingbian"
+  ],
+  "author_dates": "1633-1714",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0138",
+      "upstream_version": "3ffcd8c",
+      "upstream_url": "https://github.com/kanripo/KR1a0138/tree/3ffcd8cc40e4dea8c370d0193d29d45a97dc735a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0138",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0138/3ffcd8cc40e4dea8c370d0193d29d45a97dc735a",
+      "size_bytes": 358928,
+      "checksum_sha256": "e34261c3cb9f14324592520898923a21b39e2ec433bc67a81dfe1102c4252afc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0138_000.txt",
+        "KR1a0138_001.txt",
+        "KR1a0138_002.txt",
+        "KR1a0138_003.txt",
+        "KR1a0138_004.txt",
+        "KR1a0138_005.txt",
+        "KR1a0138_006.txt",
+        "KR1a0138_007.txt",
+        "KR1a0138_008.txt",
+        "KR1a0138_009.txt",
+        "KR1a0138_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

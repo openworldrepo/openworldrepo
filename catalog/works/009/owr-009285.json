@@ -1,0 +1,59 @@
+{
+  "id": "owr-009285",
+  "slug": "zhang-tangying-shu-tao-wu",
+  "title": {
+    "canonical": "Shu tao wu",
+    "lzh": "蜀檮杌",
+    "zh": "蜀梼杌"
+  },
+  "author": {
+    "canonical": "Zhang Tangying",
+    "lzh": "張唐英",
+    "zh": "张唐英"
+  },
+  "aliases": [
+    "Shutaowu"
+  ],
+  "author_dates": "1029-1071",
+  "author_century": 11,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0016",
+      "upstream_version": "0540eb1",
+      "upstream_url": "https://github.com/kanripo/KR2i0016/tree/0540eb1cc61590cbc4e03d287e10650d2c3afc32",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0016/0540eb1cc61590cbc4e03d287e10650d2c3afc32",
+      "size_bytes": 50618,
+      "checksum_sha256": "1fe0fd0e3c9b2838e7d774c6db53dda4afbcc6230361179939abbcb64b43c9d8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0016_000.txt",
+        "KR2i0016_001.txt",
+        "KR2i0016_002.txt",
+        "KR2i0016_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

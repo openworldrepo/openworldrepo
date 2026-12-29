@@ -1,0 +1,58 @@
+{
+  "id": "owr-009042",
+  "slug": "gu-yanwu-yi-yin",
+  "title": {
+    "canonical": "Yi yin",
+    "lzh": "易音"
+  },
+  "author": {
+    "canonical": "Gu Yanwu",
+    "lzh": "顧炎武",
+    "zh": "顾炎武"
+  },
+  "aliases": [
+    "Yiyin"
+  ],
+  "author_dates": "1613-1682",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0080",
+      "upstream_version": "e9dbe14",
+      "upstream_url": "https://github.com/kanripo/KR1j0080/tree/e9dbe14812c540bfb0ee1895224a6bd326bfdcb9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0080",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0080/e9dbe14812c540bfb0ee1895224a6bd326bfdcb9",
+      "size_bytes": 52351,
+      "checksum_sha256": "688b510ef0e4a13f8b30697cd6b45240e44901cc0818e089ea2db84d7a00cd04",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0080_000.txt",
+        "KR1j0080_001.txt",
+        "KR1j0080_002.txt",
+        "KR1j0080_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

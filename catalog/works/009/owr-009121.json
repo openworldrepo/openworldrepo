@@ -1,0 +1,57 @@
+{
+  "id": "owr-009121",
+  "slug": "feng-su-dian-kao",
+  "title": {
+    "canonical": "Dian kao",
+    "lzh": "滇考"
+  },
+  "author": {
+    "canonical": "Feng Su",
+    "lzh": "馮甦",
+    "zh": "冯苏"
+  },
+  "aliases": [
+    "Diankao"
+  ],
+  "author_dates": "1628-1692",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2c0019",
+      "upstream_version": "e107311",
+      "upstream_url": "https://github.com/kanripo/KR2c0019/tree/e1073111666206034e47a9a5c9dc0276059df1e2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2c/KR2c0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2c0019/e1073111666206034e47a9a5c9dc0276059df1e2",
+      "size_bytes": 248252,
+      "checksum_sha256": "433ce8de03122da5bb3d54392a17f06a92f4c83e2aafd7aaccee764f04d99e6c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2c0019_000.txt",
+        "KR2c0019_001.txt",
+        "KR2c0019_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

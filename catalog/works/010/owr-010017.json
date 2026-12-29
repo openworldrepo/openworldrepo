@@ -1,0 +1,58 @@
+{
+  "id": "owr-010017",
+  "slug": "wang-guan-yang-zhou-shao-yao-pu",
+  "title": {
+    "canonical": "Yang zhou shao yao pu",
+    "lzh": "揚州芍藥譜",
+    "zh": "扬州芍药谱"
+  },
+  "author": {
+    "canonical": "Wang Guan (王觀)",
+    "lzh": "王觀",
+    "zh": "王观"
+  },
+  "aliases": [
+    "Yangzhou shaoyao pu",
+    "Yangzhoushaoyaopu"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0030",
+      "upstream_version": "1f0e395",
+      "upstream_url": "https://github.com/kanripo/KR3i0030/tree/1f0e395d042ddf74440d51ae046ba933e52a2e07",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0030/1f0e395d042ddf74440d51ae046ba933e52a2e07",
+      "size_bytes": 8742,
+      "checksum_sha256": "62e61c76c22728e8880fbabbf0272a39abe1e41a673cdd37d53e4cc815bd529b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0030_000.txt",
+        "KR3i0030_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

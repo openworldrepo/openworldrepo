@@ -1,0 +1,63 @@
+{
+  "id": "owr-011059",
+  "slug": "zhang-yu-gou-qu-wai-shi-ji",
+  "title": {
+    "canonical": "Gou qu wai shi ji",
+    "lzh": "句曲外史集"
+  },
+  "author": {
+    "canonical": "Zhang Yu (張雨)",
+    "lzh": "張雨",
+    "zh": "张雨"
+  },
+  "aliases": [
+    "Gouqu waishi ji",
+    "Gouquwaishiji"
+  ],
+  "author_dates": "1277-1348",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0544",
+      "upstream_version": "7ab276a",
+      "upstream_url": "https://github.com/kanripo/KR4d0544/tree/7ab276ab4c825466ec6950f8d16e0e4cb60ce0e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0544",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0544/7ab276ab4c825466ec6950f8d16e0e4cb60ce0e0",
+      "size_bytes": 118862,
+      "checksum_sha256": "720804ccaed916bac3c5b764a7d73511f5eafe0783aadc69c3133d1216d285f8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0544_000.txt",
+        "KR4d0544_001.txt",
+        "KR4d0544_002.txt",
+        "KR4d0544_003.txt",
+        "KR4d0544_004.txt",
+        "KR4d0544_005.txt",
+        "KR4d0544_006.txt",
+        "KR4d0544_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

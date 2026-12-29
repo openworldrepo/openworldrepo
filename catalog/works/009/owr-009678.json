@@ -1,0 +1,59 @@
+{
+  "id": "owr-009678",
+  "slug": "shi-zu-yu-ding-zi-zheng-yao-lan",
+  "title": {
+    "canonical": "Yu ding zi zheng yao lan",
+    "lzh": "御定資政要覽",
+    "zh": "御定资政要览"
+  },
+  "author": {
+    "canonical": "Shi Zu",
+    "lzh": "世祖"
+  },
+  "aliases": [
+    "Yuding zizheng yaolan",
+    "Yudingzizhengyaolan"
+  ],
+  "author_dates": "1638-1661",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0101",
+      "upstream_version": "db2b543",
+      "upstream_url": "https://github.com/kanripo/KR3a0101/tree/db2b5433b02ba6a4d73a87b79af5e6ed537696de",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0101",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0101/db2b5433b02ba6a4d73a87b79af5e6ed537696de",
+      "size_bytes": 141637,
+      "checksum_sha256": "58f01bcdce127ce53df31ace5afdeb3605b87899b900f3d4ad3eec88ce253eb3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0101_000.txt",
+        "KR3a0101_001.txt",
+        "KR3a0101_002.txt",
+        "KR3a0101_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "owr-008984",
+  "slug": "huang-sheng-zi-gu",
+  "title": {
+    "canonical": "Zi gu",
+    "lzh": "字詁",
+    "zh": "字诂"
+  },
+  "author": {
+    "canonical": "Huang Sheng (黃生)",
+    "lzh": "黃生",
+    "zh": "黄生"
+  },
+  "aliases": [
+    "Zigu"
+  ],
+  "author_dates": "born 1622",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0014",
+      "upstream_version": "8b965f8",
+      "upstream_url": "https://github.com/kanripo/KR1j0014/blob/8b965f8535f18fa6bab42e0757b047b85b854244/KR1j0014_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0014/KR1j0014_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0014/8b965f8535f18fa6bab42e0757b047b85b854244/KR1j0014_000.txt",
+      "size_bytes": 71223,
+      "checksum_sha256": "1bc6d5c4d91947a9519d2282d6746cd4276cbf20377135ea6734280241fa91a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

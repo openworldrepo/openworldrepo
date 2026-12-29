@@ -1,0 +1,65 @@
+{
+  "id": "owr-012822",
+  "slug": "li-sicong-dong-yuan-ji",
+  "title": {
+    "canonical": "Dong yuan ji",
+    "lzh": "洞淵集",
+    "zh": "洞渊集"
+  },
+  "author": {
+    "canonical": "Li Sicong",
+    "lzh": "李思聰",
+    "zh": "李思聪"
+  },
+  "aliases": [
+    "Dongyuanji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0086",
+      "upstream_version": "4210797",
+      "upstream_url": "https://github.com/kanripo/KR5d0086/tree/4210797cdd3010de0bd0c55457d6875baf5902f5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0086",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0086/4210797cdd3010de0bd0c55457d6875baf5902f5",
+      "size_bytes": 55432,
+      "checksum_sha256": "36034f4c46c83a66afbdd1874afdff12ba95be0b17563258fce57115790fbaa0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0086_000.txt",
+        "KR5d0086_001.txt",
+        "KR5d0086_002.txt",
+        "KR5d0086_003.txt",
+        "KR5d0086_004.txt",
+        "KR5d0086_005.txt",
+        "KR5d0086_006.txt",
+        "KR5d0086_007.txt",
+        "KR5d0086_008.txt",
+        "KR5d0086_009.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

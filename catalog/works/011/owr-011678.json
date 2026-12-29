@@ -1,0 +1,58 @@
+{
+  "id": "owr-011678",
+  "slug": "wang-qianqiu-shen-zhai-ci",
+  "title": {
+    "canonical": "Shen zhai ci",
+    "lzh": "審齋詞",
+    "zh": "审斋词"
+  },
+  "author": {
+    "canonical": "Wang Qianqiu",
+    "lzh": "王千秋"
+  },
+  "aliases": [
+    "Shenzhai ci",
+    "Shenzhaici"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0035",
+      "upstream_version": "d635473",
+      "upstream_url": "https://github.com/kanripo/KR4j0035/tree/d6354732798487c30970cc2cc3761fe573556d0e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0035/d6354732798487c30970cc2cc3761fe573556d0e",
+      "size_bytes": 19360,
+      "checksum_sha256": "9a288694b0fdb03ce41286e5b740d54c4622b77ea6404c61e8f0c6532ed335b3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0035_000.txt",
+        "KR4j0035_001.txt",
+        "KR4j0035_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

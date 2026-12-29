@@ -1,0 +1,57 @@
+{
+  "id": "owr-009632",
+  "slug": "wang-zhuo-zi-si-zi-quan-shu",
+  "title": {
+    "canonical": "Zi si zi quan shu",
+    "lzh": "子思子全書",
+    "zh": "子思子全书"
+  },
+  "author": {
+    "canonical": "Wang Zhuo (王晫)",
+    "lzh": "王晫"
+  },
+  "aliases": [
+    "Zisizi quanshu",
+    "Zisiziquanshu"
+  ],
+  "author_dates": "1162-1237",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0054",
+      "upstream_version": "618748f",
+      "upstream_url": "https://github.com/kanripo/KR3a0054/tree/618748fcceab07f6c74dc4e9c7a2ed7dcbad4d2e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0054/618748fcceab07f6c74dc4e9c7a2ed7dcbad4d2e",
+      "size_bytes": 41863,
+      "checksum_sha256": "7804effc0596f9eb239b1635a40fe010f98c6a31f13df1e3791144d52ca7ab7f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0054_000.txt",
+        "KR3a0054_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

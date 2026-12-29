@@ -1,0 +1,60 @@
+{
+  "id": "owr-008825",
+  "slug": "gu-yanwu-zuo-zhuan-du-jie-bu-zheng",
+  "title": {
+    "canonical": "Zuo zhuan du jie bu zheng",
+    "lzh": "左傳杜解補正",
+    "zh": "左传杜解补正"
+  },
+  "author": {
+    "canonical": "Gu Yanwu",
+    "lzh": "顧炎武",
+    "zh": "顾炎武"
+  },
+  "aliases": [
+    "Zuozhuan dujie buzheng",
+    "Zuozhuandujiebuzheng"
+  ],
+  "author_dates": "1613-1682",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0096",
+      "upstream_version": "1e8ddde",
+      "upstream_url": "https://github.com/kanripo/KR1e0096/tree/1e8ddde647fbf58ad14f88ce5f010fbf4444d12b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0096",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0096/1e8ddde647fbf58ad14f88ce5f010fbf4444d12b",
+      "size_bytes": 95003,
+      "checksum_sha256": "c674f98b9574d6e25e6e287ee02fdab3aa5cdf8ad205265d84f4fc4f98706505",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0096_000.txt",
+        "KR1e0096_001.txt",
+        "KR1e0096_002.txt",
+        "KR1e0096_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

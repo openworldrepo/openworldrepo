@@ -1,0 +1,59 @@
+{
+  "id": "owr-011857",
+  "slug": "yuan-shuzhen-huang-di-yin-fu-jing-ji-jie",
+  "title": {
+    "canonical": "Huang di yin fu jing ji jie",
+    "lzh": "黃帝陰符經集解",
+    "zh": "黄帝阴符经集解"
+  },
+  "author": {
+    "canonical": "Yuan Shuzhen",
+    "lzh": "袁淑真"
+  },
+  "aliases": [
+    "Huangdi yinfu jing jijie",
+    "Huangdiyinfujingjijie"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0128",
+      "upstream_version": "6673653",
+      "upstream_url": "https://github.com/kanripo/KR5a0128/tree/6673653381922603f0629032259b5e08a030829a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0128",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0128/6673653381922603f0629032259b5e08a030829a",
+      "size_bytes": 29887,
+      "checksum_sha256": "a89e14c4a59b0bf802ff469f332f0ba3e0d76d2c551c52e026e425cac3ffbab1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0128_000.txt",
+        "KR5a0128_001.txt",
+        "KR5a0128_002.txt",
+        "KR5a0128_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

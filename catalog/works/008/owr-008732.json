@@ -1,0 +1,61 @@
+{
+  "id": "owr-008732",
+  "slug": "li-guangdi-zhu-zi-li-zuan",
+  "title": {
+    "canonical": "Zhu zi li zuan",
+    "lzh": "朱子禮纂",
+    "zh": "朱子礼纂"
+  },
+  "author": {
+    "canonical": "Li Guangdi",
+    "lzh": "李光地"
+  },
+  "aliases": [
+    "Zhuzi lizuan",
+    "Zhuzilizuan"
+  ],
+  "author_dates": "1642-1718",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0091",
+      "upstream_version": "db8beea",
+      "upstream_url": "https://github.com/kanripo/KR1d0091/tree/db8beea4ff97783a3ff56f53e9a0a4dd0335e20f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0091",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0091/db8beea4ff97783a3ff56f53e9a0a4dd0335e20f",
+      "size_bytes": 170630,
+      "checksum_sha256": "f08813ccf9bb78c77221253dd5abec528bcadf9c92b2dc54fd72dd81ea5ee613",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0091_000.txt",
+        "KR1d0091_001.txt",
+        "KR1d0091_002.txt",
+        "KR1d0091_003.txt",
+        "KR1d0091_004.txt",
+        "KR1d0091_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

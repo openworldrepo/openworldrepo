@@ -1,0 +1,65 @@
+{
+  "id": "owr-008507",
+  "slug": "ren-qiyun-zhou-yi-xi-xin",
+  "title": {
+    "canonical": "Zhou yi xi xin",
+    "lzh": "周易洗心"
+  },
+  "author": {
+    "canonical": "Ren Qiyun",
+    "lzh": "任啟運",
+    "zh": "任启运"
+  },
+  "aliases": [
+    "Zhouyi xixin",
+    "Zhouyixixin"
+  ],
+  "author_dates": "1670-1744",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0153",
+      "upstream_version": "ba29039",
+      "upstream_url": "https://github.com/kanripo/KR1a0153/tree/ba29039dc56c58f896696114932d723dbf552c30",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0153",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0153/ba29039dc56c58f896696114932d723dbf552c30",
+      "size_bytes": 594602,
+      "checksum_sha256": "640ff48d709cd43e96fbede3b9822bad2ed858a873bffb2608df532e33c12b67",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0153_000.txt",
+        "KR1a0153_001.txt",
+        "KR1a0153_002.txt",
+        "KR1a0153_003.txt",
+        "KR1a0153_004.txt",
+        "KR1a0153_005.txt",
+        "KR1a0153_006.txt",
+        "KR1a0153_007.txt",
+        "KR1a0153_008.txt",
+        "KR1a0153_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

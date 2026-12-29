@@ -1,0 +1,63 @@
+{
+  "id": "owr-010312",
+  "slug": "fan-zhen-dong-zhai-ji-shi",
+  "title": {
+    "canonical": "Dong zhai ji shi",
+    "lzh": "東齋記事",
+    "zh": "东斋记事"
+  },
+  "author": {
+    "canonical": "Fan Zhen",
+    "lzh": "范鎭",
+    "zh": "范镇"
+  },
+  "aliases": [
+    "Dongzhai jishi",
+    "Dongzhaijishi"
+  ],
+  "author_dates": "1007-1087",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0034",
+      "upstream_version": "d5828ef",
+      "upstream_url": "https://github.com/kanripo/KR3l0034/tree/d5828ef5910d6db161d556d52916d8a8247917d6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0034/d5828ef5910d6db161d556d52916d8a8247917d6",
+      "size_bytes": 57609,
+      "checksum_sha256": "9634456edd4d86ccb4de46cc5f750b7f45e742b783eea9b087a4eb8a28a53be6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0034_000.txt",
+        "KR3l0034_001.txt",
+        "KR3l0034_002.txt",
+        "KR3l0034_003.txt",
+        "KR3l0034_004.txt",
+        "KR3l0034_005.txt",
+        "KR3l0034_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

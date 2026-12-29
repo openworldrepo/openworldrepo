@@ -1,0 +1,62 @@
+{
+  "id": "owr-008506",
+  "slug": "pan-siju-zhou-yi-qian-shi",
+  "title": {
+    "canonical": "Zhou yi qian shi",
+    "lzh": "周易淺釋",
+    "zh": "周易浅释"
+  },
+  "author": {
+    "canonical": "Pan Siju",
+    "lzh": "潘思榘",
+    "zh": "潘思矩"
+  },
+  "aliases": [
+    "Zhouyi qianshi",
+    "Zhouyiqianshi"
+  ],
+  "author_dates": "1695-1752",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0152",
+      "upstream_version": "b2cb32a",
+      "upstream_url": "https://github.com/kanripo/KR1a0152/tree/b2cb32a696d7bda217dea6a0b75a82ce20223899",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0152",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0152/b2cb32a696d7bda217dea6a0b75a82ce20223899",
+      "size_bytes": 342496,
+      "checksum_sha256": "38351ae09d89ad63ee4943f7812739e2f5a81e105708e8a71cc342468a07137f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0152_000.txt",
+        "KR1a0152_001.txt",
+        "KR1a0152_002.txt",
+        "KR1a0152_003.txt",
+        "KR1a0152_004.txt",
+        "KR1a0152_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

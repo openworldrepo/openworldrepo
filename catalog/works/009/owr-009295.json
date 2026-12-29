@@ -1,0 +1,61 @@
+{
+  "id": "owr-009295",
+  "slug": "anonymous-san-fu-huang-tu",
+  "title": {
+    "canonical": "San fu huang tu",
+    "lzh": "三輔黃圖",
+    "zh": "三辅黄图"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Sanfu huangtu",
+    "Sanfuhuangtu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0001",
+      "upstream_version": "676c16c",
+      "upstream_url": "https://github.com/kanripo/KR2k0001/tree/676c16cafa6f859ca28470b6303d6605b613d191",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0001/676c16cafa6f859ca28470b6303d6605b613d191",
+      "size_bytes": 72001,
+      "checksum_sha256": "61cad764c04b62539aa6f68835469c52d1607f128207946d68f8c9d804105a3c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0001_000.txt",
+        "KR2k0001_001.txt",
+        "KR2k0001_002.txt",
+        "KR2k0001_003.txt",
+        "KR2k0001_004.txt",
+        "KR2k0001_005.txt",
+        "KR2k0001_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

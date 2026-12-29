@@ -1,0 +1,68 @@
+{
+  "id": "owr-008375",
+  "slug": "zhang-jun-zi-yan-yi-zhuan",
+  "title": {
+    "canonical": "Zi yan yi zhuan",
+    "lzh": "紫巖易傳",
+    "zh": "紫岩易传"
+  },
+  "author": {
+    "canonical": "Zhang Jun",
+    "lzh": "張浚",
+    "zh": "张浚"
+  },
+  "aliases": [
+    "Ziyan yizhuan",
+    "Ziyanyizhuan"
+  ],
+  "author_dates": "died 1164",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0021",
+      "upstream_version": "542451f",
+      "upstream_url": "https://github.com/kanripo/KR1a0021/tree/542451f749751afc26b1bbfc2d91006068cc8755",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0021/542451f749751afc26b1bbfc2d91006068cc8755",
+      "size_bytes": 520998,
+      "checksum_sha256": "633a3525fcec5313c23051ddc5bbe13e8fb0aa02d52c192e597f07f967063038",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0021_000.txt",
+        "KR1a0021_001.txt",
+        "KR1a0021_002.txt",
+        "KR1a0021_003.txt",
+        "KR1a0021_004.txt",
+        "KR1a0021_005.txt",
+        "KR1a0021_006.txt",
+        "KR1a0021_007.txt",
+        "KR1a0021_008.txt",
+        "KR1a0021_009.txt",
+        "KR1a0021_010.txt",
+        "KR1a0021_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

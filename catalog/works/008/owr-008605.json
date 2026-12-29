@@ -1,0 +1,57 @@
+{
+  "id": "owr-008605",
+  "slug": "wang-yinglin-shi-kao",
+  "title": {
+    "canonical": "Shi kao",
+    "lzh": "詩考",
+    "zh": "诗考"
+  },
+  "author": {
+    "canonical": "Wang Yinglin",
+    "lzh": "王應麟",
+    "zh": "王应麟"
+  },
+  "aliases": [
+    "Shikao"
+  ],
+  "author_dates": "1223-1296",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0025",
+      "upstream_version": "b8414ac",
+      "upstream_url": "https://github.com/kanripo/KR1c0025/tree/b8414ac81bea9ed59a5e7e9f5e0dc5126873196f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0025/b8414ac81bea9ed59a5e7e9f5e0dc5126873196f",
+      "size_bytes": 76562,
+      "checksum_sha256": "518fab587f11e3c19879dfff963935d9db39706d7310f0bf1608b2e1cd604cd8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0025_000.txt",
+        "KR1c0025_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

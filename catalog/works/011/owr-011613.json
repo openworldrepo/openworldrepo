@@ -1,0 +1,57 @@
+{
+  "id": "owr-011613",
+  "slug": "zhou-bida-er-lao-tang-shi-hua",
+  "title": {
+    "canonical": "Er lao tang shi hua",
+    "lzh": "二老堂詩話",
+    "zh": "二老堂诗话"
+  },
+  "author": {
+    "canonical": "Zhou Bida",
+    "lzh": "周必大"
+  },
+  "aliases": [
+    "Erlao tang shihua",
+    "Erlaotangshihua"
+  ],
+  "author_dates": "1126-1206",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0032",
+      "upstream_version": "1adcd83",
+      "upstream_url": "https://github.com/kanripo/KR4i0032/tree/1adcd83868820566adf64f3b96ab930a21895634",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0032/1adcd83868820566adf64f3b96ab930a21895634",
+      "size_bytes": 27307,
+      "checksum_sha256": "29bde6f1288ccddf8e94b5538465f92df071f9c8c3d13782c1ea16f00634dea4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0032_000.txt",
+        "KR4i0032_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

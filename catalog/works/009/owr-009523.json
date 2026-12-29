@@ -1,0 +1,59 @@
+{
+  "id": "owr-009523",
+  "slug": "gao-shisun-zi-lue",
+  "title": {
+    "canonical": "Zi lüe",
+    "lzh": "子略"
+  },
+  "author": {
+    "canonical": "Gao Shisun",
+    "lzh": "高似孫",
+    "zh": "高似孙"
+  },
+  "aliases": [
+    "Zilüe"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0004",
+      "upstream_version": "4182582",
+      "upstream_url": "https://github.com/kanripo/KR2n0004/tree/418258200d33af11380a9fc8c6b44755b34d5bb1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0004/418258200d33af11380a9fc8c6b44755b34d5bb1",
+      "size_bytes": 64994,
+      "checksum_sha256": "ee7d2b23cd26cfdc94719a8a3a7e9baa2745f4a7b8c33850605a2d076718d89e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0004_000.txt",
+        "KR2n0004_001.txt",
+        "KR2n0004_002.txt",
+        "KR2n0004_003.txt",
+        "KR2n0004_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010945",
+  "slug": "yang-gongyuan-ye-qu-you-sheng-hua",
+  "title": {
+    "canonical": "Ye qu you sheng hua",
+    "lzh": "野趣有聲畫",
+    "zh": "野趣有声画"
+  },
+  "author": {
+    "canonical": "Yang Gongyuan",
+    "lzh": "楊公遠",
+    "zh": "杨公远"
+  },
+  "aliases": [
+    "Yequ yousheng hua",
+    "Yequyoushenghua"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0429",
+      "upstream_version": "b8a442d",
+      "upstream_url": "https://github.com/kanripo/KR4d0429/tree/b8a442decdd9b3f6022aea42ca7d540b9c3362af",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0429",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0429/b8a442decdd9b3f6022aea42ca7d540b9c3362af",
+      "size_bytes": 79973,
+      "checksum_sha256": "edd67bc344d6f1e8396afc30ba0ff970524dcc1d0704b6cc0f610a2b7f7e0b53",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0429_000.txt",
+        "KR4d0429_001.txt",
+        "KR4d0429_002.txt",
+        "KR4d0429_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

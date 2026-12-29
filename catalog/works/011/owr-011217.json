@@ -1,0 +1,60 @@
+{
+  "id": "owr-011217",
+  "slug": "ke-qian-zhu-yan-ji",
+  "title": {
+    "canonical": "Zhu yan ji",
+    "lzh": "竹巖集",
+    "zh": "竹岩集"
+  },
+  "author": {
+    "canonical": "Ke Qian",
+    "lzh": "柯潛",
+    "zh": "柯潜"
+  },
+  "aliases": [
+    "Zhuyanji"
+  ],
+  "author_dates": "1423-1473",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0110",
+      "upstream_version": "64caf69",
+      "upstream_url": "https://github.com/kanripo/KR4e0110/tree/64caf69b5ea6438037c97ad3706353962a40af2a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0110",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0110/64caf69b5ea6438037c97ad3706353962a40af2a",
+      "size_bytes": 102236,
+      "checksum_sha256": "698d7906a32505375184ddccf82bf8f7797ec9c2dff0fe94e16d688ddfe84e13",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0110_000.txt",
+        "KR4e0110_001.txt",
+        "KR4e0110_002.txt",
+        "KR4e0110_003.txt",
+        "KR4e0110_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

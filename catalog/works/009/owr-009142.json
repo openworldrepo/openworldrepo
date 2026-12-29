@@ -1,0 +1,56 @@
+{
+  "id": "owr-009142",
+  "slug": "anonymous-dong-shan-guo-yu",
+  "title": {
+    "canonical": "Dong shan guo yu",
+    "lzh": "東山國語",
+    "zh": "东山国语"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dongshan guoyu",
+    "Dongshanguoyu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2d0018",
+      "upstream_version": "fefcf07",
+      "upstream_url": "https://github.com/kanripo/KR2d0018/tree/fefcf07e4f94ecfab802fce80818021ebf85c615",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2d/KR2d0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2d0018/fefcf07e4f94ecfab802fce80818021ebf85c615",
+      "size_bytes": 81213,
+      "checksum_sha256": "9a77a4caf4a342417d70fe54cbb78027300f4258f33afff087fe35edef9dd272",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2d0018_000.txt",
+        "KR2d0018_001.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

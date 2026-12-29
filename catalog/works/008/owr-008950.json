@@ -1,0 +1,61 @@
+{
+  "id": "owr-008950",
+  "slug": "mao-qiling-da-xue-zheng-wen",
+  "title": {
+    "canonical": "Da xue zheng wen",
+    "lzh": "大學證文",
+    "zh": "大学证文"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Daxue zhengwen",
+    "Daxuezhengwen"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0062",
+      "upstream_version": "2dd3cf0",
+      "upstream_url": "https://github.com/kanripo/KR1h0062/tree/2dd3cf00ff31ea7556733d1f92d5e0a1b89cb5c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0062",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0062/2dd3cf00ff31ea7556733d1f92d5e0a1b89cb5c5",
+      "size_bytes": 73882,
+      "checksum_sha256": "275290e8415047109f0c097f3864703362d9790399670d9c4cafc58368a25b94",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0062_000.txt",
+        "KR1h0062_001.txt",
+        "KR1h0062_002.txt",
+        "KR1h0062_003.txt",
+        "KR1h0062_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-009400",
+  "slug": "liu-xun-ling-biao-lu-yi",
+  "title": {
+    "canonical": "Ling biao lu yi",
+    "lzh": "嶺表錄異",
+    "zh": "岭表录异"
+  },
+  "author": {
+    "canonical": "Liu Xun (劉恂)",
+    "lzh": "劉恂",
+    "zh": "刘恂"
+  },
+  "aliases": [
+    "Lingbiaolu yi",
+    "Lingbiaoluyi"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0108",
+      "upstream_version": "9cb5e21",
+      "upstream_url": "https://github.com/kanripo/KR2k0108/tree/9cb5e215c5821e235327665487f52ca09f8cf758",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0108",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0108/9cb5e215c5821e235327665487f52ca09f8cf758",
+      "size_bytes": 39198,
+      "checksum_sha256": "c21764b0ec29d8c800b2e1ada8f2b27c697de386a7ec5d4e01cf863d68ee7941",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0108_000.txt",
+        "KR2k0108_001.txt",
+        "KR2k0108_002.txt",
+        "KR2k0108_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

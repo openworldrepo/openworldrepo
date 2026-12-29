@@ -1,0 +1,60 @@
+{
+  "id": "owr-009823",
+  "slug": "matteo-ricci-qian-kun-ti-yi",
+  "title": {
+    "canonical": "Qian kun ti yi",
+    "lzh": "乾坤體義",
+    "zh": "乾坤体义"
+  },
+  "author": {
+    "canonical": "Matteo Ricci",
+    "lzh": "利瑪竇",
+    "zh": "利玛窦"
+  },
+  "aliases": [
+    "Qiankun tiyi",
+    "Qiankuntiyi"
+  ],
+  "author_dates": "1552-1610",
+  "author_century": 16,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0009",
+      "upstream_version": "a69b26d",
+      "upstream_url": "https://github.com/kanripo/KR3f0009/tree/a69b26db6eb1d8442851ed461ace06a619aa4427",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0009/a69b26db6eb1d8442851ed461ace06a619aa4427",
+      "size_bytes": 67456,
+      "checksum_sha256": "8b583f212cef020d91cd5227382a040a7fd53cd93929d1a8c671c5cc5fd1d2e9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0009_000.txt",
+        "KR3f0009_001.txt",
+        "KR3f0009_002.txt",
+        "KR3f0009_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

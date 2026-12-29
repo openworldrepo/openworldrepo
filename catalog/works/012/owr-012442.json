@@ -1,0 +1,61 @@
+{
+  "id": "owr-012442",
+  "slug": "sima-guang-dao-de-zhen-jing-lun",
+  "title": {
+    "canonical": "Dao de zhen jing lun",
+    "lzh": "道德真經論",
+    "zh": "道德真经论"
+  },
+  "author": {
+    "canonical": "Sima Guang",
+    "lzh": "司馬光",
+    "zh": "司马光"
+  },
+  "aliases": [
+    "Daode zhenjing lun",
+    "Daodezhenjinglun"
+  ],
+  "author_dates": "1019-1086",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0072",
+      "upstream_version": "693cdf5",
+      "upstream_url": "https://github.com/kanripo/KR5c0072/tree/693cdf5b97e38e25492cca4dd5092d08498dd847",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0072/693cdf5b97e38e25492cca4dd5092d08498dd847",
+      "size_bytes": 33984,
+      "checksum_sha256": "8896958190203a88579f9080f77b16d175a336ba1b7bdab9fe25bb18f0ab2a4a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0072_000.txt",
+        "KR5c0072_001.txt",
+        "KR5c0072_002.txt",
+        "KR5c0072_003.txt",
+        "KR5c0072_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

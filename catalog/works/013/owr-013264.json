@@ -1,0 +1,56 @@
+{
+  "id": "owr-013264",
+  "slug": "anonymous-guan-yin-da-shi-lian-chuan-jing",
+  "title": {
+    "canonical": "Guan yin da shi lian chuan jing",
+    "lzh": "觀音大士蓮船經",
+    "zh": "观音大士莲船经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Guanyindashi lianchuanjing",
+    "Guanyindashilianchuanjing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0025",
+      "upstream_version": "c7184c4",
+      "upstream_url": "https://github.com/kanripo/KR5i0025/tree/c7184c467b74184e19b910607329de87ea88bfec",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0025/c7184c467b74184e19b910607329de87ea88bfec",
+      "size_bytes": 32840,
+      "checksum_sha256": "8f7291eb113d51e617509bb78aed35b57cb101de998b792df3eaf56cba366274",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0025_001.txt",
+        "KR5i0025_002.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

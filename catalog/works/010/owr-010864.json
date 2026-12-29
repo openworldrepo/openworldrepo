@@ -1,0 +1,62 @@
+{
+  "id": "owr-010864",
+  "slug": "zhao-ruteng-yong-zhai-ji",
+  "title": {
+    "canonical": "Yong zhai ji",
+    "lzh": "庸齋集",
+    "zh": "庸斋集"
+  },
+  "author": {
+    "canonical": "Zhao Ruteng",
+    "lzh": "趙汝騰",
+    "zh": "赵汝腾"
+  },
+  "aliases": [
+    "Yongzhaiji"
+  ],
+  "author_dates": "died 1261",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0346",
+      "upstream_version": "5f96416",
+      "upstream_url": "https://github.com/kanripo/KR4d0346/tree/5f964166f3f36ff74d271b1a1fad17451f735aee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0346",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0346/5f964166f3f36ff74d271b1a1fad17451f735aee",
+      "size_bytes": 131092,
+      "checksum_sha256": "ad9f729048ef3354943dba120884b3cec6bc905c42228fbca18490557a18f4f8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0346_000.txt",
+        "KR4d0346_001.txt",
+        "KR4d0346_002.txt",
+        "KR4d0346_003.txt",
+        "KR4d0346_004.txt",
+        "KR4d0346_005.txt",
+        "KR4d0346_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

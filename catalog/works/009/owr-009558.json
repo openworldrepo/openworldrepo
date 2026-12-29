@@ -1,0 +1,59 @@
+{
+  "id": "owr-009558",
+  "slug": "wan-sitong-wan-shi-shi-jing-kao",
+  "title": {
+    "canonical": "Wan shi shi jing kao",
+    "lzh": "萬氏石經考",
+    "zh": "万氏石经考"
+  },
+  "author": {
+    "canonical": "Wan Sitong",
+    "lzh": "萬斯同",
+    "zh": "万斯同"
+  },
+  "aliases": [
+    "Wanshi shijing kao",
+    "Wanshishijingkao"
+  ],
+  "author_dates": "1638-1702",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0039",
+      "upstream_version": "268c75a",
+      "upstream_url": "https://github.com/kanripo/KR2n0039/tree/268c75ae4a6dc246ec0b4a3e4ef98428c2721fee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0039/268c75ae4a6dc246ec0b4a3e4ef98428c2721fee",
+      "size_bytes": 93331,
+      "checksum_sha256": "d8cc43d3e4f12d416089ceb3c3dae8cda7566739b0a762fd8d147d2a566e195d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0039_000.txt",
+        "KR2n0039_001.txt",
+        "KR2n0039_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

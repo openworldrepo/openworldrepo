@@ -1,0 +1,55 @@
+{
+  "id": "owr-009995",
+  "slug": "anonymous-yan-pu",
+  "title": {
+    "canonical": "Yan pu",
+    "lzh": "硯譜",
+    "zh": "砚谱"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yanpu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0007",
+      "upstream_version": "6e0b6ee",
+      "upstream_url": "https://github.com/kanripo/KR3i0007/tree/6e0b6ee814d3c918315d199797eceba836bc11cc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0007/6e0b6ee814d3c918315d199797eceba836bc11cc",
+      "size_bytes": 7628,
+      "checksum_sha256": "456b0b9701240115757769bfca5c8072c2c3e315bc9746a58f00dae0e141a5f1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0007_000.txt",
+        "KR3i0007_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

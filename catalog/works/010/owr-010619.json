@@ -1,0 +1,64 @@
+{
+  "id": "owr-010619",
+  "slug": "mi-fei-bao-jin-ying-guang-ji",
+  "title": {
+    "canonical": "Bao jin ying guang ji",
+    "lzh": "寶晉英光集",
+    "zh": "宝晋英光集"
+  },
+  "author": {
+    "canonical": "Mi Fei",
+    "lzh": "米芾"
+  },
+  "aliases": [
+    "Baojin yingguangji",
+    "Baojinyingguangji"
+  ],
+  "author_dates": "1051-1107",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0094",
+      "upstream_version": "be65873",
+      "upstream_url": "https://github.com/kanripo/KR4d0094/tree/be65873d4b701add839950cfe2f88a0b7dd477bb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0094",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0094/be65873d4b701add839950cfe2f88a0b7dd477bb",
+      "size_bytes": 91096,
+      "checksum_sha256": "741eb6fb49536b59fedf225fa1a7f4b7542836a2e6742e7f22bd23f824910f59",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0094_000.txt",
+        "KR4d0094_001.txt",
+        "KR4d0094_002.txt",
+        "KR4d0094_003.txt",
+        "KR4d0094_004.txt",
+        "KR4d0094_005.txt",
+        "KR4d0094_006.txt",
+        "KR4d0094_007.txt",
+        "KR4d0094_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

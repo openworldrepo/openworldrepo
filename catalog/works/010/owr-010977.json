@@ -1,0 +1,62 @@
+{
+  "id": "owr-010977",
+  "slug": "cheng-duanli-wei-zhai-ji",
+  "title": {
+    "canonical": "Wei zhai ji",
+    "lzh": "畏齋集",
+    "zh": "畏斋集"
+  },
+  "author": {
+    "canonical": "Cheng Duanli",
+    "lzh": "程端禮",
+    "zh": "程端礼"
+  },
+  "aliases": [
+    "Weizhaiji"
+  ],
+  "author_dates": "1271-1345",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0461",
+      "upstream_version": "298af7b",
+      "upstream_url": "https://github.com/kanripo/KR4d0461/tree/298af7bbfd893db6715ca729f7a2fa958dc7fa52",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0461",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0461/298af7bbfd893db6715ca729f7a2fa958dc7fa52",
+      "size_bytes": 185787,
+      "checksum_sha256": "86b99a73ba27ab46d70f348450f7aebecee911a62168af580c28ed8b6a0ae154",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0461_000.txt",
+        "KR4d0461_001.txt",
+        "KR4d0461_002.txt",
+        "KR4d0461_003.txt",
+        "KR4d0461_004.txt",
+        "KR4d0461_005.txt",
+        "KR4d0461_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

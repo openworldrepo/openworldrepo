@@ -1,0 +1,63 @@
+{
+  "id": "owr-011140",
+  "slug": "qian-zai-lin-an-ji",
+  "title": {
+    "canonical": "Lin an ji",
+    "lzh": "臨安集",
+    "zh": "临安集"
+  },
+  "author": {
+    "canonical": "Qian Zai",
+    "lzh": "錢宰",
+    "zh": "钱宰"
+  },
+  "aliases": [
+    "Lin'an ji",
+    "Lin'anji"
+  ],
+  "author_dates": "1299-1394",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0032",
+      "upstream_version": "de83351",
+      "upstream_url": "https://github.com/kanripo/KR4e0032/tree/de83351d3ff42728e2714051c14e9b0998488094",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0032/de83351d3ff42728e2714051c14e9b0998488094",
+      "size_bytes": 93353,
+      "checksum_sha256": "b6046b19f66f08e43d1dc6a3d24df44d9d79cb61fc5dec7f04cb7bc6bf957628",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0032_000.txt",
+        "KR4e0032_001.txt",
+        "KR4e0032_002.txt",
+        "KR4e0032_003.txt",
+        "KR4e0032_004.txt",
+        "KR4e0032_005.txt",
+        "KR4e0032_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

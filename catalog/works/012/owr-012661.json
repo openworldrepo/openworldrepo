@@ -1,0 +1,58 @@
+{
+  "id": "owr-012661",
+  "slug": "mei-biao-shi-yao-er-ya",
+  "title": {
+    "canonical": "Shi yao er ya",
+    "lzh": "石藥爾雅",
+    "zh": "石药尔雅"
+  },
+  "author": {
+    "canonical": "Mei Biao",
+    "lzh": "梅彪"
+  },
+  "aliases": [
+    "Shiyao erya",
+    "Shiyao'erya"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0299",
+      "upstream_version": "e444019",
+      "upstream_url": "https://github.com/kanripo/KR5c0299/tree/e444019b23ed2580966d602832878c7265b04fa2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0299",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0299/e444019b23ed2580966d602832878c7265b04fa2",
+      "size_bytes": 20159,
+      "checksum_sha256": "487d210c262931abca73b638cf5b3d9cb31813486d2d52644199f92b14d435e4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0299_000.txt",
+        "KR5c0299_001.txt",
+        "KR5c0299_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

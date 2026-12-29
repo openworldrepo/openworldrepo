@@ -1,0 +1,56 @@
+{
+  "id": "owr-009059",
+  "slug": "anonymous-san-guo-shi-bian-wu",
+  "title": {
+    "canonical": "San guo shi bian wu",
+    "lzh": "三國史辨誤",
+    "zh": "三国史辨误"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Sanguo shibianwu",
+    "Sanguoshibianwu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2a0013",
+      "upstream_version": "efc617e",
+      "upstream_url": "https://github.com/kanripo/KR2a0013/tree/efc617e42a3fd5bb5c3898443fab35e6cbf6ce2d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2a/KR2a0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2a0013/efc617e42a3fd5bb5c3898443fab35e6cbf6ce2d",
+      "size_bytes": 16931,
+      "checksum_sha256": "b54f7cf512516daa2d79f97be29dc9f2930e07a452a9988f467ccb4b05f5e744",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2a0013_000.txt",
+        "KR2a0013_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

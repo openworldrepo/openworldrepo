@@ -1,0 +1,63 @@
+{
+  "id": "owr-010507",
+  "slug": "lu-guimeng-li-ze-cong-shu",
+  "title": {
+    "canonical": "Li ze cong shu",
+    "lzh": "笠澤藂書",
+    "zh": "笠泽藂书"
+  },
+  "author": {
+    "canonical": "Lu Guimeng",
+    "lzh": "陸龜蒙",
+    "zh": "陆龟蒙"
+  },
+  "aliases": [
+    "Lize cong shu",
+    "Lizecongshu"
+  ],
+  "author_dates": "died 881",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0089",
+      "upstream_version": "206605e",
+      "upstream_url": "https://github.com/kanripo/KR4c0089/tree/206605ec9fd8a5b3c53507ec9491d6808b07d065",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0089",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0089/206605ec9fd8a5b3c53507ec9491d6808b07d065",
+      "size_bytes": 93901,
+      "checksum_sha256": "8811d97f04ee9db7e4e3346722a479a9c6d670fca4c3ff8d69a35a71f67af727",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0089_000.txt",
+        "KR4c0089_001.txt",
+        "KR4c0089_002.txt",
+        "KR4c0089_003.txt",
+        "KR4c0089_004.txt",
+        "KR4c0089_005.txt",
+        "KR4c0089_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

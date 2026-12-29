@@ -1,0 +1,61 @@
+{
+  "id": "owr-009471",
+  "slug": "wang-yinglin-han-zhi-kao",
+  "title": {
+    "canonical": "Han zhi kao",
+    "lzh": "漢制考",
+    "zh": "汉制考"
+  },
+  "author": {
+    "canonical": "Wang Yinglin",
+    "lzh": "王應麟",
+    "zh": "王应麟"
+  },
+  "aliases": [
+    "Hanzhi kao",
+    "Hanzhikao"
+  ],
+  "author_dates": "1223-1296",
+  "author_century": 13,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2m0008",
+      "upstream_version": "54c3457",
+      "upstream_url": "https://github.com/kanripo/KR2m0008/tree/54c3457fd3d876e6845a5d0245626c93c098666e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2m/KR2m0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2m0008/54c3457fd3d876e6845a5d0245626c93c098666e",
+      "size_bytes": 121684,
+      "checksum_sha256": "2fff235c9d7dbf8bbe324418d8a366d22e9e883f78b06fc2b8d0403dbb943791",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2m0008_000.txt",
+        "KR2m0008_001.txt",
+        "KR2m0008_002.txt",
+        "KR2m0008_003.txt",
+        "KR2m0008_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-009273",
+  "slug": "lu-hui-ye-zhong-ji",
+  "title": {
+    "canonical": "Ye zhong ji",
+    "lzh": "鄴中記",
+    "zh": "邺中记"
+  },
+  "author": {
+    "canonical": "Lu Hui",
+    "lzh": "陸翽",
+    "zh": "陆翙"
+  },
+  "aliases": [
+    "Ye zhongji",
+    "Yezhongji"
+  ],
+  "author_dates": "4th century",
+  "author_century": 4,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0004",
+      "upstream_version": "d534e25",
+      "upstream_url": "https://github.com/kanripo/KR2i0004/tree/d534e2597228333eedeef88b36f63cc41024ad1f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0004/d534e2597228333eedeef88b36f63cc41024ad1f",
+      "size_bytes": 17888,
+      "checksum_sha256": "b459a336c39ed9856f193109b3ba3655248d5fe1d4251e5de1eedb768783f80d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0004_000.txt",
+        "KR2i0004_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

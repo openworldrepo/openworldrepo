@@ -1,0 +1,50 @@
+{
+  "id": "owr-011916",
+  "slug": "anonymous-xuan-dou-lu-wen",
+  "title": {
+    "canonical": "Xuan dou lü wen",
+    "lzh": "玄都律文"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Xuandoulüwen"
+  ],
+  "author_dates": null,
+  "author_century": 7,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0189",
+      "upstream_version": "e18809f",
+      "upstream_url": "https://github.com/kanripo/KR5a0189/blob/e18809fdc89a45bb44cf33a36abf72b221323303/KR5a0189_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0189/KR5a0189_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0189/e18809fdc89a45bb44cf33a36abf72b221323303/KR5a0189_000.txt",
+      "size_bytes": 23526,
+      "checksum_sha256": "e391a449c314cc64ae6b926711371de56d344de0de77f76b44230402131e5795",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

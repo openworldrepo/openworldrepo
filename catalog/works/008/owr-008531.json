@@ -1,0 +1,60 @@
+{
+  "id": "owr-008531",
+  "slug": "mao-huang-yu-gong-zhi-nan",
+  "title": {
+    "canonical": "Yu gong zhi nan",
+    "lzh": "禹貢指南",
+    "zh": "禹贡指南"
+  },
+  "author": {
+    "canonical": "Mao Huang",
+    "lzh": "毛晃"
+  },
+  "aliases": [
+    "Yugong zhinan",
+    "Yugongzhinan"
+  ],
+  "author_dates": "active 1162",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0008",
+      "upstream_version": "0ec98b2",
+      "upstream_url": "https://github.com/kanripo/KR1b0008/tree/0ec98b24352c03bea2a302beed065f1d993b8856",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0008/0ec98b24352c03bea2a302beed065f1d993b8856",
+      "size_bytes": 103041,
+      "checksum_sha256": "23ec72c5c1905feb2111c93a7ac1dcd3ecd8a8d1271bbb66296f8d84d1c4d0c3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0008_000.txt",
+        "KR1b0008_001.txt",
+        "KR1b0008_002.txt",
+        "KR1b0008_003.txt",
+        "KR1b0008_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

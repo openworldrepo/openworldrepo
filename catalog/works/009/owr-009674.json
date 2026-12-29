@@ -1,0 +1,61 @@
+{
+  "id": "owr-009674",
+  "slug": "liu-zongzhou-liu-zi-yi-shu",
+  "title": {
+    "canonical": "Liu zi yi shu",
+    "lzh": "劉子遺書",
+    "zh": "刘子遗书"
+  },
+  "author": {
+    "canonical": "Liu Zongzhou",
+    "lzh": "劉宗周",
+    "zh": "刘宗周"
+  },
+  "aliases": [
+    "Liuzi yishu",
+    "Liuziyishu"
+  ],
+  "author_dates": "1578-1645",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0097",
+      "upstream_version": "e1ac43a",
+      "upstream_url": "https://github.com/kanripo/KR3a0097/tree/e1ac43a905c99b925985d2a245192fcb7aaf6420",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0097",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0097/e1ac43a905c99b925985d2a245192fcb7aaf6420",
+      "size_bytes": 148244,
+      "checksum_sha256": "f0989bc93d093fe413f7af87366b7410edb033266f153380bb8b7e1738588928",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0097_000.txt",
+        "KR3a0097_001.txt",
+        "KR3a0097_002.txt",
+        "KR3a0097_003.txt",
+        "KR3a0097_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

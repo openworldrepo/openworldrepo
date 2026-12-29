@@ -1,0 +1,66 @@
+{
+  "id": "owr-010892",
+  "slug": "liu-chenweng-xu-xi-ji",
+  "title": {
+    "canonical": "Xu xi ji",
+    "lzh": "須溪集",
+    "zh": "须溪集"
+  },
+  "author": {
+    "canonical": "Liu Chenweng",
+    "lzh": "劉辰翁",
+    "zh": "刘辰翁"
+  },
+  "aliases": [
+    "Xuxiji"
+  ],
+  "author_dates": "1234-1297",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0374",
+      "upstream_version": "f22dd8a",
+      "upstream_url": "https://github.com/kanripo/KR4d0374/tree/f22dd8a2e633d9928b20f25bc41aa284eecffda5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0374",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0374/f22dd8a2e633d9928b20f25bc41aa284eecffda5",
+      "size_bytes": 469600,
+      "checksum_sha256": "3272209bdd0cee976516e2a69abd10a7c20f57809dc92a583bf06e87e68df1c3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0374_000.txt",
+        "KR4d0374_001.txt",
+        "KR4d0374_002.txt",
+        "KR4d0374_003.txt",
+        "KR4d0374_004.txt",
+        "KR4d0374_005.txt",
+        "KR4d0374_006.txt",
+        "KR4d0374_007.txt",
+        "KR4d0374_008.txt",
+        "KR4d0374_009.txt",
+        "KR4d0374_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

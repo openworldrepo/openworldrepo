@@ -1,0 +1,59 @@
+{
+  "id": "owr-011196",
+  "slug": "hu-yan-yi-an-wen-xuan",
+  "title": {
+    "canonical": "Yi an wen xuan",
+    "lzh": "頤庵文選",
+    "zh": "颐庵文选"
+  },
+  "author": {
+    "canonical": "Hu Yan",
+    "lzh": "胡儼",
+    "zh": "胡俨"
+  },
+  "aliases": [
+    "Yi'an wenxuan",
+    "Yi'anwenxuan"
+  ],
+  "author_dates": "1361-1443",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0088",
+      "upstream_version": "b99fd55",
+      "upstream_url": "https://github.com/kanripo/KR4e0088/tree/b99fd55298b94364791793260326072ec37b6dc1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0088/b99fd55298b94364791793260326072ec37b6dc1",
+      "size_bytes": 519327,
+      "checksum_sha256": "ec6f1db6d0e26bfe8c32ad4a5de78c3d1b01a3b25fb2609833bf1fe0c56771b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0088_000.txt",
+        "KR4e0088_001.txt",
+        "KR4e0088_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

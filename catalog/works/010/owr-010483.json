@@ -1,0 +1,64 @@
+{
+  "id": "owr-010483",
+  "slug": "wang-jian-wang-si-ma-ji",
+  "title": {
+    "canonical": "Wang si ma ji",
+    "lzh": "王司馬集",
+    "zh": "王司马集"
+  },
+  "author": {
+    "canonical": "Wang Jian",
+    "lzh": "王建"
+  },
+  "aliases": [
+    "Wangsima ji",
+    "Wangsimaji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0064",
+      "upstream_version": "ae77c96",
+      "upstream_url": "https://github.com/kanripo/KR4c0064/tree/ae77c96ddef572d7f9f1d48230defb432668c346",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0064",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0064/ae77c96ddef572d7f9f1d48230defb432668c346",
+      "size_bytes": 89373,
+      "checksum_sha256": "49f437bc39e713133bc68b2fe7e190a373a4ef13499eff7159b2bd6042a6ae69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0064_000.txt",
+        "KR4c0064_001.txt",
+        "KR4c0064_002.txt",
+        "KR4c0064_003.txt",
+        "KR4c0064_004.txt",
+        "KR4c0064_005.txt",
+        "KR4c0064_006.txt",
+        "KR4c0064_007.txt",
+        "KR4c0064_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

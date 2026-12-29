@@ -1,0 +1,69 @@
+{
+  "id": "owr-008496",
+  "slug": "zhu-shi-zhou-yi-zhuan-yi-he-ding",
+  "title": {
+    "canonical": "Zhou yi zhuan yi he ding",
+    "lzh": "周易傳義合訂",
+    "zh": "周易传义合订"
+  },
+  "author": {
+    "canonical": "Zhu Shi",
+    "lzh": "朱軾",
+    "zh": "朱轼"
+  },
+  "aliases": [
+    "Zhouyi zhuanyi heding",
+    "Zhouyizhuanyiheding"
+  ],
+  "author_dates": "1664-1736",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0142",
+      "upstream_version": "07e6c6f",
+      "upstream_url": "https://github.com/kanripo/KR1a0142/tree/07e6c6f6853a10f25c1b7ab6339d8d033e0331cc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0142",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0142/07e6c6f6853a10f25c1b7ab6339d8d033e0331cc",
+      "size_bytes": 519664,
+      "checksum_sha256": "acd8ce2db4f4fc6962d0079783934214932eee01ac277e008ac3afb703bb5abf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0142_000.txt",
+        "KR1a0142_001.txt",
+        "KR1a0142_002.txt",
+        "KR1a0142_003.txt",
+        "KR1a0142_004.txt",
+        "KR1a0142_005.txt",
+        "KR1a0142_006.txt",
+        "KR1a0142_007.txt",
+        "KR1a0142_008.txt",
+        "KR1a0142_009.txt",
+        "KR1a0142_010.txt",
+        "KR1a0142_011.txt",
+        "KR1a0142_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

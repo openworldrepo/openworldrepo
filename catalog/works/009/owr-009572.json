@@ -1,0 +1,58 @@
+{
+  "id": "owr-009572",
+  "slug": "tang-geng-san-guo-za-shi",
+  "title": {
+    "canonical": "San guo za shi",
+    "lzh": "三國雜事",
+    "zh": "三国杂事"
+  },
+  "author": {
+    "canonical": "Tang Geng",
+    "lzh": "唐庚"
+  },
+  "aliases": [
+    "Sanguo zashi",
+    "Sanguozashi"
+  ],
+  "author_dates": "1071-1121",
+  "author_century": 11,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0007",
+      "upstream_version": "e1b2a44",
+      "upstream_url": "https://github.com/kanripo/KR2o0007/tree/e1b2a443a52a36a68400d667a5d73ea185fdd824",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0007/e1b2a443a52a36a68400d667a5d73ea185fdd824",
+      "size_bytes": 28728,
+      "checksum_sha256": "b98adeb9e5a4e997d77d5d3615872b5d343f70c43f1b86f4116023b4e2a4266b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0007_000.txt",
+        "KR2o0007_001.txt",
+        "KR2o0007_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

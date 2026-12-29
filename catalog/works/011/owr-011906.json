@@ -1,0 +1,59 @@
+{
+  "id": "owr-011906",
+  "slug": "zhang-wanfu-san-dong-zhong-jie-wen",
+  "title": {
+    "canonical": "San dong zhong jie wen",
+    "lzh": "三洞眾戒文",
+    "zh": "三洞众戒文"
+  },
+  "author": {
+    "canonical": "Zhang Wanfu",
+    "lzh": "張萬福",
+    "zh": "张万福"
+  },
+  "aliases": [
+    "Sandong zhongjiewen",
+    "Sandongzhongjiewen"
+  ],
+  "author_dates": "active 713",
+  "author_century": 8,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0179",
+      "upstream_version": "5169792",
+      "upstream_url": "https://github.com/kanripo/KR5a0179/tree/516979202b5bc95f7ea29f36577213695350cb06",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0179",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0179/516979202b5bc95f7ea29f36577213695350cb06",
+      "size_bytes": 16756,
+      "checksum_sha256": "0356db3320e625bc2c53c5e44fb3f77e259a06d9dbe8d0dc3f6382b16ef9019f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0179_000.txt",
+        "KR5a0179_001.txt",
+        "KR5a0179_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

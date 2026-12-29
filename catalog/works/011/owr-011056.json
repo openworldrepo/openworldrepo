@@ -1,0 +1,61 @@
+{
+  "id": "owr-011056",
+  "slug": "liu-renben-yu-ting-ji",
+  "title": {
+    "canonical": "Yu ting ji",
+    "lzh": "羽庭集"
+  },
+  "author": {
+    "canonical": "Liu Renben",
+    "lzh": "劉仁本",
+    "zh": "刘仁本"
+  },
+  "aliases": [
+    "Yutingji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0541",
+      "upstream_version": "f4858cd",
+      "upstream_url": "https://github.com/kanripo/KR4d0541/tree/f4858cd7d965bb908be72d4e42a3000da414133e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0541",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0541/f4858cd7d965bb908be72d4e42a3000da414133e",
+      "size_bytes": 224663,
+      "checksum_sha256": "000c25d542b39d7d805fe7b409e714415919c0d0983594deeb25d737f9be3cf1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0541_000.txt",
+        "KR4d0541_001.txt",
+        "KR4d0541_002.txt",
+        "KR4d0541_003.txt",
+        "KR4d0541_004.txt",
+        "KR4d0541_005.txt",
+        "KR4d0541_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

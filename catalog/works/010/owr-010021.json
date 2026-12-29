@@ -1,0 +1,57 @@
+{
+  "id": "owr-010021",
+  "slug": "fan-chengda-fan-cun-ju-pu",
+  "title": {
+    "canonical": "Fan cun ju pu",
+    "lzh": "范村菊譜",
+    "zh": "范村菊谱"
+  },
+  "author": {
+    "canonical": "Fan Chengda",
+    "lzh": "范成大"
+  },
+  "aliases": [
+    "Fancun jupu",
+    "Fancunjupu"
+  ],
+  "author_dates": "1126-1193",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0034",
+      "upstream_version": "3760485",
+      "upstream_url": "https://github.com/kanripo/KR3i0034/tree/3760485a998e1789057b8dd28017069b0d3b8f13",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0034/3760485a998e1789057b8dd28017069b0d3b8f13",
+      "size_bytes": 7270,
+      "checksum_sha256": "13fe700803822258c92ae16ee7ff919c1baf47fcd2c6dc93c6f9b5d615f82966",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0034_000.txt",
+        "KR3i0034_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

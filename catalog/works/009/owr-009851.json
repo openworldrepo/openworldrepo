@@ -1,0 +1,58 @@
+{
+  "id": "owr-009851",
+  "slug": "wang-xiaotong-ji-gu-suan-jing",
+  "title": {
+    "canonical": "Ji gu suan jing",
+    "lzh": "緝古算經",
+    "zh": "缉古算经"
+  },
+  "author": {
+    "canonical": "Wang Xiaotong",
+    "lzh": "王孝通"
+  },
+  "aliases": [
+    "Jigusuanjing"
+  ],
+  "author_dates": "active 570-626",
+  "author_century": 6,
+  "category": "mathematics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0040",
+      "upstream_version": "bd3d323",
+      "upstream_url": "https://github.com/kanripo/KR3f0040/tree/bd3d323119558cd463627de8f5662a7c9f00fcf3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0040/bd3d323119558cd463627de8f5662a7c9f00fcf3",
+      "size_bytes": 38768,
+      "checksum_sha256": "cd9b6ce32ddd12cbbdd5043e50818865bf906be686910ee396af8e0d0ebd6036",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0040_000.txt",
+        "KR3f0040_001.txt",
+        "KR3f0040_002.txt",
+        "KR3f0040_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

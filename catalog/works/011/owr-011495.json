@@ -1,0 +1,64 @@
+{
+  "id": "owr-011495",
+  "slug": "zhao-jingliang-zhong-yi-ji",
+  "title": {
+    "canonical": "Zhong yi ji",
+    "lzh": "忠義集",
+    "zh": "忠义集"
+  },
+  "author": {
+    "canonical": "Zhao Jingliang",
+    "lzh": "趙景良",
+    "zh": "赵景良"
+  },
+  "aliases": [
+    "Zhongyi ji",
+    "Zhongyiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0079",
+      "upstream_version": "ee09366",
+      "upstream_url": "https://github.com/kanripo/KR4h0079/tree/ee09366a4b9c8359c2c7e2149f618e15f0c1f61b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0079",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0079/ee09366a4b9c8359c2c7e2149f618e15f0c1f61b",
+      "size_bytes": 108174,
+      "checksum_sha256": "43813e12333e189515c11296f594fed2e64ab23503a4d0543ded6758c3ecd892",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0079_000.txt",
+        "KR4h0079_001.txt",
+        "KR4h0079_002.txt",
+        "KR4h0079_003.txt",
+        "KR4h0079_004.txt",
+        "KR4h0079_005.txt",
+        "KR4h0079_006.txt",
+        "KR4h0079_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

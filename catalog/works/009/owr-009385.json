@@ -1,0 +1,57 @@
+{
+  "id": "owr-009385",
+  "slug": "li-gefei-luo-yang-ming-yuan-ji",
+  "title": {
+    "canonical": "Luo yang ming yuan ji",
+    "lzh": "洛陽名園記",
+    "zh": "洛阳名园记"
+  },
+  "author": {
+    "canonical": "Li Gefei",
+    "lzh": "李格非"
+  },
+  "aliases": [
+    "Luoyang mingyuan ji",
+    "Luoyangmingyuanji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0093",
+      "upstream_version": "458c4c4",
+      "upstream_url": "https://github.com/kanripo/KR2k0093/tree/458c4c49d098ec5e4ebd672019bfe696f59a9cd9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0093",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0093/458c4c49d098ec5e4ebd672019bfe696f59a9cd9",
+      "size_bytes": 15566,
+      "checksum_sha256": "9389c40b3726142c610825442c4350dca6ffb5c7f6692bd3bd15c3df474c3d7e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0093_000.txt",
+        "KR2k0093_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-008585",
+  "slug": "lu-ji-mao-shi-cao-mu-niao-shou-chong-yu-shu",
+  "title": {
+    "canonical": "Mao shi cao mu niao shou chong yu shu",
+    "lzh": "毛詩草木鳥獸蟲魚疏",
+    "zh": "毛诗草木鸟兽虫鱼疏"
+  },
+  "author": {
+    "canonical": "Lu Ji (陸璣)",
+    "lzh": "陸璣",
+    "zh": "陆玑"
+  },
+  "aliases": [
+    "Maoshi caomu niaoshou chong yu shu",
+    "Maoshicaomuniaoshouchongyushu"
+  ],
+  "author_dates": "Three Kingdoms",
+  "author_century": 3,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0005",
+      "upstream_version": "fe52afa",
+      "upstream_url": "https://github.com/kanripo/KR1c0005/tree/fe52afae6845657ab6e2eeec2f380805e8b07180",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0005/fe52afae6845657ab6e2eeec2f380805e8b07180",
+      "size_bytes": 33807,
+      "checksum_sha256": "4002241c257a59d2382be97bee69cd251e6deb5dd74f3db98a75a66552beeddd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0005_000.txt",
+        "KR1c0005_001.txt",
+        "KR1c0005_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

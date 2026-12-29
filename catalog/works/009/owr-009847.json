@@ -1,0 +1,60 @@
+{
+  "id": "owr-009847",
+  "slug": "anonymous-wu-cao-suan-jing",
+  "title": {
+    "canonical": "Wu cao suan jing",
+    "lzh": "五曹算經",
+    "zh": "五曹算经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Wu caosuanjing",
+    "Wucaosuanjing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "mathematics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0036",
+      "upstream_version": "113f030",
+      "upstream_url": "https://github.com/kanripo/KR3f0036/tree/113f03015f3de16fa1fe80fdd88eaeb66b73f7fe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0036/113f03015f3de16fa1fe80fdd88eaeb66b73f7fe",
+      "size_bytes": 22023,
+      "checksum_sha256": "8517d9aa6c54d51099041241379eb729c7aa7c59f871b08459d52a6060f19c3b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0036_000.txt",
+        "KR3f0036_001.txt",
+        "KR3f0036_002.txt",
+        "KR3f0036_003.txt",
+        "KR3f0036_004.txt",
+        "KR3f0036_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

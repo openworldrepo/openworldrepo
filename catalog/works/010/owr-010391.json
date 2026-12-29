@@ -1,0 +1,67 @@
+{
+  "id": "owr-010391",
+  "slug": "huang-xiufu-mao-ting-ke-hua",
+  "title": {
+    "canonical": "Mao ting ke hua",
+    "lzh": "茅亭客話",
+    "zh": "茅亭客话"
+  },
+  "author": {
+    "canonical": "Huang Xiufu",
+    "lzh": "黃休復",
+    "zh": "黄休复"
+  },
+  "aliases": [
+    "Maoting kehua",
+    "Maotingkehua"
+  ],
+  "author_dates": "active 1006",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0116",
+      "upstream_version": "6a0a636",
+      "upstream_url": "https://github.com/kanripo/KR3l0116/tree/6a0a6362b39241fe2f0c112ebd5cb44704525640",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0116",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0116/6a0a6362b39241fe2f0c112ebd5cb44704525640",
+      "size_bytes": 100679,
+      "checksum_sha256": "3a306aefd070801b0cf7052e34d99a5f9bcd96eeb909869029289f3e9c5828f0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0116_000.txt",
+        "KR3l0116_001.txt",
+        "KR3l0116_002.txt",
+        "KR3l0116_003.txt",
+        "KR3l0116_004.txt",
+        "KR3l0116_005.txt",
+        "KR3l0116_006.txt",
+        "KR3l0116_007.txt",
+        "KR3l0116_008.txt",
+        "KR3l0116_009.txt",
+        "KR3l0116_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

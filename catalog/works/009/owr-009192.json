@@ -1,0 +1,59 @@
+{
+  "id": "owr-009192",
+  "slug": "sun-mao-sun-yi-an-zou-yi",
+  "title": {
+    "canonical": "Sun yi an zou yi",
+    "lzh": "孫毅菴奏議",
+    "zh": "孙毅庵奏议"
+  },
+  "author": {
+    "canonical": "Sun Mao",
+    "lzh": "孫懋",
+    "zh": "孙懋"
+  },
+  "aliases": [
+    "Sunyi an zouyi",
+    "Sunyi'anzouyi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2f0025",
+      "upstream_version": "d501cb3",
+      "upstream_url": "https://github.com/kanripo/KR2f0025/tree/d501cb32ded02fcaa47279ab41e98c9ce586c88d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2f/KR2f0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2f0025/d501cb32ded02fcaa47279ab41e98c9ce586c88d",
+      "size_bytes": 128700,
+      "checksum_sha256": "2b4c56919bf1e398b55354d926dfa5d2a7b17443e9b13f02ab3958d12669c519",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2f0025_000.txt",
+        "KR2f0025_001.txt",
+        "KR2f0025_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

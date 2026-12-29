@@ -1,0 +1,66 @@
+{
+  "id": "owr-010506",
+  "slug": "pi-rixiu-wen-sou",
+  "title": {
+    "canonical": "Wen sou",
+    "lzh": "文藪",
+    "zh": "文薮"
+  },
+  "author": {
+    "canonical": "Pi Rixiu",
+    "lzh": "皮日休"
+  },
+  "aliases": [
+    "Wensou",
+    "皮日休文集"
+  ],
+  "author_dates": "died 880",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0088",
+      "upstream_version": "f64ed3a",
+      "upstream_url": "https://github.com/kanripo/KR4c0088/tree/f64ed3a167ff20721bb4984ef9a23f3443a1a83e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0088/f64ed3a167ff20721bb4984ef9a23f3443a1a83e",
+      "size_bytes": 145518,
+      "checksum_sha256": "68d8b1e8b2b277b3861c0456a3f498b9cf7d7f9ea147024583fd5b26c8ea9810",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0088_000.txt",
+        "KR4c0088_001.txt",
+        "KR4c0088_002.txt",
+        "KR4c0088_003.txt",
+        "KR4c0088_004.txt",
+        "KR4c0088_005.txt",
+        "KR4c0088_006.txt",
+        "KR4c0088_007.txt",
+        "KR4c0088_008.txt",
+        "KR4c0088_009.txt",
+        "KR4c0088_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

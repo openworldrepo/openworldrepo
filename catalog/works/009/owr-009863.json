@@ -1,0 +1,65 @@
+{
+  "id": "owr-009863",
+  "slug": "zhuang-hengyang-zhuang-shi-suan-xue",
+  "title": {
+    "canonical": "Zhuang shi suan xue",
+    "lzh": "莊氏算學",
+    "zh": "庄氏算学"
+  },
+  "author": {
+    "canonical": "Zhuang Hengyang",
+    "lzh": "莊亨陽",
+    "zh": "庄亨阳"
+  },
+  "aliases": [
+    "Zhuangshi suanxue",
+    "Zhuangshisuanxue"
+  ],
+  "author_dates": "1686-1746",
+  "author_century": 18,
+  "category": "mathematics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0055",
+      "upstream_version": "b37d2c9",
+      "upstream_url": "https://github.com/kanripo/KR3f0055/tree/b37d2c920dd7c5848432b98349b50b7f3e4ebeca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0055/b37d2c920dd7c5848432b98349b50b7f3e4ebeca",
+      "size_bytes": 245357,
+      "checksum_sha256": "389db3aaf9a40c06b81834c85fb11ee2a480ede328c0e455c864651f6226b914",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0055_000.txt",
+        "KR3f0055_001.txt",
+        "KR3f0055_002.txt",
+        "KR3f0055_003.txt",
+        "KR3f0055_004.txt",
+        "KR3f0055_005.txt",
+        "KR3f0055_006.txt",
+        "KR3f0055_007.txt",
+        "KR3f0055_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

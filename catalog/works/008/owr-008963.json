@@ -1,0 +1,63 @@
+{
+  "id": "owr-008963",
+  "slug": "ni-fu-zhong-lu-tong-kao",
+  "title": {
+    "canonical": "Zhong lü tong kao",
+    "lzh": "鐘律通考",
+    "zh": "钟律通考"
+  },
+  "author": {
+    "canonical": "Ni Fu",
+    "lzh": "倪復",
+    "zh": "倪复"
+  },
+  "aliases": [
+    "Zhonglü tongkao",
+    "Zhonglütongkao"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0008",
+      "upstream_version": "265df93",
+      "upstream_url": "https://github.com/kanripo/KR1i0008/tree/265df93f96f76d199c6f17d00739f2970154dc1e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0008/265df93f96f76d199c6f17d00739f2970154dc1e",
+      "size_bytes": 199825,
+      "checksum_sha256": "d52bc86f0e710d682e1757655860dbd0a1b68cb2ba81d1a98406658b7fcbac46",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0008_000.txt",
+        "KR1i0008_001.txt",
+        "KR1i0008_002.txt",
+        "KR1i0008_003.txt",
+        "KR1i0008_004.txt",
+        "KR1i0008_005.txt",
+        "KR1i0008_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

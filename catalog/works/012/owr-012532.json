@@ -1,0 +1,62 @@
+{
+  "id": "owr-012532",
+  "slug": "jia-shanxiang-you-long-zhuan",
+  "title": {
+    "canonical": "You long zhuan",
+    "lzh": "猶龍傳",
+    "zh": "犹龙传"
+  },
+  "author": {
+    "canonical": "Jia Shanxiang",
+    "lzh": "賈善翔",
+    "zh": "贾善翔"
+  },
+  "aliases": [
+    "Youlongzhuan"
+  ],
+  "author_dates": "active 1061",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0170",
+      "upstream_version": "1c8100a",
+      "upstream_url": "https://github.com/kanripo/KR5c0170/tree/1c8100a8fe5e8af5ef074ecd81100a94b81b5a91",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0170",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0170/1c8100a8fe5e8af5ef074ecd81100a94b81b5a91",
+      "size_bytes": 127644,
+      "checksum_sha256": "477dff1529221299f739e9a6152b874591796f47a250c33b135345b25c397e8c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0170_000.txt",
+        "KR5c0170_001.txt",
+        "KR5c0170_002.txt",
+        "KR5c0170_003.txt",
+        "KR5c0170_004.txt",
+        "KR5c0170_005.txt",
+        "KR5c0170_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010497",
+  "slug": "xu-hun-ding-mao-shi-ji",
+  "title": {
+    "canonical": "Ding mao shi ji",
+    "lzh": "丁卯詩集",
+    "zh": "丁卯诗集"
+  },
+  "author": {
+    "canonical": "Xu Hun",
+    "lzh": "許渾",
+    "zh": "许浑"
+  },
+  "aliases": [
+    "Dingmao shiji",
+    "Dingmaoshiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0079",
+      "upstream_version": "4b78f7e",
+      "upstream_url": "https://github.com/kanripo/KR4c0079/tree/4b78f7e2c3c8f657b8fff2cb3e129723b16a14b8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0079",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0079/4b78f7e2c3c8f657b8fff2cb3e129723b16a14b8",
+      "size_bytes": 112516,
+      "checksum_sha256": "d0dc393d0f2041f2a2fcdfec9bcc983fcf1c9b994e8e7893a66060cd4e486a7e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0079_000.txt",
+        "KR4c0079_001.txt",
+        "KR4c0079_002.txt",
+        "KR4c0079_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

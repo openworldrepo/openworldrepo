@@ -1,0 +1,58 @@
+{
+  "id": "owr-010400",
+  "slug": "tao-gu-qing-yi-lu",
+  "title": {
+    "canonical": "Qing yi lu",
+    "lzh": "清異錄",
+    "zh": "清异录"
+  },
+  "author": {
+    "canonical": "Tao Gu",
+    "lzh": "陶穀",
+    "zh": "陶谷"
+  },
+  "aliases": [
+    "Qingyilu"
+  ],
+  "author_dates": "903-970",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0127",
+      "upstream_version": "e114a35",
+      "upstream_url": "https://github.com/kanripo/KR3l0127/tree/e114a3506a41b80fc6585c302307a7731039bcfc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0127",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0127/e114a3506a41b80fc6585c302307a7731039bcfc",
+      "size_bytes": 145837,
+      "checksum_sha256": "1ece77c12f2570e8e484ec6c915d5e3439e56284871b18236d302c805266a66e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0127_000.txt",
+        "KR3l0127_001.txt",
+        "KR3l0127_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

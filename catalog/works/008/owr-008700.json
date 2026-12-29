@@ -1,0 +1,68 @@
+{
+  "id": "owr-008700",
+  "slug": "chen-hao-li-ji-ji-shuo",
+  "title": {
+    "canonical": "Li ji ji shuo",
+    "lzh": "禮記集說",
+    "zh": "礼记集说"
+  },
+  "author": {
+    "canonical": "Chen Hao",
+    "lzh": "陳澔",
+    "zh": "陈澔"
+  },
+  "aliases": [
+    "Liji jishuo",
+    "Lijijishuo",
+    "陳氏禮記集說"
+  ],
+  "author_dates": "1261-1341",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0059",
+      "upstream_version": "64545db",
+      "upstream_url": "https://github.com/kanripo/KR1d0059/tree/64545db004569e48f0f84236616295c67c2cf9eb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0059/64545db004569e48f0f84236616295c67c2cf9eb",
+      "size_bytes": 1111772,
+      "checksum_sha256": "e8667737e3d29785e8ca6461eef69da07cecc4f61b7b1e7b12ae351f5b7c4eb7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0059_000.txt",
+        "KR1d0059_001.txt",
+        "KR1d0059_002.txt",
+        "KR1d0059_003.txt",
+        "KR1d0059_004.txt",
+        "KR1d0059_005.txt",
+        "KR1d0059_006.txt",
+        "KR1d0059_007.txt",
+        "KR1d0059_008.txt",
+        "KR1d0059_009.txt",
+        "KR1d0059_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

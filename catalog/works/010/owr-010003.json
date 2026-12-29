@@ -1,0 +1,58 @@
+{
+  "id": "owr-010003",
+  "slug": "hong-chu-xiang-pu",
+  "title": {
+    "canonical": "Xiang pu",
+    "lzh": "香譜",
+    "zh": "香谱"
+  },
+  "author": {
+    "canonical": "Hong Chu",
+    "lzh": "洪芻",
+    "zh": "洪刍"
+  },
+  "aliases": [
+    "Xiangpu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0015",
+      "upstream_version": "b2601c0",
+      "upstream_url": "https://github.com/kanripo/KR3i0015/tree/b2601c0fa6f7e29f8e565a08027c42dbaad0c5fb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0015/b2601c0fa6f7e29f8e565a08027c42dbaad0c5fb",
+      "size_bytes": 32771,
+      "checksum_sha256": "d6e4c811489618f2d37e9aeae37bb4a5a7d740a70fbe9bf65e3374c12c22eb8e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0015_000.txt",
+        "KR3i0015_001.txt",
+        "KR3i0015_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

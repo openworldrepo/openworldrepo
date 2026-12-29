@@ -1,0 +1,61 @@
+{
+  "id": "owr-010784",
+  "slug": "li-hong-yun-an-lei-gao",
+  "title": {
+    "canonical": "Yun an lei gao",
+    "lzh": "芸庵類藁",
+    "zh": "芸庵类藁"
+  },
+  "author": {
+    "canonical": "Li Hong",
+    "lzh": "李洪"
+  },
+  "aliases": [
+    "Yun'anleigao"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0263",
+      "upstream_version": "5fdf2e8",
+      "upstream_url": "https://github.com/kanripo/KR4d0263/tree/5fdf2e87b97ca9020244194d39be14a149f6bb8b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0263",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0263/5fdf2e87b97ca9020244194d39be14a149f6bb8b",
+      "size_bytes": 130999,
+      "checksum_sha256": "6dbc4eb1e45d4419a1f5a0c9dfbd150030e9ce35c335c9cf4d6ad9c87148effb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0263_000.txt",
+        "KR4d0263_001.txt",
+        "KR4d0263_002.txt",
+        "KR4d0263_003.txt",
+        "KR4d0263_004.txt",
+        "KR4d0263_005.txt",
+        "KR4d0263_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

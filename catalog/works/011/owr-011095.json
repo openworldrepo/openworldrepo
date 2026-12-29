@@ -1,0 +1,58 @@
+{
+  "id": "owr-011095",
+  "slug": "shen-menglin-hua-xi-ji",
+  "title": {
+    "canonical": "Hua xi ji",
+    "lzh": "花谿集"
+  },
+  "author": {
+    "canonical": "Shen Menglin",
+    "lzh": "沈夢麟",
+    "zh": "沈梦麟"
+  },
+  "aliases": [
+    "Huaxiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0582",
+      "upstream_version": "7b531fa",
+      "upstream_url": "https://github.com/kanripo/KR4d0582/tree/7b531fa9e058b7a6191f232d84bf59f9abc507c1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0582",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0582/7b531fa9e058b7a6191f232d84bf59f9abc507c1",
+      "size_bytes": 121604,
+      "checksum_sha256": "55465c95841f3f01f790a9a47f26e763b3dae471a373aa9cbc59c2522a9cd673",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0582_000.txt",
+        "KR4d0582_001.txt",
+        "KR4d0582_002.txt",
+        "KR4d0582_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

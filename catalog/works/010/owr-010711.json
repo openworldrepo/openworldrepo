@@ -1,0 +1,64 @@
+{
+  "id": "owr-010711",
+  "slug": "ouyang-che-ou-yang-xiu-zhuan-ji",
+  "title": {
+    "canonical": "Ou yang xiu zhuan ji",
+    "lzh": "歐陽修撰集",
+    "zh": "欧阳修撰集"
+  },
+  "author": {
+    "canonical": "Ouyang Che",
+    "lzh": "歐陽澈",
+    "zh": "欧阳澈"
+  },
+  "aliases": [
+    "Ouyangxiu zhuanji",
+    "Ouyangxiuzhuanji"
+  ],
+  "author_dates": "1097-1127",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0189",
+      "upstream_version": "18242ac",
+      "upstream_url": "https://github.com/kanripo/KR4d0189/tree/18242acc75317c312e8e266a59816d554cf0f621",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0189",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0189/18242acc75317c312e8e266a59816d554cf0f621",
+      "size_bytes": 190491,
+      "checksum_sha256": "57c97ca7c071d79496c50e22a31e223f6c442013d430073e14bc96919472472c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0189_000.txt",
+        "KR4d0189_001.txt",
+        "KR4d0189_002.txt",
+        "KR4d0189_003.txt",
+        "KR4d0189_004.txt",
+        "KR4d0189_005.txt",
+        "KR4d0189_006.txt",
+        "KR4d0189_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

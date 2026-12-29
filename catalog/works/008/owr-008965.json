@@ -1,0 +1,62 @@
+{
+  "id": "owr-008965",
+  "slug": "li-guangdi-gu-yue-jing-zhuan",
+  "title": {
+    "canonical": "Gu yue jing zhuan",
+    "lzh": "古樂經傳",
+    "zh": "古乐经传"
+  },
+  "author": {
+    "canonical": "Li Guangdi",
+    "lzh": "李光地"
+  },
+  "aliases": [
+    "Guyue jingzhuan",
+    "Guyuejingzhuan"
+  ],
+  "author_dates": "1642-1718",
+  "author_century": 17,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0013",
+      "upstream_version": "c4cdb59",
+      "upstream_url": "https://github.com/kanripo/KR1i0013/tree/c4cdb59a81e124601d58a0efd9f450e219d0c328",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0013/c4cdb59a81e124601d58a0efd9f450e219d0c328",
+      "size_bytes": 193222,
+      "checksum_sha256": "f68fdf705bb360dabb17f2957184c8d478ece442b9f47e7fc068eb67a711f247",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0013_000.txt",
+        "KR1i0013_001.txt",
+        "KR1i0013_002.txt",
+        "KR1i0013_003.txt",
+        "KR1i0013_004.txt",
+        "KR1i0013_005.txt",
+        "KR1i0013_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

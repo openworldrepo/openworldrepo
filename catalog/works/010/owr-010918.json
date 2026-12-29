@@ -1,0 +1,63 @@
+{
+  "id": "owr-010918",
+  "slug": "jia-xuanweng-ze-tang-ji",
+  "title": {
+    "canonical": "Ze tang ji",
+    "lzh": "則堂集",
+    "zh": "则堂集"
+  },
+  "author": {
+    "canonical": "Jia Xuanweng",
+    "lzh": "家鉉翁",
+    "zh": "家铉翁"
+  },
+  "aliases": [
+    "Ze tangji",
+    "Zetangji"
+  ],
+  "author_dates": "active 1295",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0401",
+      "upstream_version": "c19dbeb",
+      "upstream_url": "https://github.com/kanripo/KR4d0401/tree/c19dbeb012779118a96158dcd498fd7f070fba6a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0401",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0401/c19dbeb012779118a96158dcd498fd7f070fba6a",
+      "size_bytes": 184088,
+      "checksum_sha256": "5a3d90da37ffb81151661230daf4c4b4eda8e719f1230e297355a9d2a18f9ba8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0401_000.txt",
+        "KR4d0401_001.txt",
+        "KR4d0401_002.txt",
+        "KR4d0401_003.txt",
+        "KR4d0401_004.txt",
+        "KR4d0401_005.txt",
+        "KR4d0401_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

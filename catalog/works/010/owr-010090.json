@@ -1,0 +1,60 @@
+{
+  "id": "owr-010090",
+  "slug": "deng-bogao-yi-gou",
+  "title": {
+    "canonical": "Yi gou",
+    "lzh": "藝彀",
+    "zh": "艺彀"
+  },
+  "author": {
+    "canonical": "Deng Bogao",
+    "lzh": "鄧伯羔",
+    "zh": "邓伯羔"
+  },
+  "aliases": [
+    "Yigou"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0061",
+      "upstream_version": "d2ce30b",
+      "upstream_url": "https://github.com/kanripo/KR3j0061/tree/d2ce30b6870fc6ac62643200bead427a006a7910",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0061/d2ce30b6870fc6ac62643200bead427a006a7910",
+      "size_bytes": 83207,
+      "checksum_sha256": "b935633c3a0e8796cf04192d6991effbf6c2b39ef303a16e5ab442a18d3211a1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0061_000.txt",
+        "KR3j0061_001.txt",
+        "KR3j0061_002.txt",
+        "KR3j0061_003.txt",
+        "KR3j0061_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-010752",
+  "slug": "lin-yizhi-wang-shan-ji",
+  "title": {
+    "canonical": "Wang shan ji",
+    "lzh": "網山集",
+    "zh": "网山集"
+  },
+  "author": {
+    "canonical": "Lin Yizhi",
+    "lzh": "林亦之"
+  },
+  "aliases": [
+    "Wangshanji"
+  ],
+  "author_dates": "1136-1185",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0231",
+      "upstream_version": "a3579c0",
+      "upstream_url": "https://github.com/kanripo/KR4d0231/tree/a3579c0cc376c5bf5fff7f046467d3a4ce380410",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0231",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0231/a3579c0cc376c5bf5fff7f046467d3a4ce380410",
+      "size_bytes": 111712,
+      "checksum_sha256": "74f92a38c3155f97b5e6d3bc78c46006fb43b5724e8e60c0be2c0957b9228c89",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0231_000.txt",
+        "KR4d0231_001.txt",
+        "KR4d0231_002.txt",
+        "KR4d0231_003.txt",
+        "KR4d0231_004.txt",
+        "KR4d0231_005.txt",
+        "KR4d0231_006.txt",
+        "KR4d0231_007.txt",
+        "KR4d0231_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

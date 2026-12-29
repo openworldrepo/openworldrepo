@@ -1,0 +1,59 @@
+{
+  "id": "owr-011587",
+  "slug": "ouyang-xiu-liu-yi-shi-hua",
+  "title": {
+    "canonical": "Liu yi shi hua",
+    "lzh": "六一詩話",
+    "zh": "六一诗话"
+  },
+  "author": {
+    "canonical": "Ouyang Xiu",
+    "lzh": "歐陽修",
+    "zh": "欧阳修"
+  },
+  "aliases": [
+    "Liuyi shihua",
+    "Liuyishihua"
+  ],
+  "author_dates": "1007-1072",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0006",
+      "upstream_version": "284dd66",
+      "upstream_url": "https://github.com/kanripo/KR4i0006/tree/284dd660f00dcb16fbaad4622fe22764ef304e88",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0006/284dd660f00dcb16fbaad4622fe22764ef304e88",
+      "size_bytes": 16267,
+      "checksum_sha256": "15179dc6db938b0e4cd2208a7d79fdfa9b297886fdd18fb078780bc5e8265542",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0006_000.txt",
+        "KR4i0006_001.txt",
+        "KR4i0006_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

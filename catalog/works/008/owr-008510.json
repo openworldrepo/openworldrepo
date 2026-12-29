@@ -1,0 +1,65 @@
+{
+  "id": "owr-008510",
+  "slug": "hui-dong-yi-han-xue",
+  "title": {
+    "canonical": "Yi han xue",
+    "lzh": "易漢學",
+    "zh": "易汉学"
+  },
+  "author": {
+    "canonical": "Hui Dong",
+    "lzh": "惠棟",
+    "zh": "惠栋"
+  },
+  "aliases": [
+    "Yi hanxue",
+    "Yihanxue"
+  ],
+  "author_dates": "1697-1758",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0156",
+      "upstream_version": "fdac3c2",
+      "upstream_url": "https://github.com/kanripo/KR1a0156/tree/fdac3c209ac33853df097857b2c90631bb4af842",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0156",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0156/fdac3c209ac33853df097857b2c90631bb4af842",
+      "size_bytes": 141436,
+      "checksum_sha256": "740b7df151de549d29ef17d1375b8fb69a2d38050dee45b936b88a91d9a609be",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0156_000.txt",
+        "KR1a0156_001.txt",
+        "KR1a0156_002.txt",
+        "KR1a0156_003.txt",
+        "KR1a0156_004.txt",
+        "KR1a0156_005.txt",
+        "KR1a0156_006.txt",
+        "KR1a0156_007.txt",
+        "KR1a0156_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

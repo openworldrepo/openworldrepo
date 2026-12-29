@@ -1,0 +1,57 @@
+{
+  "id": "owr-008870",
+  "slug": "yue-ke-jiu-jing-san-zhuan-yan-ge-li",
+  "title": {
+    "canonical": "Jiu jing san zhuan yan ge li",
+    "lzh": "九經三傳沿革例",
+    "zh": "九经三传沿革例"
+  },
+  "author": {
+    "canonical": "Yue Ke",
+    "lzh": "岳珂"
+  },
+  "aliases": [
+    "Jiujing sanzhuan yange li",
+    "Jiujingsanzhuanyangeli"
+  ],
+  "author_dates": "ca. 1173-1240",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0008",
+      "upstream_version": "32551f5",
+      "upstream_url": "https://github.com/kanripo/KR1g0008/tree/32551f5189462287f60173ee59f786e411038685",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0008/32551f5189462287f60173ee59f786e411038685",
+      "size_bytes": 40543,
+      "checksum_sha256": "e3b0ac1e551a77709de18583ef8486dcd562e69bc71e7301097c481d5b19f3b6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0008_000.txt",
+        "KR1g0008_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

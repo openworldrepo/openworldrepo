@@ -1,0 +1,61 @@
+{
+  "id": "owr-010432",
+  "slug": "luo-binwang-luo-cheng-ji",
+  "title": {
+    "canonical": "Luo cheng ji",
+    "lzh": "駱丞集",
+    "zh": "骆丞集"
+  },
+  "author": {
+    "canonical": "Luo Binwang",
+    "lzh": "駱賓王",
+    "zh": "骆宾王"
+  },
+  "aliases": [
+    "Luochengji"
+  ],
+  "author_dates": "died 684",
+  "author_century": 7,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0006",
+      "upstream_version": "cf2fa78",
+      "upstream_url": "https://github.com/kanripo/KR4c0006/tree/cf2fa7809fca23e8d6c8afcd01735bc07a13390e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0006/cf2fa7809fca23e8d6c8afcd01735bc07a13390e",
+      "size_bytes": 572123,
+      "checksum_sha256": "427d11173e77059746b119e55a7bd70516c5059a244f41e63ee7f722f1d7f5f0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0006_000.txt",
+        "KR4c0006_001.txt",
+        "KR4c0006_002.txt",
+        "KR4c0006_003.txt",
+        "KR4c0006_004.txt",
+        "KR4c0006_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

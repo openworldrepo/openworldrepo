@@ -1,0 +1,67 @@
+{
+  "id": "owr-008763",
+  "slug": "ye-mengde-chun-qiu-san-zhuan-yan",
+  "title": {
+    "canonical": "Chun qiu san zhuan yan",
+    "lzh": "春秋三傳讞",
+    "zh": "春秋三传谳"
+  },
+  "author": {
+    "canonical": "Ye Mengde",
+    "lzh": "葉夢得",
+    "zh": "叶梦得"
+  },
+  "aliases": [
+    "Chunqiu sanzhuan yan",
+    "Chunqiusanzhuanyan"
+  ],
+  "author_dates": "1077-1148",
+  "author_century": 12,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0034",
+      "upstream_version": "3a3f045",
+      "upstream_url": "https://github.com/kanripo/KR1e0034/tree/3a3f04507e3b2e0884f14bbe88a5e4d6dc4886ca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0034/3a3f04507e3b2e0884f14bbe88a5e4d6dc4886ca",
+      "size_bytes": 839474,
+      "checksum_sha256": "f599f0d427edf612c4c4bc978f4e1799db6e2481584824266dd16c64ea65e62d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0034_000.txt",
+        "KR1e0034_001.txt",
+        "KR1e0034_002.txt",
+        "KR1e0034_003.txt",
+        "KR1e0034_004.txt",
+        "KR1e0034_005.txt",
+        "KR1e0034_006.txt",
+        "KR1e0034_007.txt",
+        "KR1e0034_008.txt",
+        "KR1e0034_009.txt",
+        "KR1e0034_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

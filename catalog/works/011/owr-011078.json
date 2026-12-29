@@ -1,0 +1,60 @@
+{
+  "id": "owr-011078",
+  "slug": "wu-gao-wu-wu-lei-gao",
+  "title": {
+    "canonical": "Wu wu lei gao",
+    "lzh": "吾吾類稿",
+    "zh": "吾吾类稿"
+  },
+  "author": {
+    "canonical": "Wu Gao",
+    "lzh": "吳臯",
+    "zh": "吴臯"
+  },
+  "aliases": [
+    "Wu wu leigao",
+    "Wuwuleigao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0565",
+      "upstream_version": "c35551e",
+      "upstream_url": "https://github.com/kanripo/KR4d0565/tree/c35551e883b8a34adccf81e09cb53ab28347060d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0565",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0565/c35551e883b8a34adccf81e09cb53ab28347060d",
+      "size_bytes": 75111,
+      "checksum_sha256": "2392e993c3b87afa7fa16c776d2f556ce7269a27926837d28c3dd51f1ffa2f8a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0565_000.txt",
+        "KR4d0565_001.txt",
+        "KR4d0565_002.txt",
+        "KR4d0565_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

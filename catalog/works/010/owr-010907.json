@@ -1,0 +1,62 @@
+{
+  "id": "owr-010907",
+  "slug": "wang-yuanliang-hu-shan-lei-gao",
+  "title": {
+    "canonical": "Hu shan lei gao",
+    "lzh": "湖山類稿",
+    "zh": "湖山类稿"
+  },
+  "author": {
+    "canonical": "Wang Yuanliang",
+    "lzh": "汪元量"
+  },
+  "aliases": [
+    "Hushanlei gao",
+    "Hushanleigao"
+  ],
+  "author_dates": "active 1279",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0390",
+      "upstream_version": "431c8d4",
+      "upstream_url": "https://github.com/kanripo/KR4d0390/tree/431c8d437dcbf2f6b85ffc87415756a772615321",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0390",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0390/431c8d437dcbf2f6b85ffc87415756a772615321",
+      "size_bytes": 104757,
+      "checksum_sha256": "21e2a156e9a099e9768bdf4999b6b247cddad60a5ab9d6f24c67a0e0afde54f0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0390_000.txt",
+        "KR4d0390_001.txt",
+        "KR4d0390_002.txt",
+        "KR4d0390_003.txt",
+        "KR4d0390_004.txt",
+        "KR4d0390_005.txt",
+        "KR4d0390_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

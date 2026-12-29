@@ -1,0 +1,57 @@
+{
+  "id": "owr-010709",
+  "slug": "ruan-yue-chen-jiang-bai-yong",
+  "title": {
+    "canonical": "Chen jiang bai yong",
+    "lzh": "郴江百詠",
+    "zh": "郴江百咏"
+  },
+  "author": {
+    "canonical": "Ruan Yue",
+    "lzh": "阮閱",
+    "zh": "阮阅"
+  },
+  "aliases": [
+    "Chenjiangbaiyong"
+  ],
+  "author_dates": "active 1126",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0186",
+      "upstream_version": "a278508",
+      "upstream_url": "https://github.com/kanripo/KR4d0186/tree/a2785084774eaf6d8125cd59648c6cf9d8b33bfb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0186",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0186/a2785084774eaf6d8125cd59648c6cf9d8b33bfb",
+      "size_bytes": 13877,
+      "checksum_sha256": "6840bf53d11751698d7310981a2b6e6d8b2f42c8839e496900a61174a8055da9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0186_000.txt",
+        "KR4d0186_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-008473",
+  "slug": "sun-qifeng-du-yi-da-zhi",
+  "title": {
+    "canonical": "Du yi da zhi",
+    "lzh": "讀易大旨",
+    "zh": "读易大旨"
+  },
+  "author": {
+    "canonical": "Sun Qifeng",
+    "lzh": "孫奇逢",
+    "zh": "孙奇逢"
+  },
+  "aliases": [
+    "Duyi dazhi",
+    "Duyidazhi"
+  ],
+  "author_dates": "1584-1675",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0119",
+      "upstream_version": "3041abe",
+      "upstream_url": "https://github.com/kanripo/KR1a0119/tree/3041abe8b21bdd2f79e70e14b8108dfc14e22f29",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0119",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0119/3041abe8b21bdd2f79e70e14b8108dfc14e22f29",
+      "size_bytes": 272175,
+      "checksum_sha256": "32c2dc0d4ee645be5b6a8ca3f42e2f3c65889b7a9ca2b1bff46916c528214b5d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0119_000.txt",
+        "KR1a0119_001.txt",
+        "KR1a0119_002.txt",
+        "KR1a0119_003.txt",
+        "KR1a0119_004.txt",
+        "KR1a0119_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

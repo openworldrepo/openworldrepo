@@ -1,0 +1,60 @@
+{
+  "id": "owr-010968",
+  "slug": "yang-huan-huan-shan-yi-gao",
+  "title": {
+    "canonical": "Huan shan yi gao",
+    "lzh": "還山遺稿",
+    "zh": "还山遗稿"
+  },
+  "author": {
+    "canonical": "Yang Huan (楊奐)",
+    "lzh": "楊奐",
+    "zh": "杨奂"
+  },
+  "aliases": [
+    "Huanshan yigao",
+    "Huanshanyigao"
+  ],
+  "author_dates": "1186-1255",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0452",
+      "upstream_version": "a05c555",
+      "upstream_url": "https://github.com/kanripo/KR4d0452/tree/a05c5550e6a0a69dae009fba3b1575a22a9f5673",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0452",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0452/a05c5550e6a0a69dae009fba3b1575a22a9f5673",
+      "size_bytes": 105741,
+      "checksum_sha256": "826e22d93184b5175029d4c78ba4145aa85c75525a269b8daba601012507f7f4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0452_000.txt",
+        "KR4d0452_001.txt",
+        "KR4d0452_002.txt",
+        "KR4d0452_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

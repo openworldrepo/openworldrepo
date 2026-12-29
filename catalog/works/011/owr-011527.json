@@ -1,0 +1,57 @@
+{
+  "id": "owr-011527",
+  "slug": "hu-song-tang-song-yuan-ming-biao",
+  "title": {
+    "canonical": "Tang song yuan ming biao",
+    "lzh": "唐宋元名表"
+  },
+  "author": {
+    "canonical": "Hu Song",
+    "lzh": "胡松"
+  },
+  "aliases": [
+    "Tangsongyuan mingbiao",
+    "Tangsongyuanmingbiao"
+  ],
+  "author_dates": "1274-1357",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0111",
+      "upstream_version": "63d467e",
+      "upstream_url": "https://github.com/kanripo/KR4h0111/tree/63d467ee8c60cae89d83352156673581d8197290",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0111",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0111/63d467ee8c60cae89d83352156673581d8197290",
+      "size_bytes": 261926,
+      "checksum_sha256": "2ce22e1ed863f8ee1c876c1366df7ffeabeec17fa24be1e7211340be0a998966",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0111_000.txt",
+        "KR4h0111_001.txt",
+        "KR4h0111_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

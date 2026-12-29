@@ -1,0 +1,66 @@
+{
+  "id": "owr-009309",
+  "slug": "gao-shisun-shan-lu",
+  "title": {
+    "canonical": "Shan lu",
+    "lzh": "剡錄",
+    "zh": "剡录"
+  },
+  "author": {
+    "canonical": "Gao Shisun",
+    "lzh": "高似孫",
+    "zh": "高似孙"
+  },
+  "aliases": [
+    "Shanlu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0015",
+      "upstream_version": "ec8fcba",
+      "upstream_url": "https://github.com/kanripo/KR2k0015/tree/ec8fcba4e6b53530e4a54299bb8da3cd3b001ccd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0015/ec8fcba4e6b53530e4a54299bb8da3cd3b001ccd",
+      "size_bytes": 188446,
+      "checksum_sha256": "4a9c4dc1cf12fd70d861bc8e16829fbfe209073fd911ed428f1e5a1ed39a3c22",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0015_000.txt",
+        "KR2k0015_001.txt",
+        "KR2k0015_002.txt",
+        "KR2k0015_003.txt",
+        "KR2k0015_004.txt",
+        "KR2k0015_005.txt",
+        "KR2k0015_006.txt",
+        "KR2k0015_007.txt",
+        "KR2k0015_008.txt",
+        "KR2k0015_009.txt",
+        "KR2k0015_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-009048",
+  "slug": "ji-rongshu-sun-shi-tang-yun-kao",
+  "title": {
+    "canonical": "Sun shi tang yun kao",
+    "lzh": "孫氏唐韻考",
+    "zh": "孙氏唐韵考"
+  },
+  "author": {
+    "canonical": "Ji Rongshu",
+    "lzh": "紀容舒",
+    "zh": "纪容舒"
+  },
+  "aliases": [
+    "Sunshi tangyunkao",
+    "Sunshitangyunkao"
+  ],
+  "author_dates": "1686-1764",
+  "author_century": 18,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0086",
+      "upstream_version": "4c531c0",
+      "upstream_url": "https://github.com/kanripo/KR1j0086/tree/4c531c014c43984928c1a37615ff7cb25d656169",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0086",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0086/4c531c014c43984928c1a37615ff7cb25d656169",
+      "size_bytes": 159298,
+      "checksum_sha256": "3b5aa4a13a4e41acb7e5615077deeb3f9b68d83953fb4bd539b95f68e5138249",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0086_000.txt",
+        "KR1j0086_001.txt",
+        "KR1j0086_002.txt",
+        "KR1j0086_003.txt",
+        "KR1j0086_004.txt",
+        "KR1j0086_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

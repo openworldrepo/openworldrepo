@@ -1,0 +1,58 @@
+{
+  "id": "owr-008364",
+  "slug": "guo-jing-zhou-yi-ju-zheng",
+  "title": {
+    "canonical": "Zhou yi ju zheng",
+    "lzh": "周易擧正"
+  },
+  "author": {
+    "canonical": "Guo Jing",
+    "lzh": "郭京"
+  },
+  "aliases": [
+    "Zhouyi juzheng",
+    "Zhouyijuzheng"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0010",
+      "upstream_version": "04dd409",
+      "upstream_url": "https://github.com/kanripo/KR1a0010/tree/04dd409dc7b466fbf79b66177f3f63284150ffd4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0010/04dd409dc7b466fbf79b66177f3f63284150ffd4",
+      "size_bytes": 38670,
+      "checksum_sha256": "d47af337be9f35b0b829649008701e225e0c57febd0339c3db06f24e0a6523b9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0010_000.txt",
+        "KR1a0010_001.txt",
+        "KR1a0010_002.txt",
+        "KR1a0010_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

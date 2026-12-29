@@ -1,0 +1,60 @@
+{
+  "id": "owr-009047",
+  "slug": "mao-qiling-yi-yun",
+  "title": {
+    "canonical": "Yi yun",
+    "lzh": "易韻",
+    "zh": "易韵"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Yiyun"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0085",
+      "upstream_version": "ff2a328",
+      "upstream_url": "https://github.com/kanripo/KR1j0085/tree/ff2a3287b3857efbaea3eae6d937654a019b97ae",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0085",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0085/ff2a3287b3857efbaea3eae6d937654a019b97ae",
+      "size_bytes": 73507,
+      "checksum_sha256": "ec43c05c89ed99a33e27c2e0e26c2a3b9f7a8a14c29feebcbdc22603d0a49562",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0085_000.txt",
+        "KR1j0085_001.txt",
+        "KR1j0085_002.txt",
+        "KR1j0085_003.txt",
+        "KR1j0085_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

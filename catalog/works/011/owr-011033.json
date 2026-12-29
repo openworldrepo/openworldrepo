@@ -1,0 +1,61 @@
+{
+  "id": "owr-011033",
+  "slug": "zhu-xiyan-piao-quan-yin-gao",
+  "title": {
+    "canonical": "Piao quan yin gao",
+    "lzh": "瓢泉吟稿"
+  },
+  "author": {
+    "canonical": "Zhu Xiyan",
+    "lzh": "朱晞顏",
+    "zh": "朱晞颜"
+  },
+  "aliases": [
+    "Piaoquanyin gao",
+    "Piaoquanyingao"
+  ],
+  "author_dates": "1221-1279",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0518",
+      "upstream_version": "60c2318",
+      "upstream_url": "https://github.com/kanripo/KR4d0518/tree/60c2318b980566a68f67ab69653c55815b04262c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0518",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0518/60c2318b980566a68f67ab69653c55815b04262c",
+      "size_bytes": 98959,
+      "checksum_sha256": "418cd1f263626b9e2d1394432042c9f6768dd43b283eb91926d4eace9f0c1ea0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0518_000.txt",
+        "KR4d0518_001.txt",
+        "KR4d0518_002.txt",
+        "KR4d0518_003.txt",
+        "KR4d0518_004.txt",
+        "KR4d0518_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

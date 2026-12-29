@@ -1,0 +1,63 @@
+{
+  "id": "owr-009556",
+  "slug": "gu-yanwu-jin-shi-wen-zi-ji",
+  "title": {
+    "canonical": "Jin shi wen zi ji",
+    "lzh": "金石文字記",
+    "zh": "金石文字记"
+  },
+  "author": {
+    "canonical": "Gu Yanwu",
+    "lzh": "顧炎武",
+    "zh": "顾炎武"
+  },
+  "aliases": [
+    "Jinshi wenzi ji",
+    "Jinshiwenziji"
+  ],
+  "author_dates": "1613-1682",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0037",
+      "upstream_version": "03aced9",
+      "upstream_url": "https://github.com/kanripo/KR2n0037/tree/03aced93d2e3a98d9a5ee428f4daf2c76e727b08",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0037/03aced93d2e3a98d9a5ee428f4daf2c76e727b08",
+      "size_bytes": 245353,
+      "checksum_sha256": "9a6d2dc13e3628aed8352ee0c557b7fcd5659e97d3b463165af8ec7e62665ff7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0037_000.txt",
+        "KR2n0037_001.txt",
+        "KR2n0037_002.txt",
+        "KR2n0037_003.txt",
+        "KR2n0037_004.txt",
+        "KR2n0037_005.txt",
+        "KR2n0037_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

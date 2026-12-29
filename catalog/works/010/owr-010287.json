@@ -1,0 +1,60 @@
+{
+  "id": "owr-010287",
+  "slug": "zheng-chuhui-ming-huang-za-lu",
+  "title": {
+    "canonical": "Ming huang za lu",
+    "lzh": "明皇雜錄",
+    "zh": "明皇杂录"
+  },
+  "author": {
+    "canonical": "Zheng Chuhui",
+    "lzh": "鄭處誨",
+    "zh": "郑处诲"
+  },
+  "aliases": [
+    "Minghuang zalu",
+    "Minghuangzalu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0009",
+      "upstream_version": "2e57dda",
+      "upstream_url": "https://github.com/kanripo/KR3l0009/tree/2e57dda6ab56cdd931bad036242438ce0a73ff28",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0009/2e57dda6ab56cdd931bad036242438ce0a73ff28",
+      "size_bytes": 37286,
+      "checksum_sha256": "824f7afe7ef788c18b301435aec8619f66c1aa376e2f8cad7b4a928b88b9f0ae",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0009_000.txt",
+        "KR3l0009_001.txt",
+        "KR3l0009_002.txt",
+        "KR3l0009_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

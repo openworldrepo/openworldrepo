@@ -1,0 +1,58 @@
+{
+  "id": "owr-009621",
+  "slug": "zhu-xi-yan-ping-da-wen",
+  "title": {
+    "canonical": "Yan ping da wen",
+    "lzh": "延平答問",
+    "zh": "延平答问"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Yanping dawen",
+    "Yanpingdawen"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0041",
+      "upstream_version": "20ccd62",
+      "upstream_url": "https://github.com/kanripo/KR3a0041/tree/20ccd62cfe5770717784c5c1e9d9abc7c7ac6e1f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0041",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0041/20ccd62cfe5770717784c5c1e9d9abc7c7ac6e1f",
+      "size_bytes": 66245,
+      "checksum_sha256": "a87824588f26b1b037bb8109418609a90c1b708fa82825ecc0a0b5cce1fd7337",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0041_000.txt",
+        "KR3a0041_001.txt",
+        "KR3a0041_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-010281",
+  "slug": "zhang-zhuo-chao-ye-qian-zai",
+  "title": {
+    "canonical": "Chao ye qian zai",
+    "lzh": "朝野僉載",
+    "zh": "朝野佥载"
+  },
+  "author": {
+    "canonical": "Zhang Zhuo (張鷟)",
+    "lzh": "張鷟",
+    "zh": "张𬸦"
+  },
+  "aliases": [
+    "Chaoye qianzai",
+    "Chaoyeqianzai"
+  ],
+  "author_dates": "661-741",
+  "author_century": 8,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0003",
+      "upstream_version": "a7d1565",
+      "upstream_url": "https://github.com/kanripo/KR3l0003/tree/a7d1565dcfd6475403d6d411f934b69651ee8c6c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0003/a7d1565dcfd6475403d6d411f934b69651ee8c6c",
+      "size_bytes": 140902,
+      "checksum_sha256": "798fdce79b1f5b78f14b534c570aa7449b5aff54a4c11a07c60a1cf87deae49f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0003_000.txt",
+        "KR3l0003_001.txt",
+        "KR3l0003_002.txt",
+        "KR3l0003_003.txt",
+        "KR3l0003_004.txt",
+        "KR3l0003_005.txt",
+        "KR3l0003_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

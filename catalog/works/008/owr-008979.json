@@ -1,0 +1,64 @@
+{
+  "id": "owr-008979",
+  "slug": "yan-shigu-kuang-miu-zheng-su",
+  "title": {
+    "canonical": "Kuang miu zheng su",
+    "lzh": "匡謬正俗",
+    "zh": "匡谬正俗"
+  },
+  "author": {
+    "canonical": "Yan Shigu",
+    "lzh": "顏師古",
+    "zh": "颜师古"
+  },
+  "aliases": [
+    "Kuangmiuzhengsu"
+  ],
+  "author_dates": "581-645",
+  "author_century": 7,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0009",
+      "upstream_version": "f1a35ce",
+      "upstream_url": "https://github.com/kanripo/KR1j0009/tree/f1a35ce7d3a1e9b9acc4b8fa1414a2583cf78ea3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0009/f1a35ce7d3a1e9b9acc4b8fa1414a2583cf78ea3",
+      "size_bytes": 85067,
+      "checksum_sha256": "5772d50bc4c0534ebff7a17708200ee78d299cec2197f94160c2eab96982104a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0009_000.txt",
+        "KR1j0009_001.txt",
+        "KR1j0009_002.txt",
+        "KR1j0009_003.txt",
+        "KR1j0009_004.txt",
+        "KR1j0009_005.txt",
+        "KR1j0009_006.txt",
+        "KR1j0009_007.txt",
+        "KR1j0009_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

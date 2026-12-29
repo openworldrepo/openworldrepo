@@ -1,0 +1,62 @@
+{
+  "id": "owr-009212",
+  "slug": "wang-fangqing-wei-zheng-gong-jian-lu",
+  "title": {
+    "canonical": "Wei zheng gong jian lu",
+    "lzh": "魏鄭公諫錄",
+    "zh": "魏郑公谏录"
+  },
+  "author": {
+    "canonical": "Wang Fangqing",
+    "lzh": "王方慶",
+    "zh": "王方庆"
+  },
+  "aliases": [
+    "Weizheng gongjianlu",
+    "Weizhenggongjianlu"
+  ],
+  "author_dates": "7th century",
+  "author_century": 7,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0004",
+      "upstream_version": "b242832",
+      "upstream_url": "https://github.com/kanripo/KR2g0004/tree/b242832b472b71a1408a982c93c6f820083694ea",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0004/b242832b472b71a1408a982c93c6f820083694ea",
+      "size_bytes": 90566,
+      "checksum_sha256": "51032da9e8b9a9777312e1fd37a86b675955c66ad17cfef687b13f78fe0f467e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0004_000.txt",
+        "KR2g0004_001.txt",
+        "KR2g0004_002.txt",
+        "KR2g0004_003.txt",
+        "KR2g0004_004.txt",
+        "KR2g0004_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

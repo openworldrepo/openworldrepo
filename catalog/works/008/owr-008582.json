@@ -1,0 +1,62 @@
+{
+  "id": "owr-008582",
+  "slug": "wang-chongyun-shu-yi-jin-shi",
+  "title": {
+    "canonical": "Shu yi jin shi",
+    "lzh": "書義矜式",
+    "zh": "书义矜式"
+  },
+  "author": {
+    "canonical": "Wang Chongyun",
+    "lzh": "王充耘"
+  },
+  "aliases": [
+    "Shuyi jinshi",
+    "Shuyijinshi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0060",
+      "upstream_version": "9d45ec1",
+      "upstream_url": "https://github.com/kanripo/KR1b0060/tree/9d45ec1b96a379326074ad0822eea20b4dc9ab2f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0060/9d45ec1b96a379326074ad0822eea20b4dc9ab2f",
+      "size_bytes": 288234,
+      "checksum_sha256": "9aff65cf10cdb4330939f6027e278c6d80ae7ecdad1447a30f4a58a551f356db",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0060_000.txt",
+        "KR1b0060_001.txt",
+        "KR1b0060_002.txt",
+        "KR1b0060_003.txt",
+        "KR1b0060_004.txt",
+        "KR1b0060_005.txt",
+        "KR1b0060_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

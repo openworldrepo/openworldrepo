@@ -1,0 +1,57 @@
+{
+  "id": "owr-008714",
+  "slug": "shao-taiqu-tan-gong-yi-wen",
+  "title": {
+    "canonical": "Tan gong yi wen",
+    "lzh": "檀弓疑問",
+    "zh": "檀弓疑问"
+  },
+  "author": {
+    "canonical": "Shao Taiqu",
+    "lzh": "邵泰衢"
+  },
+  "aliases": [
+    "Tangong yiwen",
+    "Tangongyiwen"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0073",
+      "upstream_version": "c9103bc",
+      "upstream_url": "https://github.com/kanripo/KR1d0073/tree/c9103bc09041415ee01b87d285dca33c01c4625c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0073/c9103bc09041415ee01b87d285dca33c01c4625c",
+      "size_bytes": 24291,
+      "checksum_sha256": "57ae8b25f2ef365621895f51ee0b3420911777acf50ccdf2565492e94a261237",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0073_000.txt",
+        "KR1d0073_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

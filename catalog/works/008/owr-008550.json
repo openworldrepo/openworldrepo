@@ -1,0 +1,63 @@
+{
+  "id": "owr-008550",
+  "slug": "chen-li-shu-ji-zhuan-zuan-shu",
+  "title": {
+    "canonical": "Shu ji zhuan zuan shu",
+    "lzh": "書集傳纂疏",
+    "zh": "书集传纂疏"
+  },
+  "author": {
+    "canonical": "Chen Li",
+    "lzh": "陳櫟",
+    "zh": "陈栎"
+  },
+  "aliases": [
+    "Shuji zhuanzuan shu",
+    "Shujizhuanzuanshu"
+  ],
+  "author_dates": "1252-1334",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0027",
+      "upstream_version": "e8a8b5a",
+      "upstream_url": "https://github.com/kanripo/KR1b0027/tree/e8a8b5a2f3d97429315388ee9fa58d2942b67e60",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0027/e8a8b5a2f3d97429315388ee9fa58d2942b67e60",
+      "size_bytes": 954332,
+      "checksum_sha256": "e227a4a1b5347c7de1f8a9645c73b1093e0fe535cfeb20b2c843525237dbb93d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0027_000.txt",
+        "KR1b0027_001.txt",
+        "KR1b0027_002.txt",
+        "KR1b0027_003.txt",
+        "KR1b0027_004.txt",
+        "KR1b0027_005.txt",
+        "KR1b0027_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

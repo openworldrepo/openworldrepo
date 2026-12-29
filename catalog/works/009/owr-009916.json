@@ -1,0 +1,59 @@
+{
+  "id": "owr-009916",
+  "slug": "zhang-huaiguan-shu-duan",
+  "title": {
+    "canonical": "Shu duan",
+    "lzh": "書斷",
+    "zh": "书断"
+  },
+  "author": {
+    "canonical": "Zhang Huaiguan",
+    "lzh": "張懷瓘",
+    "zh": "张怀瓘"
+  },
+  "aliases": [
+    "Shuduan"
+  ],
+  "author_dates": "active 713",
+  "author_century": 8,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0006",
+      "upstream_version": "d3fab72",
+      "upstream_url": "https://github.com/kanripo/KR3h0006/tree/d3fab722ef83e762c4be320c20c3fe0b2ee5a461",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0006/d3fab722ef83e762c4be320c20c3fe0b2ee5a461",
+      "size_bytes": 80903,
+      "checksum_sha256": "7e747035ab0797a840e17f1b36f7c77441f84377fc1e182d0e4969a3fdc634d5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0006_000.txt",
+        "KR3h0006_001.txt",
+        "KR3h0006_002.txt",
+        "KR3h0006_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

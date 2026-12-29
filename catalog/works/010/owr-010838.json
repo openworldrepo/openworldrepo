@@ -1,0 +1,65 @@
+{
+  "id": "owr-010838",
+  "slug": "chen-yuanjin-yu-shu-lei-gao",
+  "title": {
+    "canonical": "Yu shu lei gao",
+    "lzh": "漁墅類稿",
+    "zh": "渔墅类稿"
+  },
+  "author": {
+    "canonical": "Chen Yuanjin",
+    "lzh": "陳元晉",
+    "zh": "陈元晋"
+  },
+  "aliases": [
+    "Yushu leigao",
+    "Yushuleigao"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0320",
+      "upstream_version": "d47422e",
+      "upstream_url": "https://github.com/kanripo/KR4d0320/tree/d47422ea5f83ba08a70cb82c6620cb846625f128",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0320",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0320/d47422ea5f83ba08a70cb82c6620cb846625f128",
+      "size_bytes": 146651,
+      "checksum_sha256": "f2d5f7764661bbad0089a39e946398a739c8b3cd7d1d2da07952fa79abd6c85f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0320_000.txt",
+        "KR4d0320_001.txt",
+        "KR4d0320_002.txt",
+        "KR4d0320_003.txt",
+        "KR4d0320_004.txt",
+        "KR4d0320_005.txt",
+        "KR4d0320_006.txt",
+        "KR4d0320_007.txt",
+        "KR4d0320_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

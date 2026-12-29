@@ -1,0 +1,58 @@
+{
+  "id": "owr-011468",
+  "slug": "zhao-shixiu-zhong-miao-ji",
+  "title": {
+    "canonical": "Zhong miao ji",
+    "lzh": "衆妙集",
+    "zh": "众妙集"
+  },
+  "author": {
+    "canonical": "Zhao Shixiu",
+    "lzh": "趙師秀",
+    "zh": "赵师秀"
+  },
+  "aliases": [
+    "Zhongmiao ji",
+    "Zhongmiaoji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0052",
+      "upstream_version": "09588c5",
+      "upstream_url": "https://github.com/kanripo/KR4h0052/tree/09588c5cd7da4408afabbfc9026b4cf380fde563",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0052/09588c5cd7da4408afabbfc9026b4cf380fde563",
+      "size_bytes": 46127,
+      "checksum_sha256": "ac58edaad3153f761c9273f02826922a5bb87023d4af1ed95149dc49ee70fac8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0052_000.txt",
+        "KR4h0052_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

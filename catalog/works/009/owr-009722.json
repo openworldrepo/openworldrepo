@@ -1,0 +1,61 @@
+{
+  "id": "owr-009722",
+  "slug": "bao-shan-ye-cai-bo-lu",
+  "title": {
+    "canonical": "Ye cai bo lu",
+    "lzh": "野菜博錄",
+    "zh": "野菜博录"
+  },
+  "author": {
+    "canonical": "Bao Shan",
+    "lzh": "鮑山",
+    "zh": "鲍山"
+  },
+  "aliases": [
+    "Yecai bolu",
+    "Yecaibolu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "science",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3d0009",
+      "upstream_version": "48de310",
+      "upstream_url": "https://github.com/kanripo/KR3d0009/tree/48de3107ce46fd95bf86b2305489cd208f06cb8c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3d/KR3d0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3d0009/48de3107ce46fd95bf86b2305489cd208f06cb8c",
+      "size_bytes": 81676,
+      "checksum_sha256": "7a8f98a8dc62021a7f6335471320f00d62b03e6c3c1d8b1b26fd361a599a28d1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3d0009_000.txt",
+        "KR3d0009_001.txt",
+        "KR3d0009_002.txt",
+        "KR3d0009_003.txt",
+        "KR3d0009_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

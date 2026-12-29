@@ -1,0 +1,58 @@
+{
+  "id": "owr-011616",
+  "slug": "yan-yu-cang-lang-shi-hua",
+  "title": {
+    "canonical": "Cang lang shi hua",
+    "lzh": "滄浪詩話",
+    "zh": "沧浪诗话"
+  },
+  "author": {
+    "canonical": "Yan Yu",
+    "lzh": "嚴羽",
+    "zh": "严羽"
+  },
+  "aliases": [
+    "Canglang shihua",
+    "Canglangshihua"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0035",
+      "upstream_version": "0b034d1",
+      "upstream_url": "https://github.com/kanripo/KR4i0035/tree/0b034d1a6084c656430862d848849f08903cb8ea",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0035/0b034d1a6084c656430862d848849f08903cb8ea",
+      "size_bytes": 34350,
+      "checksum_sha256": "ce98caaac7ab3b4409b02ec6815a26a8e873c74d1997a594ba8017e7aaf8d98b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0035_000.txt",
+        "KR4i0035_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-009965",
+  "slug": "zhang-chou-zhen-ji-ri-lu",
+  "title": {
+    "canonical": "Zhen ji ri lu",
+    "lzh": "眞蹟日錄",
+    "zh": "真迹日录"
+  },
+  "author": {
+    "canonical": "Zhang Chou",
+    "lzh": "張丑",
+    "zh": "张丑"
+  },
+  "aliases": [
+    "Zhenji rilu",
+    "Zhenjirilu"
+  ],
+  "author_dates": "1577-1635",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0056",
+      "upstream_version": "9db59e6",
+      "upstream_url": "https://github.com/kanripo/KR3h0056/tree/9db59e6dc2a41b84960aa9079ca55dab3e5d5d24",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0056",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0056/9db59e6dc2a41b84960aa9079ca55dab3e5d5d24",
+      "size_bytes": 198918,
+      "checksum_sha256": "6d714e978b4c7786d7b9238173a72343526b7febf4ecc21e9cf1a155902c0642",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0056_000.txt",
+        "KR3h0056_001.txt",
+        "KR3h0056_002.txt",
+        "KR3h0056_003.txt",
+        "KR3h0056_004.txt",
+        "KR3h0056_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-008999",
+  "slug": "zhang-you-fu-gu-bian",
+  "title": {
+    "canonical": "Fu gu bian",
+    "lzh": "復古編",
+    "zh": "复古编"
+  },
+  "author": {
+    "canonical": "Zhang You",
+    "lzh": "張有",
+    "zh": "张有"
+  },
+  "aliases": [
+    "Fugu bian",
+    "Fugubian"
+  ],
+  "author_dates": "died 1054",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0031",
+      "upstream_version": "2a434cc",
+      "upstream_url": "https://github.com/kanripo/KR1j0031/tree/2a434cc09b459ccec5531a9a2017347ff2743443",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0031/2a434cc09b459ccec5531a9a2017347ff2743443",
+      "size_bytes": 117709,
+      "checksum_sha256": "6c697e5d23b146b2613ebb40b7c27c357060722b2809e35d13fa7550efa492b0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0031_001.txt",
+        "KR1j0031_002.txt",
+        "KR1j0031_003.txt",
+        "KR1j0031_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

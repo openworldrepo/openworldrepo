@@ -1,0 +1,67 @@
+{
+  "id": "owr-010149",
+  "slug": "lu-you-lao-xue-an-bi-ji",
+  "title": {
+    "canonical": "Lao xue an bi ji",
+    "lzh": "老學庵筆記",
+    "zh": "老学庵笔记"
+  },
+  "author": {
+    "canonical": "Lu You",
+    "lzh": "陸游",
+    "zh": "陆游"
+  },
+  "aliases": [
+    "Laoxue'an biji",
+    "Laoxue'anbiji"
+  ],
+  "author_dates": "1125-1210",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0123",
+      "upstream_version": "20c2bbd",
+      "upstream_url": "https://github.com/kanripo/KR3j0123/tree/20c2bbdbe06b85a11068144547b2fb4d851c5a50",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0123",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0123/20c2bbdbe06b85a11068144547b2fb4d851c5a50",
+      "size_bytes": 172176,
+      "checksum_sha256": "1e7eb872f8669e5ad09aac4939bb18ab4c57443b8a13904bf817533fea1a74c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0123_000.txt",
+        "KR3j0123_001.txt",
+        "KR3j0123_002.txt",
+        "KR3j0123_003.txt",
+        "KR3j0123_004.txt",
+        "KR3j0123_005.txt",
+        "KR3j0123_006.txt",
+        "KR3j0123_007.txt",
+        "KR3j0123_008.txt",
+        "KR3j0123_009.txt",
+        "KR3j0123_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

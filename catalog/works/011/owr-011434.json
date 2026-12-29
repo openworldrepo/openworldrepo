@@ -1,0 +1,64 @@
+{
+  "id": "owr-011434",
+  "slug": "huangfu-ran-er-huang-fu-ji",
+  "title": {
+    "canonical": "Er huang fu ji",
+    "lzh": "二皇甫集"
+  },
+  "author": {
+    "canonical": "Huangfu Ran",
+    "lzh": "皇甫冉"
+  },
+  "aliases": [
+    "Er huangfu ji",
+    "Erhuangfuji"
+  ],
+  "author_dates": "714-767",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0015",
+      "upstream_version": "06678bb",
+      "upstream_url": "https://github.com/kanripo/KR4h0015/tree/06678bb3d1115a615925bf4b287db6a883e26215",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0015/06678bb3d1115a615925bf4b287db6a883e26215",
+      "size_bytes": 62690,
+      "checksum_sha256": "7610d632555a3a78c8ed1e992099f5ea165c37a17a03891011f3f33fa384da69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0015_000.txt",
+        "KR4h0015_001.txt",
+        "KR4h0015_002.txt",
+        "KR4h0015_003.txt",
+        "KR4h0015_004.txt",
+        "KR4h0015_005.txt",
+        "KR4h0015_006.txt",
+        "KR4h0015_007.txt",
+        "KR4h0015_008.txt",
+        "KR4h0015_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

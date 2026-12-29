@@ -1,0 +1,69 @@
+{
+  "id": "owr-008526",
+  "slug": "anonymous-jian-ben-zuan-tu-chong-yan-chong-yi-hu-zhu-dian-jiao-shang-shu",
+  "title": {
+    "canonical": "Jian ben zuan tu chong yan chong yi hu zhu dian jiao shang shu",
+    "lzh": "監本纂圖重言重意互註點校尚書",
+    "zh": "监本纂图重言重意互注点校尚书"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jianbenzuan tuchong yanchong yihuzhu dianjiao shangshu",
+    "Jianbenzuantuchongyanchongyihuzhudianjiaoshangshu",
+    "尚書"
+  ],
+  "author_dates": "Han dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0002",
+      "upstream_version": "9b9bd6b",
+      "upstream_url": "https://github.com/kanripo/KR1b0002/tree/9b9bd6ba62da81f0d523473158e4ebec912ed521",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0002/9b9bd6ba62da81f0d523473158e4ebec912ed521",
+      "size_bytes": 341533,
+      "checksum_sha256": "cd311cedb6299cf3c960b5954e60283d1829dc39f2d249a2821aa6d828ac93a9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0002_000.txt",
+        "KR1b0002_001.txt",
+        "KR1b0002_002.txt",
+        "KR1b0002_003.txt",
+        "KR1b0002_004.txt",
+        "KR1b0002_005.txt",
+        "KR1b0002_006.txt",
+        "KR1b0002_007.txt",
+        "KR1b0002_008.txt",
+        "KR1b0002_009.txt",
+        "KR1b0002_010.txt",
+        "KR1b0002_011.txt",
+        "KR1b0002_012.txt",
+        "KR1b0002_013.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

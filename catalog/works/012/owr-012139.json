@@ -1,0 +1,60 @@
+{
+  "id": "owr-012139",
+  "slug": "bai-luzhong-huang-ting-nei-jing-yu-jing-zhu",
+  "title": {
+    "canonical": "Huang ting nei jing yu jing zhu",
+    "lzh": "黃庭內景玉經註",
+    "zh": "黄庭内景玉经注"
+  },
+  "author": {
+    "canonical": "Bai Lüzhong",
+    "lzh": "白履忠"
+  },
+  "aliases": [
+    "Huangting neijing yujingzhu",
+    "Huangtingneijingyujingzhu",
+    "太上黃庭内景玉經"
+  ],
+  "author_dates": "active 722-729",
+  "author_century": 8,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5b0086",
+      "upstream_version": "14e4868",
+      "upstream_url": "https://github.com/kanripo/KR5b0086/tree/14e4868a5759f308412eadbe24631e3276dfe058",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5b/KR5b0086",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5b0086/14e4868a5759f308412eadbe24631e3276dfe058",
+      "size_bytes": 57958,
+      "checksum_sha256": "a63f9b456b9431182641947807fc512e15b09f42733a426adbf0be2c39598c62",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5b0086_000.txt",
+        "KR5b0086_001.txt",
+        "KR5b0086_002.txt",
+        "KR5b0086_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-009737",
+  "slug": "chen-zhi-shou-qin-yang-lao-xin-shu",
+  "title": {
+    "canonical": "Shou qin yang lao xin shu",
+    "lzh": "壽親養老新書",
+    "zh": "寿亲养老新书"
+  },
+  "author": {
+    "canonical": "Chen Zhi (陳直)",
+    "lzh": "陳直",
+    "zh": "陈直"
+  },
+  "aliases": [
+    "Shouqin yanglao xinshu",
+    "Shouqinyanglaoxinshu"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0021",
+      "upstream_version": "b37f121",
+      "upstream_url": "https://github.com/kanripo/KR3e0021/tree/b37f121fc0bc0d7a22587f162d52e664a32bd241",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0021/b37f121fc0bc0d7a22587f162d52e664a32bd241",
+      "size_bytes": 249730,
+      "checksum_sha256": "feb1a2372c5971f0dea66cb5332dc841bcb6afd3c02f93ddac295c4e4af6ffc1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0021_000.txt",
+        "KR3e0021_001.txt",
+        "KR3e0021_002.txt",
+        "KR3e0021_003.txt",
+        "KR3e0021_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

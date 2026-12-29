@@ -1,0 +1,66 @@
+{
+  "id": "owr-011084",
+  "slug": "li-qi-yun-yang-ji",
+  "title": {
+    "canonical": "Yun yang ji",
+    "lzh": "雲陽集",
+    "zh": "云阳集"
+  },
+  "author": {
+    "canonical": "Li Qi (李祁)",
+    "lzh": "李祁"
+  },
+  "aliases": [
+    "Yunyang ji",
+    "Yunyangji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0571",
+      "upstream_version": "a0ca55b",
+      "upstream_url": "https://github.com/kanripo/KR4d0571/tree/a0ca55b9e2496ec704f29173d4cf7232e1d76081",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0571",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0571/a0ca55b9e2496ec704f29173d4cf7232e1d76081",
+      "size_bytes": 260789,
+      "checksum_sha256": "a9f63d6c35f360bf47b31535b5e0ab5bdda5dcd89676f4c3cd0efba1af755163",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0571_000.txt",
+        "KR4d0571_001.txt",
+        "KR4d0571_002.txt",
+        "KR4d0571_003.txt",
+        "KR4d0571_004.txt",
+        "KR4d0571_005.txt",
+        "KR4d0571_006.txt",
+        "KR4d0571_007.txt",
+        "KR4d0571_008.txt",
+        "KR4d0571_009.txt",
+        "KR4d0571_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

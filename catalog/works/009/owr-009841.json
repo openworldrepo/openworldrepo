@@ -1,0 +1,64 @@
+{
+  "id": "owr-009841",
+  "slug": "mei-wending-da-tong-li-zhi",
+  "title": {
+    "canonical": "Da tong li zhi",
+    "lzh": "大統曆志",
+    "zh": "大统历志"
+  },
+  "author": {
+    "canonical": "Mei Wending",
+    "lzh": "梅文鼎"
+  },
+  "aliases": [
+    "Datong lizhi",
+    "Datonglizhi"
+  ],
+  "author_dates": "1633-1721",
+  "author_century": 17,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0027",
+      "upstream_version": "1a35937",
+      "upstream_url": "https://github.com/kanripo/KR3f0027/tree/1a3593753da3e69358165c5d304a973cb9dc440b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0027/1a3593753da3e69358165c5d304a973cb9dc440b",
+      "size_bytes": 152608,
+      "checksum_sha256": "7bf067ea445b06b5650c5b6e593c3c7031c9c510c213baefb7614022f803c865",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0027_000.txt",
+        "KR3f0027_001.txt",
+        "KR3f0027_002.txt",
+        "KR3f0027_003.txt",
+        "KR3f0027_004.txt",
+        "KR3f0027_005.txt",
+        "KR3f0027_006.txt",
+        "KR3f0027_007.txt",
+        "KR3f0027_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

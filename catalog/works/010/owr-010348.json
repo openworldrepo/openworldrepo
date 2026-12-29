@@ -1,0 +1,58 @@
+{
+  "id": "owr-010348",
+  "slug": "shi-decao-bei-chuang-zhi-guo-lu",
+  "title": {
+    "canonical": "Bei chuang zhi guo lu",
+    "lzh": "北牕炙輠錄",
+    "zh": "北牕炙輠录"
+  },
+  "author": {
+    "canonical": "Shi Decao",
+    "lzh": "施德操"
+  },
+  "aliases": [
+    "Beichuangzhiguolu",
+    "北窗炙輠錄"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0070",
+      "upstream_version": "05cb1b8",
+      "upstream_url": "https://github.com/kanripo/KR3l0070/tree/05cb1b8a779190a0dcccabbcc356a3bd386faae4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0070",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0070/05cb1b8a779190a0dcccabbcc356a3bd386faae4",
+      "size_bytes": 72332,
+      "checksum_sha256": "0bb7f9c3daac56e00f098f45d8522fb7b33c2f22a53a4536b5a3c4ea0d49ed58",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0070_000.txt",
+        "KR3l0070_001.txt",
+        "KR3l0070_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

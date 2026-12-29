@@ -1,0 +1,60 @@
+{
+  "id": "owr-011641",
+  "slug": "zhao-zhixin-sheng-diao-pu",
+  "title": {
+    "canonical": "Sheng diao pu",
+    "lzh": "聲調譜",
+    "zh": "声调谱"
+  },
+  "author": {
+    "canonical": "Zhao Zhixin",
+    "lzh": "趙執信",
+    "zh": "赵执信"
+  },
+  "aliases": [
+    "Shengdiao pu",
+    "Shengdiaopu"
+  ],
+  "author_dates": "1662-1744",
+  "author_century": 18,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0060",
+      "upstream_version": "57fda86",
+      "upstream_url": "https://github.com/kanripo/KR4i0060/tree/57fda869a96d9c0054f890f93e96b31fbe343977",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0060/57fda869a96d9c0054f890f93e96b31fbe343977",
+      "size_bytes": 37621,
+      "checksum_sha256": "fd12b52a509fd280b24a4d6ce361217200e94aeb316dfdabb079b9d38a3bac4c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0060_000.txt",
+        "KR4i0060_001.txt",
+        "KR4i0060_002.txt",
+        "KR4i0060_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

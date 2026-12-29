@@ -1,0 +1,58 @@
+{
+  "id": "owr-011444",
+  "slug": "yang-yi-xi-kun-zhou-chang-ji",
+  "title": {
+    "canonical": "Xi kun zhou chang ji",
+    "lzh": "西崑詶唱集",
+    "zh": "西昆詶唱集"
+  },
+  "author": {
+    "canonical": "Yang Yi",
+    "lzh": "楊億",
+    "zh": "杨亿"
+  },
+  "aliases": [
+    "Xikunzhouchangji"
+  ],
+  "author_dates": "974-1020",
+  "author_century": 10,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0025",
+      "upstream_version": "0fd31bc",
+      "upstream_url": "https://github.com/kanripo/KR4h0025/tree/0fd31bc5f6173f0fe7bdc771f6c67c6d13e66e2f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0025/0fd31bc5f6173f0fe7bdc771f6c67c6d13e66e2f",
+      "size_bytes": 62701,
+      "checksum_sha256": "4307c9f8df76a171c1d660b76feb877e94a1279b613b7d83d62ef1a3981e6c57",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0025_000.txt",
+        "KR4h0025_001.txt",
+        "KR4h0025_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

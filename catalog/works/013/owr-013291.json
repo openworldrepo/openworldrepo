@@ -1,0 +1,59 @@
+{
+  "id": "owr-013291",
+  "slug": "anonymous-yi-shuo",
+  "title": {
+    "canonical": "Yi shuo",
+    "lzh": "易說",
+    "zh": "易说"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yishuo"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0052",
+      "upstream_version": "fdcfafb",
+      "upstream_url": "https://github.com/kanripo/KR5i0052/tree/fdcfafb3c95991126aa73322bcec5eb2324fe250",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0052/fdcfafb3c95991126aa73322bcec5eb2324fe250",
+      "size_bytes": 355738,
+      "checksum_sha256": "8e54b545b74e8100f3e041d8162485530cfe7593a3b6fbbd224025d326f4abc6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0052_001.txt",
+        "KR5i0052_002.txt",
+        "KR5i0052_003.txt",
+        "KR5i0052_004.txt",
+        "KR5i0052_005.txt",
+        "KR5i0052_006.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

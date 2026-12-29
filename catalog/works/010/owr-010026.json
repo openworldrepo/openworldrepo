@@ -1,0 +1,59 @@
+{
+  "id": "owr-010026",
+  "slug": "han-yanzhi-ju-lu",
+  "title": {
+    "canonical": "Ju lu",
+    "lzh": "橘錄",
+    "zh": "橘录"
+  },
+  "author": {
+    "canonical": "Han Yanzhi",
+    "lzh": "韓彥直",
+    "zh": "韩彦直"
+  },
+  "aliases": [
+    "Julu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0039",
+      "upstream_version": "f9a5ca8",
+      "upstream_url": "https://github.com/kanripo/KR3i0039/tree/f9a5ca8393330b6b8ff256b8f49ec2149a08603c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0039/f9a5ca8393330b6b8ff256b8f49ec2149a08603c",
+      "size_bytes": 15036,
+      "checksum_sha256": "6e7f443727b4a6314b1724df26086ebbec41b74a4ff979dac10c9dc31d25af49",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0039_000.txt",
+        "KR3i0039_001.txt",
+        "KR3i0039_002.txt",
+        "KR3i0039_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010847",
+  "slug": "you-jiuyan-mo-zhai-yi-gao",
+  "title": {
+    "canonical": "Mo zhai yi gao",
+    "lzh": "默齋遺稿",
+    "zh": "默斋遗稿"
+  },
+  "author": {
+    "canonical": "You Jiuyan",
+    "lzh": "游九言"
+  },
+  "aliases": [
+    "Mozhai yigao",
+    "Mozhaiyigao"
+  ],
+  "author_dates": "active 1195-1234",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0329",
+      "upstream_version": "d835fb5",
+      "upstream_url": "https://github.com/kanripo/KR4d0329/tree/d835fb5dd7b210c65bf172c4bb604ab5ce5e23f4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0329",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0329/d835fb5dd7b210c65bf172c4bb604ab5ce5e23f4",
+      "size_bytes": 47509,
+      "checksum_sha256": "f5cbd8567aa7f2b7be3768d908b37fd34fc74637daf0640cf18a2d8c52452bff",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0329_000.txt",
+        "KR4d0329_001.txt",
+        "KR4d0329_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

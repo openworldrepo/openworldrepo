@@ -1,0 +1,60 @@
+{
+  "id": "owr-010043",
+  "slug": "liu-shao-ren-wu-zhi",
+  "title": {
+    "canonical": "Ren wu zhi",
+    "lzh": "人物志"
+  },
+  "author": {
+    "canonical": "Liu Shao",
+    "lzh": "劉卲",
+    "zh": "刘卲"
+  },
+  "aliases": [
+    "Renwuzhi"
+  ],
+  "author_dates": "active 224",
+  "author_century": 3,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0011",
+      "upstream_version": "12f4f1b",
+      "upstream_url": "https://github.com/kanripo/KR3j0011/tree/12f4f1be9b90be16bf549d22f9e761ee9ae0b723",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0011/12f4f1be9b90be16bf549d22f9e761ee9ae0b723",
+      "size_bytes": 85517,
+      "checksum_sha256": "34e8fd5ec246291e3314252a0b25833ca501469bbc2aa2607b6cc85a65343f1a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0011_000.txt",
+        "KR3j0011_001.txt",
+        "KR3j0011_002.txt",
+        "KR3j0011_003.txt",
+        "KR3j0011_004.txt",
+        "KR3j0011_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

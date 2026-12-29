@@ -1,0 +1,57 @@
+{
+  "id": "owr-011719",
+  "slug": "wang-zhuo-bi-ji-man-zhi",
+  "title": {
+    "canonical": "Bi ji man zhi",
+    "lzh": "碧鷄漫志",
+    "zh": "碧鸡漫志"
+  },
+  "author": {
+    "canonical": "Wang Zhuo (王灼)",
+    "lzh": "王灼"
+  },
+  "aliases": [
+    "Biji manzhi",
+    "Bijimanzhi"
+  ],
+  "author_dates": "active 1145-1149",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0078",
+      "upstream_version": "69b7164",
+      "upstream_url": "https://github.com/kanripo/KR4j0078/tree/69b7164f3202fa10f9e3572d6e59dbbdc03e60e8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0078",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0078/69b7164f3202fa10f9e3572d6e59dbbdc03e60e8",
+      "size_bytes": 44232,
+      "checksum_sha256": "2b965330d574a08c783ad3111b8d1bd76530e6392850a7833ecf9dd97fdf341e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0078_000.txt",
+        "KR4j0078_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

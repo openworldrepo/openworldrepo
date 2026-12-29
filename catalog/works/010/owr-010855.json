@@ -1,0 +1,60 @@
+{
+  "id": "owr-010855",
+  "slug": "yan-yu-cang-lang-ji",
+  "title": {
+    "canonical": "Cang lang ji",
+    "lzh": "滄浪集",
+    "zh": "沧浪集"
+  },
+  "author": {
+    "canonical": "Yan Yu",
+    "lzh": "嚴羽",
+    "zh": "严羽"
+  },
+  "aliases": [
+    "Canglang ji",
+    "Canglangji"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0337",
+      "upstream_version": "72852c0",
+      "upstream_url": "https://github.com/kanripo/KR4d0337/tree/72852c09501deee80e5c73867a2019152382f88c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0337",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0337/72852c09501deee80e5c73867a2019152382f88c",
+      "size_bytes": 76465,
+      "checksum_sha256": "0f7cb765cd5a24aef454c21f4c510b69135476aa8761e8a946e8ee52466b0eff",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0337_000.txt",
+        "KR4d0337_001.txt",
+        "KR4d0337_002.txt",
+        "KR4d0337_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

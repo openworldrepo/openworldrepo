@@ -1,0 +1,57 @@
+{
+  "id": "owr-009166",
+  "slug": "zhu-mujie-ge-chu-yi-shi",
+  "title": {
+    "canonical": "Ge chu yi shi",
+    "lzh": "革除逸史"
+  },
+  "author": {
+    "canonical": "Zhu Mujie",
+    "lzh": "朱睦㮮"
+  },
+  "aliases": [
+    "Gechu yishi",
+    "Gechuyishi"
+  ],
+  "author_dates": "1517-1586",
+  "author_century": 16,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0021",
+      "upstream_version": "522dce3",
+      "upstream_url": "https://github.com/kanripo/KR2e0021/tree/522dce33d11d30756dded270f04cbd6f7adfe601",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0021/522dce33d11d30756dded270f04cbd6f7adfe601",
+      "size_bytes": 42057,
+      "checksum_sha256": "24dd504fa097498fa3c8bad8911b6914a9369c6538f41e7bfbf5c6221ea5e67c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0021_000.txt",
+        "KR2e0021_001.txt",
+        "KR2e0021_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

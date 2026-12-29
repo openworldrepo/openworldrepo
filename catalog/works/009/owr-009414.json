@@ -1,0 +1,58 @@
+{
+  "id": "owr-009414",
+  "slug": "lu-youren-wu-zhong-jiu-shi",
+  "title": {
+    "canonical": "Wu zhong jiu shi",
+    "lzh": "吳中舊事",
+    "zh": "吴中旧事"
+  },
+  "author": {
+    "canonical": "Lu Youren",
+    "lzh": "陸友仁",
+    "zh": "陆友仁"
+  },
+  "aliases": [
+    "Wuzhong jiushi",
+    "Wuzhongjiushi"
+  ],
+  "author_dates": "active 1330-1338",
+  "author_century": 14,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0122",
+      "upstream_version": "4804abf",
+      "upstream_url": "https://github.com/kanripo/KR2k0122/tree/4804abf0189cf322137afd0f307a9dda3674e958",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0122",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0122/4804abf0189cf322137afd0f307a9dda3674e958",
+      "size_bytes": 31126,
+      "checksum_sha256": "ec8b5a00560c427d3c37915851602f2a30dede6359e181aa36f11d1624b85c10",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0122_000.txt",
+        "KR2k0122_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

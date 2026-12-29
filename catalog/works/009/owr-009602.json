@@ -1,0 +1,58 @@
+{
+  "id": "owr-009602",
+  "slug": "wang-kaizu-ru-zhi-bian",
+  "title": {
+    "canonical": "Ru zhi bian",
+    "lzh": "儒志編",
+    "zh": "儒志编"
+  },
+  "author": {
+    "canonical": "Wang Kaizu",
+    "lzh": "王開祖",
+    "zh": "王开祖"
+  },
+  "aliases": [
+    "Ruzhibian"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0022",
+      "upstream_version": "ee58139",
+      "upstream_url": "https://github.com/kanripo/KR3a0022/tree/ee5813941698b10088bdfe03e3226ff33764622b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0022/ee5813941698b10088bdfe03e3226ff33764622b",
+      "size_bytes": 47056,
+      "checksum_sha256": "531424de9f7ee3e3f3ad9a07a63b78b7baad29012a6633a4a37f3c8e524dcf15",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0022_000.txt",
+        "KR3a0022_001.txt",
+        "KR3a0022_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

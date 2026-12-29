@@ -1,0 +1,58 @@
+{
+  "id": "owr-009803",
+  "slug": "lu-zhiyi-jie-nue-lun-shu",
+  "title": {
+    "canonical": "Jie nüe lun shu",
+    "lzh": "痎瘧論疏",
+    "zh": "痎疟论疏"
+  },
+  "author": {
+    "canonical": "Lu Zhiyi",
+    "lzh": "廬之頤",
+    "zh": "庐之颐"
+  },
+  "aliases": [
+    "Jie nüelun shu",
+    "Jienüelunshu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0088",
+      "upstream_version": "3ebfb78",
+      "upstream_url": "https://github.com/kanripo/KR3e0088/tree/3ebfb78902337fd17feb65cc770cf5aee4387316",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0088/3ebfb78902337fd17feb65cc770cf5aee4387316",
+      "size_bytes": 68635,
+      "checksum_sha256": "36697ed5639d3a7b2c886898679d8a91b014e4ba8ab8ec78f739be819b213d65",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0088_000.txt",
+        "KR3e0088_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

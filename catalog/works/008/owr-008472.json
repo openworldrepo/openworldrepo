@@ -1,0 +1,66 @@
+{
+  "id": "owr-008472",
+  "slug": "fu-heng-yu-zuan-zhou-yi-shu-yi",
+  "title": {
+    "canonical": "Yu zuan zhou yi shu yi",
+    "lzh": "御纂周易述義",
+    "zh": "御纂周易述义"
+  },
+  "author": {
+    "canonical": "Fu Heng",
+    "lzh": "傅恒"
+  },
+  "aliases": [
+    "Yuzuan zhouyi shuyi",
+    "Yuzuanzhouyishuyi"
+  ],
+  "author_dates": "died 1770",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0118",
+      "upstream_version": "bc9ed40",
+      "upstream_url": "https://github.com/kanripo/KR1a0118/tree/bc9ed407b886094b04cb5ef65fccda780e98f56a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0118",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0118/bc9ed407b886094b04cb5ef65fccda780e98f56a",
+      "size_bytes": 440064,
+      "checksum_sha256": "3916035b35838b9fc74cd23521d2679deb6b16cf67a10efda349785d4f7a7539",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0118_000.txt",
+        "KR1a0118_001.txt",
+        "KR1a0118_002.txt",
+        "KR1a0118_003.txt",
+        "KR1a0118_004.txt",
+        "KR1a0118_005.txt",
+        "KR1a0118_006.txt",
+        "KR1a0118_007.txt",
+        "KR1a0118_008.txt",
+        "KR1a0118_009.txt",
+        "KR1a0118_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

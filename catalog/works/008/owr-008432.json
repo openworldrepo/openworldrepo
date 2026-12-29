@@ -1,0 +1,68 @@
+{
+  "id": "owr-008432",
+  "slug": "hu-bingwen-zhou-yi-ben-yi-tong-shi",
+  "title": {
+    "canonical": "Zhou yi ben yi tong shi",
+    "lzh": "周易本義通釋",
+    "zh": "周易本义通释"
+  },
+  "author": {
+    "canonical": "Hu Bingwen",
+    "lzh": "胡炳文"
+  },
+  "aliases": [
+    "Zhouyi benyi tongshi",
+    "Zhouyibenyitongshi"
+  ],
+  "author_dates": "1250-1333",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0078",
+      "upstream_version": "356e69e",
+      "upstream_url": "https://github.com/kanripo/KR1a0078/tree/356e69e66ec7a920e3f998d6fbc63787b1c848b9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0078",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0078/356e69e66ec7a920e3f998d6fbc63787b1c848b9",
+      "size_bytes": 511301,
+      "checksum_sha256": "a36f111f109d565545e5dfe37d836ce5426cdda249efce1911d9a4c05cf3f777",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0078_000.txt",
+        "KR1a0078_001.txt",
+        "KR1a0078_002.txt",
+        "KR1a0078_003.txt",
+        "KR1a0078_004.txt",
+        "KR1a0078_005.txt",
+        "KR1a0078_006.txt",
+        "KR1a0078_007.txt",
+        "KR1a0078_008.txt",
+        "KR1a0078_009.txt",
+        "KR1a0078_010.txt",
+        "KR1a0078_011.txt",
+        "KR1a0078_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

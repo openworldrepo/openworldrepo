@@ -1,0 +1,57 @@
+{
+  "id": "owr-012021",
+  "slug": "anonymous-huang-di-zhai-jing",
+  "title": {
+    "canonical": "Huang di zhai jing",
+    "lzh": "黃帝宅經",
+    "zh": "黄帝宅经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Huangdi zhaijing",
+    "Huangdizhaijing"
+  ],
+  "author_dates": "late Tang dynasty",
+  "author_century": 9,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0294",
+      "upstream_version": "c4a5508",
+      "upstream_url": "https://github.com/kanripo/KR5a0294/tree/c4a5508d8d672dd4e62713f577f90ed64a17c3c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0294",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0294/c4a5508d8d672dd4e62713f577f90ed64a17c3c5",
+      "size_bytes": 18881,
+      "checksum_sha256": "cf27316ef08ffd7fd3c7ca52081284324c931aeb1a30ebc3a7bb0bfb06604cb8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0294_000.txt",
+        "KR5a0294_001.txt",
+        "KR5a0294_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

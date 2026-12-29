@@ -1,0 +1,68 @@
+{
+  "id": "owr-010990",
+  "slug": "zhou-quan-ci-shan-shi-ji",
+  "title": {
+    "canonical": "Ci shan shi ji",
+    "lzh": "此山詩集",
+    "zh": "此山诗集"
+  },
+  "author": {
+    "canonical": "Zhou Quan",
+    "lzh": "周權",
+    "zh": "周权"
+  },
+  "aliases": [
+    "Cishan shiji",
+    "Cishanshiji"
+  ],
+  "author_dates": "active 1322-1334",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0474",
+      "upstream_version": "9ea89f3",
+      "upstream_url": "https://github.com/kanripo/KR4d0474/tree/9ea89f3d90f8fc7d2f6aa95fe9b6579aa25d8b51",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0474",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0474/9ea89f3d90f8fc7d2f6aa95fe9b6579aa25d8b51",
+      "size_bytes": 90878,
+      "checksum_sha256": "6461e5b8eeca0717867d96976a53ceb79a72393a434a55e8051f77b1950ce7d8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0474_000.txt",
+        "KR4d0474_001.txt",
+        "KR4d0474_002.txt",
+        "KR4d0474_003.txt",
+        "KR4d0474_004.txt",
+        "KR4d0474_005.txt",
+        "KR4d0474_006.txt",
+        "KR4d0474_007.txt",
+        "KR4d0474_008.txt",
+        "KR4d0474_009.txt",
+        "KR4d0474_010.txt",
+        "KR4d0474_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

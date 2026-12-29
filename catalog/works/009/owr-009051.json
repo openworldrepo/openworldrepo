@@ -1,0 +1,69 @@
+{
+  "id": "owr-009051",
+  "slug": "sima-qian-shi-ji",
+  "title": {
+    "canonical": "Shi ji",
+    "lzh": "史記",
+    "zh": "史记"
+  },
+  "author": {
+    "canonical": "Sima Qian",
+    "lzh": "司馬遷",
+    "zh": "司马迁"
+  },
+  "aliases": [
+    "Shiji"
+  ],
+  "author_dates": "ca. 145-86 BCE",
+  "author_century": -2,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2a0001",
+      "upstream_version": "1c19dc6",
+      "upstream_url": "https://github.com/kanripo/KR2a0001/tree/1c19dc6fa970b1c530fced9e8e3697d19163c26c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2a/KR2a0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2a0001/1c19dc6fa970b1c530fced9e8e3697d19163c26c",
+      "size_bytes": 3150595,
+      "checksum_sha256": "00efe45fb75f5db10987fedb40968b08c57a75b00f61040009801844b731858f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2a0001_100.txt",
+        "KR2a0001_201.txt",
+        "KR2a0001_202.txt",
+        "KR2a0001_203.txt",
+        "KR2a0001_204.txt",
+        "KR2a0001_205.txt",
+        "KR2a0001_206.txt",
+        "KR2a0001_207.txt",
+        "KR2a0001_208.txt",
+        "KR2a0001_209.txt",
+        "KR2a0001_210.txt",
+        "KR2a0001_300.txt",
+        "KR2a0001_400.txt",
+        "KR2a0001_500.txt"
+      ],
+      "edition_note": "Thesaurus Linguae Sericae"
+    }
+  ]
+}

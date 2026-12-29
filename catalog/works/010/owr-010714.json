@@ -1,0 +1,64 @@
+{
+  "id": "owr-010714",
+  "slug": "zeng-ji-cha-shan-ji",
+  "title": {
+    "canonical": "Cha shan ji",
+    "lzh": "茶山集"
+  },
+  "author": {
+    "canonical": "Zeng Ji (曾幾)",
+    "lzh": "曾幾",
+    "zh": "曾几"
+  },
+  "aliases": [
+    "Chashan ji",
+    "Chashanji"
+  ],
+  "author_dates": "1084-1166",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0192",
+      "upstream_version": "b24a77f",
+      "upstream_url": "https://github.com/kanripo/KR4d0192/tree/b24a77fe3f03bb411b3a48c1508370d1275a333a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0192",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0192/b24a77fe3f03bb411b3a48c1508370d1275a333a",
+      "size_bytes": 121982,
+      "checksum_sha256": "18c72e7b4174990129e3847abfa3a3606959f719ac311d271e69df21733d0a33",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0192_000.txt",
+        "KR4d0192_001.txt",
+        "KR4d0192_002.txt",
+        "KR4d0192_003.txt",
+        "KR4d0192_004.txt",
+        "KR4d0192_005.txt",
+        "KR4d0192_006.txt",
+        "KR4d0192_007.txt",
+        "KR4d0192_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

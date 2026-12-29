@@ -1,0 +1,59 @@
+{
+  "id": "owr-011840",
+  "slug": "li-quan-huang-di-yin-fu-jing-shu",
+  "title": {
+    "canonical": "Huang di yin fu jing shu",
+    "lzh": "黃帝陰符經疏",
+    "zh": "黄帝阴符经疏"
+  },
+  "author": {
+    "canonical": "Li Quan",
+    "lzh": "李筌"
+  },
+  "aliases": [
+    "Huangdi yinfu jingshu",
+    "Huangdiyinfujingshu"
+  ],
+  "author_dates": "active 759",
+  "author_century": 8,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0111",
+      "upstream_version": "b02e179",
+      "upstream_url": "https://github.com/kanripo/KR5a0111/tree/b02e179abe0ebb0a7c099ae4c646a8c6198aba0b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0111",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0111/b02e179abe0ebb0a7c099ae4c646a8c6198aba0b",
+      "size_bytes": 32473,
+      "checksum_sha256": "7545cd47cd0ca6681aa12bff0f36ec175d35f9d66206b433ed2ac07b26492c2b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0111_000.txt",
+        "KR5a0111_001.txt",
+        "KR5a0111_002.txt",
+        "KR5a0111_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

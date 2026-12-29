@@ -1,0 +1,59 @@
+{
+  "id": "owr-013008",
+  "slug": "xuanquanzi-zhen-xian-zhen-zhi-yu-lu",
+  "title": {
+    "canonical": "Zhen xian zhen zhi yu lu",
+    "lzh": "真仙真指語錄",
+    "zh": "真仙真指语录"
+  },
+  "author": {
+    "canonical": "Xuanquanzi",
+    "lzh": "玄全子"
+  },
+  "aliases": [
+    "Zhenxian zhenzhi yulu",
+    "Zhenxianzhenzhiyulu",
+    "真仙直指語錄"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0065",
+      "upstream_version": "28ed61f",
+      "upstream_url": "https://github.com/kanripo/KR5g0065/tree/28ed61f2594983e335e04f069036786411da92bc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0065/28ed61f2594983e335e04f069036786411da92bc",
+      "size_bytes": 41987,
+      "checksum_sha256": "f9c5684b01e55b679c8288faffa7a74c902c049d15d9d1301c4ad2fce77d3b0f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0065_000.txt",
+        "KR5g0065_001.txt",
+        "KR5g0065_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

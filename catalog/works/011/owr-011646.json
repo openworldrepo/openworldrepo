@@ -1,0 +1,57 @@
+{
+  "id": "owr-011646",
+  "slug": "yan-shu-zhu-yu-ci",
+  "title": {
+    "canonical": "Zhu yu ci",
+    "lzh": "珠玉詞",
+    "zh": "珠玉词"
+  },
+  "author": {
+    "canonical": "Yan Shu",
+    "lzh": "晏殊"
+  },
+  "aliases": [
+    "Zhuyu ci",
+    "Zhuyuci"
+  ],
+  "author_dates": "991-1055",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0001",
+      "upstream_version": "5d2c3be",
+      "upstream_url": "https://github.com/kanripo/KR4j0001/tree/5d2c3be44b2b99c552a87567b84f89775245b0f3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0001/5d2c3be44b2b99c552a87567b84f89775245b0f3",
+      "size_bytes": 30398,
+      "checksum_sha256": "d63188b2e546164c0fa4a4767d330683899c73b817673036fa1a1f19d5346688",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0001_000.txt",
+        "KR4j0001_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "owr-008925",
+  "slug": "wang-chongyun-si-shu-jing-yi-guan-tong",
+  "title": {
+    "canonical": "Si shu jing yi guan tong",
+    "lzh": "四書經疑貫通",
+    "zh": "四书经疑贯通"
+  },
+  "author": {
+    "canonical": "Wang Chongyun",
+    "lzh": "王充耘"
+  },
+  "aliases": [
+    "Sishu jingyi guantong",
+    "Sishujingyiguantong"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0037",
+      "upstream_version": "2981397",
+      "upstream_url": "https://github.com/kanripo/KR1h0037/tree/29813973569961797ab18f55874e84abf079e0a5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0037/29813973569961797ab18f55874e84abf079e0a5",
+      "size_bytes": 130471,
+      "checksum_sha256": "83e3bf0005ecd3b5e27ff3f4f8cdc98b895d9a15cc14477c636be2850f627966",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0037_000.txt",
+        "KR1h0037_001.txt",
+        "KR1h0037_002.txt",
+        "KR1h0037_003.txt",
+        "KR1h0037_004.txt",
+        "KR1h0037_005.txt",
+        "KR1h0037_006.txt",
+        "KR1h0037_007.txt",
+        "KR1h0037_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

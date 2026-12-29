@@ -1,0 +1,64 @@
+{
+  "id": "owr-011108",
+  "slug": "deng-ya-yu-si-ji",
+  "title": {
+    "canonical": "Yu si ji",
+    "lzh": "玉笥集"
+  },
+  "author": {
+    "canonical": "Deng Ya",
+    "lzh": "鄧雅",
+    "zh": "邓雅"
+  },
+  "aliases": [
+    "Yusiji"
+  ],
+  "author_dates": "active 1382",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0595",
+      "upstream_version": "f139d25",
+      "upstream_url": "https://github.com/kanripo/KR4d0595/tree/f139d258fe38355eb294ad20ffd29b4283a72be5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0595",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0595/f139d258fe38355eb294ad20ffd29b4283a72be5",
+      "size_bytes": 134868,
+      "checksum_sha256": "1fb1cbd3c896b070b4d55f703a947522097b909d65f6bf03e31a8f97cd3801ce",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0595_000.txt",
+        "KR4d0595_001.txt",
+        "KR4d0595_002.txt",
+        "KR4d0595_003.txt",
+        "KR4d0595_004.txt",
+        "KR4d0595_005.txt",
+        "KR4d0595_006.txt",
+        "KR4d0595_007.txt",
+        "KR4d0595_008.txt",
+        "KR4d0595_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

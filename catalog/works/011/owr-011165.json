@@ -1,0 +1,57 @@
+{
+  "id": "owr-011165",
+  "slug": "yuan-hua-ke-zhuan-ji",
+  "title": {
+    "canonical": "Ke zhuan ji",
+    "lzh": "可傳集",
+    "zh": "可传集"
+  },
+  "author": {
+    "canonical": "Yuan Hua",
+    "lzh": "袁華",
+    "zh": "袁华"
+  },
+  "aliases": [
+    "Kezhuanji"
+  ],
+  "author_dates": "born 1316",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0057",
+      "upstream_version": "373228c",
+      "upstream_url": "https://github.com/kanripo/KR4e0057/tree/373228c7affc07409294054389068dd977c1cb84",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0057/373228c7affc07409294054389068dd977c1cb84",
+      "size_bytes": 39925,
+      "checksum_sha256": "27d4c2c46d9724146dc99e39f604b534aedd0ef6a83bc9467445aa98047969ea",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0057_000.txt",
+        "KR4e0057_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

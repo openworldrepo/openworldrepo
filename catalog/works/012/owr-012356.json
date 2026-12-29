@@ -1,0 +1,58 @@
+{
+  "id": "owr-012356",
+  "slug": "chen-xingding-xian-dou-zhi",
+  "title": {
+    "canonical": "Xian dou zhi",
+    "lzh": "仙都志"
+  },
+  "author": {
+    "canonical": "Chen Xingding",
+    "lzh": "陳性定",
+    "zh": "陈性定"
+  },
+  "aliases": [
+    "Xiandou zhi",
+    "Xiandouzhi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5b0307",
+      "upstream_version": "8b42e9f",
+      "upstream_url": "https://github.com/kanripo/KR5b0307/tree/8b42e9fc8a5032f992faf7ece75307c55b483bb0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5b/KR5b0307",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5b0307/8b42e9fc8a5032f992faf7ece75307c55b483bb0",
+      "size_bytes": 40880,
+      "checksum_sha256": "2cf41400da01faf5ced3f7a0163567be04a675d7a11d0f8593d045e105b3ae4a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5b0307_000.txt",
+        "KR5b0307_001.txt",
+        "KR5b0307_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

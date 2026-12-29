@@ -1,0 +1,61 @@
+{
+  "id": "owr-012479",
+  "slug": "li-rong-dao-de-zhen-jing-zhu",
+  "title": {
+    "canonical": "Dao de zhen jing zhu",
+    "lzh": "道德真經註",
+    "zh": "道德真经注"
+  },
+  "author": {
+    "canonical": "Li Rong",
+    "lzh": "李榮",
+    "zh": "李荣"
+  },
+  "aliases": [
+    "Daode zhenjing zhu",
+    "Daodezhenjingzhu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0111",
+      "upstream_version": "a160d58",
+      "upstream_url": "https://github.com/kanripo/KR5c0111/tree/a160d58fc48fcfa5dd4143389b8a5f5ecfbaf2ca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0111",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0111/a160d58fc48fcfa5dd4143389b8a5f5ecfbaf2ca",
+      "size_bytes": 53762,
+      "checksum_sha256": "62a4607841fa291f364224704d8aa6a6994e6cb816acfdb0c19ce8e993cb6d6f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0111_000.txt",
+        "KR5c0111_001.txt",
+        "KR5c0111_002.txt",
+        "KR5c0111_003.txt",
+        "KR5c0111_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

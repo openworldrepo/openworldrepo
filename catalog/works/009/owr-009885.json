@@ -1,0 +1,58 @@
+{
+  "id": "owr-009885",
+  "slug": "lai-wenjun-cui-guan-pian",
+  "title": {
+    "canonical": "Cui guan pian",
+    "lzh": "催官篇"
+  },
+  "author": {
+    "canonical": "Lai Wenjun",
+    "lzh": "賴文俊",
+    "zh": "赖文俊"
+  },
+  "aliases": [
+    "Cuiguan pian",
+    "Cuiguanpian"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0026",
+      "upstream_version": "5045f92",
+      "upstream_url": "https://github.com/kanripo/KR3g0026/tree/5045f9276d8cb397ef3a747ee5cc2473b5dbf91c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0026/5045f9276d8cb397ef3a747ee5cc2473b5dbf91c",
+      "size_bytes": 64081,
+      "checksum_sha256": "e779fc8acf7ca0779471267ad30218a9b91f467aeadf5760fb03446ce55d4c3f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0026_000.txt",
+        "KR3g0026_001.txt",
+        "KR3g0026_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

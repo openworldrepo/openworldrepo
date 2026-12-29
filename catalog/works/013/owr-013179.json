@@ -1,0 +1,58 @@
+{
+  "id": "owr-013179",
+  "slug": "li-zhichang-chang-chun-zhen-ren-xi-you-ji",
+  "title": {
+    "canonical": "Chang chun zhen ren xi you ji",
+    "lzh": "長春真人西遊記",
+    "zh": "长春真人西游记"
+  },
+  "author": {
+    "canonical": "Li Zhichang",
+    "lzh": "李志常"
+  },
+  "aliases": [
+    "Changchun zhenren xiyouji",
+    "Changchunzhenrenxiyouji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0238",
+      "upstream_version": "e1b2c63",
+      "upstream_url": "https://github.com/kanripo/KR5g0238/tree/e1b2c638b02bbb1f09db3f0c2f464c6389d21294",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0238",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0238/e1b2c638b02bbb1f09db3f0c2f464c6389d21294",
+      "size_bytes": 71681,
+      "checksum_sha256": "44fa6ef322a2ef6c34e720966019819bfd3e012619d496bba3d1c534cac5538f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0238_000.txt",
+        "KR5g0238_001.txt",
+        "KR5g0238_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

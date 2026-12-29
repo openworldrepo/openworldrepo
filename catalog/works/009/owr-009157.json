@@ -1,0 +1,58 @@
+{
+  "id": "owr-009157",
+  "slug": "hong-hao-song-mo-ji-wen",
+  "title": {
+    "canonical": "Song mo ji wen",
+    "lzh": "松漠紀聞",
+    "zh": "松漠纪闻"
+  },
+  "author": {
+    "canonical": "Hong Hao",
+    "lzh": "洪皓"
+  },
+  "aliases": [
+    "Songmo jiwen",
+    "Songmojiwen"
+  ],
+  "author_dates": "1088-1155",
+  "author_century": 12,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0012",
+      "upstream_version": "4dd504b",
+      "upstream_url": "https://github.com/kanripo/KR2e0012/tree/4dd504b5d5f5bf77e3607c0a8590b7f281a435fb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0012/4dd504b5d5f5bf77e3607c0a8590b7f281a435fb",
+      "size_bytes": 38278,
+      "checksum_sha256": "eaef6127e0b5318917260cedb1fc0579992ef64bc4869829e54e1a39309ac6bc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0012_000.txt",
+        "KR2e0012_001.txt",
+        "KR2e0012_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

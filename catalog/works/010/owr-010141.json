@@ -1,0 +1,60 @@
+{
+  "id": "owr-010141",
+  "slug": "li-ruchi-dong-yuan-cong-shuo",
+  "title": {
+    "canonical": "Dong yuan cong shuo",
+    "lzh": "東園叢說",
+    "zh": "东园丛说"
+  },
+  "author": {
+    "canonical": "Li Ruchi",
+    "lzh": "李如箎"
+  },
+  "aliases": [
+    "Dongyuan congshuo",
+    "Dongyuancongshuo"
+  ],
+  "author_dates": "active 1132",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0115",
+      "upstream_version": "4f91894",
+      "upstream_url": "https://github.com/kanripo/KR3j0115/tree/4f9189470cff40639472c1b5909e8785a8e12cf5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0115",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0115/4f9189470cff40639472c1b5909e8785a8e12cf5",
+      "size_bytes": 109953,
+      "checksum_sha256": "722b6bbb119db2babe31a17254c28f8b74d01336afdd6637d100196da92b8835",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0115_000.txt",
+        "KR3j0115_001.txt",
+        "KR3j0115_002.txt",
+        "KR3j0115_003.txt",
+        "KR3j0115_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

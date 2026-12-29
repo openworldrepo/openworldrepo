@@ -1,0 +1,57 @@
+{
+  "id": "owr-009957",
+  "slug": "feng-fang-shu-jue",
+  "title": {
+    "canonical": "Shu jue",
+    "lzh": "書訣",
+    "zh": "书诀"
+  },
+  "author": {
+    "canonical": "Feng Fang",
+    "lzh": "豐坊",
+    "zh": "丰坊"
+  },
+  "aliases": [
+    "Shujue"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0048",
+      "upstream_version": "99b29e4",
+      "upstream_url": "https://github.com/kanripo/KR3h0048/tree/99b29e4a0a13a13aa5b7d0ce1e26f38ed23c21a2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0048/99b29e4a0a13a13aa5b7d0ce1e26f38ed23c21a2",
+      "size_bytes": 87849,
+      "checksum_sha256": "04f6c7bdeea456e6b5aa38cc1c53eebd0f44d2c4d4103e85c9a0160ac1d2f754",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0048_000.txt",
+        "KR3h0048_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

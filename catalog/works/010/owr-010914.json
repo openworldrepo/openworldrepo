@@ -1,0 +1,63 @@
+{
+  "id": "owr-010914",
+  "slug": "wu-longhan-gu-mei-yi-gao",
+  "title": {
+    "canonical": "Gu mei yi gao",
+    "lzh": "古梅遺稿",
+    "zh": "古梅遗稿"
+  },
+  "author": {
+    "canonical": "Wu Longhan",
+    "lzh": "吳龍翰",
+    "zh": "吴龙翰"
+  },
+  "aliases": [
+    "Gumei yigao",
+    "Gumeiyigao"
+  ],
+  "author_dates": "active 1268-1336",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0397",
+      "upstream_version": "ce32741",
+      "upstream_url": "https://github.com/kanripo/KR4d0397/tree/ce3274151e6a690784eb80ecd406482ea382c4fa",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0397",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0397/ce3274151e6a690784eb80ecd406482ea382c4fa",
+      "size_bytes": 48161,
+      "checksum_sha256": "c5a5b0828a062ac2e87f94bd93d0cb93f263c8230000da8f8e592a4efa7a04a8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0397_000.txt",
+        "KR4d0397_001.txt",
+        "KR4d0397_002.txt",
+        "KR4d0397_003.txt",
+        "KR4d0397_004.txt",
+        "KR4d0397_005.txt",
+        "KR4d0397_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

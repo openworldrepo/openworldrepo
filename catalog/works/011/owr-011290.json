@@ -1,0 +1,66 @@
+{
+  "id": "owr-011290",
+  "slug": "gao-shusi-su-men-ji",
+  "title": {
+    "canonical": "Su men ji",
+    "lzh": "蘇門集",
+    "zh": "苏门集"
+  },
+  "author": {
+    "canonical": "Gao Shusi",
+    "lzh": "高叔嗣"
+  },
+  "aliases": [
+    "Sumen ji",
+    "Sumenji"
+  ],
+  "author_dates": "1501-1537",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0183",
+      "upstream_version": "26b4620",
+      "upstream_url": "https://github.com/kanripo/KR4e0183/tree/26b46203543ed22c3131bd5a13e4ccfd8e65b163",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0183",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0183/26b46203543ed22c3131bd5a13e4ccfd8e65b163",
+      "size_bytes": 170750,
+      "checksum_sha256": "44edd9b8f7e7ca811fd773601b199295db91a7a548dc5a6954fbfc51d40f44fe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0183_000.txt",
+        "KR4e0183_001.txt",
+        "KR4e0183_002.txt",
+        "KR4e0183_003.txt",
+        "KR4e0183_004.txt",
+        "KR4e0183_005.txt",
+        "KR4e0183_006.txt",
+        "KR4e0183_007.txt",
+        "KR4e0183_008.txt",
+        "KR4e0183_009.txt",
+        "KR4e0183_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

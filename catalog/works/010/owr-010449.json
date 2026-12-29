@@ -1,0 +1,69 @@
+{
+  "id": "owr-010449",
+  "slug": "yuan-jie-ci-shan-ji",
+  "title": {
+    "canonical": "Ci shan ji",
+    "lzh": "次山集"
+  },
+  "author": {
+    "canonical": "Yuan Jie",
+    "lzh": "元結",
+    "zh": "元结"
+  },
+  "aliases": [
+    "Cishanji",
+    "唐元次山文集"
+  ],
+  "author_dates": "723-772",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0027",
+      "upstream_version": "dec62b8",
+      "upstream_url": "https://github.com/kanripo/KR4c0027/tree/dec62b899412d78045ba14e4b442ed85a9130da7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0027/dec62b899412d78045ba14e4b442ed85a9130da7",
+      "size_bytes": 138938,
+      "checksum_sha256": "861efc95623984c2aeca770699365d303c1f571cfa5d59cacbfb56ee70942c58",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0027_000.txt",
+        "KR4c0027_001.txt",
+        "KR4c0027_002.txt",
+        "KR4c0027_003.txt",
+        "KR4c0027_004.txt",
+        "KR4c0027_005.txt",
+        "KR4c0027_006.txt",
+        "KR4c0027_007.txt",
+        "KR4c0027_008.txt",
+        "KR4c0027_009.txt",
+        "KR4c0027_010.txt",
+        "KR4c0027_011.txt",
+        "KR4c0027_012.txt",
+        "KR4c0027_013.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

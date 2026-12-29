@@ -1,0 +1,63 @@
+{
+  "id": "owr-008872",
+  "slug": "huang-zhongyuan-si-ru-jiang-gao",
+  "title": {
+    "canonical": "Si ru jiang gao",
+    "lzh": "四如講稿",
+    "zh": "四如讲稿"
+  },
+  "author": {
+    "canonical": "Huang Zhongyuan",
+    "lzh": "黃仲元",
+    "zh": "黄仲元"
+  },
+  "aliases": [
+    "Siru jianggao",
+    "Sirujianggao"
+  ],
+  "author_dates": "1231-1312",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0010",
+      "upstream_version": "25e2b05",
+      "upstream_url": "https://github.com/kanripo/KR1g0010/tree/25e2b05d7ae20838d5e162748f94b1c63bb6e1c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0010/25e2b05d7ae20838d5e162748f94b1c63bb6e1c5",
+      "size_bytes": 148640,
+      "checksum_sha256": "c9a0606c39a368834c60abc9c282cae06eca14d5433a7980ccf45c725d90d359",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0010_000.txt",
+        "KR1g0010_001.txt",
+        "KR1g0010_002.txt",
+        "KR1g0010_003.txt",
+        "KR1g0010_004.txt",
+        "KR1g0010_005.txt",
+        "KR1g0010_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

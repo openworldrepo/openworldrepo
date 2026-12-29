@@ -1,0 +1,62 @@
+{
+  "id": "owr-012902",
+  "slug": "liu-chuxuan-xian-yue-ji",
+  "title": {
+    "canonical": "Xian yue ji",
+    "lzh": "仙樂集",
+    "zh": "仙乐集"
+  },
+  "author": {
+    "canonical": "Liu Chuxuan",
+    "lzh": "劉處玄",
+    "zh": "刘处玄"
+  },
+  "aliases": [
+    "Xianyue ji",
+    "Xianyueji"
+  ],
+  "author_dates": "1147-1203",
+  "author_century": 12,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0043",
+      "upstream_version": "28a6dc5",
+      "upstream_url": "https://github.com/kanripo/KR5e0043/tree/28a6dc54ed1215d67659c1e966f1888a4e69d47a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0043/28a6dc54ed1215d67659c1e966f1888a4e69d47a",
+      "size_bytes": 81519,
+      "checksum_sha256": "148624f45184447c9178d6b4d4a363f8a0268ff6de9cc59b36b9a6c909ddb188",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0043_000.txt",
+        "KR5e0043_001.txt",
+        "KR5e0043_002.txt",
+        "KR5e0043_003.txt",
+        "KR5e0043_004.txt",
+        "KR5e0043_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

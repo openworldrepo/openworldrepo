@@ -1,0 +1,65 @@
+{
+  "id": "owr-009978",
+  "slug": "li-e-nan-song-yuan-hua-lu",
+  "title": {
+    "canonical": "Nan song yuan hua lu",
+    "lzh": "南宋院畫錄",
+    "zh": "南宋院画录"
+  },
+  "author": {
+    "canonical": "Li E",
+    "lzh": "厲鶚",
+    "zh": "厉鹗"
+  },
+  "aliases": [
+    "Nansong yuanhualu",
+    "Nansongyuanhualu"
+  ],
+  "author_dates": "1692-1752",
+  "author_century": 18,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0069",
+      "upstream_version": "56875b2",
+      "upstream_url": "https://github.com/kanripo/KR3h0069/tree/56875b2b0de9cedea009f5c996275ffb4d9fde65",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0069",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0069/56875b2b0de9cedea009f5c996275ffb4d9fde65",
+      "size_bytes": 210195,
+      "checksum_sha256": "43b3d512c43ee211f959bc22290cedc5984a400fa62313e3dfcb8d081e9fccd5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0069_000.txt",
+        "KR3h0069_001.txt",
+        "KR3h0069_002.txt",
+        "KR3h0069_003.txt",
+        "KR3h0069_004.txt",
+        "KR3h0069_005.txt",
+        "KR3h0069_006.txt",
+        "KR3h0069_007.txt",
+        "KR3h0069_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

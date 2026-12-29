@@ -1,0 +1,60 @@
+{
+  "id": "owr-008396",
+  "slug": "wu-renjie-yi-tu-shuo",
+  "title": {
+    "canonical": "Yi tu shuo",
+    "lzh": "易圖說",
+    "zh": "易图说"
+  },
+  "author": {
+    "canonical": "Wu Renjie",
+    "lzh": "吳仁傑",
+    "zh": "吴仁杰"
+  },
+  "aliases": [
+    "Yi tushuo",
+    "Yitushuo"
+  ],
+  "author_dates": "born 1137",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0042",
+      "upstream_version": "a3d792e",
+      "upstream_url": "https://github.com/kanripo/KR1a0042/tree/a3d792e42cce9120dd3f4ab9ed63d35b3f35a2dc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0042/a3d792e42cce9120dd3f4ab9ed63d35b3f35a2dc",
+      "size_bytes": 36427,
+      "checksum_sha256": "28eed0f1c63190e5665b87ea0837548ba88deaeb84f94d6d260f40fa4593115a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0042_000.txt",
+        "KR1a0042_001.txt",
+        "KR1a0042_002.txt",
+        "KR1a0042_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-009153",
+  "slug": "pei-tingyu-dong-guan-zou-ji",
+  "title": {
+    "canonical": "Dong guan zou ji",
+    "lzh": "東觀奏記",
+    "zh": "东观奏记"
+  },
+  "author": {
+    "canonical": "Pei Tingyu",
+    "lzh": "裴庭裕"
+  },
+  "aliases": [
+    "Dongguan zouji",
+    "Dongguanzouji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0008",
+      "upstream_version": "3aaf735",
+      "upstream_url": "https://github.com/kanripo/KR2e0008/tree/3aaf7359a7bf22cf8ae4bad981554f8bceb8fa0e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0008/3aaf7359a7bf22cf8ae4bad981554f8bceb8fa0e",
+      "size_bytes": 42010,
+      "checksum_sha256": "f89e32ebd357aac43a5b5f19b5bca7cb0b9f9525b622a9321123814e0b9e007a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0008_000.txt",
+        "KR2e0008_001.txt",
+        "KR2e0008_002.txt",
+        "KR2e0008_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

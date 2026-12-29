@@ -1,0 +1,58 @@
+{
+  "id": "owr-010801",
+  "slug": "sun-yingshi-zhu-hu-ji",
+  "title": {
+    "canonical": "Zhu hu ji",
+    "lzh": "燭湖集",
+    "zh": "烛湖集"
+  },
+  "author": {
+    "canonical": "Sun Yingshi",
+    "lzh": "孫應時",
+    "zh": "孙应时"
+  },
+  "aliases": [
+    "Zhuhuji"
+  ],
+  "author_dates": "1154-1206",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0281",
+      "upstream_version": "c2ab3b8",
+      "upstream_url": "https://github.com/kanripo/KR4d0281/tree/c2ab3b845e36e1cc43df24af7e5ee2761c519ce1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0281",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0281/c2ab3b845e36e1cc43df24af7e5ee2761c519ce1",
+      "size_bytes": 29469,
+      "checksum_sha256": "d7d7b6365e3ab44d47191247a37e8c48d817b43445763096adaaa4998f5a11d4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0281_000.txt",
+        "KR4d0281_001.txt",
+        "KR4d0281_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

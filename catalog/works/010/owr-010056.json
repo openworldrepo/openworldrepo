@@ -1,0 +1,59 @@
+{
+  "id": "owr-010056",
+  "slug": "li-kuangyi-zi-xia-ji",
+  "title": {
+    "canonical": "Zi xia ji",
+    "lzh": "資暇集",
+    "zh": "资暇集"
+  },
+  "author": {
+    "canonical": "Li Kuangyi",
+    "lzh": "李匡乂"
+  },
+  "aliases": [
+    "Zixia ji",
+    "Zixiaji"
+  ],
+  "author_dates": "9th century",
+  "author_century": 9,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0026",
+      "upstream_version": "2a777f7",
+      "upstream_url": "https://github.com/kanripo/KR3j0026/tree/2a777f773436fdc056cfa128c7e70d47ea93c60c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0026/2a777f773436fdc056cfa128c7e70d47ea93c60c",
+      "size_bytes": 46234,
+      "checksum_sha256": "2c5dea38e6c56f5f05d50e9d2f7ffac19e29715be2fee50d285868a418ec1d1d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0026_000.txt",
+        "KR3j0026_001.txt",
+        "KR3j0026_002.txt",
+        "KR3j0026_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

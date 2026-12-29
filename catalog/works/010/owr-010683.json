@@ -1,0 +1,63 @@
+{
+  "id": "owr-010683",
+  "slug": "lu-yihao-zhong-mu-ji",
+  "title": {
+    "canonical": "Zhong mu ji",
+    "lzh": "忠穆集"
+  },
+  "author": {
+    "canonical": "Lü Yihao",
+    "lzh": "呂頤浩",
+    "zh": "吕颐浩"
+  },
+  "aliases": [
+    "Zhongmuji"
+  ],
+  "author_dates": "died 1139",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0160",
+      "upstream_version": "fa519d4",
+      "upstream_url": "https://github.com/kanripo/KR4d0160/tree/fa519d4f0c46953955fb376f36cb69ac4b781bed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0160",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0160/fa519d4f0c46953955fb376f36cb69ac4b781bed",
+      "size_bytes": 157796,
+      "checksum_sha256": "4d61ef3cd3a7685702c6336109e3ac6ca5940f6c6e67465f4a81a419bae10c7c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0160_000.txt",
+        "KR4d0160_001.txt",
+        "KR4d0160_002.txt",
+        "KR4d0160_003.txt",
+        "KR4d0160_004.txt",
+        "KR4d0160_005.txt",
+        "KR4d0160_006.txt",
+        "KR4d0160_007.txt",
+        "KR4d0160_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

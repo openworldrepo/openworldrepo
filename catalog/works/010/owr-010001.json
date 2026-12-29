@@ -1,0 +1,57 @@
+{
+  "id": "owr-010001",
+  "slug": "shen-jisun-mo-fa-ji-yao",
+  "title": {
+    "canonical": "Mo fa ji yao",
+    "lzh": "墨法集要"
+  },
+  "author": {
+    "canonical": "Shen Jisun",
+    "lzh": "沈繼孫",
+    "zh": "沈继孙"
+  },
+  "aliases": [
+    "Mofa jiyao",
+    "Mofajiyao"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0013",
+      "upstream_version": "6bbc3c0",
+      "upstream_url": "https://github.com/kanripo/KR3i0013/tree/6bbc3c01ebfcf06cad6606219c455fa5c90f88b3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0013/6bbc3c01ebfcf06cad6606219c455fa5c90f88b3",
+      "size_bytes": 21829,
+      "checksum_sha256": "864f6755e121a94e0db9dd281f59d233a9f93e0a5791325ade8c41a802da434e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0013_000.txt",
+        "KR3i0013_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

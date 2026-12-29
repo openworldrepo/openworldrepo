@@ -1,0 +1,59 @@
+{
+  "id": "owr-009892",
+  "slug": "guiguzi-li-xu-zhong-ming-shu",
+  "title": {
+    "canonical": "Li xu zhong ming shu",
+    "lzh": "李虛中命書",
+    "zh": "李虚中命书"
+  },
+  "author": {
+    "canonical": "Guiguzi",
+    "lzh": "鬼谷子"
+  },
+  "aliases": [
+    "Lixuzhong mingshu",
+    "Lixuzhongmingshu"
+  ],
+  "author_dates": "Zhou dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0033",
+      "upstream_version": "39b431e",
+      "upstream_url": "https://github.com/kanripo/KR3g0033/tree/39b431e00ab899741d35c54da8e7b90aedb97179",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0033/39b431e00ab899741d35c54da8e7b90aedb97179",
+      "size_bytes": 75522,
+      "checksum_sha256": "d32d95e0bcb7b092a653435feea80372cd6346939bcda79b78c6457950759bca",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0033_000.txt",
+        "KR3g0033_001.txt",
+        "KR3g0033_002.txt",
+        "KR3g0033_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

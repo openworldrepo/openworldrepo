@@ -1,0 +1,62 @@
+{
+  "id": "owr-010441",
+  "slug": "anonymous-tang-huang-fu-ran-shi-ji",
+  "title": {
+    "canonical": "Tang huang fu ran shi ji",
+    "lzh": "唐皇甫冉詩集",
+    "zh": "唐皇甫冉诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Tang huangfu ran shiji",
+    "Tanghuangfuranshiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0016",
+      "upstream_version": "ac65798",
+      "upstream_url": "https://github.com/kanripo/KR4c0016/tree/ac65798ed43bc41b6177a858c2b86a40d9c0c766",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0016/ac65798ed43bc41b6177a858c2b86a40d9c0c766",
+      "size_bytes": 74594,
+      "checksum_sha256": "a9bc3c78ac2ea314d1eee4c5cf75ddefaab3ccfd9a0b0974d7bce4b053eb40dc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0016_000.txt",
+        "KR4c0016_001.txt",
+        "KR4c0016_002.txt",
+        "KR4c0016_003.txt",
+        "KR4c0016_004.txt",
+        "KR4c0016_005.txt",
+        "KR4c0016_006.txt",
+        "KR4c0016_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

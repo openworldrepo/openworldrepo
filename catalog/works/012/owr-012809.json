@@ -1,0 +1,59 @@
+{
+  "id": "owr-012809",
+  "slug": "wang-kesun-yun-gong-fa-yu",
+  "title": {
+    "canonical": "Yun gong fa yu",
+    "lzh": "雲宮法語",
+    "zh": "云宫法语"
+  },
+  "author": {
+    "canonical": "Wang Kesun",
+    "lzh": "汪可孫",
+    "zh": "汪可孙"
+  },
+  "aliases": [
+    "Yungong fayu",
+    "Yungongfayu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0072",
+      "upstream_version": "b605b4b",
+      "upstream_url": "https://github.com/kanripo/KR5d0072/tree/b605b4b3402e1fafd694bae9cdfee4089d071ee8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0072/b605b4b3402e1fafd694bae9cdfee4089d071ee8",
+      "size_bytes": 24000,
+      "checksum_sha256": "52089de00d5eff149d44bb1ba285dac8259184d113ab003ec1bbbd33c5dc69a3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0072_000.txt",
+        "KR5d0072_001.txt",
+        "KR5d0072_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

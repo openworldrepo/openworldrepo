@@ -1,0 +1,68 @@
+{
+  "id": "owr-010582",
+  "slug": "feng-shan-an-yue-ji",
+  "title": {
+    "canonical": "An yue ji",
+    "lzh": "安岳集"
+  },
+  "author": {
+    "canonical": "Feng Shan",
+    "lzh": "馮山",
+    "zh": "冯山"
+  },
+  "aliases": [
+    "Anyue ji",
+    "Anyueji"
+  ],
+  "author_dates": "1031-1094",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0053",
+      "upstream_version": "3ab36ae",
+      "upstream_url": "https://github.com/kanripo/KR4d0053/tree/3ab36ae86b9fac6b65f080f74501a711e3451a87",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0053/3ab36ae86b9fac6b65f080f74501a711e3451a87",
+      "size_bytes": 98039,
+      "checksum_sha256": "a0fd2e78e8e962267143f14e76c7ff1a561b107ce65bfe5c30520e11163b8703",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0053_000.txt",
+        "KR4d0053_001.txt",
+        "KR4d0053_002.txt",
+        "KR4d0053_003.txt",
+        "KR4d0053_004.txt",
+        "KR4d0053_005.txt",
+        "KR4d0053_006.txt",
+        "KR4d0053_007.txt",
+        "KR4d0053_008.txt",
+        "KR4d0053_009.txt",
+        "KR4d0053_010.txt",
+        "KR4d0053_011.txt",
+        "KR4d0053_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-012444",
+  "slug": "su-zhe-dao-de-zhen-jing-zhu",
+  "title": {
+    "canonical": "Dao de zhen jing zhu",
+    "lzh": "道德真經註",
+    "zh": "道德真经注"
+  },
+  "author": {
+    "canonical": "Su Zhe",
+    "lzh": "蘇轍",
+    "zh": "苏辙"
+  },
+  "aliases": [
+    "Daode zhenjing zhu",
+    "Daodezhenjingzhu"
+  ],
+  "author_dates": "1039-1112",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0074",
+      "upstream_version": "01abecc",
+      "upstream_url": "https://github.com/kanripo/KR5c0074/tree/01abecc337317a049ba13fdce5e6ee3dba6ee581",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0074/01abecc337317a049ba13fdce5e6ee3dba6ee581",
+      "size_bytes": 85115,
+      "checksum_sha256": "214222e741dd312f48425a55e0130e57bd85cc71c2b16612f9382c75a1682dd7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0074_000.txt",
+        "KR5c0074_001.txt",
+        "KR5c0074_002.txt",
+        "KR5c0074_003.txt",
+        "KR5c0074_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

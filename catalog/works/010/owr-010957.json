@@ -1,0 +1,60 @@
+{
+  "id": "owr-010957",
+  "slug": "shanzhu-gu-xiang-ji",
+  "title": {
+    "canonical": "Gu xiang ji",
+    "lzh": "谷響集",
+    "zh": "谷响集"
+  },
+  "author": {
+    "canonical": "Shanzhu",
+    "lzh": "釋善住",
+    "zh": "释善住"
+  },
+  "aliases": [
+    "Guxiang ji",
+    "Guxiangji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0441",
+      "upstream_version": "6714c7e",
+      "upstream_url": "https://github.com/kanripo/KR4d0441/tree/6714c7e909cf1c3a6c7976ed2a271cd111f9d90d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0441",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0441/6714c7e909cf1c3a6c7976ed2a271cd111f9d90d",
+      "size_bytes": 124952,
+      "checksum_sha256": "a4d824ec6febdde6348c1d0c52f5288448aef7c64d0167e984bc52ba8cbb3527",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0441_000.txt",
+        "KR4d0441_001.txt",
+        "KR4d0441_002.txt",
+        "KR4d0441_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

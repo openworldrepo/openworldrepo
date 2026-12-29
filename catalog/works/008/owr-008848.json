@@ -1,0 +1,57 @@
+{
+  "id": "owr-008848",
+  "slug": "wu-nai-san-zheng-kao",
+  "title": {
+    "canonical": "San zheng kao",
+    "lzh": "三正考"
+  },
+  "author": {
+    "canonical": "Wu Nai",
+    "lzh": "吳鼐",
+    "zh": "吴鼐"
+  },
+  "aliases": [
+    "Sanzhengkao"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0119",
+      "upstream_version": "052aa6c",
+      "upstream_url": "https://github.com/kanripo/KR1e0119/tree/052aa6c19bb1d96326be3fd9ce782de2a76edd7a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0119",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0119/052aa6c19bb1d96326be3fd9ce782de2a76edd7a",
+      "size_bytes": 32048,
+      "checksum_sha256": "41988121f16a53c487b86a099a3765f30da5d266ddefd03b357a2a746c0284bb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0119_000.txt",
+        "KR1e0119_001.txt",
+        "KR1e0119_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

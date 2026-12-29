@@ -1,0 +1,59 @@
+{
+  "id": "owr-010013",
+  "slug": "zhu-yizhong-bei-shan-jiu-jing",
+  "title": {
+    "canonical": "Bei shan jiu jing",
+    "lzh": "北山酒經",
+    "zh": "北山酒经"
+  },
+  "author": {
+    "canonical": "Zhu Yizhong",
+    "lzh": "朱翼中"
+  },
+  "aliases": [
+    "Beishanjiujing"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0026",
+      "upstream_version": "09e7b8e",
+      "upstream_url": "https://github.com/kanripo/KR3i0026/tree/09e7b8e2eafe47416780d4279d2d89c7d07ad41f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0026/09e7b8e2eafe47416780d4279d2d89c7d07ad41f",
+      "size_bytes": 43944,
+      "checksum_sha256": "f0395f6270832a3b273270c4bf56de606b1f3df04ee364a25e101e824e202c00",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0026_000.txt",
+        "KR3i0026_001.txt",
+        "KR3i0026_002.txt",
+        "KR3i0026_003.txt",
+        "KR3i0026_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

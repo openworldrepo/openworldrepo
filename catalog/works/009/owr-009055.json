@@ -1,0 +1,59 @@
+{
+  "id": "owr-009055",
+  "slug": "shao-taiqu-shi-ji-yi-wen",
+  "title": {
+    "canonical": "Shi ji yi wen",
+    "lzh": "史記疑問",
+    "zh": "史记疑问"
+  },
+  "author": {
+    "canonical": "Shao Taiqu",
+    "lzh": "邵泰衢"
+  },
+  "aliases": [
+    "Shiji yiwen",
+    "Shijiyiwen"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2a0006",
+      "upstream_version": "b66297d",
+      "upstream_url": "https://github.com/kanripo/KR2a0006/tree/b66297d085a22536f07be069f524d8e95f014eb6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2a/KR2a0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2a0006/b66297d085a22536f07be069f524d8e95f014eb6",
+      "size_bytes": 109355,
+      "checksum_sha256": "b9a96da5b73b02455774356238c9342e099c48c15d6657fa9df6284e458a8c58",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2a0006_000.txt",
+        "KR2a0006_001.txt",
+        "KR2a0006_002.txt",
+        "KR2a0006_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010743",
+  "slug": "zhao-gongyu-yan-tang-shi-gao",
+  "title": {
+    "canonical": "Yan tang shi gao",
+    "lzh": "燕堂詩稿",
+    "zh": "燕堂诗稿"
+  },
+  "author": {
+    "canonical": "Zhao Gongyu",
+    "lzh": "趙公豫",
+    "zh": "赵公豫"
+  },
+  "aliases": [
+    "Yantang shigao",
+    "Yantangshigao"
+  ],
+  "author_dates": "1135-1212",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0221",
+      "upstream_version": "441fc47",
+      "upstream_url": "https://github.com/kanripo/KR4d0221/tree/441fc47312a4cf34b4e36f4c29b96707f7e00d24",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0221",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0221/441fc47312a4cf34b4e36f4c29b96707f7e00d24",
+      "size_bytes": 21218,
+      "checksum_sha256": "cd36772027d3f235406be4eeffab395e084f12bea844800f0c14a46a0d14e651",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0221_000.txt",
+        "KR4d0221_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

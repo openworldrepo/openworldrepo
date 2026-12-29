@@ -1,0 +1,60 @@
+{
+  "id": "owr-008839",
+  "slug": "fang-bao-chun-qiu-tong-lun",
+  "title": {
+    "canonical": "Chun qiu tong lun",
+    "lzh": "春秋通論",
+    "zh": "春秋通论"
+  },
+  "author": {
+    "canonical": "Fang Bao",
+    "lzh": "方苞"
+  },
+  "aliases": [
+    "Chunqiu tonglun",
+    "Chunqiutonglun"
+  ],
+  "author_dates": "1668-1749",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0110",
+      "upstream_version": "b6408ed",
+      "upstream_url": "https://github.com/kanripo/KR1e0110/tree/b6408edf7b7fee9f1ad26627141193910f59b937",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0110",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0110/b6408edf7b7fee9f1ad26627141193910f59b937",
+      "size_bytes": 120580,
+      "checksum_sha256": "c6e8bbedbe187abe6d55ff5cd69161d20f9dd6cbbc76a8d8afcd47b6efba93d7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0110_000.txt",
+        "KR1e0110_001.txt",
+        "KR1e0110_002.txt",
+        "KR1e0110_003.txt",
+        "KR1e0110_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

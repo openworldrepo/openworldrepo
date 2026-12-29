@@ -1,0 +1,57 @@
+{
+  "id": "owr-008583",
+  "slug": "bu-shang-shi-xu",
+  "title": {
+    "canonical": "Shi xu",
+    "lzh": "詩序",
+    "zh": "诗序"
+  },
+  "author": {
+    "canonical": "Bu Shang",
+    "lzh": "卜商"
+  },
+  "aliases": [
+    "Shixu"
+  ],
+  "author_dates": "507-400 BCE",
+  "author_century": -5,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0003",
+      "upstream_version": "510da8c",
+      "upstream_url": "https://github.com/kanripo/KR1c0003/tree/510da8c3b05e3ca4a43556d76514e2ee7c996e0f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0003/510da8c3b05e3ca4a43556d76514e2ee7c996e0f",
+      "size_bytes": 73067,
+      "checksum_sha256": "1da1cbd18c0d1f644f9fd6e306b9e995a14a955a09ace2693dcbbdc5815bd739",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0003_000.txt",
+        "KR1c0003_001.txt",
+        "KR1c0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

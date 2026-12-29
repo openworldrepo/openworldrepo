@@ -1,0 +1,60 @@
+{
+  "id": "owr-008718",
+  "slug": "fu-songqing-xia-xiao-zheng-dai-shi-zhuan",
+  "title": {
+    "canonical": "Xia xiao zheng dai shi zhuan",
+    "lzh": "夏小正戴氏傳",
+    "zh": "夏小正戴氏传"
+  },
+  "author": {
+    "canonical": "Fu Songqing",
+    "lzh": "傅崧卿"
+  },
+  "aliases": [
+    "Xiaxiaozheng daishizhuan",
+    "Xiaxiaozhengdaishizhuan"
+  ],
+  "author_dates": "active 1111-1121",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0077",
+      "upstream_version": "9311364",
+      "upstream_url": "https://github.com/kanripo/KR1d0077/tree/93113643e4c3a9f38fab5460267bf19216d39668",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0077",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0077/93113643e4c3a9f38fab5460267bf19216d39668",
+      "size_bytes": 22102,
+      "checksum_sha256": "631225ceb46e424ce6212983caab283417e6f626fc94ef87337aacd21a86eece",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0077_000.txt",
+        "KR1d0077_001.txt",
+        "KR1d0077_002.txt",
+        "KR1d0077_003.txt",
+        "KR1d0077_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-011319",
+  "slug": "guo-jianchen-kun-ming-shi-ji",
+  "title": {
+    "canonical": "Kun ming shi ji",
+    "lzh": "鯤溟詩集",
+    "zh": "鲲溟诗集"
+  },
+  "author": {
+    "canonical": "Guo Jianchen",
+    "lzh": "郭諫臣",
+    "zh": "郭谏臣"
+  },
+  "aliases": [
+    "Kunming shiji",
+    "Kunmingshiji"
+  ],
+  "author_dates": "1524-1580",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0212",
+      "upstream_version": "8afd711",
+      "upstream_url": "https://github.com/kanripo/KR4e0212/tree/8afd71149a3925330235ee0a9736fc6eed84e845",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0212",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0212/8afd71149a3925330235ee0a9736fc6eed84e845",
+      "size_bytes": 119587,
+      "checksum_sha256": "316c3826b20517a29d411582db3f9cf7947b871a9d78c8fe2fc0eee1f3aad6c2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0212_000.txt",
+        "KR4e0212_001.txt",
+        "KR4e0212_002.txt",
+        "KR4e0212_003.txt",
+        "KR4e0212_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

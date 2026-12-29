@@ -1,0 +1,67 @@
+{
+  "id": "owr-008678",
+  "slug": "wang-kekuan-jing-li-bu-yi",
+  "title": {
+    "canonical": "Jing li bu yi",
+    "lzh": "經禮補逸",
+    "zh": "经礼补逸"
+  },
+  "author": {
+    "canonical": "Wang Kekuan",
+    "lzh": "汪克寬",
+    "zh": "汪克宽"
+  },
+  "aliases": [
+    "Jingli buyi",
+    "Jinglibuyi"
+  ],
+  "author_dates": "1304-1372",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0036",
+      "upstream_version": "89bd725",
+      "upstream_url": "https://github.com/kanripo/KR1d0036/tree/89bd7252552a3b7798c2401749167b4d6cad2768",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0036/89bd7252552a3b7798c2401749167b4d6cad2768",
+      "size_bytes": 185512,
+      "checksum_sha256": "d8b2c9df1672bfd04681831ea2487cc04545e69d48ea798c8bef0c2cc58f3fbc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0036_000.txt",
+        "KR1d0036_001.txt",
+        "KR1d0036_002.txt",
+        "KR1d0036_003.txt",
+        "KR1d0036_004.txt",
+        "KR1d0036_005.txt",
+        "KR1d0036_006.txt",
+        "KR1d0036_007.txt",
+        "KR1d0036_008.txt",
+        "KR1d0036_009.txt",
+        "KR1d0036_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

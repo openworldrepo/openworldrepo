@@ -1,0 +1,58 @@
+{
+  "id": "owr-011713",
+  "slug": "chen-shuke-yue-fu-bu-ti",
+  "title": {
+    "canonical": "Yue fu bu ti",
+    "lzh": "樂府補題",
+    "zh": "乐府补题"
+  },
+  "author": {
+    "canonical": "Chen Shuke",
+    "lzh": "陳恕可",
+    "zh": "陈恕可"
+  },
+  "aliases": [
+    "Yuefu buti",
+    "Yuefubuti"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0072",
+      "upstream_version": "79bfa00",
+      "upstream_url": "https://github.com/kanripo/KR4j0072/tree/79bfa0019ece1ef1bcae4891486c9b07111f410d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0072/79bfa0019ece1ef1bcae4891486c9b07111f410d",
+      "size_bytes": 20055,
+      "checksum_sha256": "3db6c88691254a0eaa1d288030ee9825d77b0f2fa0163ec9131c8b39c4c79924",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0072_000.txt",
+        "KR4j0072_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

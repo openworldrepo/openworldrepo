@@ -1,0 +1,56 @@
+{
+  "id": "owr-013278",
+  "slug": "anonymous-ru-yao-jing",
+  "title": {
+    "canonical": "Ru yao jing",
+    "lzh": "入藥鏡",
+    "zh": "入药镜"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Ruyao jing",
+    "Ruyaojing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0039",
+      "upstream_version": "fc11637",
+      "upstream_url": "https://github.com/kanripo/KR5i0039/tree/fc11637f0857fa822d662181a0d90051cc197c82",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0039/fc11637f0857fa822d662181a0d90051cc197c82",
+      "size_bytes": 59570,
+      "checksum_sha256": "d312bf62bb42ed9964f140cfbdf2d135ab834cf9e42c26aba9b6f3d94b3e1cd7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0039_001.txt",
+        "KR5i0039_002.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

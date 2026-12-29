@@ -1,0 +1,61 @@
+{
+  "id": "owr-011682",
+  "slug": "chen-liang-long-chuan-ci",
+  "title": {
+    "canonical": "Long chuan ci",
+    "lzh": "龍川詞",
+    "zh": "龙川词"
+  },
+  "author": {
+    "canonical": "Chen Liang",
+    "lzh": "陳亮",
+    "zh": "陈亮"
+  },
+  "aliases": [
+    "Longchuan ci",
+    "Longchuanci"
+  ],
+  "author_dates": "1143-1194",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0039",
+      "upstream_version": "eb9966f",
+      "upstream_url": "https://github.com/kanripo/KR4j0039/tree/eb9966f6e0dc2a7519e9e87986a2cfb17eded265",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0039/eb9966f6e0dc2a7519e9e87986a2cfb17eded265",
+      "size_bytes": 13695,
+      "checksum_sha256": "565de64909e0682ce607e472552dfd40bd207ef121d2495eea32326bc7ec3e39",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0039_000.txt",
+        "KR4j0039_001.txt",
+        "KR4j0039_002.txt",
+        "KR4j0039_003.txt",
+        "KR4j0039_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

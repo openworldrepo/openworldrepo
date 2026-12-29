@@ -1,0 +1,58 @@
+{
+  "id": "owr-009958",
+  "slug": "tang-zhiqi-hui-shi-wei-yan",
+  "title": {
+    "canonical": "Hui shi wei yan",
+    "lzh": "繪事微言",
+    "zh": "绘事微言"
+  },
+  "author": {
+    "canonical": "Tang Zhiqi",
+    "lzh": "唐志契"
+  },
+  "aliases": [
+    "Huishi weiyan",
+    "Huishiweiyan"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0049",
+      "upstream_version": "4b569f8",
+      "upstream_url": "https://github.com/kanripo/KR3h0049/tree/4b569f83e55bdd6448d195dc4203560389d9fc30",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0049/4b569f83e55bdd6448d195dc4203560389d9fc30",
+      "size_bytes": 100863,
+      "checksum_sha256": "4addc3f3c19498ce5d81821f8e7d26bd0f7938da27b884dae34abace75a46b25",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0049_000.txt",
+        "KR3h0049_001.txt",
+        "KR3h0049_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

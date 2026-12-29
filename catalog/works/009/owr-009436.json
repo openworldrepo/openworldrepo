@@ -1,0 +1,61 @@
+{
+  "id": "owr-009436",
+  "slug": "giulio-aleni-zhi-fang-wai-ji",
+  "title": {
+    "canonical": "Zhi fang wai ji",
+    "lzh": "職方外紀",
+    "zh": "职方外纪"
+  },
+  "author": {
+    "canonical": "Giulio Aleni",
+    "lzh": "艾儒略"
+  },
+  "aliases": [
+    "Zhi fangwaiji",
+    "Zhifangwaiji"
+  ],
+  "author_dates": "1582-1649",
+  "author_century": 17,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0146",
+      "upstream_version": "9712c52",
+      "upstream_url": "https://github.com/kanripo/KR2k0146/tree/9712c527acd653e8f3986aac7c2c15d846b3d43c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0146",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0146/9712c527acd653e8f3986aac7c2c15d846b3d43c",
+      "size_bytes": 103130,
+      "checksum_sha256": "60adb3e3abfdc43d3b557b4e5b5dd8a48095f5fcb84aaac1d81269f50160abc5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0146_000.txt",
+        "KR2k0146_001.txt",
+        "KR2k0146_002.txt",
+        "KR2k0146_003.txt",
+        "KR2k0146_004.txt",
+        "KR2k0146_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

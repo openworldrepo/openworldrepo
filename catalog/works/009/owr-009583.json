@@ -1,0 +1,69 @@
+{
+  "id": "owr-009583",
+  "slug": "shao-bao-xue-shi",
+  "title": {
+    "canonical": "Xue shi",
+    "lzh": "學史",
+    "zh": "学史"
+  },
+  "author": {
+    "canonical": "Shao Bao",
+    "lzh": "邵寶",
+    "zh": "邵宝"
+  },
+  "aliases": [
+    "Xueshi"
+  ],
+  "author_dates": "1460-1527",
+  "author_century": 15,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0018",
+      "upstream_version": "96f2316",
+      "upstream_url": "https://github.com/kanripo/KR2o0018/tree/96f23162183f8f6a8969635c11a23a33e04b923b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0018/96f23162183f8f6a8969635c11a23a33e04b923b",
+      "size_bytes": 223672,
+      "checksum_sha256": "4d7aa9334aa61ae20ede6872b3fa97c45f67f2370f149a5e73700b910e849f57",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0018_000.txt",
+        "KR2o0018_001.txt",
+        "KR2o0018_002.txt",
+        "KR2o0018_003.txt",
+        "KR2o0018_004.txt",
+        "KR2o0018_005.txt",
+        "KR2o0018_006.txt",
+        "KR2o0018_007.txt",
+        "KR2o0018_008.txt",
+        "KR2o0018_009.txt",
+        "KR2o0018_010.txt",
+        "KR2o0018_011.txt",
+        "KR2o0018_012.txt",
+        "KR2o0018_013.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

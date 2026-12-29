@@ -1,0 +1,59 @@
+{
+  "id": "owr-009540",
+  "slug": "cao-shimian-fa-tie-pu-xi",
+  "title": {
+    "canonical": "Fa tie pu xi",
+    "lzh": "法帖譜系",
+    "zh": "法帖谱系"
+  },
+  "author": {
+    "canonical": "Cao Shimian",
+    "lzh": "曹士冕"
+  },
+  "aliases": [
+    "Fatie puxi",
+    "Fatiepuxi"
+  ],
+  "author_dates": "active 1240-1245",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0021",
+      "upstream_version": "fd1bc2c",
+      "upstream_url": "https://github.com/kanripo/KR2n0021/tree/fd1bc2cc2649aee171beb219e13558352bbacdb0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0021/fd1bc2cc2649aee171beb219e13558352bbacdb0",
+      "size_bytes": 19300,
+      "checksum_sha256": "cbbdf1a6f395034dfd4939a892b8285a8aeaabbd0c9d010fc99f82ca3dd2dee5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0021_000.txt",
+        "KR2n0021_001.txt",
+        "KR2n0021_002.txt",
+        "KR2n0021_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

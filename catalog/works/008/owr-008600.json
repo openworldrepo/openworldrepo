@@ -1,0 +1,68 @@
+{
+  "id": "owr-008600",
+  "slug": "lin-jie-mao-shi-jiang-yi",
+  "title": {
+    "canonical": "Mao shi jiang yi",
+    "lzh": "毛詩講義",
+    "zh": "毛诗讲义"
+  },
+  "author": {
+    "canonical": "Lin Jie",
+    "lzh": "林岊"
+  },
+  "aliases": [
+    "Maoshi jiangyi",
+    "Maoshijiangyi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0020",
+      "upstream_version": "6aff5d4",
+      "upstream_url": "https://github.com/kanripo/KR1c0020/tree/6aff5d4aef9010eae45782657e0d925e6b0c6411",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0020/6aff5d4aef9010eae45782657e0d925e6b0c6411",
+      "size_bytes": 460345,
+      "checksum_sha256": "9e9fa42ad87abf3b3efbb1b35c3b81882eca312503f6e5ff926b93a749f35398",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0020_000.txt",
+        "KR1c0020_001.txt",
+        "KR1c0020_002.txt",
+        "KR1c0020_003.txt",
+        "KR1c0020_004.txt",
+        "KR1c0020_005.txt",
+        "KR1c0020_006.txt",
+        "KR1c0020_007.txt",
+        "KR1c0020_008.txt",
+        "KR1c0020_009.txt",
+        "KR1c0020_010.txt",
+        "KR1c0020_011.txt",
+        "KR1c0020_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

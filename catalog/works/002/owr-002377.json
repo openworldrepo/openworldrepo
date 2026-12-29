@@ -7,7 +7,8 @@
     "lzh": "穆天子傳"
   },
   "author": {
-    "canonical": "Guo Pu"
+    "canonical": "Guo Pu",
+    "lzh": "郭璞"
   },
   "aliases": [
     "Mu Tianzi Zhuan"
@@ -54,6 +55,39 @@
         "KR3l0092_006.txt"
       ],
       "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5a0303",
+      "upstream_version": "cbc9cb5",
+      "upstream_url": "https://github.com/kanripo/KR5a0303/tree/cbc9cb592dc9cf77dfe6fe8da24091e00c905c56",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0303",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0303/cbc9cb592dc9cf77dfe6fe8da24091e00c905c56",
+      "size_bytes": 46526,
+      "checksum_sha256": "bc9fa93808742237d39d9e65fe9ce8a5f7ac2ae006c03d0a15a5ba07a21d519b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0303_000.txt",
+        "KR5a0303_001.txt",
+        "KR5a0303_002.txt",
+        "KR5a0303_003.txt",
+        "KR5a0303_004.txt",
+        "KR5a0303_005.txt",
+        "KR5a0303_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
     }
   ]
 }

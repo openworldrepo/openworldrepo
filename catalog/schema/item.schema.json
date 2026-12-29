@@ -134,6 +134,11 @@
             "null"
           ]
         },
+        "repository": {
+          "type": "string",
+          "pattern": "^openworldrepo/[a-z0-9-]+$",
+          "description": "The repository that holds `path`. Without it, the text is in openworldrepo/openworldrepo."
+        },
         "path": {
           "type": [
             "string",

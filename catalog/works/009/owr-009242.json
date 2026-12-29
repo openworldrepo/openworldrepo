@@ -1,0 +1,60 @@
+{
+  "id": "owr-009242",
+  "slug": "xie-jin-gu-jin-lie-nu-zhuan",
+  "title": {
+    "canonical": "Gu jin lie nü zhuan",
+    "lzh": "古今列女傳",
+    "zh": "古今列女传"
+  },
+  "author": {
+    "canonical": "Xie Jin",
+    "lzh": "解縉",
+    "zh": "解缙"
+  },
+  "aliases": [
+    "Gujin lienü zhuan",
+    "Gujinlienüzhuan"
+  ],
+  "author_dates": "1369-1415",
+  "author_century": 14,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0035",
+      "upstream_version": "dafbf6f",
+      "upstream_url": "https://github.com/kanripo/KR2g0035/tree/dafbf6f4ed5ece2fa2bc1f7be1cba19db57354d1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0035/dafbf6f4ed5ece2fa2bc1f7be1cba19db57354d1",
+      "size_bytes": 174021,
+      "checksum_sha256": "c865421a686651f3222534271e1e7a13381d2c5edf787ed59298a1877d589583",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0035_000.txt",
+        "KR2g0035_001.txt",
+        "KR2g0035_002.txt",
+        "KR2g0035_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

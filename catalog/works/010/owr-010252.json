@@ -1,0 +1,57 @@
+{
+  "id": "owr-010252",
+  "slug": "zhao-chongxuan-ji-lei",
+  "title": {
+    "canonical": "Ji lei",
+    "lzh": "雞肋",
+    "zh": "鸡肋"
+  },
+  "author": {
+    "canonical": "Zhao Chongxuan",
+    "lzh": "趙崇絢",
+    "zh": "赵崇绚"
+  },
+  "aliases": [
+    "Jilei"
+  ],
+  "author_dates": "12th century",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0036",
+      "upstream_version": "e7e1298",
+      "upstream_url": "https://github.com/kanripo/KR3k0036/tree/e7e1298626804e8c16d2ea33bf9db1f0a2bb94c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0036/e7e1298626804e8c16d2ea33bf9db1f0a2bb94c5",
+      "size_bytes": 12163,
+      "checksum_sha256": "ae9353065bb173b3b6072af92908b23b9afd3b63de98f1c61aa9cae85c90a764",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0036_000.txt",
+        "KR3k0036_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

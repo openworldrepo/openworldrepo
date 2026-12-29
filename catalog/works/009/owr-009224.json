@@ -1,0 +1,66 @@
+{
+  "id": "owr-009224",
+  "slug": "wang-maohong-zhu-zi-nian-pu",
+  "title": {
+    "canonical": "Zhu zi nian pu",
+    "lzh": "朱子年譜",
+    "zh": "朱子年谱"
+  },
+  "author": {
+    "canonical": "Wang Maohong",
+    "lzh": "王懋竑"
+  },
+  "aliases": [
+    "Zhuzi nianpu",
+    "Zhuzinianpu"
+  ],
+  "author_dates": "1668-1741",
+  "author_century": 18,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0016",
+      "upstream_version": "6d05364",
+      "upstream_url": "https://github.com/kanripo/KR2g0016/tree/6d05364763c2c52e5db021ac02da6b9a53644a86",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0016/6d05364763c2c52e5db021ac02da6b9a53644a86",
+      "size_bytes": 661557,
+      "checksum_sha256": "e521b6509dae6104a711de0efe0cf48a7972c4b27212b92cf918ca8d5101322b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0016_000.txt",
+        "KR2g0016_001.txt",
+        "KR2g0016_002.txt",
+        "KR2g0016_003.txt",
+        "KR2g0016_004.txt",
+        "KR2g0016_005.txt",
+        "KR2g0016_006.txt",
+        "KR2g0016_007.txt",
+        "KR2g0016_008.txt",
+        "KR2g0016_009.txt",
+        "KR2g0016_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

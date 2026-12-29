@@ -1,0 +1,62 @@
+{
+  "id": "owr-010359",
+  "slug": "yang-yu-shan-ju-xin-hua",
+  "title": {
+    "canonical": "Shan ju xin hua",
+    "lzh": "山居新話",
+    "zh": "山居新话"
+  },
+  "author": {
+    "canonical": "Yang Yu",
+    "lzh": "楊瑀",
+    "zh": "杨瑀"
+  },
+  "aliases": [
+    "Shanju xinhua",
+    "Shanjuxinhua"
+  ],
+  "author_dates": "1285-1361",
+  "author_century": 14,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0081",
+      "upstream_version": "773d24c",
+      "upstream_url": "https://github.com/kanripo/KR3l0081/tree/773d24c97cae37b4fd067659aff2474cb553557f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0081",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0081/773d24c97cae37b4fd067659aff2474cb553557f",
+      "size_bytes": 66740,
+      "checksum_sha256": "4b01627e2bf0e44543457ecbe317b997bb589433cdd7e52d54aabc83111c4ea5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0081_000.txt",
+        "KR3l0081_001.txt",
+        "KR3l0081_002.txt",
+        "KR3l0081_003.txt",
+        "KR3l0081_004.txt",
+        "KR3l0081_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

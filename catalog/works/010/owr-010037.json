@@ -1,0 +1,60 @@
+{
+  "id": "owr-010037",
+  "slug": "hu-shi-an-yi-yu-tu-zan-bu",
+  "title": {
+    "canonical": "Yi yu tu zan bu",
+    "lzh": "異魚圖贊補",
+    "zh": "异鱼图赞补"
+  },
+  "author": {
+    "canonical": "Hu Shi'an",
+    "lzh": "胡世安"
+  },
+  "aliases": [
+    "Yiyu tuzanbu",
+    "Yiyutuzanbu"
+  ],
+  "author_dates": "1593-1663",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0050",
+      "upstream_version": "4c254f2",
+      "upstream_url": "https://github.com/kanripo/KR3i0050/tree/4c254f2c2f4b3e1598aa38e465c2b07cac5e265b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0050/4c254f2c2f4b3e1598aa38e465c2b07cac5e265b",
+      "size_bytes": 61454,
+      "checksum_sha256": "7181b27813b7e582cb77d59038179ea420917774fa0e58e8229fd22fba850538",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0050_000.txt",
+        "KR3i0050_001.txt",
+        "KR3i0050_002.txt",
+        "KR3i0050_003.txt",
+        "KR3i0050_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

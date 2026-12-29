@@ -1,0 +1,60 @@
+{
+  "id": "owr-011530",
+  "slug": "li-gun-yuan-yi-pu-ji",
+  "title": {
+    "canonical": "Yuan yi pu ji",
+    "lzh": "元藝圃集",
+    "zh": "元艺圃集"
+  },
+  "author": {
+    "canonical": "Li Gun",
+    "lzh": "李蓘"
+  },
+  "aliases": [
+    "Yuanyipu ji",
+    "Yuanyipuji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0114",
+      "upstream_version": "c434982",
+      "upstream_url": "https://github.com/kanripo/KR4h0114/tree/c434982e408ebb0b311fe19b97f4fa8b4476110a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0114",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0114/c434982e408ebb0b311fe19b97f4fa8b4476110a",
+      "size_bytes": 155053,
+      "checksum_sha256": "ed9daec2166e6522ac42ba7b31a68aada4cc4b9e7a1be2c80655e315e85b9d2d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0114_000.txt",
+        "KR4h0114_001.txt",
+        "KR4h0114_002.txt",
+        "KR4h0114_003.txt",
+        "KR4h0114_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

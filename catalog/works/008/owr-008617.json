@@ -1,0 +1,61 @@
+{
+  "id": "owr-008617",
+  "slug": "li-xianfang-du-shi-si-ji",
+  "title": {
+    "canonical": "Du shi si ji",
+    "lzh": "讀詩私記",
+    "zh": "读诗私记"
+  },
+  "author": {
+    "canonical": "Li Xianfang",
+    "lzh": "李先芳"
+  },
+  "aliases": [
+    "Dushi siji",
+    "Dushisiji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0037",
+      "upstream_version": "76f3211",
+      "upstream_url": "https://github.com/kanripo/KR1c0037/tree/76f32118569c5fd40e907dc78ee7c82eae671607",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0037/76f32118569c5fd40e907dc78ee7c82eae671607",
+      "size_bytes": 80944,
+      "checksum_sha256": "abca4bb00d182d230497f4693cc0e9b82f5cb72b2b5545820a03224034d588d3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0037_000.txt",
+        "KR1c0037_001.txt",
+        "KR1c0037_002.txt",
+        "KR1c0037_003.txt",
+        "KR1c0037_004.txt",
+        "KR1c0037_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

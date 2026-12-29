@@ -1,0 +1,60 @@
+{
+  "id": "owr-012433",
+  "slug": "emperor-huizong-of-song-song-hui-zong-yu-jie-dao-de-zhen-jing",
+  "title": {
+    "canonical": "Song hui zong yu jie dao de zhen jing",
+    "lzh": "宋徽宗御解道德真經",
+    "zh": "宋徽宗御解道德真经"
+  },
+  "author": {
+    "canonical": "Emperor Huizong of Song",
+    "lzh": "徽宗"
+  },
+  "aliases": [
+    "Songhuizong yujie daode zhenjing",
+    "Songhuizongyujiedaodezhenjing"
+  ],
+  "author_dates": "1082-1135",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0063",
+      "upstream_version": "bf4c290",
+      "upstream_url": "https://github.com/kanripo/KR5c0063/tree/bf4c290204245c34c19ec9d082a4f146a3be395b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0063/bf4c290204245c34c19ec9d082a4f146a3be395b",
+      "size_bytes": 115762,
+      "checksum_sha256": "d5dc29f5eb9f04ac1c05be4ec9faf23f48b330c627190ec956aa5b1dc607eb99",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0063_000.txt",
+        "KR5c0063_001.txt",
+        "KR5c0063_002.txt",
+        "KR5c0063_003.txt",
+        "KR5c0063_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

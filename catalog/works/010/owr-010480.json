@@ -1,0 +1,60 @@
+{
+  "id": "owr-010480",
+  "slug": "anonymous-ge-shi-bian",
+  "title": {
+    "canonical": "Ge shi bian",
+    "lzh": "歌詩編",
+    "zh": "歌诗编"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Geshibian",
+    "李賀歌詩編"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0061",
+      "upstream_version": "b47a092",
+      "upstream_url": "https://github.com/kanripo/KR4c0061/tree/b47a092495823f77d79e1314a27190d348ab0ccb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0061/b47a092495823f77d79e1314a27190d348ab0ccb",
+      "size_bytes": 68946,
+      "checksum_sha256": "1bd84660aa432a3c7007c5f8193bb89cbbbc3589dab4536988029d43ad695762",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0061_000.txt",
+        "KR4c0061_001.txt",
+        "KR4c0061_002.txt",
+        "KR4c0061_003.txt",
+        "KR4c0061_004.txt",
+        "KR4c0061_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

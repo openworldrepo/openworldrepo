@@ -1,0 +1,56 @@
+{
+  "id": "owr-013311",
+  "slug": "anonymous-yang-zhen-ji",
+  "title": {
+    "canonical": "Yang zhen ji",
+    "lzh": "養真集",
+    "zh": "养真集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yangzhenji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0072",
+      "upstream_version": "4d20348",
+      "upstream_url": "https://github.com/kanripo/KR5i0072/tree/4d2034870b5f83b92251506ceaffa4be95bdcd96",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0072/4d2034870b5f83b92251506ceaffa4be95bdcd96",
+      "size_bytes": 79734,
+      "checksum_sha256": "c713c8c1e945ae71dfd3155eee8d02f80609cdbaeb98a5a1e279d7502f048070",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0072_001.txt",
+        "KR5i0072_002.txt",
+        "KR5i0072_003.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

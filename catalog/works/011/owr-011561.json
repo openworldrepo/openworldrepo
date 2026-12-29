@@ -1,0 +1,61 @@
+{
+  "id": "owr-011561",
+  "slug": "kangxi-emperor-yu-ding-qian-sou-yan-shi",
+  "title": {
+    "canonical": "Yu ding qian sou yan shi",
+    "lzh": "御定千叟宴詩",
+    "zh": "御定千叟宴诗"
+  },
+  "author": {
+    "canonical": "Kangxi Emperor",
+    "lzh": "聖祖玄燁",
+    "zh": "圣祖玄烨"
+  },
+  "aliases": [
+    "Yuding qiansouyan shi",
+    "Yudingqiansouyanshi"
+  ],
+  "author_dates": "1654-1722",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0146",
+      "upstream_version": "0f73a3b",
+      "upstream_url": "https://github.com/kanripo/KR4h0146/tree/0f73a3bc986aff60aef5b7ba25d2108af1f83c97",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0146",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0146/0f73a3bc986aff60aef5b7ba25d2108af1f83c97",
+      "size_bytes": 143845,
+      "checksum_sha256": "0afafe27262f1267ce31370d345834e9ccd45052b4bae8ff37c20f436bec12df",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0146_000.txt",
+        "KR4h0146_001.txt",
+        "KR4h0146_002.txt",
+        "KR4h0146_003.txt",
+        "KR4h0146_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

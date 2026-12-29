@@ -1,0 +1,62 @@
+{
+  "id": "owr-010303",
+  "slug": "zhang-zhaixian-luo-yang-jin-shen-jiu-wen-ji",
+  "title": {
+    "canonical": "Luo yang jin shen jiu wen ji",
+    "lzh": "洛陽搢紳舊聞記",
+    "zh": "洛阳搢绅旧闻记"
+  },
+  "author": {
+    "canonical": "Zhang Zhaixian",
+    "lzh": "張齋賢",
+    "zh": "张斋贤"
+  },
+  "aliases": [
+    "Luoyang jinshen jiuwen ji",
+    "Luoyangjinshenjiuwenji"
+  ],
+  "author_dates": "969-1014",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0025",
+      "upstream_version": "6cf44be",
+      "upstream_url": "https://github.com/kanripo/KR3l0025/tree/6cf44be446688b86ca23addf068327a3ca518b00",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0025/6cf44be446688b86ca23addf068327a3ca518b00",
+      "size_bytes": 82883,
+      "checksum_sha256": "a7fde9c28f733190cedca921da5e872e882aaf7761660f257bbdf3a91de465b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0025_000.txt",
+        "KR3l0025_001.txt",
+        "KR3l0025_002.txt",
+        "KR3l0025_003.txt",
+        "KR3l0025_004.txt",
+        "KR3l0025_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

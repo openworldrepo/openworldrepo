@@ -1,0 +1,62 @@
+{
+  "id": "owr-010420",
+  "slug": "xiao-tong-zhao-ming-tai-zi-ji",
+  "title": {
+    "canonical": "Zhao ming tai zi ji",
+    "lzh": "昭明太子集"
+  },
+  "author": {
+    "canonical": "Xiao Tong",
+    "lzh": "蕭統",
+    "zh": "萧统"
+  },
+  "aliases": [
+    "Zhaoming taizi ji",
+    "Zhaomingtaiziji"
+  ],
+  "author_dates": "501-531",
+  "author_century": 6,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0013",
+      "upstream_version": "cdb33bd",
+      "upstream_url": "https://github.com/kanripo/KR4b0013/tree/cdb33bd2107421ba84870a9f823768a1e4f8e35f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0013/cdb33bd2107421ba84870a9f823768a1e4f8e35f",
+      "size_bytes": 78376,
+      "checksum_sha256": "7e1682f8e4b0c70c3742876ca7da9b4b4c724dab21e7fcb50896c70b3ab42d36",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0013_000.txt",
+        "KR4b0013_001.txt",
+        "KR4b0013_002.txt",
+        "KR4b0013_003.txt",
+        "KR4b0013_004.txt",
+        "KR4b0013_005.txt",
+        "KR4b0013_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

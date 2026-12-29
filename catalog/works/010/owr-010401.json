@@ -1,0 +1,66 @@
+{
+  "id": "owr-010401",
+  "slug": "li-shi-xu-bo-wu-zhi",
+  "title": {
+    "canonical": "Xu bo wu zhi",
+    "lzh": "續博物志",
+    "zh": "续博物志"
+  },
+  "author": {
+    "canonical": "Li Shi",
+    "lzh": "李石"
+  },
+  "aliases": [
+    "Xu bowu zhi",
+    "Xubowuzhi"
+  ],
+  "author_dates": "active 1162-1165",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0128",
+      "upstream_version": "bd911b4",
+      "upstream_url": "https://github.com/kanripo/KR3l0128/tree/bd911b48851478e21b0442b4e017087ccbd965c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0128",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0128/bd911b48851478e21b0442b4e017087ccbd965c5",
+      "size_bytes": 81663,
+      "checksum_sha256": "8b40972a51cbb9548906858d324d921ad47644d4886ba1a4cb60139be02d7ebd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0128_000.txt",
+        "KR3l0128_001.txt",
+        "KR3l0128_002.txt",
+        "KR3l0128_003.txt",
+        "KR3l0128_004.txt",
+        "KR3l0128_005.txt",
+        "KR3l0128_006.txt",
+        "KR3l0128_007.txt",
+        "KR3l0128_008.txt",
+        "KR3l0128_009.txt",
+        "KR3l0128_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

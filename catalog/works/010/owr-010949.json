@@ -1,0 +1,67 @@
+{
+  "id": "owr-010949",
+  "slug": "zhang-bochun-yang-meng-wen-ji",
+  "title": {
+    "canonical": "Yang meng wen ji",
+    "lzh": "養蒙文集",
+    "zh": "养蒙文集"
+  },
+  "author": {
+    "canonical": "Zhang Bochun",
+    "lzh": "張伯淳",
+    "zh": "张伯淳"
+  },
+  "aliases": [
+    "Yangmeng wenji",
+    "Yangmengwenji"
+  ],
+  "author_dates": "1242-1302",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0433",
+      "upstream_version": "90bb0eb",
+      "upstream_url": "https://github.com/kanripo/KR4d0433/tree/90bb0eba5d769352eeb86c0d04e996b8ac34af13",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0433",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0433/90bb0eba5d769352eeb86c0d04e996b8ac34af13",
+      "size_bytes": 178547,
+      "checksum_sha256": "cfad69ecf15a2539f2e7aabea0ecf79fb350e7667a07e2b49b24dc8f87f82fb2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0433_000.txt",
+        "KR4d0433_001.txt",
+        "KR4d0433_002.txt",
+        "KR4d0433_003.txt",
+        "KR4d0433_004.txt",
+        "KR4d0433_005.txt",
+        "KR4d0433_006.txt",
+        "KR4d0433_007.txt",
+        "KR4d0433_008.txt",
+        "KR4d0433_009.txt",
+        "KR4d0433_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

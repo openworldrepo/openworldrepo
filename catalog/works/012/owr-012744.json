@@ -1,0 +1,56 @@
+{
+  "id": "owr-012744",
+  "slug": "anonymous-cui-shan-lu",
+  "title": {
+    "canonical": "Cui shan lu",
+    "lzh": "萃善錄",
+    "zh": "萃善录"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Cuishanlu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0383",
+      "upstream_version": "38b795d",
+      "upstream_url": "https://github.com/kanripo/KR5c0383/tree/38b795d398ea541f0b9249263fc88a5798751208",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0383",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0383/38b795d398ea541f0b9249263fc88a5798751208",
+      "size_bytes": 48705,
+      "checksum_sha256": "323f6281f67aa52be791a5015d92172f1da94e6e0a4859606a3df57b38fdce9d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0383_000.txt",
+        "KR5c0383_001.txt",
+        "KR5c0383_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

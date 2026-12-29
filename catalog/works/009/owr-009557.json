@@ -1,0 +1,58 @@
+{
+  "id": "owr-009557",
+  "slug": "gu-yanwu-shi-jing-kao",
+  "title": {
+    "canonical": "Shi jing kao",
+    "lzh": "石經考",
+    "zh": "石经考"
+  },
+  "author": {
+    "canonical": "Gu Yanwu",
+    "lzh": "顧炎武",
+    "zh": "顾炎武"
+  },
+  "aliases": [
+    "Shijing kao",
+    "Shijingkao"
+  ],
+  "author_dates": "1613-1682",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0038",
+      "upstream_version": "b63a238",
+      "upstream_url": "https://github.com/kanripo/KR2n0038/tree/b63a23864c5f75a31a2e48aaeacab8591ba9e7cc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0038/b63a23864c5f75a31a2e48aaeacab8591ba9e7cc",
+      "size_bytes": 42293,
+      "checksum_sha256": "5e49686ca77df4b510f357727ef3007def7ff77b1ffcbd01dbbd7fe68fbe0cc0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0038_000.txt",
+        "KR2n0038_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

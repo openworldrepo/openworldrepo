@@ -1,0 +1,58 @@
+{
+  "id": "owr-011590",
+  "slug": "chen-shidao-hou-shan-shi-hua",
+  "title": {
+    "canonical": "Hou shan shi hua",
+    "lzh": "後山詩話",
+    "zh": "后山诗话"
+  },
+  "author": {
+    "canonical": "Chen Shidao",
+    "lzh": "陳師道",
+    "zh": "陈师道"
+  },
+  "aliases": [
+    "Houshan shihua",
+    "Houshanshihua"
+  ],
+  "author_dates": "1053-1102",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0009",
+      "upstream_version": "4b44110",
+      "upstream_url": "https://github.com/kanripo/KR4i0009/tree/4b44110d24b8b4fd4969f183e162b9263fc936ac",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0009/4b44110d24b8b4fd4969f183e162b9263fc936ac",
+      "size_bytes": 19355,
+      "checksum_sha256": "8ac8d6abd50c069e518dab0fc303344bf60ec4d5f077328764bbda9ff3b7ffa2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0009_000.txt",
+        "KR4i0009_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

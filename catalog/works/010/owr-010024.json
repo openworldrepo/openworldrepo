@@ -1,0 +1,60 @@
+{
+  "id": "owr-010024",
+  "slug": "chen-si-hai-tang-pu",
+  "title": {
+    "canonical": "Hai tang pu",
+    "lzh": "海棠譜",
+    "zh": "海棠谱"
+  },
+  "author": {
+    "canonical": "Chen Si",
+    "lzh": "陳思",
+    "zh": "陈思"
+  },
+  "aliases": [
+    "Haitang pu",
+    "Haitangpu"
+  ],
+  "author_dates": "active 1259",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0037",
+      "upstream_version": "b3ea1c5",
+      "upstream_url": "https://github.com/kanripo/KR3i0037/tree/b3ea1c5656f1644fabaa94384934ef195e390e15",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0037/b3ea1c5656f1644fabaa94384934ef195e390e15",
+      "size_bytes": 38000,
+      "checksum_sha256": "87adddb2917ea7bb0b0717ade379ac99bbeaa7a09d0c93748b98c1f953401e62",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0037_000.txt",
+        "KR3i0037_001.txt",
+        "KR3i0037_002.txt",
+        "KR3i0037_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

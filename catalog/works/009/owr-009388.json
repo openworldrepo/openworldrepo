@@ -1,0 +1,58 @@
+{
+  "id": "owr-009388",
+  "slug": "li-haowen-chang-an-zhi-tu",
+  "title": {
+    "canonical": "Chang an zhi tu",
+    "lzh": "長安志圖",
+    "zh": "长安志图"
+  },
+  "author": {
+    "canonical": "Li Haowen",
+    "lzh": "李好文"
+  },
+  "aliases": [
+    "Chang'an zhitu",
+    "Chang'anzhitu"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0096",
+      "upstream_version": "861a10b",
+      "upstream_url": "https://github.com/kanripo/KR2k0096/tree/861a10badf69d532dd0c467ad009ebdb69c15610",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0096",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0096/861a10badf69d532dd0c467ad009ebdb69c15610",
+      "size_bytes": 80355,
+      "checksum_sha256": "da5a42879b734affceaef92b8023189dcd400c80f6477d7712fa9d3237e7a9c2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0096_000.txt",
+        "KR2k0096_001.txt",
+        "KR2k0096_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-011011",
+  "slug": "fan-peng-fan-de-ji-shi-ji",
+  "title": {
+    "canonical": "Fan de ji shi ji",
+    "lzh": "范德機詩集",
+    "zh": "范德机诗集"
+  },
+  "author": {
+    "canonical": "Fan Peng",
+    "lzh": "范梈"
+  },
+  "aliases": [
+    "Fandeji shiji",
+    "Fandejishiji"
+  ],
+  "author_dates": "1272-1330",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0496",
+      "upstream_version": "fed4113",
+      "upstream_url": "https://github.com/kanripo/KR4d0496/tree/fed4113ae155bd50a31d4a1a9892aa9febab0c85",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0496",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0496/fed4113ae155bd50a31d4a1a9892aa9febab0c85",
+      "size_bytes": 142129,
+      "checksum_sha256": "d36e9c313e3998ee98294788a490cd7faf6d3f0be13be991c119175c5cb090a7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0496_000.txt",
+        "KR4d0496_001.txt",
+        "KR4d0496_002.txt",
+        "KR4d0496_003.txt",
+        "KR4d0496_004.txt",
+        "KR4d0496_005.txt",
+        "KR4d0496_006.txt",
+        "KR4d0496_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

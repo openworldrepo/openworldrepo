@@ -1,0 +1,94 @@
+{
+  "id": "owr-010039",
+  "slug": "cheng-ben-zi-hua-zi",
+  "title": {
+    "canonical": "Zi hua zi",
+    "lzh": "子華子",
+    "zh": "子华子"
+  },
+  "author": {
+    "canonical": "Cheng Ben",
+    "lzh": "程本"
+  },
+  "aliases": [
+    "Zihuazi"
+  ],
+  "author_dates": "Zhou dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0003",
+      "upstream_version": "05c2e26",
+      "upstream_url": "https://github.com/kanripo/KR3j0003/tree/05c2e2665066a2077560a418008fcf9bd4895fd4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0003/05c2e2665066a2077560a418008fcf9bd4895fd4",
+      "size_bytes": 63589,
+      "checksum_sha256": "a8de34578d96081c280060a8197c694d459190a6650fd83bc296901a4ac3cc8f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0003_000.txt",
+        "KR3j0003_001.txt",
+        "KR3j0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5f0008",
+      "upstream_version": "fcfc435",
+      "upstream_url": "https://github.com/kanripo/KR5f0008/tree/fcfc435d5f468183d8874bc0cfce93416d66fef7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5f/KR5f0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5f0008/fcfc435d5f468183d8874bc0cfce93416d66fef7",
+      "size_bytes": 66549,
+      "checksum_sha256": "6e92b7f338689446c239dece62e742c88a4dd2e33192da144930ab15a7e891ee",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5f0008_000.txt",
+        "KR5f0008_001.txt",
+        "KR5f0008_002.txt",
+        "KR5f0008_003.txt",
+        "KR5f0008_004.txt",
+        "KR5f0008_005.txt",
+        "KR5f0008_006.txt",
+        "KR5f0008_007.txt",
+        "KR5f0008_008.txt",
+        "KR5f0008_009.txt",
+        "KR5f0008_010.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

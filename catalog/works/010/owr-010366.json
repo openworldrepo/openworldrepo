@@ -1,0 +1,57 @@
+{
+  "id": "owr-010366",
+  "slug": "wang-shizhen-gu-bu-gu-lu",
+  "title": {
+    "canonical": "Gu bu gu lu",
+    "lzh": "觚不觚錄",
+    "zh": "觚不觚录"
+  },
+  "author": {
+    "canonical": "Wang Shizhen",
+    "lzh": "王世貞",
+    "zh": "王世贞"
+  },
+  "aliases": [
+    "Gubugulu"
+  ],
+  "author_dates": "1526-1590",
+  "author_century": 16,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0088",
+      "upstream_version": "79b006a",
+      "upstream_url": "https://github.com/kanripo/KR3l0088/tree/79b006aa066cd3810c44a32b865f4f8dcd2264f0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0088/79b006aa066cd3810c44a32b865f4f8dcd2264f0",
+      "size_bytes": 31148,
+      "checksum_sha256": "5bc3d76c66f81f0e8e3fdfaf9330a3b4234bc6020ae54b6d22303d476f30162c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0088_000.txt",
+        "KR3l0088_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

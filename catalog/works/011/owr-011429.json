@@ -1,0 +1,58 @@
+{
+  "id": "owr-011429",
+  "slug": "rui-tingzhang-guo-xiu-ji",
+  "title": {
+    "canonical": "Guo xiu ji",
+    "lzh": "國秀集",
+    "zh": "国秀集"
+  },
+  "author": {
+    "canonical": "Rui Tingzhang",
+    "lzh": "芮挺章"
+  },
+  "aliases": [
+    "Guoxiuji"
+  ],
+  "author_dates": "active 744",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0010",
+      "upstream_version": "b12bbe9",
+      "upstream_url": "https://github.com/kanripo/KR4h0010/tree/b12bbe9fdffb2ca6dde5be3a79a94ef51bfce6a0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0010/b12bbe9fdffb2ca6dde5be3a79a94ef51bfce6a0",
+      "size_bytes": 46971,
+      "checksum_sha256": "7641bb62a8d5f72f9808fdd0343f8f9e8c0843e2acc24a906f4be88f60040555",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0010_000.txt",
+        "KR4h0010_001.txt",
+        "KR4h0010_002.txt",
+        "KR4h0010_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

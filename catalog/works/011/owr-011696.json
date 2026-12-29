@@ -1,0 +1,58 @@
+{
+  "id": "owr-011696",
+  "slug": "huang-ji-zhu-zhai-shi-yu",
+  "title": {
+    "canonical": "Zhu zhai shi yu",
+    "lzh": "竹齋詩餘",
+    "zh": "竹斋诗余"
+  },
+  "author": {
+    "canonical": "Huang Ji",
+    "lzh": "黃機",
+    "zh": "黄机"
+  },
+  "aliases": [
+    "Zhuzhai shiyu",
+    "Zhuzhaishiyu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0054",
+      "upstream_version": "9285686",
+      "upstream_url": "https://github.com/kanripo/KR4j0054/tree/92856865eaa04e3584a26b77a318f83060ea84c2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0054/92856865eaa04e3584a26b77a318f83060ea84c2",
+      "size_bytes": 27161,
+      "checksum_sha256": "def5df0be63eda328ee32f44ecbd1b7ff4accb6c569e8eb4746c466fecff13c1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0054_000.txt",
+        "KR4j0054_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

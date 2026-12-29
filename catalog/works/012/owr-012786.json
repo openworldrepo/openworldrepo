@@ -1,0 +1,60 @@
+{
+  "id": "owr-012786",
+  "slug": "anonymous-huang-di-nei-jing-su-wen-yi-pian",
+  "title": {
+    "canonical": "Huang di nei jing su wen yi pian",
+    "lzh": "黃帝內經素問遺篇",
+    "zh": "黄帝内经素问遗篇"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Huangdineijing suwen yipian",
+    "Huangdineijingsuwenyipian"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0043",
+      "upstream_version": "018cd01",
+      "upstream_url": "https://github.com/kanripo/KR5d0043/tree/018cd011684177ae8ce513cdba38390209cc7186",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0043/018cd011684177ae8ce513cdba38390209cc7186",
+      "size_bytes": 70646,
+      "checksum_sha256": "23edb304dbe142919c4aab60f57f700594ea36316b48c0336c7d408cd524245d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0043_000.txt",
+        "KR5d0043_001.txt",
+        "KR5d0043_002.txt",
+        "KR5d0043_003.txt",
+        "KR5d0043_004.txt",
+        "KR5d0043_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

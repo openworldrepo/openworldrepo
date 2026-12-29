@@ -1,0 +1,59 @@
+{
+  "id": "owr-009726",
+  "slug": "anonymous-xin-bian-jin-kui-yao-lue-fang-lun",
+  "title": {
+    "canonical": "Xin bian jin kui yao lüe fang lun",
+    "lzh": "新編金匱要略方論",
+    "zh": "新编金匮要略方论"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Xinbian jinkuiyaolüe fanglun",
+    "Xinbianjinkuiyaolüefanglun",
+    "新編金匱要畧方論"
+  ],
+  "author_dates": "Han dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0007",
+      "upstream_version": "13a6288",
+      "upstream_url": "https://github.com/kanripo/KR3e0007/tree/13a628810e717623f1120fb2562af022f012ee90",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0007/13a628810e717623f1120fb2562af022f012ee90",
+      "size_bytes": 139932,
+      "checksum_sha256": "7d3a9143463c4f52f2fdafaba6043ee5f74cadb5656c1eb5ef6a5cde54c2491b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0007_000.txt",
+        "KR3e0007_001.txt",
+        "KR3e0007_002.txt",
+        "KR3e0007_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

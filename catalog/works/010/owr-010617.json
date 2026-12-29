@@ -1,0 +1,64 @@
+{
+  "id": "owr-010617",
+  "slug": "li-zhi-ji-nan-ji",
+  "title": {
+    "canonical": "Ji nan ji",
+    "lzh": "濟南集",
+    "zh": "济南集"
+  },
+  "author": {
+    "canonical": "Li Zhi (李廌)",
+    "lzh": "李廌"
+  },
+  "aliases": [
+    "Jinan ji",
+    "Jinanji"
+  ],
+  "author_dates": "1059-1109",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0092",
+      "upstream_version": "2366f9e",
+      "upstream_url": "https://github.com/kanripo/KR4d0092/tree/2366f9e8761c112c686ed6287eded011386cc7b3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0092",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0092/2366f9e8761c112c686ed6287eded011386cc7b3",
+      "size_bytes": 232317,
+      "checksum_sha256": "1a58ecc1b19d9e51e4b369e55da7ce200034ade7ca6e647f517b99c2a19c86c3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0092_000.txt",
+        "KR4d0092_001.txt",
+        "KR4d0092_002.txt",
+        "KR4d0092_003.txt",
+        "KR4d0092_004.txt",
+        "KR4d0092_005.txt",
+        "KR4d0092_006.txt",
+        "KR4d0092_007.txt",
+        "KR4d0092_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

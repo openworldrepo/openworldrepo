@@ -1,0 +1,57 @@
+{
+  "id": "owr-008846",
+  "slug": "shen-tong-chun-qiu-zuo-zhuan-xiao-shu",
+  "title": {
+    "canonical": "Chun qiu zuo zhuan xiao shu",
+    "lzh": "春秋左傳小疏",
+    "zh": "春秋左传小疏"
+  },
+  "author": {
+    "canonical": "Shen Tong",
+    "lzh": "沈彤"
+  },
+  "aliases": [
+    "Chunqiu zuozhuan xiaoshu",
+    "Chunqiuzuozhuanxiaoshu"
+  ],
+  "author_dates": "1688-1752",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0117",
+      "upstream_version": "13532e1",
+      "upstream_url": "https://github.com/kanripo/KR1e0117/tree/13532e1b91de3120542a0491affbc9de49be0cee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0117",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0117/13532e1b91de3120542a0491affbc9de49be0cee",
+      "size_bytes": 25325,
+      "checksum_sha256": "6684338d7390cb4ac22916dc63fea1b8e578e70a2d2252b12a4223d76381b247",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0117_000.txt",
+        "KR1e0117_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

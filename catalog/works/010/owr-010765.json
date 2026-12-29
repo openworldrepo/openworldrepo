@@ -1,0 +1,62 @@
+{
+  "id": "owr-010765",
+  "slug": "yu-chou-zun-bai-tang-ji",
+  "title": {
+    "canonical": "Zun bai tang ji",
+    "lzh": "尊白堂集"
+  },
+  "author": {
+    "canonical": "Yu Chou",
+    "lzh": "虞儔",
+    "zh": "虞俦"
+  },
+  "aliases": [
+    "Zunbaitang ji",
+    "Zunbaitangji"
+  ],
+  "author_dates": "active 1168-1199",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0244",
+      "upstream_version": "8bbf656",
+      "upstream_url": "https://github.com/kanripo/KR4d0244/tree/8bbf6560f2a7d23a3cf50dfd06dd4c054ff849ed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0244",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0244/8bbf6560f2a7d23a3cf50dfd06dd4c054ff849ed",
+      "size_bytes": 246783,
+      "checksum_sha256": "fe12b5fc4cd02d2c446fca86e3e04a6c230e57092135b9814c6a708778b03d3a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0244_000.txt",
+        "KR4d0244_001.txt",
+        "KR4d0244_002.txt",
+        "KR4d0244_003.txt",
+        "KR4d0244_004.txt",
+        "KR4d0244_005.txt",
+        "KR4d0244_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

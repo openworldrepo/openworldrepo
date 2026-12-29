@@ -1,0 +1,61 @@
+{
+  "id": "owr-009050",
+  "slug": "shu-tianmin-liu-yi-gang-mu",
+  "title": {
+    "canonical": "Liu yi gang mu",
+    "lzh": "六藝綱目",
+    "zh": "六艺纲目"
+  },
+  "author": {
+    "canonical": "Shu Tianmin",
+    "lzh": "舒天民"
+  },
+  "aliases": [
+    "Liuyi gangmu",
+    "Liuyigangmu"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0088",
+      "upstream_version": "4252e47",
+      "upstream_url": "https://github.com/kanripo/KR1j0088/tree/4252e473d8c9190ccc58dd429a403b3d62c1abf7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0088/4252e473d8c9190ccc58dd429a403b3d62c1abf7",
+      "size_bytes": 122690,
+      "checksum_sha256": "26046c2c70afc64159400f72fd5049b76feb94b3685c6c4a4cd1c07ebc67e010",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0088_000.txt",
+        "KR1j0088_001.txt",
+        "KR1j0088_002.txt",
+        "KR1j0088_003.txt",
+        "KR1j0088_004.txt",
+        "KR1j0088_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

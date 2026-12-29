@@ -1,0 +1,58 @@
+{
+  "id": "owr-009437",
+  "slug": "kuang-lu-chi-ya",
+  "title": {
+    "canonical": "Chi ya",
+    "lzh": "赤雅"
+  },
+  "author": {
+    "canonical": "Kuang Lu",
+    "lzh": "鄺露",
+    "zh": "邝露"
+  },
+  "aliases": [
+    "Chiya"
+  ],
+  "author_dates": "1604-1650",
+  "author_century": 17,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0147",
+      "upstream_version": "d65b5d1",
+      "upstream_url": "https://github.com/kanripo/KR2k0147/tree/d65b5d17191e1ddd26107b50a2eb43ff56eca079",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0147",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0147/d65b5d17191e1ddd26107b50a2eb43ff56eca079",
+      "size_bytes": 53037,
+      "checksum_sha256": "9a1e1584093aa12b755cc8f60f5b1bdaaad4348b7bb2b4836d164908e48f04c8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0147_000.txt",
+        "KR2k0147_001.txt",
+        "KR2k0147_002.txt",
+        "KR2k0147_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

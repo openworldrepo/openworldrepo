@@ -1,0 +1,59 @@
+{
+  "id": "owr-010079",
+  "slug": "chen-shufang-ying-chuan-yu-xiao",
+  "title": {
+    "canonical": "Ying chuan yu xiao",
+    "lzh": "潁川語小",
+    "zh": "颍川语小"
+  },
+  "author": {
+    "canonical": "Chen Shufang",
+    "lzh": "陳叔方",
+    "zh": "陈叔方"
+  },
+  "aliases": [
+    "Yingchuan yuxiao",
+    "Yingchuanyuxiao"
+  ],
+  "author_dates": "active 1200-1265",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0050",
+      "upstream_version": "4b039ff",
+      "upstream_url": "https://github.com/kanripo/KR3j0050/tree/4b039ffb0d020755b8f35f3583e867151f375890",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0050/4b039ffb0d020755b8f35f3583e867151f375890",
+      "size_bytes": 47705,
+      "checksum_sha256": "2ed8cb0b4950478c74995f2a47cc4b261d532c4259d2146486651e9ae3ebb84f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0050_000.txt",
+        "KR3j0050_001.txt",
+        "KR3j0050_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

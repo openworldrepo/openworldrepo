@@ -1,0 +1,65 @@
+{
+  "id": "owr-009736",
+  "slug": "su-shi-su-shen-liang-fang",
+  "title": {
+    "canonical": "Su shen liang fang",
+    "lzh": "蘇沈良方",
+    "zh": "苏沈良方"
+  },
+  "author": {
+    "canonical": "Su Shi",
+    "lzh": "蘇軾",
+    "zh": "苏轼"
+  },
+  "aliases": [
+    "Sushen liangfang",
+    "Sushenliangfang"
+  ],
+  "author_dates": "1036-1101",
+  "author_century": 11,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0020",
+      "upstream_version": "9f2742e",
+      "upstream_url": "https://github.com/kanripo/KR3e0020/tree/9f2742e7b8ecd3c72ba0da46f6dd69d2cb2bcdef",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0020/9f2742e7b8ecd3c72ba0da46f6dd69d2cb2bcdef",
+      "size_bytes": 124738,
+      "checksum_sha256": "aaf217958d657b21af1f718b94c30f0b2079ebba3e11c2b50a6e157177ea807f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0020_000.txt",
+        "KR3e0020_001.txt",
+        "KR3e0020_002.txt",
+        "KR3e0020_003.txt",
+        "KR3e0020_004.txt",
+        "KR3e0020_005.txt",
+        "KR3e0020_006.txt",
+        "KR3e0020_007.txt",
+        "KR3e0020_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

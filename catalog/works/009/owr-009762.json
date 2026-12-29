@@ -1,0 +1,60 @@
+{
+  "id": "owr-009762",
+  "slug": "anonymous-ji-jiu-xian-fang",
+  "title": {
+    "canonical": "Ji jiu xian fang",
+    "lzh": "急救仙方"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jijiu xianfang",
+    "Jijiuxianfang"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0046",
+      "upstream_version": "bee72a3",
+      "upstream_url": "https://github.com/kanripo/KR3e0046/tree/bee72a30f7fe805b08390bcbb18be01350a14a4d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0046",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0046/bee72a30f7fe805b08390bcbb18be01350a14a4d",
+      "size_bytes": 59881,
+      "checksum_sha256": "22620862be856c0480c0f435b2114b52464ccfa48c4b12182014bb0762e07dc0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0046_000.txt",
+        "KR3e0046_001.txt",
+        "KR3e0046_002.txt",
+        "KR3e0046_003.txt",
+        "KR3e0046_004.txt",
+        "KR3e0046_005.txt",
+        "KR3e0046_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

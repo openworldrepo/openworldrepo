@@ -1,0 +1,65 @@
+{
+  "id": "owr-010414",
+  "slug": "anonymous-lu-shi-heng-wen-ji",
+  "title": {
+    "canonical": "Lu shi heng wen ji",
+    "lzh": "陸士衡文集",
+    "zh": "陆士衡文集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Lushiheng wenji",
+    "Lushihengwenji"
+  ],
+  "author_dates": "Jin dynasty (266-420)",
+  "author_century": 4,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0006",
+      "upstream_version": "a7e26df",
+      "upstream_url": "https://github.com/kanripo/KR4b0006/tree/a7e26dfec87507fa54e7b043e54bf6fed19bfba7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0006/a7e26dfec87507fa54e7b043e54bf6fed19bfba7",
+      "size_bytes": 105996,
+      "checksum_sha256": "deeeef21a210743850b3f5972ba3ea0d61d3abe583e06d8fa7e9349f2753d304",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0006_000.txt",
+        "KR4b0006_001.txt",
+        "KR4b0006_002.txt",
+        "KR4b0006_003.txt",
+        "KR4b0006_004.txt",
+        "KR4b0006_005.txt",
+        "KR4b0006_006.txt",
+        "KR4b0006_007.txt",
+        "KR4b0006_008.txt",
+        "KR4b0006_009.txt",
+        "KR4b0006_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

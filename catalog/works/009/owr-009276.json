@@ -1,0 +1,66 @@
+{
+  "id": "owr-009276",
+  "slug": "fan-chuo-man-shu",
+  "title": {
+    "canonical": "Man shu",
+    "lzh": "蠻書",
+    "zh": "蛮书"
+  },
+  "author": {
+    "canonical": "Fan Chuo",
+    "lzh": "樊綽",
+    "zh": "樊绰"
+  },
+  "aliases": [
+    "Manshu"
+  ],
+  "author_dates": "9th century",
+  "author_century": 9,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0007",
+      "upstream_version": "7489e64",
+      "upstream_url": "https://github.com/kanripo/KR2i0007/tree/7489e64114949cb9984409a17bfa03e6a96c8548",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0007/7489e64114949cb9984409a17bfa03e6a96c8548",
+      "size_bytes": 84104,
+      "checksum_sha256": "b826211775608451e4e0d808238ed8e004c89bd48feea30c9dd2ab5103c5248e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0007_000.txt",
+        "KR2i0007_001.txt",
+        "KR2i0007_002.txt",
+        "KR2i0007_003.txt",
+        "KR2i0007_004.txt",
+        "KR2i0007_005.txt",
+        "KR2i0007_006.txt",
+        "KR2i0007_007.txt",
+        "KR2i0007_008.txt",
+        "KR2i0007_009.txt",
+        "KR2i0007_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

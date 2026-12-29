@@ -1,0 +1,57 @@
+{
+  "id": "owr-011061",
+  "slug": "xie-zongke-yong-wu-shi",
+  "title": {
+    "canonical": "Yong wu shi",
+    "lzh": "詠物詩",
+    "zh": "咏物诗"
+  },
+  "author": {
+    "canonical": "Xie Zongke",
+    "lzh": "謝宗可",
+    "zh": "谢宗可"
+  },
+  "aliases": [
+    "Yongwushi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0546",
+      "upstream_version": "9c36144",
+      "upstream_url": "https://github.com/kanripo/KR4d0546/tree/9c361440cb85753df657529eb68ab52106d99498",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0546",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0546/9c361440cb85753df657529eb68ab52106d99498",
+      "size_bytes": 25012,
+      "checksum_sha256": "b53bcc0cdcbc31e871024e7a9c45bd9340049829443673e371f9ddb5b0326c87",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0546_000.txt",
+        "KR4d0546_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

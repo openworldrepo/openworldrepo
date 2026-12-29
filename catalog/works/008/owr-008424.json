@@ -1,0 +1,60 @@
+{
+  "id": "owr-008424",
+  "slug": "hu-yigui-zhou-yi-qi-meng-yi-zhuan",
+  "title": {
+    "canonical": "Zhou yi qi meng yi zhuan",
+    "lzh": "周易啟蒙翼傳",
+    "zh": "周易启蒙翼传"
+  },
+  "author": {
+    "canonical": "Hu Yigui",
+    "lzh": "胡一桂"
+  },
+  "aliases": [
+    "Zhouyi qimeng yizhuan",
+    "Zhouyiqimengyizhuan"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0070",
+      "upstream_version": "ff29c2a",
+      "upstream_url": "https://github.com/kanripo/KR1a0070/tree/ff29c2a494b9f722f2dde802e02fc97d30bf7f34",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0070",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0070/ff29c2a494b9f722f2dde802e02fc97d30bf7f34",
+      "size_bytes": 409111,
+      "checksum_sha256": "e1a0e23402e4edae387ddd5731c1c5e17557e531e937bf60458027b6eb0bc2ed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0070_000.txt",
+        "KR1a0070_001.txt",
+        "KR1a0070_002.txt",
+        "KR1a0070_003.txt",
+        "KR1a0070_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

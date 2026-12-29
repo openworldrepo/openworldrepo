@@ -1,0 +1,59 @@
+{
+  "id": "owr-009647",
+  "slug": "xue-ju-kong-zi-ji-yu",
+  "title": {
+    "canonical": "Kong zi ji yu",
+    "lzh": "孔子集語",
+    "zh": "孔子集语"
+  },
+  "author": {
+    "canonical": "Xue Ju",
+    "lzh": "薛據",
+    "zh": "薛据"
+  },
+  "aliases": [
+    "Kongzi jiyu",
+    "Kongzijiyu"
+  ],
+  "author_dates": "active 1241-1260",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0069",
+      "upstream_version": "5de96f4",
+      "upstream_url": "https://github.com/kanripo/KR3a0069/tree/5de96f4a637739d8e237b9551f2a8c4043182efb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0069",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0069/5de96f4a637739d8e237b9551f2a8c4043182efb",
+      "size_bytes": 60672,
+      "checksum_sha256": "358390567b0bdc94d45bcfef3398b4c14996dca59e887f3dc06aa2d4b003e926",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0069_000.txt",
+        "KR3a0069_001.txt",
+        "KR3a0069_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

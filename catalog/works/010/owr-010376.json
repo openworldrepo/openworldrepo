@@ -1,0 +1,66 @@
+{
+  "id": "owr-010376",
+  "slug": "liu-jingshu-yi-yuan",
+  "title": {
+    "canonical": "Yi yuan",
+    "lzh": "異苑",
+    "zh": "异苑"
+  },
+  "author": {
+    "canonical": "Liu Jingshu",
+    "lzh": "劉敬叔",
+    "zh": "刘敬叔"
+  },
+  "aliases": [
+    "Yiyuan"
+  ],
+  "author_dates": "Liu Song dynasty",
+  "author_century": 5,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0101",
+      "upstream_version": "0ebaa49",
+      "upstream_url": "https://github.com/kanripo/KR3l0101/tree/0ebaa49a7fd010fcd59ba1baa6446bfd39fcb46e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0101",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0101/0ebaa49a7fd010fcd59ba1baa6446bfd39fcb46e",
+      "size_bytes": 100664,
+      "checksum_sha256": "62f787158efbd6259f5acba55619b4cd441589cf2731798415d81e43e22e6a64",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0101_000.txt",
+        "KR3l0101_001.txt",
+        "KR3l0101_002.txt",
+        "KR3l0101_003.txt",
+        "KR3l0101_004.txt",
+        "KR3l0101_005.txt",
+        "KR3l0101_006.txt",
+        "KR3l0101_007.txt",
+        "KR3l0101_008.txt",
+        "KR3l0101_009.txt",
+        "KR3l0101_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

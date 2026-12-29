@@ -1,0 +1,56 @@
+{
+  "id": "owr-010082",
+  "slug": "dai-zhi-shu-pu",
+  "title": {
+    "canonical": "Shu pu",
+    "lzh": "鼠璞"
+  },
+  "author": {
+    "canonical": "Dai Zhi",
+    "lzh": "戴埴"
+  },
+  "aliases": [
+    "Shupu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0053",
+      "upstream_version": "75ee971",
+      "upstream_url": "https://github.com/kanripo/KR3j0053/tree/75ee9717e55cb0cb3d6622dcbfdd6567c6ab24be",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0053/75ee9717e55cb0cb3d6622dcbfdd6567c6ab24be",
+      "size_bytes": 76432,
+      "checksum_sha256": "1188caf3f447d1c460cab034fdfa7cd18bfac461484596d7855a5d8ba669a7af",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0053_000.txt",
+        "KR3j0053_001.txt",
+        "KR3j0053_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-010912",
+  "slug": "lin-jingxi-ji-shan-wen-ji",
+  "title": {
+    "canonical": "Ji shan wen ji",
+    "lzh": "霽山文集",
+    "zh": "霁山文集"
+  },
+  "author": {
+    "canonical": "Lin Jingxi",
+    "lzh": "林景熙"
+  },
+  "aliases": [
+    "Ji shan wenji",
+    "Jishanwenji"
+  ],
+  "author_dates": "1242-1310",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0395",
+      "upstream_version": "428bf0c",
+      "upstream_url": "https://github.com/kanripo/KR4d0395/tree/428bf0c89b938057220605b3cec68f3cdf9916b8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0395",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0395/428bf0c89b938057220605b3cec68f3cdf9916b8",
+      "size_bytes": 142814,
+      "checksum_sha256": "f7acb756736942369bcfbc3e27ba2afcf2857133d4c2fd12cc2f75bf37b2b067",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0395_000.txt",
+        "KR4d0395_001.txt",
+        "KR4d0395_002.txt",
+        "KR4d0395_003.txt",
+        "KR4d0395_004.txt",
+        "KR4d0395_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

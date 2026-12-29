@@ -1,0 +1,57 @@
+{
+  "id": "owr-011727",
+  "slug": "shen-defu-gu-qu-za-yan",
+  "title": {
+    "canonical": "Gu qu za yan",
+    "lzh": "顧曲雜言",
+    "zh": "顾曲杂言"
+  },
+  "author": {
+    "canonical": "Shen Defu",
+    "lzh": "沈德符"
+  },
+  "aliases": [
+    "Guqu zayan",
+    "Guquzayan"
+  ],
+  "author_dates": "1578-1642",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0088",
+      "upstream_version": "712bbd3",
+      "upstream_url": "https://github.com/kanripo/KR4j0088/tree/712bbd3fc51622bb19e1af16e830c2789492fefc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0088/712bbd3fc51622bb19e1af16e830c2789492fefc",
+      "size_bytes": 21795,
+      "checksum_sha256": "61aa618da34ca7966e60eefd69df3b820ac140c22562aab35b05f4cf6319b348",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0088_000.txt",
+        "KR4j0088_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

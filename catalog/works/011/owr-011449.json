@@ -1,0 +1,58 @@
+{
+  "id": "owr-011449",
+  "slug": "liu-huan-san-liu-jia-ji",
+  "title": {
+    "canonical": "San liu jia ji",
+    "lzh": "三劉家集",
+    "zh": "三刘家集"
+  },
+  "author": {
+    "canonical": "Liu Huan",
+    "lzh": "劉渙",
+    "zh": "刘涣"
+  },
+  "aliases": [
+    "San liujia ji",
+    "Sanliujiaji"
+  ],
+  "author_dates": "1000-1064",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0030",
+      "upstream_version": "e949fa2",
+      "upstream_url": "https://github.com/kanripo/KR4h0030/tree/e949fa2d8c5659d4ea848590db4eb06230ae9f5d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0030/e949fa2d8c5659d4ea848590db4eb06230ae9f5d",
+      "size_bytes": 88116,
+      "checksum_sha256": "ebd9c030bfb56464e93c8311adca941e439e7b5ef092ca49d2f345a2ae91aac2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0030_000.txt",
+        "KR4h0030_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

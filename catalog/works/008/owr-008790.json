@@ -1,0 +1,67 @@
+{
+  "id": "owr-008790",
+  "slug": "cheng-duanxue-cheng-shi-chun-qiu-huo-wen",
+  "title": {
+    "canonical": "Cheng shi chun qiu huo wen",
+    "lzh": "程氏春秋或問",
+    "zh": "程氏春秋或问"
+  },
+  "author": {
+    "canonical": "Cheng Duanxue",
+    "lzh": "程端學",
+    "zh": "程端学"
+  },
+  "aliases": [
+    "Chengshi chunqiu huo wen",
+    "Chengshichunqiuhuowen"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0061",
+      "upstream_version": "cce1043",
+      "upstream_url": "https://github.com/kanripo/KR1e0061/tree/cce1043408c15fd1bf97f376991f593850484817",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0061/cce1043408c15fd1bf97f376991f593850484817",
+      "size_bytes": 338998,
+      "checksum_sha256": "dfa32514a3e23644d7e0ed8ba9851c01642c7f40408eb929b0916955bf0f6cd8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0061_000.txt",
+        "KR1e0061_001.txt",
+        "KR1e0061_002.txt",
+        "KR1e0061_003.txt",
+        "KR1e0061_004.txt",
+        "KR1e0061_005.txt",
+        "KR1e0061_006.txt",
+        "KR1e0061_007.txt",
+        "KR1e0061_008.txt",
+        "KR1e0061_009.txt",
+        "KR1e0061_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010713",
+  "slug": "yue-fei-yue-wu-mu-yi-wen",
+  "title": {
+    "canonical": "Yue wu mu yi wen",
+    "lzh": "岳武穆遺文",
+    "zh": "岳武穆遗文"
+  },
+  "author": {
+    "canonical": "Yue Fei",
+    "lzh": "岳飛",
+    "zh": "岳飞"
+  },
+  "aliases": [
+    "Yuewumu yiwen",
+    "Yuewumuyiwen"
+  ],
+  "author_dates": "1103-1141",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0191",
+      "upstream_version": "34cd075",
+      "upstream_url": "https://github.com/kanripo/KR4d0191/tree/34cd075c8aa46a40a4bf0e177e98c6a25fc1bcbf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0191",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0191/34cd075c8aa46a40a4bf0e177e98c6a25fc1bcbf",
+      "size_bytes": 25621,
+      "checksum_sha256": "beb31070cf00f054e4d7aea583d6385009136aa0ef1d5096e74075cfc6fdc652",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0191_000.txt",
+        "KR4d0191_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

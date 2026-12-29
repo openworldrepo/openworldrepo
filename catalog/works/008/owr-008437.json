@@ -1,0 +1,58 @@
+{
+  "id": "owr-008437",
+  "slug": "xiao-hanzhong-du-yi-kao-yuan",
+  "title": {
+    "canonical": "Du yi kao yuan",
+    "lzh": "讀易考原",
+    "zh": "读易考原"
+  },
+  "author": {
+    "canonical": "Xiao Hanzhong",
+    "lzh": "蕭漢中",
+    "zh": "萧汉中"
+  },
+  "aliases": [
+    "Duyi kaoyuan",
+    "Duyikaoyuan"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0083",
+      "upstream_version": "1ad3420",
+      "upstream_url": "https://github.com/kanripo/KR1a0083/tree/1ad3420a40ad07b055292dc18188d0ad6c5045ca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0083",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0083/1ad3420a40ad07b055292dc18188d0ad6c5045ca",
+      "size_bytes": 51671,
+      "checksum_sha256": "55564bbd2262b37fda4f55cffc10709676711f794caba8729d15f5d867ac27d2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0083_000.txt",
+        "KR1a0083_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

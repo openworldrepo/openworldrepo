@@ -1,0 +1,57 @@
+{
+  "id": "owr-008685",
+  "slug": "zhu-jin-bu-xiang-li",
+  "title": {
+    "canonical": "Bu xiang li",
+    "lzh": "補饗禮",
+    "zh": "补飨礼"
+  },
+  "author": {
+    "canonical": "Zhu Jin",
+    "lzh": "諸錦",
+    "zh": "诸锦"
+  },
+  "aliases": [
+    "Buxiangli"
+  ],
+  "author_dates": "1686-1769",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0043",
+      "upstream_version": "555d02e",
+      "upstream_url": "https://github.com/kanripo/KR1d0043/tree/555d02eefcedfc4885c39c160ec8dd1872cd7c59",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0043/555d02eefcedfc4885c39c160ec8dd1872cd7c59",
+      "size_bytes": 18166,
+      "checksum_sha256": "254acde0cb0021ab506563217aa1a24aa55a09b1ab8f8244189145d59769ef6d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0043_000.txt",
+        "KR1d0043_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

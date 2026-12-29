@@ -1,0 +1,57 @@
+{
+  "id": "owr-008861",
+  "slug": "yongzheng-emperor-yu-zuan-xiao-jing-ji-zhu",
+  "title": {
+    "canonical": "Yu zuan xiao jing ji zhu",
+    "lzh": "御纂孝經集註",
+    "zh": "御纂孝经集注"
+  },
+  "author": {
+    "canonical": "Yongzheng Emperor",
+    "lzh": "世宗胤禛"
+  },
+  "aliases": [
+    "Yuzuan xiaojing jizhu",
+    "Yuzuanxiaojingjizhu"
+  ],
+  "author_dates": "1678-1735",
+  "author_century": 18,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0012",
+      "upstream_version": "03b00ff",
+      "upstream_url": "https://github.com/kanripo/KR1f0012/tree/03b00ffe4586aff483210a0b326d9e9d0c324c9e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0012/03b00ffe4586aff483210a0b326d9e9d0c324c9e",
+      "size_bytes": 35694,
+      "checksum_sha256": "03c7e0d122bdfbd4e6d9cf9c12b888ffd8b4f18f8c97f01da222c50b76ac0b30",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0012_000.txt",
+        "KR1f0012_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

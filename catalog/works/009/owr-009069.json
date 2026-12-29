@@ -1,0 +1,60 @@
+{
+  "id": "owr-009069",
+  "slug": "wen-daya-tang-chuang-ye-qi-ju-zhu",
+  "title": {
+    "canonical": "Tang chuang ye qi ju zhu",
+    "lzh": "唐創業起居注",
+    "zh": "唐创业起居注"
+  },
+  "author": {
+    "canonical": "Wen Daya",
+    "lzh": "溫大雅",
+    "zh": "温大雅"
+  },
+  "aliases": [
+    "Tang chuangye qijuzhu",
+    "Tangchuangyeqijuzhu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0006",
+      "upstream_version": "de16192",
+      "upstream_url": "https://github.com/kanripo/KR2b0006/tree/de161922184b2fabdc91db9a526f66cb088b19a1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2b/KR2b0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0006/de161922184b2fabdc91db9a526f66cb088b19a1",
+      "size_bytes": 72909,
+      "checksum_sha256": "43e393ac87aa3f6dda5bfc86b2b3c53c523af36487d9c40d2338f3132d0967af",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0006_000.txt",
+        "KR2b0006_001.txt",
+        "KR2b0006_002.txt",
+        "KR2b0006_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

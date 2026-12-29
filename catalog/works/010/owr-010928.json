@@ -1,0 +1,59 @@
+{
+  "id": "owr-010928",
+  "slug": "chen-yan-jiu-hua-shi-ji",
+  "title": {
+    "canonical": "Jiu hua shi ji",
+    "lzh": "九華詩集",
+    "zh": "九华诗集"
+  },
+  "author": {
+    "canonical": "Chen Yan (陳巖)",
+    "lzh": "陳巖",
+    "zh": "陈岩"
+  },
+  "aliases": [
+    "Jiuhua shiji",
+    "Jiuhuashiji"
+  ],
+  "author_dates": "died 1299",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0411",
+      "upstream_version": "b0b0153",
+      "upstream_url": "https://github.com/kanripo/KR4d0411/tree/b0b01539d2c54e3764534d13a55cfcddf7557a33",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0411",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0411/b0b01539d2c54e3764534d13a55cfcddf7557a33",
+      "size_bytes": 47088,
+      "checksum_sha256": "e9cf0e2da1d2b32c3f7b12ce9a93f84892f0d7880eb700937ed400e90f877346",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0411_000.txt",
+        "KR4d0411_001.txt",
+        "KR4d0411_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

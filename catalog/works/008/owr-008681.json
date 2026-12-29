@@ -1,0 +1,60 @@
+{
+  "id": "owr-008681",
+  "slug": "wan-sida-yi-li-shang",
+  "title": {
+    "canonical": "Yi li shang",
+    "lzh": "儀禮商",
+    "zh": "仪礼商"
+  },
+  "author": {
+    "canonical": "Wan Sida",
+    "lzh": "萬斯大",
+    "zh": "万斯大"
+  },
+  "aliases": [
+    "Yili shang",
+    "Yilishang"
+  ],
+  "author_dates": "1633-1683",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0039",
+      "upstream_version": "9bed017",
+      "upstream_url": "https://github.com/kanripo/KR1d0039/tree/9bed01730926f21fc054abea4f23166c3abba39c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0039/9bed01730926f21fc054abea4f23166c3abba39c",
+      "size_bytes": 82675,
+      "checksum_sha256": "f836340c697f028cce298ccc84021f185b8e406fa08b24f4c70c4c584501abc3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0039_000.txt",
+        "KR1d0039_001.txt",
+        "KR1d0039_002.txt",
+        "KR1d0039_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

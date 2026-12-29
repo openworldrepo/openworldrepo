@@ -1,0 +1,60 @@
+{
+  "id": "owr-011415",
+  "slug": "anonymous-da-yun-shan-fang-wen-gao-chu-ji",
+  "title": {
+    "canonical": "Da yun shan fang wen gao chu ji",
+    "lzh": "大雲山房文稿初集",
+    "zh": "大云山房文稿初集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dayunshan fang wengao chuji",
+    "Dayunshanfangwengaochuji",
+    "大雲山房文稿"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0063",
+      "upstream_version": "c79adb6",
+      "upstream_url": "https://github.com/kanripo/KR4f0063/tree/c79adb660860cedadaaea07ed586a9b6d78a8531",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0063/c79adb660860cedadaaea07ed586a9b6d78a8531",
+      "size_bytes": 585868,
+      "checksum_sha256": "45d4fa51b078cef5e7e6fbb1720656c62d37e5961c435925e3c0bd561226b6d6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0063_000.txt",
+        "KR4f0063_001.txt",
+        "KR4f0063_002.txt",
+        "KR4f0063_003.txt",
+        "KR4f0063_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

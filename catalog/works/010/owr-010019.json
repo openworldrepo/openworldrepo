@@ -1,0 +1,57 @@
+{
+  "id": "owr-010019",
+  "slug": "shi-zhengzhi-shi-shi-ju-pu",
+  "title": {
+    "canonical": "Shi shi ju pu",
+    "lzh": "史氏菊譜",
+    "zh": "史氏菊谱"
+  },
+  "author": {
+    "canonical": "Shi Zhengzhi",
+    "lzh": "史正志"
+  },
+  "aliases": [
+    "Shishijupu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0032",
+      "upstream_version": "2e1bc90",
+      "upstream_url": "https://github.com/kanripo/KR3i0032/tree/2e1bc90ac5db06877327563d35918a667bc92900",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0032/2e1bc90ac5db06877327563d35918a667bc92900",
+      "size_bytes": 5124,
+      "checksum_sha256": "755e458e27970ec0787471fc231bbb378bdafe5e4800306c8e27a179af614629",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0032_000.txt",
+        "KR3i0032_001.txt",
+        "KR3i0032_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

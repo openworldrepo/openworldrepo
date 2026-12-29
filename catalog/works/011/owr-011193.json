@@ -1,0 +1,64 @@
+{
+  "id": "owr-011193",
+  "slug": "wang-fu-wang-she-ren-shi-ji",
+  "title": {
+    "canonical": "Wang she ren shi ji",
+    "lzh": "王舍人詩集",
+    "zh": "王舍人诗集"
+  },
+  "author": {
+    "canonical": "Wang Fu (王紱)",
+    "lzh": "王紱",
+    "zh": "王绂"
+  },
+  "aliases": [
+    "Wang sheren shiji",
+    "Wangsherenshiji",
+    "王舎人詩集"
+  ],
+  "author_dates": "1362-1416",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0085",
+      "upstream_version": "15f1a0b",
+      "upstream_url": "https://github.com/kanripo/KR4e0085/tree/15f1a0b48fa998d1d11c2e6fd80b1858eb133e0b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0085",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0085/15f1a0b48fa998d1d11c2e6fd80b1858eb133e0b",
+      "size_bytes": 166593,
+      "checksum_sha256": "a38e6a0df31a3d2e321015c98f80f62b71679e7e6b96bcba8228195c71884b84",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0085_000.txt",
+        "KR4e0085_001.txt",
+        "KR4e0085_002.txt",
+        "KR4e0085_003.txt",
+        "KR4e0085_004.txt",
+        "KR4e0085_005.txt",
+        "KR4e0085_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010292",
+  "slug": "fan-shu-yun-xi-you-yi",
+  "title": {
+    "canonical": "Yun xi you yi",
+    "lzh": "雲谿友議",
+    "zh": "云谿友议"
+  },
+  "author": {
+    "canonical": "Fan Shu",
+    "lzh": "范攄",
+    "zh": "范摅"
+  },
+  "aliases": [
+    "Yun xi youyi",
+    "Yunxiyouyi"
+  ],
+  "author_dates": "9th century",
+  "author_century": 9,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0014",
+      "upstream_version": "aff6c94",
+      "upstream_url": "https://github.com/kanripo/KR3l0014/tree/aff6c94a3eef94522d4c08bc3baff075faf6a5d4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0014/aff6c94a3eef94522d4c08bc3baff075faf6a5d4",
+      "size_bytes": 108250,
+      "checksum_sha256": "0419f489ccf5e8da96fe2cbcf5e354810b73109ec9dcdee47bd2718e2597dc6b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0014_000.txt",
+        "KR3l0014_001.txt",
+        "KR3l0014_002.txt",
+        "KR3l0014_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

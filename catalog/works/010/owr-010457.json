@@ -1,0 +1,58 @@
+{
+  "id": "owr-010457",
+  "slug": "xiao-yingshi-xiao-mao-ting-wen-ji",
+  "title": {
+    "canonical": "Xiao mao ting wen ji",
+    "lzh": "蕭茂挺文集",
+    "zh": "萧茂挺文集"
+  },
+  "author": {
+    "canonical": "Xiao Yingshi",
+    "lzh": "蕭穎士",
+    "zh": "萧颖士"
+  },
+  "aliases": [
+    "Xiaomaoting wenji",
+    "Xiaomaotingwenji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0035",
+      "upstream_version": "796a5aa",
+      "upstream_url": "https://github.com/kanripo/KR4c0035/tree/796a5aaf6260238e74b7be7b8f8cd774b72ee3c2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0035/796a5aaf6260238e74b7be7b8f8cd774b72ee3c2",
+      "size_bytes": 58392,
+      "checksum_sha256": "04cd9ef029257c5009104c8eccfa88d5cc90c05bbe74284b08805c6654be3b48",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0035_000.txt",
+        "KR4c0035_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

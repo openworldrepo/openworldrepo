@@ -1,0 +1,59 @@
+{
+  "id": "owr-009217",
+  "slug": "wang-zhi-shao-tao-lu",
+  "title": {
+    "canonical": "Shao tao lu",
+    "lzh": "紹陶錄",
+    "zh": "绍陶录"
+  },
+  "author": {
+    "canonical": "Wang Zhi (王質)",
+    "lzh": "王質",
+    "zh": "王质"
+  },
+  "aliases": [
+    "Shao taolu",
+    "Shaotaolu"
+  ],
+  "author_dates": "1127-1189",
+  "author_century": 12,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0009",
+      "upstream_version": "57a48a7",
+      "upstream_url": "https://github.com/kanripo/KR2g0009/tree/57a48a74afdf2e364beda66b0e4d6f2aec63acf4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0009/57a48a74afdf2e364beda66b0e4d6f2aec63acf4",
+      "size_bytes": 54490,
+      "checksum_sha256": "7d342a7ae604b87b674ad21a74ed7154c2210047487889d46ddfe3a9c5efcebe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0009_000.txt",
+        "KR2g0009_001.txt",
+        "KR2g0009_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

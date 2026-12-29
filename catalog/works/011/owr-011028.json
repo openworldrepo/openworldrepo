@@ -1,0 +1,61 @@
+{
+  "id": "owr-011028",
+  "slug": "huang-zhencheng-qiu-sheng-ji",
+  "title": {
+    "canonical": "Qiu sheng ji",
+    "lzh": "秋聲集",
+    "zh": "秋声集"
+  },
+  "author": {
+    "canonical": "Huang Zhencheng",
+    "lzh": "黃鎭成",
+    "zh": "黄镇成"
+  },
+  "aliases": [
+    "Qiusheng ji",
+    "Qiushengji"
+  ],
+  "author_dates": "1288-1362",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0513",
+      "upstream_version": "6eed4e6",
+      "upstream_url": "https://github.com/kanripo/KR4d0513/tree/6eed4e6be14d9f2f1541bb2316d7dcf76624a0b1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0513",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0513/6eed4e6be14d9f2f1541bb2316d7dcf76624a0b1",
+      "size_bytes": 69731,
+      "checksum_sha256": "325f12c7e1a9859f3855df848a5b967b522b76b572aef90a430bc35da2894281",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0513_000.txt",
+        "KR4d0513_001.txt",
+        "KR4d0513_002.txt",
+        "KR4d0513_003.txt",
+        "KR4d0513_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

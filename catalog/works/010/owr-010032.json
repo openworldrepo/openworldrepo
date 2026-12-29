@@ -1,0 +1,57 @@
+{
+  "id": "owr-010032",
+  "slug": "shi-kuang-qin-jing",
+  "title": {
+    "canonical": "Qin jing",
+    "lzh": "禽經",
+    "zh": "禽经"
+  },
+  "author": {
+    "canonical": "Shi Kuang",
+    "lzh": "師曠",
+    "zh": "师旷"
+  },
+  "aliases": [
+    "Qinjing"
+  ],
+  "author_dates": "Zhou dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0045",
+      "upstream_version": "0de8cd1",
+      "upstream_url": "https://github.com/kanripo/KR3i0045/tree/0de8cd151ad21bdfd371d4dbc488da98669a3cfb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0045/0de8cd151ad21bdfd371d4dbc488da98669a3cfb",
+      "size_bytes": 16926,
+      "checksum_sha256": "5e3fb2ed7ae08ef6fef50128a4272a758ebacf98bc130b3fe340b1ed0b7d3338",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0045_000.txt",
+        "KR3i0045_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

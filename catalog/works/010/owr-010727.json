@@ -1,0 +1,61 @@
+{
+  "id": "owr-010727",
+  "slug": "feng-shixing-jin-yun-wen-ji",
+  "title": {
+    "canonical": "Jin yun wen ji",
+    "lzh": "縉雲文集",
+    "zh": "缙云文集"
+  },
+  "author": {
+    "canonical": "Feng Shixing",
+    "lzh": "馮時行",
+    "zh": "冯时行"
+  },
+  "aliases": [
+    "Jinyun wenji",
+    "Jinyunwenji"
+  ],
+  "author_dates": "died 1163",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0205",
+      "upstream_version": "f3aca6e",
+      "upstream_url": "https://github.com/kanripo/KR4d0205/tree/f3aca6e5921fcce280e3afdbaca853858d946833",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0205",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0205/f3aca6e5921fcce280e3afdbaca853858d946833",
+      "size_bytes": 131315,
+      "checksum_sha256": "798cf51dd24af700fd2b3dc75c3475ac945444e2d0963a7956e3eb15863523de",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0205_000.txt",
+        "KR4d0205_001.txt",
+        "KR4d0205_002.txt",
+        "KR4d0205_003.txt",
+        "KR4d0205_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

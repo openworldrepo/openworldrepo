@@ -1,0 +1,65 @@
+{
+  "id": "owr-009020",
+  "slug": "ding-du-ji-yun",
+  "title": {
+    "canonical": "Ji yun",
+    "lzh": "集韻",
+    "zh": "集韵"
+  },
+  "author": {
+    "canonical": "Ding Du",
+    "lzh": "丁度"
+  },
+  "aliases": [
+    "Jiyun"
+  ],
+  "author_dates": "990-1053",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0057",
+      "upstream_version": "1767441",
+      "upstream_url": "https://github.com/kanripo/KR1j0057/tree/17674413224bd1fb54efaac2a865d2bf03be7133",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0057/17674413224bd1fb54efaac2a865d2bf03be7133",
+      "size_bytes": 1224570,
+      "checksum_sha256": "d9caa986cdfa9f327a327d8219aa17bc0e0f830d9fb942676e5aa7859307cdda",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0057_000.txt",
+        "KR1j0057_001.txt",
+        "KR1j0057_002.txt",
+        "KR1j0057_003.txt",
+        "KR1j0057_004.txt",
+        "KR1j0057_005.txt",
+        "KR1j0057_006.txt",
+        "KR1j0057_007.txt",
+        "KR1j0057_008.txt",
+        "KR1j0057_009.txt",
+        "KR1j0057_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

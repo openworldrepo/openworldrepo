@@ -1,0 +1,60 @@
+{
+  "id": "owr-009263",
+  "slug": "lu-you-ru-shu-ji",
+  "title": {
+    "canonical": "Ru shu ji",
+    "lzh": "入蜀記",
+    "zh": "入蜀记"
+  },
+  "author": {
+    "canonical": "Lu You",
+    "lzh": "陸游",
+    "zh": "陆游"
+  },
+  "aliases": [
+    "Rushuji"
+  ],
+  "author_dates": "1125-1210",
+  "author_century": 12,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0056",
+      "upstream_version": "385f0b6",
+      "upstream_url": "https://github.com/kanripo/KR2g0056/tree/385f0b60c8e667f74f80414db8730cbb2633d9ed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0056",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0056/385f0b60c8e667f74f80414db8730cbb2633d9ed",
+      "size_bytes": 96647,
+      "checksum_sha256": "3ac11ee7a97cb694d097354e9ae31e3e5e86e7d8c0143d26c7b26f46602c567f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0056_000.txt",
+        "KR2g0056_001.txt",
+        "KR2g0056_002.txt",
+        "KR2g0056_003.txt",
+        "KR2g0056_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

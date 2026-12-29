@@ -1,0 +1,58 @@
+{
+  "id": "owr-011168",
+  "slug": "liang-lan-qi-yue-shi-ji",
+  "title": {
+    "canonical": "Qi yue shi ji",
+    "lzh": "畦樂詩集",
+    "zh": "畦乐诗集"
+  },
+  "author": {
+    "canonical": "Liang Lan",
+    "lzh": "梁蘭",
+    "zh": "梁兰"
+  },
+  "aliases": [
+    "Qiyue shiji",
+    "Qiyueshiji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0060",
+      "upstream_version": "5b52908",
+      "upstream_url": "https://github.com/kanripo/KR4e0060/tree/5b52908a7fe869f22215bed154faa33ec6353592",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0060/5b52908a7fe869f22215bed154faa33ec6353592",
+      "size_bytes": 59449,
+      "checksum_sha256": "2b9d777f0f2f1aaa435db2e4b6fdf73c4d3ccb03be6be87a7e057f4c8ced8388",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0060_000.txt",
+        "KR4e0060_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

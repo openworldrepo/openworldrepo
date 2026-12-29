@@ -1,0 +1,66 @@
+{
+  "id": "owr-008601",
+  "slug": "fu-guang-shi-tong-zi-wen",
+  "title": {
+    "canonical": "Shi tong zi wen",
+    "lzh": "詩童子問",
+    "zh": "诗童子问"
+  },
+  "author": {
+    "canonical": "Fu Guang",
+    "lzh": "輔廣",
+    "zh": "辅广"
+  },
+  "aliases": [
+    "Shi tongzi wen",
+    "Shitongziwen"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0021",
+      "upstream_version": "0820152",
+      "upstream_url": "https://github.com/kanripo/KR1c0021/tree/0820152ed591a0616a699f98c0943b55a486452f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0021/0820152ed591a0616a699f98c0943b55a486452f",
+      "size_bytes": 454088,
+      "checksum_sha256": "246732aab2683cc1394f1aad8c61025c83e6b379c350e4175fe8be1d96fd2acf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0021_000.txt",
+        "KR1c0021_001.txt",
+        "KR1c0021_002.txt",
+        "KR1c0021_003.txt",
+        "KR1c0021_004.txt",
+        "KR1c0021_005.txt",
+        "KR1c0021_006.txt",
+        "KR1c0021_007.txt",
+        "KR1c0021_008.txt",
+        "KR1c0021_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

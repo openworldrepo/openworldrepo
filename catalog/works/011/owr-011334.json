@@ -1,0 +1,65 @@
+{
+  "id": "owr-011334",
+  "slug": "bi-ziyan-shi-yin-yuan-cang-gao",
+  "title": {
+    "canonical": "Shi yin yuan cang gao",
+    "lzh": "石隱園藏稿",
+    "zh": "石隐园藏稿"
+  },
+  "author": {
+    "canonical": "Bi Ziyan",
+    "lzh": "畢自嚴",
+    "zh": "毕自严"
+  },
+  "aliases": [
+    "Shiyinyuan cang gao",
+    "Shiyinyuancanggao"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0227",
+      "upstream_version": "b1348b8",
+      "upstream_url": "https://github.com/kanripo/KR4e0227/tree/b1348b82eb27446301d76d839c6c3f942b1d9636",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0227",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0227/b1348b82eb27446301d76d839c6c3f942b1d9636",
+      "size_bytes": 603905,
+      "checksum_sha256": "6ab906587f64a30fd027fd3dd63b9b40f9aaa185702a1d1ca1204dec52c0dfed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0227_000.txt",
+        "KR4e0227_001.txt",
+        "KR4e0227_002.txt",
+        "KR4e0227_003.txt",
+        "KR4e0227_004.txt",
+        "KR4e0227_005.txt",
+        "KR4e0227_006.txt",
+        "KR4e0227_007.txt",
+        "KR4e0227_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

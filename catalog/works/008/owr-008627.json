@@ -1,0 +1,60 @@
+{
+  "id": "owr-008627",
+  "slug": "wang-fuzhi-shi-jing-bai-shu",
+  "title": {
+    "canonical": "Shi jing bai shu",
+    "lzh": "詩經稗疏",
+    "zh": "诗经稗疏"
+  },
+  "author": {
+    "canonical": "Wang Fuzhi",
+    "lzh": "王夫之"
+  },
+  "aliases": [
+    "Shijing bai shu",
+    "Shijingbaishu"
+  ],
+  "author_dates": "1619-1692",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0047",
+      "upstream_version": "e23b7b8",
+      "upstream_url": "https://github.com/kanripo/KR1c0047/tree/e23b7b8f5018e0ed0795044f2ac498501215fe69",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0047/e23b7b8f5018e0ed0795044f2ac498501215fe69",
+      "size_bytes": 256203,
+      "checksum_sha256": "8115ce37e07298bd56e42acbf86702e14c0e07f7f312e62b02550cbab8756397",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0047_000.txt",
+        "KR1c0047_001.txt",
+        "KR1c0047_002.txt",
+        "KR1c0047_003.txt",
+        "KR1c0047_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-009283",
+  "slug": "ju-yanqing-jin-li-qi-jiu-zhuan",
+  "title": {
+    "canonical": "Jin li qi jiu zhuan",
+    "lzh": "錦里耆舊傳",
+    "zh": "锦里耆旧传"
+  },
+  "author": {
+    "canonical": "Ju Yanqing",
+    "lzh": "句延慶",
+    "zh": "句延庆"
+  },
+  "aliases": [
+    "Jinli qijiu zhuan",
+    "Jinliqijiuzhuan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0014",
+      "upstream_version": "9764e32",
+      "upstream_url": "https://github.com/kanripo/KR2i0014/tree/9764e3231ff9afe9e4e1dbe921ff6518559e8c7c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0014/9764e3231ff9afe9e4e1dbe921ff6518559e8c7c",
+      "size_bytes": 56115,
+      "checksum_sha256": "f57a2d5aa2fe074e9b61100e3318fa64feabc5fb690a9c636e169ce412ce890a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0014_000.txt",
+        "KR2i0014_001.txt",
+        "KR2i0014_002.txt",
+        "KR2i0014_003.txt",
+        "KR2i0014_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

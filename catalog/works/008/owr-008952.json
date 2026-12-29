@@ -1,0 +1,61 @@
+{
+  "id": "owr-008952",
+  "slug": "yang-mingshi-si-shu-zha-ji",
+  "title": {
+    "canonical": "Si shu zha ji",
+    "lzh": "四書劄記",
+    "zh": "四书劄记"
+  },
+  "author": {
+    "canonical": "Yang Mingshi",
+    "lzh": "楊名時",
+    "zh": "杨名时"
+  },
+  "aliases": [
+    "Sishu zhaji",
+    "Sishuzhaji"
+  ],
+  "author_dates": "1660-1736",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0064",
+      "upstream_version": "a7393fa",
+      "upstream_url": "https://github.com/kanripo/KR1h0064/tree/a7393fa4630aa43636cc8110cdfc9a29a71620fc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0064",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0064/a7393fa4630aa43636cc8110cdfc9a29a71620fc",
+      "size_bytes": 73312,
+      "checksum_sha256": "6f3655cbbcfd61645c1e2bca85fdc5d44e913eee917abf4fa23108efe58fbbf9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0064_000.txt",
+        "KR1h0064_001.txt",
+        "KR1h0064_002.txt",
+        "KR1h0064_003.txt",
+        "KR1h0064_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

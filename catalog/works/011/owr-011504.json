@@ -1,0 +1,65 @@
+{
+  "id": "owr-011504",
+  "slug": "lai-liang-da-ya-ji",
+  "title": {
+    "canonical": "Da ya ji",
+    "lzh": "大雅集"
+  },
+  "author": {
+    "canonical": "Lai Liang",
+    "lzh": "賴良",
+    "zh": "赖良"
+  },
+  "aliases": [
+    "Da yaji",
+    "Dayaji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0088",
+      "upstream_version": "14b3102",
+      "upstream_url": "https://github.com/kanripo/KR4h0088/tree/14b310275e5e56fbeb0a2f99bcda0689dea69ed4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0088/14b310275e5e56fbeb0a2f99bcda0689dea69ed4",
+      "size_bytes": 110192,
+      "checksum_sha256": "693f15dd5036f2a6b75b95b2a04cc6993819b5f89664c20dd870f4e55d6fd057",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0088_000.txt",
+        "KR4h0088_001.txt",
+        "KR4h0088_002.txt",
+        "KR4h0088_003.txt",
+        "KR4h0088_004.txt",
+        "KR4h0088_005.txt",
+        "KR4h0088_006.txt",
+        "KR4h0088_007.txt",
+        "KR4h0088_008.txt",
+        "KR4h0088_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-011148",
+  "slug": "gao-qi-fu-zao-ji",
+  "title": {
+    "canonical": "Fu zao ji",
+    "lzh": "鳧藻集",
+    "zh": "凫藻集"
+  },
+  "author": {
+    "canonical": "Gao Qi",
+    "lzh": "高啟",
+    "zh": "高启"
+  },
+  "aliases": [
+    "Fu zaoji",
+    "Fuzaoji"
+  ],
+  "author_dates": "1336-1374",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0040",
+      "upstream_version": "5b44844",
+      "upstream_url": "https://github.com/kanripo/KR4e0040/tree/5b44844c86c64125bd0e2206a73acfed2507dad7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0040/5b44844c86c64125bd0e2206a73acfed2507dad7",
+      "size_bytes": 149871,
+      "checksum_sha256": "4a538f439f700ce34086dd327f3db9e8e05a7db58f21624e2c1861abd68cbed4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0040_000.txt",
+        "KR4e0040_001.txt",
+        "KR4e0040_002.txt",
+        "KR4e0040_003.txt",
+        "KR4e0040_004.txt",
+        "KR4e0040_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

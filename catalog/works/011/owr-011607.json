@@ -1,0 +1,58 @@
+{
+  "id": "owr-011607",
+  "slug": "wu-yu-guan-lin-shi-hua",
+  "title": {
+    "canonical": "Guan lin shi hua",
+    "lzh": "觀林詩話",
+    "zh": "观林诗话"
+  },
+  "author": {
+    "canonical": "Wu Yu (吳聿)",
+    "lzh": "吳聿",
+    "zh": "吴聿"
+  },
+  "aliases": [
+    "Guanlin shihua",
+    "Guanlinshihua"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0026",
+      "upstream_version": "3c0b52c",
+      "upstream_url": "https://github.com/kanripo/KR4i0026/tree/3c0b52cc87b2062ab04f5717ef72e133e8b3becd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0026/3c0b52cc87b2062ab04f5717ef72e133e8b3becd",
+      "size_bytes": 32173,
+      "checksum_sha256": "04b7375a4b1adc3ee2100d7468053a80015b705ae2f1131bf873c1880c5aa30e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0026_000.txt",
+        "KR4i0026_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

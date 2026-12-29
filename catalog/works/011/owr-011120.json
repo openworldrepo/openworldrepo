@@ -1,0 +1,60 @@
+{
+  "id": "owr-011120",
+  "slug": "wei-su-shuo-xue-zhai-gao",
+  "title": {
+    "canonical": "Shuo xue zhai gao",
+    "lzh": "說學齋稿",
+    "zh": "说学斋稿"
+  },
+  "author": {
+    "canonical": "Wei Su",
+    "lzh": "危素"
+  },
+  "aliases": [
+    "Shuoxuezhai gao",
+    "Shuoxuezhaigao"
+  ],
+  "author_dates": "1295-1372",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0012",
+      "upstream_version": "c96d4f9",
+      "upstream_url": "https://github.com/kanripo/KR4e0012/tree/c96d4f9fce0787fbcfc31ec271767290c9e18696",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0012/c96d4f9fce0787fbcfc31ec271767290c9e18696",
+      "size_bytes": 220829,
+      "checksum_sha256": "c6a7175858801ff48b03e222fd4db28dcb11c51663a8aa1d617bbe291f29244b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0012_000.txt",
+        "KR4e0012_001.txt",
+        "KR4e0012_002.txt",
+        "KR4e0012_003.txt",
+        "KR4e0012_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "owr-008867",
+  "slug": "cheng-yi-cheng-shi-jing-shuo",
+  "title": {
+    "canonical": "Cheng shi jing shuo",
+    "lzh": "程氏經說",
+    "zh": "程氏经说"
+  },
+  "author": {
+    "canonical": "Cheng Yi",
+    "lzh": "程頤",
+    "zh": "程颐"
+  },
+  "aliases": [
+    "Chengshijing shuo",
+    "Chengshijingshuo"
+  ],
+  "author_dates": "1033-1107",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0005",
+      "upstream_version": "7baa9d3",
+      "upstream_url": "https://github.com/kanripo/KR1g0005/tree/7baa9d356ca8e7e5b12a22ae4da0e3b2590d910c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0005/7baa9d356ca8e7e5b12a22ae4da0e3b2590d910c",
+      "size_bytes": 171273,
+      "checksum_sha256": "a14055885c6f1e45a7b779a838dbeafbb2ce5ce0c0f8c07a4008671ac3f028d0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0005_000.txt",
+        "KR1g0005_001.txt",
+        "KR1g0005_002.txt",
+        "KR1g0005_003.txt",
+        "KR1g0005_004.txt",
+        "KR1g0005_005.txt",
+        "KR1g0005_006.txt",
+        "KR1g0005_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

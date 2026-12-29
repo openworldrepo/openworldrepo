@@ -1,0 +1,61 @@
+{
+  "id": "owr-009168",
+  "slug": "kangxi-emperor-tai-zu-gao-huang-di-sheng-xun",
+  "title": {
+    "canonical": "Tai zu gao huang di sheng xun",
+    "lzh": "太祖高皇帝聖訓",
+    "zh": "太祖高皇帝圣训"
+  },
+  "author": {
+    "canonical": "Kangxi Emperor",
+    "lzh": "聖祖",
+    "zh": "圣祖"
+  },
+  "aliases": [
+    "Taizu gao huangdi shengxun",
+    "Taizugaohuangdishengxun"
+  ],
+  "author_dates": "1654-1722",
+  "author_century": 17,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2f0001",
+      "upstream_version": "a6f126d",
+      "upstream_url": "https://github.com/kanripo/KR2f0001/tree/a6f126dbbb5d92f1835b1e9f299e654db2692363",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2f/KR2f0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2f0001/a6f126dbbb5d92f1835b1e9f299e654db2692363",
+      "size_bytes": 67125,
+      "checksum_sha256": "1d7ba6d0cb7deda15f6591cd5aa887f5bbf73e966cc8eb78de9fc0684ccba2e3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2f0001_000.txt",
+        "KR2f0001_001.txt",
+        "KR2f0001_002.txt",
+        "KR2f0001_003.txt",
+        "KR2f0001_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

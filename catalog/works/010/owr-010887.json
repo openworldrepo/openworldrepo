@@ -1,0 +1,60 @@
+{
+  "id": "owr-010887",
+  "slug": "zhou-bi-duan-ping-shi-juan",
+  "title": {
+    "canonical": "Duan ping shi juan",
+    "lzh": "端平詩雋",
+    "zh": "端平诗隽"
+  },
+  "author": {
+    "canonical": "Zhou Bi",
+    "lzh": "周弼"
+  },
+  "aliases": [
+    "Duanping shijuan",
+    "Duanpingshijuan"
+  ],
+  "author_dates": "active 1228",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0369",
+      "upstream_version": "7418e4d",
+      "upstream_url": "https://github.com/kanripo/KR4d0369/tree/7418e4d3a87e974af1db80d9a807a7acce672baf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0369",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0369/7418e4d3a87e974af1db80d9a807a7acce672baf",
+      "size_bytes": 43676,
+      "checksum_sha256": "51cb47b3dc66c0b7bf7421f28488b2db38bcae510febb29662a6b31970767c73",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0369_000.txt",
+        "KR4d0369_001.txt",
+        "KR4d0369_002.txt",
+        "KR4d0369_003.txt",
+        "KR4d0369_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

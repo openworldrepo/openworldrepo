@@ -1,0 +1,60 @@
+{
+  "id": "owr-011233",
+  "slug": "zhang-mao-feng-shan-ji",
+  "title": {
+    "canonical": "Feng shan ji",
+    "lzh": "楓山集",
+    "zh": "枫山集"
+  },
+  "author": {
+    "canonical": "Zhang Mao",
+    "lzh": "章懋"
+  },
+  "aliases": [
+    "Fengshanji"
+  ],
+  "author_dates": "1436-1521",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0126",
+      "upstream_version": "4ce98d8",
+      "upstream_url": "https://github.com/kanripo/KR4e0126/tree/4ce98d8d3bcbcaa448d2cef6502e2539906d4869",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0126",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0126/4ce98d8d3bcbcaa448d2cef6502e2539906d4869",
+      "size_bytes": 297801,
+      "checksum_sha256": "6789bc191591c46589b317dba074ca9dac920e490af5038adca77a2aa0c406dd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0126_000.txt",
+        "KR4e0126_001.txt",
+        "KR4e0126_002.txt",
+        "KR4e0126_003.txt",
+        "KR4e0126_004.txt",
+        "KR4e0126_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

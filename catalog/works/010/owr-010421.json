@@ -1,0 +1,56 @@
+{
+  "id": "owr-010421",
+  "slug": "he-xun-he-shui-bu-ji",
+  "title": {
+    "canonical": "He shui bu ji",
+    "lzh": "何水部集"
+  },
+  "author": {
+    "canonical": "He Xun",
+    "lzh": "何遜",
+    "zh": "何逊"
+  },
+  "aliases": [
+    "Heshuibuji"
+  ],
+  "author_dates": "Liang dynasty",
+  "author_century": 6,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0014",
+      "upstream_version": "fa63cbc",
+      "upstream_url": "https://github.com/kanripo/KR4b0014/tree/fa63cbcad6deaeeece70cab0e31fb3b98f089495",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0014/fa63cbcad6deaeeece70cab0e31fb3b98f089495",
+      "size_bytes": 40068,
+      "checksum_sha256": "90ccdfe717bc4584a4bffd734b1b5536bbe9c07cf03eeddbb8f8588be2bffb82",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0014_000.txt",
+        "KR4b0014_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

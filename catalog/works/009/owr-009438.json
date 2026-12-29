@@ -1,0 +1,57 @@
+{
+  "id": "owr-009438",
+  "slug": "anonymous-chao-xian-zhi",
+  "title": {
+    "canonical": "Chao xian zhi",
+    "lzh": "朝鮮志",
+    "zh": "朝鲜志"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Chaoxian zhi",
+    "Chaoxianzhi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0148",
+      "upstream_version": "bd1024f",
+      "upstream_url": "https://github.com/kanripo/KR2k0148/tree/bd1024f270dc197df63c7b8623761889058aefa5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0148",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0148/bd1024f270dc197df63c7b8623761889058aefa5",
+      "size_bytes": 62517,
+      "checksum_sha256": "e1f15e456ea41dc8888d7e97784cf1135a2cbe3f8cfc60b30f244fd3da3a56a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0148_000.txt",
+        "KR2k0148_001.txt",
+        "KR2k0148_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

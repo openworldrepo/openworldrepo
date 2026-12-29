@@ -1,0 +1,59 @@
+{
+  "id": "owr-010995",
+  "slug": "huang-jie-bian-shan-xiao-yin-yin-lu",
+  "title": {
+    "canonical": "Bian shan xiao yin yin lu",
+    "lzh": "弁山小隱吟錄",
+    "zh": "弁山小隐吟录"
+  },
+  "author": {
+    "canonical": "Huang Jie",
+    "lzh": "黃玠",
+    "zh": "黄玠"
+  },
+  "aliases": [
+    "Bian shan xiao yinyinlu",
+    "Bianshanxiaoyinyinlu"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0479",
+      "upstream_version": "df0e8d5",
+      "upstream_url": "https://github.com/kanripo/KR4d0479/tree/df0e8d540b3466058a15d5e77e83e7eeec219f23",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0479",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0479/df0e8d540b3466058a15d5e77e83e7eeec219f23",
+      "size_bytes": 102072,
+      "checksum_sha256": "5d99d081ae843600d5de4966eca237546971b491b7fc0fd613f91c11bab2747e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0479_000.txt",
+        "KR4d0479_001.txt",
+        "KR4d0479_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

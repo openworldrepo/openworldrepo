@@ -1,0 +1,67 @@
+{
+  "id": "owr-010513",
+  "slug": "sikong-tu-si-kong-biao-sheng-wen-ji",
+  "title": {
+    "canonical": "Si kong biao sheng wen ji",
+    "lzh": "司空表聖文集",
+    "zh": "司空表圣文集"
+  },
+  "author": {
+    "canonical": "Sikong Tu",
+    "lzh": "司空圖",
+    "zh": "司空图"
+  },
+  "aliases": [
+    "Sikong biaosheng wenji",
+    "Sikongbiaoshengwenji"
+  ],
+  "author_dates": "837-908",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0095",
+      "upstream_version": "d2e6f3b",
+      "upstream_url": "https://github.com/kanripo/KR4c0095/tree/d2e6f3b5668e15fb1bdf9a89fd0e55bd1d9cb9e6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0095",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0095/d2e6f3b5668e15fb1bdf9a89fd0e55bd1d9cb9e6",
+      "size_bytes": 122798,
+      "checksum_sha256": "3987c193f2d64ef7c8d330b754b9d9085913a35245fc8a579023d7a1e7298eda",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0095_000.txt",
+        "KR4c0095_001.txt",
+        "KR4c0095_002.txt",
+        "KR4c0095_003.txt",
+        "KR4c0095_004.txt",
+        "KR4c0095_005.txt",
+        "KR4c0095_006.txt",
+        "KR4c0095_007.txt",
+        "KR4c0095_008.txt",
+        "KR4c0095_009.txt",
+        "KR4c0095_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-011568",
+  "slug": "wang-shizhen-tang-xian-san-mei-ji",
+  "title": {
+    "canonical": "Tang xian san mei ji",
+    "lzh": "唐賢三昧集",
+    "zh": "唐贤三昧集"
+  },
+  "author": {
+    "canonical": "Wang Shizhen (王士禛)",
+    "lzh": "王士禛"
+  },
+  "aliases": [
+    "Tangxian sanmei ji",
+    "Tangxiansanmeiji"
+  ],
+  "author_dates": "1634-1711",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0153",
+      "upstream_version": "138bc10",
+      "upstream_url": "https://github.com/kanripo/KR4h0153/tree/138bc10542fbb94ebd709e1aab13b1077808b5e6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0153",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0153/138bc10542fbb94ebd709e1aab13b1077808b5e6",
+      "size_bytes": 97941,
+      "checksum_sha256": "bedc05f5db5121d20a1721d41a0c603b750dcf08cc80cb9e5287a6ff6cefe51b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0153_000.txt",
+        "KR4h0153_001.txt",
+        "KR4h0153_002.txt",
+        "KR4h0153_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

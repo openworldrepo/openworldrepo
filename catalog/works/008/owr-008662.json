@@ -1,0 +1,58 @@
+{
+  "id": "owr-008662",
+  "slug": "qianlong-emperor-qin-ding-zhou-guan-yi-shu",
+  "title": {
+    "canonical": "Qin ding zhou guan yi shu",
+    "lzh": "欽定周官義疏",
+    "zh": "钦定周官义疏"
+  },
+  "author": {
+    "canonical": "Qianlong Emperor",
+    "lzh": "高宗弘曆",
+    "zh": "高宗弘历"
+  },
+  "aliases": [
+    "Qinding zhouguanyi shu",
+    "Qindingzhouguanyishu"
+  ],
+  "author_dates": "1711-1799",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0018",
+      "upstream_version": "ce1db91",
+      "upstream_url": "https://github.com/kanripo/KR1d0018/tree/ce1db91a8705af43f08e0aa091b774e83a4c34d2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0018/ce1db91a8705af43f08e0aa091b774e83a4c34d2",
+      "size_bytes": 70565,
+      "checksum_sha256": "bb623d265c41cc042be6476800d51fecd8d78c6959aa9e829ac77a2252347f7f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0018_000.txt",
+        "KR1d0018_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

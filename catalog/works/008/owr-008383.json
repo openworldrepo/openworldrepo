@@ -1,0 +1,62 @@
+{
+  "id": "owr-008383",
+  "slug": "cheng-dachang-yi-yuan",
+  "title": {
+    "canonical": "Yi yuan",
+    "lzh": "易原"
+  },
+  "author": {
+    "canonical": "Cheng Dachang",
+    "lzh": "程大昌"
+  },
+  "aliases": [
+    "Yiyuan"
+  ],
+  "author_dates": "1123-1195",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0029",
+      "upstream_version": "81d2ec5",
+      "upstream_url": "https://github.com/kanripo/KR1a0029/tree/81d2ec5907bab611b104ca7ed4d4c1ec561460c9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0029/81d2ec5907bab611b104ca7ed4d4c1ec561460c9",
+      "size_bytes": 175280,
+      "checksum_sha256": "958d98c4d26fb05371336104427d512c42a8502109980ec4795f71af719abc3b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0029_000.txt",
+        "KR1a0029_001.txt",
+        "KR1a0029_002.txt",
+        "KR1a0029_003.txt",
+        "KR1a0029_004.txt",
+        "KR1a0029_005.txt",
+        "KR1a0029_006.txt",
+        "KR1a0029_007.txt",
+        "KR1a0029_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

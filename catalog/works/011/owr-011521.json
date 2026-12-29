@@ -1,0 +1,56 @@
+{
+  "id": "owr-011521",
+  "slug": "anonymous-jing-yi-mo-fan",
+  "title": {
+    "canonical": "Jing yi mo fan",
+    "lzh": "經義模範",
+    "zh": "经义模范"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jingyi mofan",
+    "Jingyimofan"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0105",
+      "upstream_version": "f6a3ce6",
+      "upstream_url": "https://github.com/kanripo/KR4h0105/tree/f6a3ce6df5defc549706ea9cea46195357bbcf4d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0105",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0105/f6a3ce6df5defc549706ea9cea46195357bbcf4d",
+      "size_bytes": 43414,
+      "checksum_sha256": "29dbfe3149835b7847dfe56f4713e5019e8c3a26e0c3d7db0a2a50ca9b165780",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0105_000.txt",
+        "KR4h0105_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

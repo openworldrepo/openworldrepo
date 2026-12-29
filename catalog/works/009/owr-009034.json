@@ -1,0 +1,62 @@
+{
+  "id": "owr-009034",
+  "slug": "yang-shen-zhuan-zhu-gu-yin-lue",
+  "title": {
+    "canonical": "Zhuan zhu gu yin lüe",
+    "lzh": "轉注古音略",
+    "zh": "转注古音略"
+  },
+  "author": {
+    "canonical": "Yang Shen",
+    "lzh": "楊愼",
+    "zh": "杨愼"
+  },
+  "aliases": [
+    "Zhuanzhu guyin lüe",
+    "Zhuanzhuguyinlüe"
+  ],
+  "author_dates": "1488-1559",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0071",
+      "upstream_version": "7c39eab",
+      "upstream_url": "https://github.com/kanripo/KR1j0071/tree/7c39eab72b2e82317457c79e1ccd4b5ed22ba687",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0071",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0071/7c39eab72b2e82317457c79e1ccd4b5ed22ba687",
+      "size_bytes": 189142,
+      "checksum_sha256": "12b4411b3d55a7d5f062ddbb32c018dc30236c1d738e3ab24c818e9878320642",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0071_000.txt",
+        "KR1j0071_001.txt",
+        "KR1j0071_002.txt",
+        "KR1j0071_003.txt",
+        "KR1j0071_004.txt",
+        "KR1j0071_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

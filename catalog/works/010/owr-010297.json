@@ -1,0 +1,59 @@
+{
+  "id": "owr-010297",
+  "slug": "liu-chongyuan-jin-hua-zi-za-bian",
+  "title": {
+    "canonical": "Jin hua zi za bian",
+    "lzh": "金華子雜編",
+    "zh": "金华子杂编"
+  },
+  "author": {
+    "canonical": "Liu Chongyuan",
+    "lzh": "劉崇遠",
+    "zh": "刘崇远"
+  },
+  "aliases": [
+    "Jinhua ziza bian",
+    "Jinhuazizabian"
+  ],
+  "author_dates": "Southern Tang",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0019",
+      "upstream_version": "3899398",
+      "upstream_url": "https://github.com/kanripo/KR3l0019/tree/3899398c4a37ea051e5ff810613cc94086bbbaf7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0019/3899398c4a37ea051e5ff810613cc94086bbbaf7",
+      "size_bytes": 40481,
+      "checksum_sha256": "22d190836cef6a84894c14fd61483f08f9a001507eeb8979a73fd97f59a9bbd5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0019_000.txt",
+        "KR3l0019_001.txt",
+        "KR3l0019_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

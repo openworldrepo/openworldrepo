@@ -1,0 +1,60 @@
+{
+  "id": "owr-009108",
+  "slug": "tian-rucheng-yan-jiao-ji-wen",
+  "title": {
+    "canonical": "Yan jiao ji wen",
+    "lzh": "炎徼紀聞",
+    "zh": "炎徼纪闻"
+  },
+  "author": {
+    "canonical": "Tian Rucheng",
+    "lzh": "田汝成"
+  },
+  "aliases": [
+    "Yan jiao jiwen",
+    "Yanjiaojiwen"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2c0006",
+      "upstream_version": "5343600",
+      "upstream_url": "https://github.com/kanripo/KR2c0006/tree/534360043f4dd134b78b3b3243f71cdf336cbabb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2c/KR2c0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2c0006/534360043f4dd134b78b3b3243f71cdf336cbabb",
+      "size_bytes": 116572,
+      "checksum_sha256": "8c6796efde3520b593e6e307e4967a81e9ae2f7a34ee5d4093d98980f4d26e6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2c0006_000.txt",
+        "KR2c0006_001.txt",
+        "KR2c0006_002.txt",
+        "KR2c0006_003.txt",
+        "KR2c0006_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

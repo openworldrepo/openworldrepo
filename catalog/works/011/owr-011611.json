@@ -1,0 +1,57 @@
+{
+  "id": "owr-011611",
+  "slug": "zhou-zizhi-zhu-po-shi-hua",
+  "title": {
+    "canonical": "Zhu po shi hua",
+    "lzh": "竹坡詩話",
+    "zh": "竹坡诗话"
+  },
+  "author": {
+    "canonical": "Zhou Zizhi",
+    "lzh": "周紫芝"
+  },
+  "aliases": [
+    "Zhupo shihua",
+    "Zhuposhihua"
+  ],
+  "author_dates": "born 1182",
+  "author_century": 13,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0030",
+      "upstream_version": "cd0892f",
+      "upstream_url": "https://github.com/kanripo/KR4i0030/tree/cd0892f128090e9617350bb5f9fc576ebbfc68f0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0030/cd0892f128090e9617350bb5f9fc576ebbfc68f0",
+      "size_bytes": 32646,
+      "checksum_sha256": "c5ccfdb13943d82e9f85c0fa18b38dcddcb44a5d372dfccca024400e37d8b171",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0030_000.txt",
+        "KR4i0030_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

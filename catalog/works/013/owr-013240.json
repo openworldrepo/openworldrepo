@@ -1,0 +1,56 @@
+{
+  "id": "owr-013240",
+  "slug": "anonymous-yuan-shi-da-dong-yu-jing",
+  "title": {
+    "canonical": "Yuan shi da dong yu jing",
+    "lzh": "元始大洞玉經",
+    "zh": "元始大洞玉经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yuanshi dadong yujing",
+    "Yuanshidadongyujing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0001",
+      "upstream_version": "f2fa959",
+      "upstream_url": "https://github.com/kanripo/KR5i0001/tree/f2fa959d1bd57082919d893e21e545536f8973e7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0001/f2fa959d1bd57082919d893e21e545536f8973e7",
+      "size_bytes": 114879,
+      "checksum_sha256": "b9461c3af54a0bf1e5ad812e1c028ae2e849e8e45594aa0e948eb8e2b44e8ce7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0001_001.txt",
+        "KR5i0001_002.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

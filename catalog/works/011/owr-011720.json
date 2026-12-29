@@ -1,0 +1,61 @@
+{
+  "id": "owr-011720",
+  "slug": "anonymous-yi-tang-xian-sheng-wen-ji",
+  "title": {
+    "canonical": "Yi tang xian sheng wen ji",
+    "lzh": "頤堂先生文集",
+    "zh": "颐堂先生文集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yitang xiansheng wenji",
+    "Yitangxianshengwenji",
+    "頣堂先生文集"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0079",
+      "upstream_version": "4f86a28",
+      "upstream_url": "https://github.com/kanripo/KR4j0079/tree/4f86a2824cd1d0aed2c521abe44356297b43fcbf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0079",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0079/4f86a2824cd1d0aed2c521abe44356297b43fcbf",
+      "size_bytes": 63923,
+      "checksum_sha256": "6c0181fac1b3c3159b403dc9f009b6f3f6ef8a1c68cead53829c2ad0b9416b26",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0079_000.txt",
+        "KR4j0079_001.txt",
+        "KR4j0079_002.txt",
+        "KR4j0079_003.txt",
+        "KR4j0079_004.txt",
+        "KR4j0079_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

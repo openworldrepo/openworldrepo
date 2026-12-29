@@ -1,0 +1,62 @@
+{
+  "id": "owr-010083",
+  "slug": "zhao-sheng-chao-ye-lei-yao",
+  "title": {
+    "canonical": "Chao ye lei yao",
+    "lzh": "朝野類要",
+    "zh": "朝野类要"
+  },
+  "author": {
+    "canonical": "Zhao Sheng",
+    "lzh": "趙升",
+    "zh": "赵升"
+  },
+  "aliases": [
+    "Chaoye leiyao",
+    "Chaoyeleiyao"
+  ],
+  "author_dates": "active 1236",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0054",
+      "upstream_version": "8e290e7",
+      "upstream_url": "https://github.com/kanripo/KR3j0054/tree/8e290e79428c7fca5a8fbb836ad93fcd011372c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0054/8e290e79428c7fca5a8fbb836ad93fcd011372c5",
+      "size_bytes": 48646,
+      "checksum_sha256": "a60ab8dcae816f83317060a97de2f99cf6ae902c4e2c66925b8e1220eb16d35f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0054_000.txt",
+        "KR3j0054_001.txt",
+        "KR3j0054_002.txt",
+        "KR3j0054_003.txt",
+        "KR3j0054_004.txt",
+        "KR3j0054_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

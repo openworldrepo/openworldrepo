@@ -1,0 +1,60 @@
+{
+  "id": "owr-009049",
+  "slug": "jiang-yong-gu-yun-biao-zhun",
+  "title": {
+    "canonical": "Gu yun biao zhun",
+    "lzh": "古韻標準",
+    "zh": "古韵标准"
+  },
+  "author": {
+    "canonical": "Jiang Yong",
+    "lzh": "江永"
+  },
+  "aliases": [
+    "Guyun biaozhun",
+    "Guyunbiaozhun"
+  ],
+  "author_dates": "1681-1762",
+  "author_century": 18,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0087",
+      "upstream_version": "bfd287e",
+      "upstream_url": "https://github.com/kanripo/KR1j0087/tree/bfd287e7751a37c3f1e2347ae62e2178db073805",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0087",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0087/bfd287e7751a37c3f1e2347ae62e2178db073805",
+      "size_bytes": 297859,
+      "checksum_sha256": "d333f49c73e3aaa2d4b62041cc119b23130ca74a2c146a198eaa7e69f75f691b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0087_000.txt",
+        "KR1j0087_001.txt",
+        "KR1j0087_002.txt",
+        "KR1j0087_003.txt",
+        "KR1j0087_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

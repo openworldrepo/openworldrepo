@@ -1,0 +1,56 @@
+{
+  "id": "owr-009649",
+  "slug": "anonymous-jia-shan-tu-shu",
+  "title": {
+    "canonical": "Jia shan tu shu",
+    "lzh": "家山圖書",
+    "zh": "家山图书"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jia shan tushu",
+    "Jiashantushu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0071",
+      "upstream_version": "a3b301b",
+      "upstream_url": "https://github.com/kanripo/KR3a0071/tree/a3b301b1aad104c860a3a867b1894468b2928152",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0071",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0071/a3b301b1aad104c860a3a867b1894468b2928152",
+      "size_bytes": 32479,
+      "checksum_sha256": "838c60e2562bda1c57bb3dc63565b3441ff7897988ee946ddb3ca39ed049be47",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0071_000.txt",
+        "KR3a0071_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

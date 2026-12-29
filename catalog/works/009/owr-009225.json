@@ -1,0 +1,60 @@
+{
+  "id": "owr-009225",
+  "slug": "huangfu-mi-gao-shi-zhuan",
+  "title": {
+    "canonical": "Gao shi zhuan",
+    "lzh": "高士傳",
+    "zh": "高士传"
+  },
+  "author": {
+    "canonical": "Huangfu Mi",
+    "lzh": "皇甫謐",
+    "zh": "皇甫谧"
+  },
+  "aliases": [
+    "Gaoshi zhuan",
+    "Gaoshizhuan"
+  ],
+  "author_dates": "215-282",
+  "author_century": 3,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0018",
+      "upstream_version": "172a776",
+      "upstream_url": "https://github.com/kanripo/KR2g0018/tree/172a7762446661895bfbc15a52a418b878b2a833",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0018/172a7762446661895bfbc15a52a418b878b2a833",
+      "size_bytes": 53518,
+      "checksum_sha256": "1a0a2a4fec5290a557cad8cd3244abe2631741e9ec1e91d701231d00c461d07d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0018_000.txt",
+        "KR2g0018_001.txt",
+        "KR2g0018_002.txt",
+        "KR2g0018_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

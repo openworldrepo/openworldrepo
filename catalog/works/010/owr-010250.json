@@ -1,0 +1,58 @@
+{
+  "id": "owr-010250",
+  "slug": "wang-yinglin-xing-shi-ji-jiu-pian",
+  "title": {
+    "canonical": "Xing shi ji jiu pian",
+    "lzh": "姓氏急就篇"
+  },
+  "author": {
+    "canonical": "Wang Yinglin",
+    "lzh": "王應麟",
+    "zh": "王应麟"
+  },
+  "aliases": [
+    "Xingshi ji jiu pian",
+    "Xingshijijiupian"
+  ],
+  "author_dates": "1223-1296",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0034",
+      "upstream_version": "bc4b060",
+      "upstream_url": "https://github.com/kanripo/KR3k0034/tree/bc4b06059a1244240b448f38ff99ca5c19218137",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0034/bc4b06059a1244240b448f38ff99ca5c19218137",
+      "size_bytes": 206624,
+      "checksum_sha256": "89eebf752d83030365d3319d4832c3d7d0623ad1625a6705a4fe7fe80ee41d60",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0034_000.txt",
+        "KR3k0034_001.txt",
+        "KR3k0034_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

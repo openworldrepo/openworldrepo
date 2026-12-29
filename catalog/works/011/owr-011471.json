@@ -1,0 +1,62 @@
+{
+  "id": "owr-011471",
+  "slug": "zhou-bi-san-ti-tang-shi",
+  "title": {
+    "canonical": "San ti tang shi",
+    "lzh": "三體唐詩",
+    "zh": "三体唐诗"
+  },
+  "author": {
+    "canonical": "Zhou Bi",
+    "lzh": "周弼"
+  },
+  "aliases": [
+    "Santi tangshi",
+    "Santitangshi"
+  ],
+  "author_dates": "active 1228",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0055",
+      "upstream_version": "7ec5ca3",
+      "upstream_url": "https://github.com/kanripo/KR4h0055/tree/7ec5ca364ef26446196d3a15285093575487635c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0055/7ec5ca364ef26446196d3a15285093575487635c",
+      "size_bytes": 150426,
+      "checksum_sha256": "95bc1590c10367b7ab370bcda1cee8ab794ab33fdc2ae6325639006eed9a451e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0055_000.txt",
+        "KR4h0055_001.txt",
+        "KR4h0055_002.txt",
+        "KR4h0055_003.txt",
+        "KR4h0055_004.txt",
+        "KR4h0055_005.txt",
+        "KR4h0055_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-011592",
+  "slug": "wu-jian-you-gu-tang-shi-hua",
+  "title": {
+    "canonical": "You gu tang shi hua",
+    "lzh": "優古堂詩話",
+    "zh": "优古堂诗话"
+  },
+  "author": {
+    "canonical": "Wu Jian",
+    "lzh": "吳幵",
+    "zh": "吴幵"
+  },
+  "aliases": [
+    "Yougutang shihua",
+    "Yougutangshihua"
+  ],
+  "author_dates": "active 1097-1132",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0011",
+      "upstream_version": "077d348",
+      "upstream_url": "https://github.com/kanripo/KR4i0011/tree/077d348d13b23724a7f57cc4b1db8afee9f67536",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0011/077d348d13b23724a7f57cc4b1db8afee9f67536",
+      "size_bytes": 52965,
+      "checksum_sha256": "9860529f1ab81bf50fa75dd6617c0c3795f2268110bcfa2d2c0cee726fc4e27a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0011_000.txt",
+        "KR4i0011_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

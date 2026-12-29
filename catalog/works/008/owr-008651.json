@@ -1,0 +1,61 @@
+{
+  "id": "owr-008651",
+  "slug": "ye-shi-li-jing-hui-yuan",
+  "title": {
+    "canonical": "Li jing hui yuan",
+    "lzh": "禮經會元",
+    "zh": "礼经会元"
+  },
+  "author": {
+    "canonical": "Ye Shi (葉時)",
+    "lzh": "葉時",
+    "zh": "叶时"
+  },
+  "aliases": [
+    "Lijinghui yuan",
+    "Lijinghuiyuan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0007",
+      "upstream_version": "64c70d4",
+      "upstream_url": "https://github.com/kanripo/KR1d0007/tree/64c70d41064d2669500eb93097278a07a044c09a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0007/64c70d41064d2669500eb93097278a07a044c09a",
+      "size_bytes": 380477,
+      "checksum_sha256": "41be321d9ff4abc50a75e2eb8e78df255923179b80fdfcbe1f94035be66295ed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0007_000.txt",
+        "KR1d0007_001.txt",
+        "KR1d0007_002.txt",
+        "KR1d0007_003.txt",
+        "KR1d0007_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

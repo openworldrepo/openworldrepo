@@ -1,0 +1,58 @@
+{
+  "id": "owr-012032",
+  "slug": "liu-xiang-lie-xian-zhuan",
+  "title": {
+    "canonical": "Lie xian zhuan",
+    "lzh": "列仙傳",
+    "zh": "列仙传"
+  },
+  "author": {
+    "canonical": "Liu Xiang",
+    "lzh": "劉向",
+    "zh": "刘向"
+  },
+  "aliases": [
+    "Liexianzhuan"
+  ],
+  "author_dates": "77 BCE",
+  "author_century": -1,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0306",
+      "upstream_version": "82f2573",
+      "upstream_url": "https://github.com/kanripo/KR5a0306/tree/82f25730b71f2e01b2c4c0644dbb50322297f950",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0306",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0306/82f25730b71f2e01b2c4c0644dbb50322297f950",
+      "size_bytes": 36687,
+      "checksum_sha256": "90519793663ae5e3730642168b8825f8ad29e60dfa272f58825d8826643fac37",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0306_000.txt",
+        "KR5a0306_001.txt",
+        "KR5a0306_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "owr-010293",
+  "slug": "anonymous-yu-quan-zi",
+  "title": {
+    "canonical": "Yu quan zi",
+    "lzh": "玉泉子"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yuquan zi",
+    "Yuquanzi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0015",
+      "upstream_version": "c1e87ea",
+      "upstream_url": "https://github.com/kanripo/KR3l0015/tree/c1e87ea70303813aed5b55fc3fa425dc2be49f6a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0015/c1e87ea70303813aed5b55fc3fa425dc2be49f6a",
+      "size_bytes": 43547,
+      "checksum_sha256": "d5b8373e761818133cdbfed4ce2d3935d474346657c5cdbea1b2e53676e0b639",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0015_000.txt",
+        "KR3l0015_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-011318",
+  "slug": "she-xiang-bi-li-yuan-shi-ji",
+  "title": {
+    "canonical": "Bi li yuan shi ji",
+    "lzh": "薜荔園詩集",
+    "zh": "薜荔园诗集"
+  },
+  "author": {
+    "canonical": "She Xiang",
+    "lzh": "佘翔"
+  },
+  "aliases": [
+    "Bili yuan shiji",
+    "Biliyuanshiji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0211",
+      "upstream_version": "8f9dada",
+      "upstream_url": "https://github.com/kanripo/KR4e0211/tree/8f9dadaea400cf507e44df1cd5d05393fc03e8b3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0211",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0211/8f9dadaea400cf507e44df1cd5d05393fc03e8b3",
+      "size_bytes": 214333,
+      "checksum_sha256": "bfcb3e7c99f435d8d4f61ed34202424466364fc7e5c6cebcd21673ae74950515",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0211_000.txt",
+        "KR4e0211_001.txt",
+        "KR4e0211_002.txt",
+        "KR4e0211_003.txt",
+        "KR4e0211_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

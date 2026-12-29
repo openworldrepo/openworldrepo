@@ -1,0 +1,56 @@
+{
+  "id": "owr-010165",
+  "slug": "li-chong-ri-wen-lu",
+  "title": {
+    "canonical": "Ri wen lu",
+    "lzh": "日聞錄",
+    "zh": "日闻录"
+  },
+  "author": {
+    "canonical": "Li Chong",
+    "lzh": "李翀"
+  },
+  "aliases": [
+    "Riwenlu"
+  ],
+  "author_dates": "14th century",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0139",
+      "upstream_version": "d205248",
+      "upstream_url": "https://github.com/kanripo/KR3j0139/tree/d205248240ec36b9b57069fc9480209b35cb7547",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0139",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0139/d205248240ec36b9b57069fc9480209b35cb7547",
+      "size_bytes": 32492,
+      "checksum_sha256": "fb95f5a526ceaa1c345f8aaa25cf7d489ff626aff35e34eea934cbe08a9187f6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0139_000.txt",
+        "KR3j0139_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

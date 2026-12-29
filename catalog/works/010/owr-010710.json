@@ -1,0 +1,63 @@
+{
+  "id": "owr-010710",
+  "slug": "chen-dong-shao-yang-ji",
+  "title": {
+    "canonical": "Shao yang ji",
+    "lzh": "少陽集",
+    "zh": "少阳集"
+  },
+  "author": {
+    "canonical": "Chen Dong",
+    "lzh": "陳東",
+    "zh": "陈东"
+  },
+  "aliases": [
+    "Shaoyang ji",
+    "Shaoyangji"
+  ],
+  "author_dates": "1087-1128",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0188",
+      "upstream_version": "1a6cf0c",
+      "upstream_url": "https://github.com/kanripo/KR4d0188/tree/1a6cf0c9804dfa00ac925d2d2e559bf1689140f5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0188",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0188/1a6cf0c9804dfa00ac925d2d2e559bf1689140f5",
+      "size_bytes": 96307,
+      "checksum_sha256": "f7416871507cfe92c5f1c6ec34cbaf24f7d22b66cc01a9a10b3df6fdb95e733b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0188_000.txt",
+        "KR4d0188_001.txt",
+        "KR4d0188_002.txt",
+        "KR4d0188_003.txt",
+        "KR4d0188_004.txt",
+        "KR4d0188_005.txt",
+        "KR4d0188_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

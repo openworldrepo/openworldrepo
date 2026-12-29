@@ -1,0 +1,61 @@
+{
+  "id": "owr-011841",
+  "slug": "cao-xiyun-huang-di-yin-fu-jing-ji-jie",
+  "title": {
+    "canonical": "Huang di yin fu jing ji jie",
+    "lzh": "黃帝陰符經集解",
+    "zh": "黄帝阴符经集解"
+  },
+  "author": {
+    "canonical": "Cao Xiyun",
+    "lzh": "曹希蘊",
+    "zh": "曹希蕴"
+  },
+  "aliases": [
+    "Huangdi yinfu jing jijie",
+    "Huangdiyinfujingjijie",
+    "黃帝陰符經十眞集解"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0112",
+      "upstream_version": "5079acc",
+      "upstream_url": "https://github.com/kanripo/KR5a0112/tree/5079accdae6ae998244dac036bdb076269f7a5c9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0112",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0112/5079accdae6ae998244dac036bdb076269f7a5c9",
+      "size_bytes": 29636,
+      "checksum_sha256": "97f65499221e79f1fe68565e36b0847ff7ff116a44a6fa413638a5ed0a03b771",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0112_000.txt",
+        "KR5a0112_001.txt",
+        "KR5a0112_002.txt",
+        "KR5a0112_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

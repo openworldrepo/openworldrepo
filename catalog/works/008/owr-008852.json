@@ -1,0 +1,59 @@
+{
+  "id": "owr-008852",
+  "slug": "kong-anguo-gu-wen-xiao-jing-kong-shi-zhuan",
+  "title": {
+    "canonical": "Gu wen xiao jing kong shi zhuan",
+    "lzh": "古文孝經孔氏傳",
+    "zh": "古文孝经孔氏传"
+  },
+  "author": {
+    "canonical": "Kong Anguo",
+    "lzh": "孔安國",
+    "zh": "孔安国"
+  },
+  "aliases": [
+    "Guwen xiaojing kongshizhuan",
+    "Guwenxiaojingkongshizhuan"
+  ],
+  "author_dates": "Han dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0003",
+      "upstream_version": "4106a4a",
+      "upstream_url": "https://github.com/kanripo/KR1f0003/tree/4106a4a15bb56c231efb31dca9cfe912a450a690",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0003/4106a4a15bb56c231efb31dca9cfe912a450a690",
+      "size_bytes": 59631,
+      "checksum_sha256": "0ae9ef3f4a968d732db27b55a822415150e3ea9718d073793296ae968ae3da75",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0003_000.txt",
+        "KR1f0003_001.txt",
+        "KR1f0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

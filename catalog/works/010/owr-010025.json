@@ -1,0 +1,57 @@
+{
+  "id": "owr-010025",
+  "slug": "cai-xiang-li-zhi-pu",
+  "title": {
+    "canonical": "Li zhi pu",
+    "lzh": "荔枝譜",
+    "zh": "荔枝谱"
+  },
+  "author": {
+    "canonical": "Cai Xiang",
+    "lzh": "蔡襄"
+  },
+  "aliases": [
+    "Lizhi pu",
+    "Lizhipu"
+  ],
+  "author_dates": "1012-1067",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0038",
+      "upstream_version": "d150a47",
+      "upstream_url": "https://github.com/kanripo/KR3i0038/tree/d150a478194896a1c8b211efd37f6e3c7f8f8f66",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0038/d150a478194896a1c8b211efd37f6e3c7f8f8f66",
+      "size_bytes": 12121,
+      "checksum_sha256": "d0ed036808bd840072e9fb4e87c18bd87e4ce27c3cdf56cc339fd39cda7916fc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0038_000.txt",
+        "KR3i0038_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

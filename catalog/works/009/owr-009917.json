@@ -1,0 +1,58 @@
+{
+  "id": "owr-009917",
+  "slug": "dou-ji-shu-shu-fu",
+  "title": {
+    "canonical": "Shu shu fu",
+    "lzh": "述書賦",
+    "zh": "述书赋"
+  },
+  "author": {
+    "canonical": "Dou Ji",
+    "lzh": "竇臮",
+    "zh": "窦臮"
+  },
+  "aliases": [
+    "Shushufu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0007",
+      "upstream_version": "cccbd81",
+      "upstream_url": "https://github.com/kanripo/KR3h0007/tree/cccbd81f6d54c21b6e5bdffac3df4019777c3000",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0007/cccbd81f6d54c21b6e5bdffac3df4019777c3000",
+      "size_bytes": 64753,
+      "checksum_sha256": "2917909211ca80d23175403f87c3e549b774cab32cc008a136986f76ef979e90",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0007_000.txt",
+        "KR3h0007_001.txt",
+        "KR3h0007_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

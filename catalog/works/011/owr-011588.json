@@ -1,0 +1,58 @@
+{
+  "id": "owr-011588",
+  "slug": "sima-guang-xu-shi-hua",
+  "title": {
+    "canonical": "Xu shi hua",
+    "lzh": "續詩話",
+    "zh": "续诗话"
+  },
+  "author": {
+    "canonical": "Sima Guang",
+    "lzh": "司馬光",
+    "zh": "司马光"
+  },
+  "aliases": [
+    "Xu shihua",
+    "Xushihua"
+  ],
+  "author_dates": "1019-1086",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0007",
+      "upstream_version": "0ff3a9d",
+      "upstream_url": "https://github.com/kanripo/KR4i0007/tree/0ff3a9d81c2771de9dfa4d1ab4b47248d2542e3b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0007/0ff3a9d81c2771de9dfa4d1ab4b47248d2542e3b",
+      "size_bytes": 13169,
+      "checksum_sha256": "1d090180a1ce73a2b64cc7b08f70d65984623723b5590235935f2603e9047d3b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0007_000.txt",
+        "KR4i0007_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

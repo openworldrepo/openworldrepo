@@ -1,0 +1,60 @@
+{
+  "id": "owr-011658",
+  "slug": "zhou-bangyan-pian-yu-ci",
+  "title": {
+    "canonical": "Pian yu ci",
+    "lzh": "片玉詞",
+    "zh": "片玉词"
+  },
+  "author": {
+    "canonical": "Zhou Bangyan",
+    "lzh": "周邦彥",
+    "zh": "周邦彦"
+  },
+  "aliases": [
+    "Pianyuci"
+  ],
+  "author_dates": "1057-1121",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0015",
+      "upstream_version": "e4273da",
+      "upstream_url": "https://github.com/kanripo/KR4j0015/tree/e4273da929a399c51af9115bd2deb6d61cf2bda3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0015/e4273da929a399c51af9115bd2deb6d61cf2bda3",
+      "size_bytes": 65346,
+      "checksum_sha256": "f692716adf4baa1750d27dc48493848380c782f71e377842d30357e99a242bd2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0015_000.txt",
+        "KR4j0015_001.txt",
+        "KR4j0015_002.txt",
+        "KR4j0015_003.txt",
+        "KR4j0015_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

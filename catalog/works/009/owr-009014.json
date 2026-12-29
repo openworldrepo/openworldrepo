@@ -1,0 +1,57 @@
+{
+  "id": "owr-009014",
+  "slug": "ye-bingjing-zi-luan",
+  "title": {
+    "canonical": "Zi luan",
+    "lzh": "字㝈"
+  },
+  "author": {
+    "canonical": "Ye Bingjing",
+    "lzh": "葉秉敬",
+    "zh": "叶秉敬"
+  },
+  "aliases": [
+    "Ziluan"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0047",
+      "upstream_version": "f49f0a8",
+      "upstream_url": "https://github.com/kanripo/KR1j0047/tree/f49f0a8e32c5919176998513c78dbe6caee7e290",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0047/f49f0a8e32c5919176998513c78dbe6caee7e290",
+      "size_bytes": 61518,
+      "checksum_sha256": "f1f5745c2ce07311a07cb7a44e6381b8eb9bd68e151f331c112a2a09d84b178f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0047_000.txt",
+        "KR1j0047_001.txt",
+        "KR1j0047_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-012764",
+  "slug": "zhu-xi-zhou-yi-can-tong-qi",
+  "title": {
+    "canonical": "Zhou yi can tong qi",
+    "lzh": "周易參同契",
+    "zh": "周易参同契"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Zhouyi cantong qi",
+    "Zhouyicantongqi"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0018",
+      "upstream_version": "caa0778",
+      "upstream_url": "https://github.com/kanripo/KR5d0018/tree/caa0778d0fd8bc4909251d7b1c8aa8947dde2d07",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0018/caa0778d0fd8bc4909251d7b1c8aa8947dde2d07",
+      "size_bytes": 44524,
+      "checksum_sha256": "ceca016933e77bc0032cf0c01dea2b2f765e73e614b2abe54d2269507b935f4d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0018_000.txt",
+        "KR5d0018_001.txt",
+        "KR5d0018_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

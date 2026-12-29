@@ -1,0 +1,59 @@
+{
+  "id": "owr-010712",
+  "slug": "gao-deng-dong-xi-ji",
+  "title": {
+    "canonical": "Dong xi ji",
+    "lzh": "東溪集",
+    "zh": "东溪集"
+  },
+  "author": {
+    "canonical": "Gao Deng",
+    "lzh": "高登"
+  },
+  "aliases": [
+    "Dongxi ji",
+    "Dongxiji"
+  ],
+  "author_dates": "active 1132",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0190",
+      "upstream_version": "2c09a28",
+      "upstream_url": "https://github.com/kanripo/KR4d0190/tree/2c09a28594fdf79edcdd5b63d7e3b131e2c7a279",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0190",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0190/2c09a28594fdf79edcdd5b63d7e3b131e2c7a279",
+      "size_bytes": 58711,
+      "checksum_sha256": "5054427914758fa6a0044095416e1982d86aa65b9bc3eac61f1ad64dcb3d661e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0190_000.txt",
+        "KR4d0190_001.txt",
+        "KR4d0190_002.txt",
+        "KR4d0190_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

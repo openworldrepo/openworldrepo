@@ -1,0 +1,60 @@
+{
+  "id": "owr-008756",
+  "slug": "xiao-chu-chun-qiu-bian-yi",
+  "title": {
+    "canonical": "Chun qiu bian yi",
+    "lzh": "春秋辨疑"
+  },
+  "author": {
+    "canonical": "Xiao Chu",
+    "lzh": "蕭楚",
+    "zh": "萧楚"
+  },
+  "aliases": [
+    "Chunqiu bianyi",
+    "Chunqiubianyi"
+  ],
+  "author_dates": "1064-1130",
+  "author_century": 11,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0027",
+      "upstream_version": "06932f9",
+      "upstream_url": "https://github.com/kanripo/KR1e0027/tree/06932f98d72a3260e5e90c2dab453a8c95e1aa36",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0027/06932f98d72a3260e5e90c2dab453a8c95e1aa36",
+      "size_bytes": 150609,
+      "checksum_sha256": "5f9547082371d55e198325bd32ebfd97817d500ed03e50332e76c4f75a7ad17b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0027_000.txt",
+        "KR1e0027_001.txt",
+        "KR1e0027_002.txt",
+        "KR1e0027_003.txt",
+        "KR1e0027_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

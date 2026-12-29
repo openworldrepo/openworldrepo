@@ -1,0 +1,56 @@
+{
+  "id": "owr-008710",
+  "slug": "huang-zongyi-shen-yi-kao",
+  "title": {
+    "canonical": "Shen yi kao",
+    "lzh": "深衣考"
+  },
+  "author": {
+    "canonical": "Huang Zongyi",
+    "lzh": "黃宗義",
+    "zh": "黄宗义"
+  },
+  "aliases": [
+    "Shenyikao"
+  ],
+  "author_dates": "1610-1695",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0069",
+      "upstream_version": "6796fc5",
+      "upstream_url": "https://github.com/kanripo/KR1d0069/tree/6796fc530e7a0f39dea399f599ed0b3e33e5ddc6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0069",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0069/6796fc530e7a0f39dea399f599ed0b3e33e5ddc6",
+      "size_bytes": 21234,
+      "checksum_sha256": "c87260081242d06dd33b80380f38519f1c05caf4af8b75ed305d77adabe1e5a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0069_000.txt",
+        "KR1d0069_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

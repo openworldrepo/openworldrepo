@@ -1,0 +1,60 @@
+{
+  "id": "owr-009007",
+  "slug": "li-wenzhong-zi-jian",
+  "title": {
+    "canonical": "Zi jian",
+    "lzh": "字鑑",
+    "zh": "字鉴"
+  },
+  "author": {
+    "canonical": "Li Wenzhong",
+    "lzh": "李文仲"
+  },
+  "aliases": [
+    "Zijian"
+  ],
+  "author_dates": "14th century",
+  "author_century": 14,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0039",
+      "upstream_version": "8f1cdcc",
+      "upstream_url": "https://github.com/kanripo/KR1j0039/tree/8f1cdccb5c2b44cdd64653ea8cb4b4689efd1e17",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0039/8f1cdccb5c2b44cdd64653ea8cb4b4689efd1e17",
+      "size_bytes": 131560,
+      "checksum_sha256": "609302849396c13c77b24578976ed2091f888642404fbcc232c887a51694c45c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0039_000.txt",
+        "KR1j0039_001.txt",
+        "KR1j0039_002.txt",
+        "KR1j0039_003.txt",
+        "KR1j0039_004.txt",
+        "KR1j0039_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

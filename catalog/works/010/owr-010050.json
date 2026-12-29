@@ -1,0 +1,59 @@
+{
+  "id": "owr-010050",
+  "slug": "cui-dunli-chu-yan",
+  "title": {
+    "canonical": "Chu yan",
+    "lzh": "芻言",
+    "zh": "刍言"
+  },
+  "author": {
+    "canonical": "Cui Dunli",
+    "lzh": "崔敦禮",
+    "zh": "崔敦礼"
+  },
+  "aliases": [
+    "Chuyan"
+  ],
+  "author_dates": "died 1181",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0019",
+      "upstream_version": "ac51ebb",
+      "upstream_url": "https://github.com/kanripo/KR3j0019/tree/ac51ebba4247c4ffb0e747c0b989c286d3d59dfb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0019/ac51ebba4247c4ffb0e747c0b989c286d3d59dfb",
+      "size_bytes": 33558,
+      "checksum_sha256": "4f7077486482d2c0b9b013084f6a740f4417cecb72e1433092447889e15ecf6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0019_000.txt",
+        "KR3j0019_001.txt",
+        "KR3j0019_002.txt",
+        "KR3j0019_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

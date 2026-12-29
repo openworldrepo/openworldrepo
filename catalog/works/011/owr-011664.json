@@ -1,0 +1,59 @@
+{
+  "id": "owr-011664",
+  "slug": "ge-shengzhong-dan-yang-ci",
+  "title": {
+    "canonical": "Dan yang ci",
+    "lzh": "丹陽詞",
+    "zh": "丹阳词"
+  },
+  "author": {
+    "canonical": "Ge Shengzhong",
+    "lzh": "葛勝仲",
+    "zh": "葛胜仲"
+  },
+  "aliases": [
+    "Danyang ci",
+    "Danyangci"
+  ],
+  "author_dates": "1072-1144",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0021",
+      "upstream_version": "827efc4",
+      "upstream_url": "https://github.com/kanripo/KR4j0021/tree/827efc4c876d4bb68599f62d3618e4c2c91c82d6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0021",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0021/827efc4c876d4bb68599f62d3618e4c2c91c82d6",
+      "size_bytes": 19751,
+      "checksum_sha256": "020058d6ea91d57dcc366f4243172cb27c39583014f079cf0a07855328a684ec",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0021_000.txt",
+        "KR4j0021_001.txt",
+        "KR4j0021_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

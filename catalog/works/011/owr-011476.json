@@ -1,0 +1,59 @@
+{
+  "id": "owr-011476",
+  "slug": "wu-wei-yue-quan-yin-she-shi",
+  "title": {
+    "canonical": "Yue quan yin she shi",
+    "lzh": "月泉吟社詩",
+    "zh": "月泉吟社诗"
+  },
+  "author": {
+    "canonical": "Wu Wei",
+    "lzh": "吳渭",
+    "zh": "吴渭"
+  },
+  "aliases": [
+    "Yuequanyin sheshi",
+    "Yuequanyinsheshi"
+  ],
+  "author_dates": "active 1226",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0060",
+      "upstream_version": "466ba8c",
+      "upstream_url": "https://github.com/kanripo/KR4h0060/tree/466ba8c52d4a822bad20d361520cef0e41b86aa9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0060/466ba8c52d4a822bad20d361520cef0e41b86aa9",
+      "size_bytes": 51488,
+      "checksum_sha256": "81201a3407f06b5faea10f612a832de8221e49712d3969ed088330289e81ff99",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0060_000.txt",
+        "KR4h0060_001.txt",
+        "KR4h0060_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

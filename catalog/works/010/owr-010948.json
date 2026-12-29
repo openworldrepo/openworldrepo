@@ -1,0 +1,57 @@
+{
+  "id": "owr-010948",
+  "slug": "ai-xingfu-sheng-yu",
+  "title": {
+    "canonical": "Sheng yu",
+    "lzh": "剩語",
+    "zh": "剩语"
+  },
+  "author": {
+    "canonical": "Ai Xingfu",
+    "lzh": "艾性夫"
+  },
+  "aliases": [
+    "Shengyu"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0432",
+      "upstream_version": "251a873",
+      "upstream_url": "https://github.com/kanripo/KR4d0432/tree/251a873b25e5eb27bdacf8972fa09772cf70ee4d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0432",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0432/251a873b25e5eb27bdacf8972fa09772cf70ee4d",
+      "size_bytes": 54488,
+      "checksum_sha256": "06185acd3b7996de0f026b357d6c5a80e353e7b4e0b38d03afb7c6fe7d1510f0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0432_000.txt",
+        "KR4d0432_001.txt",
+        "KR4d0432_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

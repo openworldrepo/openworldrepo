@@ -1,0 +1,68 @@
+{
+  "id": "owr-010798",
+  "slug": "dai-fugu-shi-ping-shi-ji",
+  "title": {
+    "canonical": "Shi ping shi ji",
+    "lzh": "石屏詩集",
+    "zh": "石屏诗集"
+  },
+  "author": {
+    "canonical": "Dai Fugu",
+    "lzh": "戴復古",
+    "zh": "戴复古"
+  },
+  "aliases": [
+    "Shiping shiji",
+    "Shipingshiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0278",
+      "upstream_version": "ebda03e",
+      "upstream_url": "https://github.com/kanripo/KR4d0278/tree/ebda03e997bbf4f4da24f5db64ccf57142e479a1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0278",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0278/ebda03e997bbf4f4da24f5db64ccf57142e479a1",
+      "size_bytes": 309840,
+      "checksum_sha256": "de72d5dae9844a1e113593a2428d8e227c450a2f5e8cf751366d9d1703f595b4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0278_000.txt",
+        "KR4d0278_001.txt",
+        "KR4d0278_002.txt",
+        "KR4d0278_003.txt",
+        "KR4d0278_004.txt",
+        "KR4d0278_005.txt",
+        "KR4d0278_006.txt",
+        "KR4d0278_007.txt",
+        "KR4d0278_008.txt",
+        "KR4d0278_009.txt",
+        "KR4d0278_010.txt",
+        "KR4d0278_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-009989",
+  "slug": "johann-schreck-qi-qi-tu-shuo",
+  "title": {
+    "canonical": "Qi qi tu shuo",
+    "lzh": "奇器圖說",
+    "zh": "奇器图说"
+  },
+  "author": {
+    "canonical": "Johann Schreck",
+    "lzh": "鄧玉函",
+    "zh": "邓玉函"
+  },
+  "aliases": [
+    "Qiqi tushuo",
+    "Qiqitushuo"
+  ],
+  "author_dates": "1576-1630",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0001",
+      "upstream_version": "74a330d",
+      "upstream_url": "https://github.com/kanripo/KR3i0001/tree/74a330df08cb1f4f90dd13ecd736478594ec6d9a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0001/74a330df08cb1f4f90dd13ecd736478594ec6d9a",
+      "size_bytes": 112760,
+      "checksum_sha256": "b86e8600af210d431fb628094ac70c4816250aba398cf2ab51d8f0f5fba3f235",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0001_000.txt",
+        "KR3i0001_001.txt",
+        "KR3i0001_002.txt",
+        "KR3i0001_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

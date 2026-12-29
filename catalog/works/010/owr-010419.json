@@ -1,0 +1,63 @@
+{
+  "id": "owr-010419",
+  "slug": "xie-tiao-xie-xuan-cheng-ji",
+  "title": {
+    "canonical": "Xie xuan cheng ji",
+    "lzh": "謝宣城集",
+    "zh": "谢宣城集"
+  },
+  "author": {
+    "canonical": "Xie Tiao",
+    "lzh": "謝眺",
+    "zh": "谢眺"
+  },
+  "aliases": [
+    "Xie xuancheng ji",
+    "Xiexuanchengji",
+    "謝宣城詩集"
+  ],
+  "author_dates": "464-494",
+  "author_century": 5,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0012",
+      "upstream_version": "8e35245",
+      "upstream_url": "https://github.com/kanripo/KR4b0012/tree/8e35245697c3031a3b39665ca2a58ed7b857b845",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0012/8e35245697c3031a3b39665ca2a58ed7b857b845",
+      "size_bytes": 62334,
+      "checksum_sha256": "15562fc73bfde9ffa1d0a8f3d8264762199d4a7fd331a964da36d082958deb8e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0012_000.txt",
+        "KR4b0012_001.txt",
+        "KR4b0012_002.txt",
+        "KR4b0012_003.txt",
+        "KR4b0012_004.txt",
+        "KR4b0012_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

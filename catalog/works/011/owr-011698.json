@@ -1,0 +1,58 @@
+{
+  "id": "owr-011698",
+  "slug": "huang-sheng-san-hua-an-ci",
+  "title": {
+    "canonical": "San hua an ci",
+    "lzh": "散花菴詞",
+    "zh": "散花庵词"
+  },
+  "author": {
+    "canonical": "Huang Sheng (黃昇)",
+    "lzh": "黃昇",
+    "zh": "黄升"
+  },
+  "aliases": [
+    "Sanhua an ci",
+    "Sanhua'anci"
+  ],
+  "author_dates": "active 1240-1249",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0056",
+      "upstream_version": "564ed3d",
+      "upstream_url": "https://github.com/kanripo/KR4j0056/tree/564ed3dbcc9492be112667f80e7bf6b95fb3a8e8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0056",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0056/564ed3dbcc9492be112667f80e7bf6b95fb3a8e8",
+      "size_bytes": 12586,
+      "checksum_sha256": "2eea7e2eadd92fbea360b532beb36918a76c42a135b778dd4793e671f9efe568",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0056_000.txt",
+        "KR4j0056_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

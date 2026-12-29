@@ -1,0 +1,57 @@
+{
+  "id": "owr-011630",
+  "slug": "ni-shiyi-zuo-yi-yao-jue",
+  "title": {
+    "canonical": "Zuo yi yao jue",
+    "lzh": "作義要訣",
+    "zh": "作义要诀"
+  },
+  "author": {
+    "canonical": "Ni Shiyi",
+    "lzh": "倪士毅"
+  },
+  "aliases": [
+    "Zuoyi yaojue",
+    "Zuoyiyaojue"
+  ],
+  "author_dates": "active 1341",
+  "author_century": 14,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0049",
+      "upstream_version": "e0735d4",
+      "upstream_url": "https://github.com/kanripo/KR4i0049/tree/e0735d409d7900a294888f5197243b18a00f6059",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0049/e0735d409d7900a294888f5197243b18a00f6059",
+      "size_bytes": 12383,
+      "checksum_sha256": "25a0b322eee7ee02346242d71fe527e772994d424fc1162623656c49b25d334a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0049_000.txt",
+        "KR4i0049_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

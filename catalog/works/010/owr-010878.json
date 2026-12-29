@@ -1,0 +1,56 @@
+{
+  "id": "owr-010878",
+  "slug": "lin-tong-xiao-shi",
+  "title": {
+    "canonical": "Xiao shi",
+    "lzh": "孝詩",
+    "zh": "孝诗"
+  },
+  "author": {
+    "canonical": "Lin Tong",
+    "lzh": "林同"
+  },
+  "aliases": [
+    "Xiaoshi"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0360",
+      "upstream_version": "0e33f59",
+      "upstream_url": "https://github.com/kanripo/KR4d0360/tree/0e33f59c89c100d1f33c7f61b3b4ad0c1f4e7821",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0360",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0360/0e33f59c89c100d1f33c7f61b3b4ad0c1f4e7821",
+      "size_bytes": 57835,
+      "checksum_sha256": "a94e1aee7b3b40924a35f12d7a02702be22fbfae6d6bb696964fd6917a191fb1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0360_000.txt",
+        "KR4d0360_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

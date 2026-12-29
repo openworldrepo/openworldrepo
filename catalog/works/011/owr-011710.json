@@ -1,0 +1,63 @@
+{
+  "id": "owr-011710",
+  "slug": "anonymous-bai-xue-zhai-xuan-ding-yue-fu-wu-sao-he-bian",
+  "title": {
+    "canonical": "Bai xue zhai xuan ding yue fu wu sao he bian",
+    "lzh": "白雪齋選訂樂府吳騷合編",
+    "zh": "白雪斋选订乐府吴骚合编"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Baixue zhai xuanding yuefu wusao hebian",
+    "Baixuezhaixuandingyuefuwusaohebian",
+    "吳騷合編"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0069",
+      "upstream_version": "d264755",
+      "upstream_url": "https://github.com/kanripo/KR4j0069/tree/d2647555bf256ba127ff7fabf8d2fa2e9a84587f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0069",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0069/d2647555bf256ba127ff7fabf8d2fa2e9a84587f",
+      "size_bytes": 338251,
+      "checksum_sha256": "d70cfa8a97510330bfccd37b67e1bb2c76fb9d41589bcd9dd88ccc31b8a0dabe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0069_000.txt",
+        "KR4j0069_001.txt",
+        "KR4j0069_002.txt",
+        "KR4j0069_003.txt",
+        "KR4j0069_004.txt",
+        "KR4j0069_005.txt",
+        "KR4j0069_006.txt",
+        "KR4j0069_007.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

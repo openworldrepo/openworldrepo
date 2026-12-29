@@ -1,0 +1,59 @@
+{
+  "id": "owr-011076",
+  "slug": "gan-fu-shan-chuang-yu-gao",
+  "title": {
+    "canonical": "Shan chuang yu gao",
+    "lzh": "山窗餘稿",
+    "zh": "山窗余稿"
+  },
+  "author": {
+    "canonical": "Gan Fu",
+    "lzh": "甘復",
+    "zh": "甘复"
+  },
+  "aliases": [
+    "Shanchuang yugao",
+    "Shanchuangyugao",
+    "山窻餘稿"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0563",
+      "upstream_version": "ac69b26",
+      "upstream_url": "https://github.com/kanripo/KR4d0563/tree/ac69b26200a807125ee5c035502b2a07d7e4b94a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0563",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0563/ac69b26200a807125ee5c035502b2a07d7e4b94a",
+      "size_bytes": 55619,
+      "checksum_sha256": "ed6c25cb12c8579d062e0d4e6471f7d9d008db9150c3fb87acc175f12dd11b01",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0563_000.txt",
+        "KR4d0563_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

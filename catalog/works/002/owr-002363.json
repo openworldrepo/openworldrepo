@@ -7,7 +7,9 @@
     "lzh": "公孫龍子"
   },
   "author": {
-    "canonical": "Gongsun Long"
+    "canonical": "Gongsun Long",
+    "lzh": "公孫龍",
+    "zh": "公孙龙"
   },
   "aliases": [],
   "author_dates": null,
@@ -47,6 +49,36 @@
         "KR3j0007_001.txt"
       ],
       "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5f0006",
+      "upstream_version": "3f94cfd",
+      "upstream_url": "https://github.com/kanripo/KR5f0006/tree/3f94cfd19af0d214466122d0fc968d3add75da63",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5f/KR5f0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5f0006/3f94cfd19af0d214466122d0fc968d3add75da63",
+      "size_bytes": 31508,
+      "checksum_sha256": "a4d82172bf61957d4be84ad004d4efbe2ca75b393813c9ab0740717fb2a5978d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5f0006_000.txt",
+        "KR5f0006_001.txt",
+        "KR5f0006_002.txt",
+        "KR5f0006_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
     }
   ]
 }

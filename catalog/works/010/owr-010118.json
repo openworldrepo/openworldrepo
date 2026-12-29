@@ -1,0 +1,66 @@
+{
+  "id": "owr-010118",
+  "slug": "pang-yuanying-wen-chang-za-lu",
+  "title": {
+    "canonical": "Wen chang za lu",
+    "lzh": "文昌雜錄",
+    "zh": "文昌杂录"
+  },
+  "author": {
+    "canonical": "Pang Yuanying",
+    "lzh": "龐元英",
+    "zh": "庞元英"
+  },
+  "aliases": [
+    "Wenchang zalu",
+    "Wenchangzalu",
+    "文昌襍錄"
+  ],
+  "author_dates": "active 1082-1086",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0091",
+      "upstream_version": "064bfb0",
+      "upstream_url": "https://github.com/kanripo/KR3j0091/tree/064bfb05fbdb340f52c74b0a5d1c375477ab0389",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0091",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0091/064bfb05fbdb340f52c74b0a5d1c375477ab0389",
+      "size_bytes": 111090,
+      "checksum_sha256": "159745bc9a6fc642bafc2009d7ea09180f40a28814b1ed2420e8a161414d72d1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0091_000.txt",
+        "KR3j0091_001.txt",
+        "KR3j0091_002.txt",
+        "KR3j0091_003.txt",
+        "KR3j0091_004.txt",
+        "KR3j0091_005.txt",
+        "KR3j0091_006.txt",
+        "KR3j0091_007.txt",
+        "KR3j0091_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

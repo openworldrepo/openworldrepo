@@ -1,0 +1,72 @@
+{
+  "id": "owr-008563",
+  "slug": "wang-qiao-shang-shu-ri-ji",
+  "title": {
+    "canonical": "Shang shu ri ji",
+    "lzh": "尚書日記",
+    "zh": "尚书日记"
+  },
+  "author": {
+    "canonical": "Wang Qiao",
+    "lzh": "王樵"
+  },
+  "aliases": [
+    "Shangshu riji",
+    "Shangshuriji"
+  ],
+  "author_dates": "1521-1599",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0040",
+      "upstream_version": "21c0820",
+      "upstream_url": "https://github.com/kanripo/KR1b0040/tree/21c0820c7bea6e209ba6291b31e43ddc51b76be4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0040/21c0820c7bea6e209ba6291b31e43ddc51b76be4",
+      "size_bytes": 961277,
+      "checksum_sha256": "e2578fdf1a0c445e06a40fb450f4ef9ef854283b6dbf9b59a316e355c5326eae",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0040_000.txt",
+        "KR1b0040_001.txt",
+        "KR1b0040_002.txt",
+        "KR1b0040_003.txt",
+        "KR1b0040_004.txt",
+        "KR1b0040_005.txt",
+        "KR1b0040_006.txt",
+        "KR1b0040_007.txt",
+        "KR1b0040_008.txt",
+        "KR1b0040_009.txt",
+        "KR1b0040_010.txt",
+        "KR1b0040_011.txt",
+        "KR1b0040_012.txt",
+        "KR1b0040_013.txt",
+        "KR1b0040_014.txt",
+        "KR1b0040_015.txt",
+        "KR1b0040_016.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-011157",
+  "slug": "tao-zongyi-nan-cun-shi-ji",
+  "title": {
+    "canonical": "Nan cun shi ji",
+    "lzh": "南邨詩集",
+    "zh": "南邨诗集"
+  },
+  "author": {
+    "canonical": "Tao Zongyi",
+    "lzh": "陶宗儀",
+    "zh": "陶宗仪"
+  },
+  "aliases": [
+    "Nan cun shiji",
+    "Nancunshiji"
+  ],
+  "author_dates": "active 1360-1368",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0049",
+      "upstream_version": "afccdb0",
+      "upstream_url": "https://github.com/kanripo/KR4e0049/tree/afccdb062ef00fec7c8b1e9d9b8e6e367744c4c4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0049/afccdb062ef00fec7c8b1e9d9b8e6e367744c4c4",
+      "size_bytes": 106984,
+      "checksum_sha256": "65508aa02abd95372ebd2566a46c73b0784e1a3df03dc38f74eb45e2ee92ab23",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0049_000.txt",
+        "KR4e0049_001.txt",
+        "KR4e0049_002.txt",
+        "KR4e0049_003.txt",
+        "KR4e0049_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

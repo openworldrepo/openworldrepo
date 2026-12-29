@@ -1,0 +1,77 @@
+{
+  "id": "owr-008527",
+  "slug": "kong-anguo-shang-shu-zhu-shu",
+  "title": {
+    "canonical": "Shang shu zhu shu",
+    "lzh": "尚書注疏",
+    "zh": "尚书注疏"
+  },
+  "author": {
+    "canonical": "Kong Anguo",
+    "lzh": "孔安國",
+    "zh": "孔安国"
+  },
+  "aliases": [
+    "Shangshu zhushu",
+    "Shangshuzhushu"
+  ],
+  "author_dates": "Han dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0004",
+      "upstream_version": "e570453",
+      "upstream_url": "https://github.com/kanripo/KR1b0004/tree/e570453a6930c0a88b08d9113be98d255b42cba6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0004/e570453a6930c0a88b08d9113be98d255b42cba6",
+      "size_bytes": 1411867,
+      "checksum_sha256": "d0d3640729197fc10a4a3427ee15ab3bb506b3dd8e39ad507d0279dc2f0c4842",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0004_000.txt",
+        "KR1b0004_001.txt",
+        "KR1b0004_002.txt",
+        "KR1b0004_003.txt",
+        "KR1b0004_004.txt",
+        "KR1b0004_005.txt",
+        "KR1b0004_006.txt",
+        "KR1b0004_007.txt",
+        "KR1b0004_008.txt",
+        "KR1b0004_009.txt",
+        "KR1b0004_010.txt",
+        "KR1b0004_011.txt",
+        "KR1b0004_012.txt",
+        "KR1b0004_013.txt",
+        "KR1b0004_014.txt",
+        "KR1b0004_015.txt",
+        "KR1b0004_016.txt",
+        "KR1b0004_017.txt",
+        "KR1b0004_018.txt",
+        "KR1b0004_019.txt",
+        "KR1b0004_020.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

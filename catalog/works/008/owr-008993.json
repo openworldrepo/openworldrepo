@@ -1,0 +1,57 @@
+{
+  "id": "owr-008993",
+  "slug": "tang-xuandu-jiu-jing-zi-yang",
+  "title": {
+    "canonical": "Jiu jing zi yang",
+    "lzh": "九經字樣",
+    "zh": "九经字样"
+  },
+  "author": {
+    "canonical": "Tang Xuandu",
+    "lzh": "唐玄度"
+  },
+  "aliases": [
+    "Jiujing ziyang",
+    "Jiujingziyang"
+  ],
+  "author_dates": "active 833-837",
+  "author_century": 9,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0025",
+      "upstream_version": "d10f4bf",
+      "upstream_url": "https://github.com/kanripo/KR1j0025/tree/d10f4bf96ca3245cab99e17b9eb29ea19e4e7de2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0025/d10f4bf96ca3245cab99e17b9eb29ea19e4e7de2",
+      "size_bytes": 24387,
+      "checksum_sha256": "03d104ec2c0d5e952ea627b83801c10d359a0c9980573f0f0a59be54b081abc4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0025_000.txt",
+        "KR1j0025_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

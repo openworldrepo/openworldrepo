@@ -1,0 +1,59 @@
+{
+  "id": "owr-008840",
+  "slug": "chen-houyao-chun-qiu-shi-zu-pu",
+  "title": {
+    "canonical": "Chun qiu shi zu pu",
+    "lzh": "春秋世族譜",
+    "zh": "春秋世族谱"
+  },
+  "author": {
+    "canonical": "Chen Houyao",
+    "lzh": "陳厚耀",
+    "zh": "陈厚耀"
+  },
+  "aliases": [
+    "Chunqiu shi zupu",
+    "Chunqiushizupu"
+  ],
+  "author_dates": "1648-1722",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0111",
+      "upstream_version": "3525549",
+      "upstream_url": "https://github.com/kanripo/KR1e0111/tree/35255499360afa3c415fd212e38162a86f7de489",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0111",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0111/35255499360afa3c415fd212e38162a86f7de489",
+      "size_bytes": 36092,
+      "checksum_sha256": "f3bdc13472f25652e2066bce044fbbb59f3c3dbab2f694a9373f1784c4371bd5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0111_000.txt",
+        "KR1e0111_001.txt",
+        "KR1e0111_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-011632",
+  "slug": "li-dongyang-huai-lu-tang-shi-hua",
+  "title": {
+    "canonical": "Huai lu tang shi hua",
+    "lzh": "懷麓堂詩話",
+    "zh": "怀麓堂诗话"
+  },
+  "author": {
+    "canonical": "Li Dongyang",
+    "lzh": "李東陽",
+    "zh": "李东阳"
+  },
+  "aliases": [
+    "Huailutang shihua",
+    "Huailutangshihua"
+  ],
+  "author_dates": "1447-1516",
+  "author_century": 15,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0051",
+      "upstream_version": "033ab98",
+      "upstream_url": "https://github.com/kanripo/KR4i0051/tree/033ab98caf5fe7a2c81d68471344b324a67ac8e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0051/033ab98caf5fe7a2c81d68471344b324a67ac8e4",
+      "size_bytes": 47398,
+      "checksum_sha256": "4262a8a7978c91cb6de35a633c343ecb17c46713ee228add9438b1b82ac3fe69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0051_000.txt",
+        "KR4i0051_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

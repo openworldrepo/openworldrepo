@@ -1,0 +1,59 @@
+{
+  "id": "owr-009903",
+  "slug": "song-qiqiu-yu-guan-zhao-shen-ju",
+  "title": {
+    "canonical": "Yu guan zhao shen ju",
+    "lzh": "玉管照神局"
+  },
+  "author": {
+    "canonical": "Song Qiqiu",
+    "lzh": "宋齊邱",
+    "zh": "宋齐邱"
+  },
+  "aliases": [
+    "Yuguanzhao shenju",
+    "Yuguanzhaoshenju"
+  ],
+  "author_dates": "died 959",
+  "author_century": 10,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0044",
+      "upstream_version": "0fa9edb",
+      "upstream_url": "https://github.com/kanripo/KR3g0044/tree/0fa9edb26dc77e9068a7dbf8af9ce6844ea96d74",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0044/0fa9edb26dc77e9068a7dbf8af9ce6844ea96d74",
+      "size_bytes": 87976,
+      "checksum_sha256": "39198c9298724767bfdfef190d5d5453e394f4c993e5f7e5eb34bb4c89a98b88",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0044_000.txt",
+        "KR3g0044_001.txt",
+        "KR3g0044_002.txt",
+        "KR3g0044_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

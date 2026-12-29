@@ -1,0 +1,63 @@
+{
+  "id": "owr-012937",
+  "slug": "yang-xiong-ji-zhu-tai-xuan-jing",
+  "title": {
+    "canonical": "Ji zhu tai xuan jing",
+    "lzh": "集註太玄經",
+    "zh": "集注太玄经"
+  },
+  "author": {
+    "canonical": "Yang Xiong",
+    "lzh": "揚雄",
+    "zh": "扬雄"
+  },
+  "aliases": [
+    "Jizhu taixuanjing",
+    "Jizhutaixuanjing"
+  ],
+  "author_dates": "53 BCE-18 CE",
+  "author_century": -1,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5f0017",
+      "upstream_version": "d6480ba",
+      "upstream_url": "https://github.com/kanripo/KR5f0017/tree/d6480bae1bef6537fada38a1a07836dfa761c87f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5f/KR5f0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5f0017/d6480bae1bef6537fada38a1a07836dfa761c87f",
+      "size_bytes": 247910,
+      "checksum_sha256": "5b630a48a9da6520975cee2606ecbcfedacec1dfe0f28cc70890a64ffd62c8d6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5f0017_000.txt",
+        "KR5f0017_001.txt",
+        "KR5f0017_002.txt",
+        "KR5f0017_003.txt",
+        "KR5f0017_004.txt",
+        "KR5f0017_005.txt",
+        "KR5f0017_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

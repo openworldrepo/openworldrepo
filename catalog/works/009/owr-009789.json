@@ -1,0 +1,64 @@
+{
+  "id": "owr-009789",
+  "slug": "wang-ji-wai-ke-li-li",
+  "title": {
+    "canonical": "Wai ke li li",
+    "lzh": "外科理例"
+  },
+  "author": {
+    "canonical": "Wang Ji (汪機)",
+    "lzh": "汪機",
+    "zh": "汪机"
+  },
+  "aliases": [
+    "Waike lili",
+    "Waikelili"
+  ],
+  "author_dates": "active 1495-1534",
+  "author_century": 16,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0073",
+      "upstream_version": "b056eee",
+      "upstream_url": "https://github.com/kanripo/KR3e0073/tree/b056eee005d420152ff3d09a8f03f4b82129c84e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0073/b056eee005d420152ff3d09a8f03f4b82129c84e",
+      "size_bytes": 409208,
+      "checksum_sha256": "0c369ddbc42e883a9e9d4543bfc835e2cea54ea1d357b85de9968338acbef863",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0073_000.txt",
+        "KR3e0073_001.txt",
+        "KR3e0073_002.txt",
+        "KR3e0073_003.txt",
+        "KR3e0073_004.txt",
+        "KR3e0073_005.txt",
+        "KR3e0073_006.txt",
+        "KR3e0073_007.txt",
+        "KR3e0073_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

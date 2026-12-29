@@ -1,0 +1,67 @@
+{
+  "id": "owr-010459",
+  "slug": "qian-qi-qian-zhong-wen-ji",
+  "title": {
+    "canonical": "Qian zhong wen ji",
+    "lzh": "錢仲文集",
+    "zh": "钱仲文集"
+  },
+  "author": {
+    "canonical": "Qian Qi",
+    "lzh": "錢起",
+    "zh": "钱起"
+  },
+  "aliases": [
+    "Qianzhong wenji",
+    "Qianzhongwenji",
+    "錢考功集"
+  ],
+  "author_dates": "active 755-766",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0037",
+      "upstream_version": "82c313b",
+      "upstream_url": "https://github.com/kanripo/KR4c0037/tree/82c313bb62c8567064db934da087a55b10695d72",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0037/82c313bb62c8567064db934da087a55b10695d72",
+      "size_bytes": 102888,
+      "checksum_sha256": "55b580307b0ae96845f27c03e0306ac4ad4a54cfa250eaaaf301e05466963706",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0037_001.txt",
+        "KR4c0037_002.txt",
+        "KR4c0037_003.txt",
+        "KR4c0037_004.txt",
+        "KR4c0037_005.txt",
+        "KR4c0037_006.txt",
+        "KR4c0037_007.txt",
+        "KR4c0037_008.txt",
+        "KR4c0037_009.txt",
+        "KR4c0037_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

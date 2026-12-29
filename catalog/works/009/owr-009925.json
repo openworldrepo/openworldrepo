@@ -1,0 +1,60 @@
+{
+  "id": "owr-009925",
+  "slug": "liu-daochun-song-chao-ming-hua-ping",
+  "title": {
+    "canonical": "Song chao ming hua ping",
+    "lzh": "宋朝名畫評",
+    "zh": "宋朝名画评"
+  },
+  "author": {
+    "canonical": "Liu Daochun",
+    "lzh": "劉道醇",
+    "zh": "刘道醇"
+  },
+  "aliases": [
+    "Songchao minghua ping",
+    "Songchaominghuaping"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0015",
+      "upstream_version": "ffe2081",
+      "upstream_url": "https://github.com/kanripo/KR3h0015/tree/ffe20817b31920e07fb89d6f93fa9efc7d5ee483",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0015/ffe20817b31920e07fb89d6f93fa9efc7d5ee483",
+      "size_bytes": 56872,
+      "checksum_sha256": "4b42c6b3ad26123e355206df249e6a2489c7abfd77799608de277576dded7ebe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0015_000.txt",
+        "KR3h0015_001.txt",
+        "KR3h0015_002.txt",
+        "KR3h0015_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-013217",
+  "slug": "hong-yingming-xiao-yao-xu-jing",
+  "title": {
+    "canonical": "Xiao yao xu jing",
+    "lzh": "消搖墟經",
+    "zh": "消摇墟经"
+  },
+  "author": {
+    "canonical": "Hong Yingming",
+    "lzh": "洪應明",
+    "zh": "洪应明"
+  },
+  "aliases": [
+    "Xiaoyaoxu jing",
+    "Xiaoyaoxujing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0034",
+      "upstream_version": "18e7323",
+      "upstream_url": "https://github.com/kanripo/KR5h0034/tree/18e732362e94c72cde97d5ce80e16efca5ba9eb1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0034/18e732362e94c72cde97d5ce80e16efca5ba9eb1",
+      "size_bytes": 74767,
+      "checksum_sha256": "aab9a550887cfd8c6b1ad7864f1ecb502b7cdc43c288a8daa465020d73b3a41e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0034_000.txt",
+        "KR5h0034_001.txt",
+        "KR5h0034_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-011648",
+  "slug": "liu-yong-yue-zhang-ji",
+  "title": {
+    "canonical": "Yue zhang ji",
+    "lzh": "樂章集",
+    "zh": "乐章集"
+  },
+  "author": {
+    "canonical": "Liu Yong",
+    "lzh": "柳永"
+  },
+  "aliases": [
+    "Yuezhang ji",
+    "Yuezhangji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0003",
+      "upstream_version": "1d6cc0e",
+      "upstream_url": "https://github.com/kanripo/KR4j0003/tree/1d6cc0e43c7b31988971a8fdd4cc63c22f1b0afe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0003/1d6cc0e43c7b31988971a8fdd4cc63c22f1b0afe",
+      "size_bytes": 62484,
+      "checksum_sha256": "413ccc3663e3752e2eae964b78b610fa83e92cd013ef7f7f077d8f7eae5baec7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0003_000.txt",
+        "KR4j0003_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

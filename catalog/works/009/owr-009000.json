@@ -1,0 +1,62 @@
+{
+  "id": "owr-009000",
+  "slug": "lou-ji-ban-ma-zi-lei",
+  "title": {
+    "canonical": "Ban ma zi lei",
+    "lzh": "班馬字類",
+    "zh": "班马字类"
+  },
+  "author": {
+    "canonical": "Lou Ji",
+    "lzh": "婁機",
+    "zh": "娄机"
+  },
+  "aliases": [
+    "Banmazilei",
+    "班馬字類附補遺"
+  ],
+  "author_dates": "1133-1211",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0032",
+      "upstream_version": "9a05e11",
+      "upstream_url": "https://github.com/kanripo/KR1j0032/tree/9a05e114ff0f14a93941cffe8e114e74e161f0eb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0032/9a05e114ff0f14a93941cffe8e114e74e161f0eb",
+      "size_bytes": 223586,
+      "checksum_sha256": "f213407476aefb5d32f300978d7ded2b418c82d3012fefeb4e626b092714f0c9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0032_000.txt",
+        "KR1j0032_001.txt",
+        "KR1j0032_002.txt",
+        "KR1j0032_003.txt",
+        "KR1j0032_004.txt",
+        "KR1j0032_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

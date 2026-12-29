@@ -1,0 +1,59 @@
+{
+  "id": "owr-009817",
+  "slug": "wang-yinglin-liu-jing-tian-wen-bian",
+  "title": {
+    "canonical": "Liu jing tian wen bian",
+    "lzh": "六經天文編",
+    "zh": "六经天文编"
+  },
+  "author": {
+    "canonical": "Wang Yinglin",
+    "lzh": "王應麟",
+    "zh": "王应麟"
+  },
+  "aliases": [
+    "Liujing tianwen bian",
+    "Liujingtianwenbian"
+  ],
+  "author_dates": "1223-1296",
+  "author_century": 13,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0003",
+      "upstream_version": "0de3018",
+      "upstream_url": "https://github.com/kanripo/KR3f0003/tree/0de30183a15aa8d61883077ba74a5d257d623fff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0003/0de30183a15aa8d61883077ba74a5d257d623fff",
+      "size_bytes": 183299,
+      "checksum_sha256": "dcb73773ee62dd34dc49db6e0d96585cc9b31cbdc746ab75693cca385c77fc3f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0003_000.txt",
+        "KR3f0003_001.txt",
+        "KR3f0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-012451",
+  "slug": "shi-yong-dao-de-zhen-jing-quan-jie",
+  "title": {
+    "canonical": "Dao de zhen jing quan jie",
+    "lzh": "道德真經全解",
+    "zh": "道德真经全解"
+  },
+  "author": {
+    "canonical": "Shi Yong",
+    "lzh": "時雍",
+    "zh": "时雍"
+  },
+  "aliases": [
+    "Daode zhenjing quanjie",
+    "Daodezhenjingquanjie"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0081",
+      "upstream_version": "e7760f0",
+      "upstream_url": "https://github.com/kanripo/KR5c0081/tree/e7760f0428284fed423c9a2e94aee83f2cbc1689",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0081",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0081/e7760f0428284fed423c9a2e94aee83f2cbc1689",
+      "size_bytes": 92507,
+      "checksum_sha256": "5aa199dc1fdd248cecfeff74e0fcf67e314c27d57699badd7fe59b54836769e7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0081_000.txt",
+        "KR5c0081_001.txt",
+        "KR5c0081_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

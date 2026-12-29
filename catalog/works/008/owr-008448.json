@@ -1,0 +1,63 @@
+{
+  "id": "owr-008448",
+  "slug": "han-bangqi-qi-meng-yi-jian",
+  "title": {
+    "canonical": "Qi meng yi jian",
+    "lzh": "啟蒙意見",
+    "zh": "启蒙意见"
+  },
+  "author": {
+    "canonical": "Han Bangqi",
+    "lzh": "韓邦奇",
+    "zh": "韩邦奇"
+  },
+  "aliases": [
+    "Qimeng yijian",
+    "Qimengyijian"
+  ],
+  "author_dates": "1479-1555",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0094",
+      "upstream_version": "24ed033",
+      "upstream_url": "https://github.com/kanripo/KR1a0094/tree/24ed03396c40f62f0bf50d1e8cd60632817d6683",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0094",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0094/24ed03396c40f62f0bf50d1e8cd60632817d6683",
+      "size_bytes": 118330,
+      "checksum_sha256": "9fc2d3436445c7aee14e98b73a3b406ae91d14c892c235fa00573a12aa8ff727",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0094_000.txt",
+        "KR1a0094_001.txt",
+        "KR1a0094_002.txt",
+        "KR1a0094_003.txt",
+        "KR1a0094_004.txt",
+        "KR1a0094_005.txt",
+        "KR1a0094_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

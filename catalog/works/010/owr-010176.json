@@ -1,0 +1,58 @@
+{
+  "id": "owr-010176",
+  "slug": "hu-guang-hu-wen-mu-za-zhu",
+  "title": {
+    "canonical": "Hu wen mu za zhu",
+    "lzh": "胡文穆雜著",
+    "zh": "胡文穆杂著"
+  },
+  "author": {
+    "canonical": "Hu Guang",
+    "lzh": "胡廣",
+    "zh": "胡广"
+  },
+  "aliases": [
+    "Huwenmu zazhu",
+    "Huwenmuzazhu"
+  ],
+  "author_dates": "1370-1418",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0150",
+      "upstream_version": "adf92e8",
+      "upstream_url": "https://github.com/kanripo/KR3j0150/tree/adf92e8d30e80f2ccde73d3900c8c85567992888",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0150",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0150/adf92e8d30e80f2ccde73d3900c8c85567992888",
+      "size_bytes": 49509,
+      "checksum_sha256": "ef83aa687602c57e25821b8b6539bcbee99b216d609f85b907496181fda43405",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0150_000.txt",
+        "KR3j0150_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

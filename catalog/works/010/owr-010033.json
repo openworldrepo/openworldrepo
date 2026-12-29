@@ -1,0 +1,57 @@
+{
+  "id": "owr-010033",
+  "slug": "fu-gong-xie-pu",
+  "title": {
+    "canonical": "Xie pu",
+    "lzh": "蟹譜",
+    "zh": "蟹谱"
+  },
+  "author": {
+    "canonical": "Fu Gong",
+    "lzh": "傅肱"
+  },
+  "aliases": [
+    "Xiepu"
+  ],
+  "author_dates": "active 1059",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0046",
+      "upstream_version": "9d9ae4d",
+      "upstream_url": "https://github.com/kanripo/KR3i0046/tree/9d9ae4d5de5773cdb357a0ebfbfcd9f14d0c7e48",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0046",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0046/9d9ae4d5de5773cdb357a0ebfbfcd9f14d0c7e48",
+      "size_bytes": 20848,
+      "checksum_sha256": "fd5a68f9feda70430bf3902b2f9b9c4cfd01ae48b8b564983a9992bc1c309e74",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0046_000.txt",
+        "KR3i0046_001.txt",
+        "KR3i0046_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-009566",
+  "slug": "hang-shijun-shi-jing-kao-yi",
+  "title": {
+    "canonical": "Shi jing kao yi",
+    "lzh": "石經考異",
+    "zh": "石经考异"
+  },
+  "author": {
+    "canonical": "Hang Shijun",
+    "lzh": "杭世駿",
+    "zh": "杭世骏"
+  },
+  "aliases": [
+    "Shijing kaoyi",
+    "Shijingkaoyi"
+  ],
+  "author_dates": "1696-1773",
+  "author_century": 18,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0047",
+      "upstream_version": "a28f8ff",
+      "upstream_url": "https://github.com/kanripo/KR2n0047/tree/a28f8ff80edb9f55d23065c038f697b1c38ff331",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0047/a28f8ff80edb9f55d23065c038f697b1c38ff331",
+      "size_bytes": 54127,
+      "checksum_sha256": "94d98c02b038a30f43968817a293db6656d216506e11cd5c5f916a79b4899351",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0047_000.txt",
+        "KR2n0047_001.txt",
+        "KR2n0047_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

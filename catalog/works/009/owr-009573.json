@@ -1,0 +1,61 @@
+{
+  "id": "owr-009573",
+  "slug": "cao-yanyue-jing-wo-guan-jian",
+  "title": {
+    "canonical": "Jing wo guan jian",
+    "lzh": "經幄管見",
+    "zh": "经幄管见"
+  },
+  "author": {
+    "canonical": "Cao Yanyue",
+    "lzh": "曹彥約",
+    "zh": "曹彦约"
+  },
+  "aliases": [
+    "Jingwo guanjian",
+    "Jingwoguanjian"
+  ],
+  "author_dates": "1157-1208",
+  "author_century": 12,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0008",
+      "upstream_version": "c3bb84b",
+      "upstream_url": "https://github.com/kanripo/KR2o0008/tree/c3bb84be64e0f726a7a301624f5274b42431019a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0008/c3bb84be64e0f726a7a301624f5274b42431019a",
+      "size_bytes": 93323,
+      "checksum_sha256": "a94ba45202ab75b25679542ced06c9477af58f62a8572a8970a07175069b5cdc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0008_000.txt",
+        "KR2o0008_001.txt",
+        "KR2o0008_002.txt",
+        "KR2o0008_003.txt",
+        "KR2o0008_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

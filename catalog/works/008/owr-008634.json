@@ -1,0 +1,60 @@
+{
+  "id": "owr-008634",
+  "slug": "mao-qiling-xu-shi-zhuan-niao-ming-juan",
+  "title": {
+    "canonical": "Xu shi zhuan niao ming juan",
+    "lzh": "續詩傳鳥名卷",
+    "zh": "续诗传鸟名卷"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Xushi zhuanniao mingjuan",
+    "Xushizhuanniaomingjuan"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0054",
+      "upstream_version": "def738e",
+      "upstream_url": "https://github.com/kanripo/KR1c0054/tree/def738ecd4dca47d7d11e1dd8eb756a699378c45",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0054/def738ecd4dca47d7d11e1dd8eb756a699378c45",
+      "size_bytes": 59641,
+      "checksum_sha256": "249f7201d24117811488d320562f5e6b49d64bb0707c02b2dd2491700f49920c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0054_000.txt",
+        "KR1c0054_001.txt",
+        "KR1c0054_002.txt",
+        "KR1c0054_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

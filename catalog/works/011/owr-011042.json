@@ -1,0 +1,57 @@
+{
+  "id": "owr-011042",
+  "slug": "zhou-boqi-jin-guang-ji",
+  "title": {
+    "canonical": "Jin guang ji",
+    "lzh": "近光集"
+  },
+  "author": {
+    "canonical": "Zhou Boqi",
+    "lzh": "周伯琦"
+  },
+  "aliases": [
+    "Jinguangji"
+  ],
+  "author_dates": "1298-1369",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0527",
+      "upstream_version": "176f460",
+      "upstream_url": "https://github.com/kanripo/KR4d0527/tree/176f4603f160c3d9870259a0a5ed43fe65608672",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0527",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0527/176f4603f160c3d9870259a0a5ed43fe65608672",
+      "size_bytes": 86723,
+      "checksum_sha256": "dc20b0abefd9d0f9542dc6ed9d573b174b7c8062259b2bd9c10e8aa6e5d51736",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0527_000.txt",
+        "KR4d0527_001.txt",
+        "KR4d0527_002.txt",
+        "KR4d0527_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

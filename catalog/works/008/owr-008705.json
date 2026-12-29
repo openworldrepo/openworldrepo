@@ -1,0 +1,60 @@
+{
+  "id": "owr-008705",
+  "slug": "huang-daozhou-fang-ji-ji-zhuan",
+  "title": {
+    "canonical": "Fang ji ji zhuan",
+    "lzh": "坊記集傳",
+    "zh": "坊记集传"
+  },
+  "author": {
+    "canonical": "Huang Daozhou",
+    "lzh": "黃道周",
+    "zh": "黄道周"
+  },
+  "aliases": [
+    "Fang jijizhuan",
+    "Fangjijizhuan"
+  ],
+  "author_dates": "1585-1646",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0064",
+      "upstream_version": "96e3a4e",
+      "upstream_url": "https://github.com/kanripo/KR1d0064/tree/96e3a4e8931c26acc2df6219ffc403e8e3a59c1c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0064",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0064/96e3a4e8931c26acc2df6219ffc403e8e3a59c1c",
+      "size_bytes": 270641,
+      "checksum_sha256": "52cdde33198f75f676b5f345c877392328c2368296c0861bbf80ba08e8ae1fb5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0064_000.txt",
+        "KR1d0064_001.txt",
+        "KR1d0064_002.txt",
+        "KR1d0064_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

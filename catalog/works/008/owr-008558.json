@@ -1,0 +1,70 @@
+{
+  "id": "owr-008558",
+  "slug": "zhu-zuyi-shang-shu-ju-jie",
+  "title": {
+    "canonical": "Shang shu ju jie",
+    "lzh": "尚書句解",
+    "zh": "尚书句解"
+  },
+  "author": {
+    "canonical": "Zhu Zuyi",
+    "lzh": "朱祖義",
+    "zh": "朱祖义"
+  },
+  "aliases": [
+    "Shangshu jujie",
+    "Shangshujujie"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0035",
+      "upstream_version": "d878b72",
+      "upstream_url": "https://github.com/kanripo/KR1b0035/tree/d878b72d8530e8492410ab8c80d034f73617530d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0035/d878b72d8530e8492410ab8c80d034f73617530d",
+      "size_bytes": 370028,
+      "checksum_sha256": "6a090ed626fc6b2b310ef5b52258371e3ab53e3fb684bdfe4279064235490673",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0035_000.txt",
+        "KR1b0035_001.txt",
+        "KR1b0035_002.txt",
+        "KR1b0035_003.txt",
+        "KR1b0035_004.txt",
+        "KR1b0035_005.txt",
+        "KR1b0035_006.txt",
+        "KR1b0035_007.txt",
+        "KR1b0035_008.txt",
+        "KR1b0035_009.txt",
+        "KR1b0035_010.txt",
+        "KR1b0035_011.txt",
+        "KR1b0035_012.txt",
+        "KR1b0035_013.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

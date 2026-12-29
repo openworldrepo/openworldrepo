@@ -1,0 +1,60 @@
+{
+  "id": "owr-010373",
+  "slug": "guo-xian-dong-ming-ji",
+  "title": {
+    "canonical": "Dong ming ji",
+    "lzh": "洞冥記",
+    "zh": "洞冥记"
+  },
+  "author": {
+    "canonical": "Guo Xian",
+    "lzh": "郭憲",
+    "zh": "郭宪"
+  },
+  "aliases": [
+    "Dongmingji"
+  ],
+  "author_dates": "1014-1080",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0097",
+      "upstream_version": "ec0a78f",
+      "upstream_url": "https://github.com/kanripo/KR3l0097/tree/ec0a78f55a1557cbf7741c07d958d7f779d8e504",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0097",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0097/ec0a78f55a1557cbf7741c07d958d7f779d8e504",
+      "size_bytes": 21096,
+      "checksum_sha256": "fd0a0cbe8b65602daac6942c6462779e4a427455fc9c6d7be3d11bbe399aa698",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0097_000.txt",
+        "KR3l0097_001.txt",
+        "KR3l0097_002.txt",
+        "KR3l0097_003.txt",
+        "KR3l0097_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-011306",
+  "slug": "ren-huan-shan-hai-man-tan",
+  "title": {
+    "canonical": "Shan hai man tan",
+    "lzh": "山海漫談",
+    "zh": "山海漫谈"
+  },
+  "author": {
+    "canonical": "Ren Huan",
+    "lzh": "任環",
+    "zh": "任环"
+  },
+  "aliases": [
+    "Shanhai mantan",
+    "Shanhaimantan"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0199",
+      "upstream_version": "28fd05d",
+      "upstream_url": "https://github.com/kanripo/KR4e0199/tree/28fd05d87a95171b369882c9e8353e67fa992980",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0199",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0199/28fd05d87a95171b369882c9e8353e67fa992980",
+      "size_bytes": 58417,
+      "checksum_sha256": "2c1ee00d6d5248edfda97932cfbc10fc93db59e8978fbaf5e23ec4c7ef625fbe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0199_000.txt",
+        "KR4e0199_001.txt",
+        "KR4e0199_002.txt",
+        "KR4e0199_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

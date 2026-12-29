@@ -1,0 +1,62 @@
+{
+  "id": "owr-009420",
+  "slug": "sun-tingquan-yan-shan-za-ji",
+  "title": {
+    "canonical": "Yan shan za ji",
+    "lzh": "顏山雜記",
+    "zh": "颜山杂记"
+  },
+  "author": {
+    "canonical": "Sun Tingquan",
+    "lzh": "孫廷銓",
+    "zh": "孙廷铨"
+  },
+  "aliases": [
+    "Yanshan zaji",
+    "Yanshanzaji"
+  ],
+  "author_dates": "1613-1674",
+  "author_century": 17,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0128",
+      "upstream_version": "70b5530",
+      "upstream_url": "https://github.com/kanripo/KR2k0128/tree/70b5530b4807d2737931cc17692e92e371dedba4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0128",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0128/70b5530b4807d2737931cc17692e92e371dedba4",
+      "size_bytes": 133254,
+      "checksum_sha256": "da13e53c6cf0124922ad4f413f93b2dc38313472fecedbb1fb5692d4f65c4d04",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0128_000.txt",
+        "KR2k0128_001.txt",
+        "KR2k0128_002.txt",
+        "KR2k0128_003.txt",
+        "KR2k0128_004.txt",
+        "KR2k0128_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

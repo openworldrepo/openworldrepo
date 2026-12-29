@@ -1,0 +1,58 @@
+{
+  "id": "owr-009264",
+  "slug": "liu-yu-xi-shi-ji",
+  "title": {
+    "canonical": "Xi shi ji",
+    "lzh": "西使記",
+    "zh": "西使记"
+  },
+  "author": {
+    "canonical": "Liu Yu",
+    "lzh": "劉郁",
+    "zh": "刘郁"
+  },
+  "aliases": [
+    "Xishi ji",
+    "Xishiji"
+  ],
+  "author_dates": "active 1259-1263",
+  "author_century": 13,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0057",
+      "upstream_version": "7775934",
+      "upstream_url": "https://github.com/kanripo/KR2g0057/tree/7775934c092f1f69a269f754a241412ae8bbcdbb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0057",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0057/7775934c092f1f69a269f754a241412ae8bbcdbb",
+      "size_bytes": 9840,
+      "checksum_sha256": "c378c68a51002727f2eee0da03e672670a4ba82d73e17ee1940fea9301cac5cd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0057_000.txt",
+        "KR2g0057_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010298",
+  "slug": "wang-renyu-kai-yuan-tian-bao-yi-shi",
+  "title": {
+    "canonical": "Kai yuan tian bao yi shi",
+    "lzh": "開元天寶遺事",
+    "zh": "开元天宝遗事"
+  },
+  "author": {
+    "canonical": "Wang Renyu",
+    "lzh": "王仁裕"
+  },
+  "aliases": [
+    "Kaiyuan tianbao yishi",
+    "Kaiyuantianbaoyishi"
+  ],
+  "author_dates": "880-942",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0020",
+      "upstream_version": "5e35bcd",
+      "upstream_url": "https://github.com/kanripo/KR3l0020/tree/5e35bcd6f682fa4ec36812e7006c3132363df12c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0020/5e35bcd6f682fa4ec36812e7006c3132363df12c",
+      "size_bytes": 34863,
+      "checksum_sha256": "92c1469eed66a6295e163552c6288ca38c30ca6e0a1205e48ec85a68d6ea2c3b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0020_000.txt",
+        "KR3l0020_001.txt",
+        "KR3l0020_002.txt",
+        "KR3l0020_003.txt",
+        "KR3l0020_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

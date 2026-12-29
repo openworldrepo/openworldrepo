@@ -1,0 +1,62 @@
+{
+  "id": "owr-010353",
+  "slug": "ye-shaoweng-si-chao-wen-jian-lu",
+  "title": {
+    "canonical": "Si chao wen jian lu",
+    "lzh": "四朝聞見錄",
+    "zh": "四朝闻见录"
+  },
+  "author": {
+    "canonical": "Ye Shaoweng",
+    "lzh": "葉紹翁",
+    "zh": "叶绍翁"
+  },
+  "aliases": [
+    "Sichao wenjian lu",
+    "Sichaowenjianlu"
+  ],
+  "author_dates": "active 1184",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0075",
+      "upstream_version": "3df22c9",
+      "upstream_url": "https://github.com/kanripo/KR3l0075/tree/3df22c96ea1edff2aa71eaa0d6c48598ab4aac08",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0075",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0075/3df22c96ea1edff2aa71eaa0d6c48598ab4aac08",
+      "size_bytes": 258373,
+      "checksum_sha256": "f03f55f3cd021c4d9c088f62118f7b1730f743d8f0df56f7e028dd24b2775a40",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0075_000.txt",
+        "KR3l0075_001.txt",
+        "KR3l0075_002.txt",
+        "KR3l0075_003.txt",
+        "KR3l0075_004.txt",
+        "KR3l0075_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

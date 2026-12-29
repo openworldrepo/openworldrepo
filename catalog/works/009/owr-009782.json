@@ -1,0 +1,58 @@
+{
+  "id": "owr-009782",
+  "slug": "wang-lu-yi-jing-su-hui-ji",
+  "title": {
+    "canonical": "Yi jing su hui ji",
+    "lzh": "醫經溯洄集",
+    "zh": "医经溯洄集"
+  },
+  "author": {
+    "canonical": "Wang Lü",
+    "lzh": "王履"
+  },
+  "aliases": [
+    "Yijingsu huiji",
+    "Yijingsuhuiji"
+  ],
+  "author_dates": "born 1332",
+  "author_century": 14,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0066",
+      "upstream_version": "1f80978",
+      "upstream_url": "https://github.com/kanripo/KR3e0066/tree/1f8097806368b8b28982318e7f32d9215f260090",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0066",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0066/1f8097806368b8b28982318e7f32d9215f260090",
+      "size_bytes": 95061,
+      "checksum_sha256": "5de10b705663ff82fc31c49c3eafa531b8f7053333339a3bf634adae1174f9bf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0066_000.txt",
+        "KR3e0066_001.txt",
+        "KR3e0066_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

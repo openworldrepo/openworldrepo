@@ -1,0 +1,61 @@
+{
+  "id": "owr-009084",
+  "slug": "chen-jingyun-gang-mu-ding-wu",
+  "title": {
+    "canonical": "Gang mu ding wu",
+    "lzh": "綱目訂誤",
+    "zh": "纲目订误"
+  },
+  "author": {
+    "canonical": "Chen Jingyun",
+    "lzh": "陳景雲",
+    "zh": "陈景云"
+  },
+  "aliases": [
+    "Gangmu dingwu",
+    "Gangmudingwu"
+  ],
+  "author_dates": "1670-1747",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0022",
+      "upstream_version": "1c01068",
+      "upstream_url": "https://github.com/kanripo/KR2b0022/tree/1c0106875bf5d3f6fc149037d285cf86645e6aec",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2b/KR2b0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0022/1c0106875bf5d3f6fc149037d285cf86645e6aec",
+      "size_bytes": 56244,
+      "checksum_sha256": "f97ad2cf0fb264a4524d14e1f2f75c9a3bed8cc609b624919c3be0f2d6cdf51a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0022_000.txt",
+        "KR2b0022_001.txt",
+        "KR2b0022_002.txt",
+        "KR2b0022_003.txt",
+        "KR2b0022_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "owr-010333",
+  "slug": "wang-dang-tang-yu-lin",
+  "title": {
+    "canonical": "Tang yu lin",
+    "lzh": "唐語林",
+    "zh": "唐语林"
+  },
+  "author": {
+    "canonical": "Wang Dang (王讜)",
+    "lzh": "王讜",
+    "zh": "王谠"
+  },
+  "aliases": [
+    "Tangyulin"
+  ],
+  "author_dates": "active 1101-1110",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0055",
+      "upstream_version": "d40be9c",
+      "upstream_url": "https://github.com/kanripo/KR3l0055/tree/d40be9cf7dfa8745aef43c87bfb0227678d00201",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0055/d40be9cf7dfa8745aef43c87bfb0227678d00201",
+      "size_bytes": 415076,
+      "checksum_sha256": "fcbf2bd1d9f3d59270a62f4dc9ee1fef29ed0ff9d4ad4ab410233d21e3204b45",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0055_000.txt",
+        "KR3l0055_001.txt",
+        "KR3l0055_002.txt",
+        "KR3l0055_003.txt",
+        "KR3l0055_004.txt",
+        "KR3l0055_005.txt",
+        "KR3l0055_006.txt",
+        "KR3l0055_007.txt",
+        "KR3l0055_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

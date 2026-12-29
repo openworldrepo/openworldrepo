@@ -1,0 +1,59 @@
+{
+  "id": "owr-009282",
+  "slug": "zhou-yuchong-san-chu-xin-lu",
+  "title": {
+    "canonical": "San chu xin lu",
+    "lzh": "三楚新錄",
+    "zh": "三楚新录"
+  },
+  "author": {
+    "canonical": "Zhou Yuchong",
+    "lzh": "周羽翀"
+  },
+  "aliases": [
+    "Sanchu xinlu",
+    "Sanchuxinlu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2i0013",
+      "upstream_version": "b55e5dc",
+      "upstream_url": "https://github.com/kanripo/KR2i0013/tree/b55e5dca35c35e7ba31aca38db55ab20467e46e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2i/KR2i0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2i0013/b55e5dca35c35e7ba31aca38db55ab20467e46e0",
+      "size_bytes": 22792,
+      "checksum_sha256": "f51aa643f825bf6f194c62bf890119d8de7397cecea193df8a8ce124d727c570",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2i0013_000.txt",
+        "KR2i0013_001.txt",
+        "KR2i0013_002.txt",
+        "KR2i0013_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010538",
+  "slug": "kou-zhun-zhong-min-ji",
+  "title": {
+    "canonical": "Zhong min ji",
+    "lzh": "忠愍集"
+  },
+  "author": {
+    "canonical": "Kou Zhun",
+    "lzh": "寇準",
+    "zh": "寇准"
+  },
+  "aliases": [
+    "Zhongminji",
+    "忠愍公詩集"
+  ],
+  "author_dates": "961-1023",
+  "author_century": 10,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0006",
+      "upstream_version": "47134f7",
+      "upstream_url": "https://github.com/kanripo/KR4d0006/tree/47134f77c548d9a14744b068a119b489e3755eaf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0006/47134f77c548d9a14744b068a119b489e3755eaf",
+      "size_bytes": 68092,
+      "checksum_sha256": "e462d2ddc02d42640667f15d8fef60db97923f6ffcd410e0cc03855b60803a45",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0006_000.txt",
+        "KR4d0006_001.txt",
+        "KR4d0006_002.txt",
+        "KR4d0006_003.txt",
+        "KR4d0006_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

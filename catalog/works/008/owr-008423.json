@@ -1,0 +1,71 @@
+{
+  "id": "owr-008423",
+  "slug": "hu-yigui-yi-fu-lu-zuan-zhu",
+  "title": {
+    "canonical": "Yi fu lu zuan zhu",
+    "lzh": "易附錄纂註",
+    "zh": "易附录纂注"
+  },
+  "author": {
+    "canonical": "Hu Yigui",
+    "lzh": "胡一桂"
+  },
+  "aliases": [
+    "Yi fulu zuanzhu",
+    "Yifuluzuanzhu"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0069",
+      "upstream_version": "c4bf7f0",
+      "upstream_url": "https://github.com/kanripo/KR1a0069/tree/c4bf7f02fb11fa39e56a7863ee83501b2d5235ba",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0069",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0069/c4bf7f02fb11fa39e56a7863ee83501b2d5235ba",
+      "size_bytes": 660873,
+      "checksum_sha256": "f415019d984184b48baa80a213ccbc0ef64c1d3a96d5e8a0ab2bde55b1ef5205",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0069_000.txt",
+        "KR1a0069_001.txt",
+        "KR1a0069_002.txt",
+        "KR1a0069_003.txt",
+        "KR1a0069_004.txt",
+        "KR1a0069_005.txt",
+        "KR1a0069_006.txt",
+        "KR1a0069_007.txt",
+        "KR1a0069_008.txt",
+        "KR1a0069_009.txt",
+        "KR1a0069_010.txt",
+        "KR1a0069_011.txt",
+        "KR1a0069_012.txt",
+        "KR1a0069_013.txt",
+        "KR1a0069_014.txt",
+        "KR1a0069_015.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-011070",
+  "slug": "ding-henian-he-nian-shi-ji",
+  "title": {
+    "canonical": "He nian shi ji",
+    "lzh": "鶴年詩集",
+    "zh": "鹤年诗集"
+  },
+  "author": {
+    "canonical": "Ding Henian",
+    "lzh": "丁鶴年",
+    "zh": "丁鹤年"
+  },
+  "aliases": [
+    "Henian shiji",
+    "Henianshiji"
+  ],
+  "author_dates": "1335-1424",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0557",
+      "upstream_version": "a41a192",
+      "upstream_url": "https://github.com/kanripo/KR4d0557/tree/a41a192e618a3eb8347d678297f7c9c03136453d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0557",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0557/a41a192e618a3eb8347d678297f7c9c03136453d",
+      "size_bytes": 96262,
+      "checksum_sha256": "0f35c1bf8ddc31d3a32042d9a19607fb6213d828c70a57eee3ced6009c7652b9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0557_000.txt",
+        "KR4d0557_001.txt",
+        "KR4d0557_002.txt",
+        "KR4d0557_003.txt",
+        "KR4d0557_004.txt",
+        "KR4d0557_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "owr-012030",
+  "slug": "anonymous-han-wu-di-nei-zhuan",
+  "title": {
+    "canonical": "Han wu di nei zhuan",
+    "lzh": "漢武帝內傳",
+    "zh": "汉武帝内传"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Hanwudi neizhuan",
+    "Hanwudineizhuan"
+  ],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0304",
+      "upstream_version": "7a2258e",
+      "upstream_url": "https://github.com/kanripo/KR5a0304/blob/7a2258e8ccad49c61e187631c52bad66e5e87fb4/KR5a0304_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0304/KR5a0304_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0304/7a2258e8ccad49c61e187631c52bad66e5e87fb4/KR5a0304_000.txt",
+      "size_bytes": 34557,
+      "checksum_sha256": "8a29332a3072aef3995a677ad51e63ef3b0d9f5f8c3d809a3a6c63c41111631b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

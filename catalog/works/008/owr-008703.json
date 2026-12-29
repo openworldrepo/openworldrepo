@@ -1,0 +1,61 @@
+{
+  "id": "owr-008703",
+  "slug": "huang-daozhou-yue-ling-ming-yi",
+  "title": {
+    "canonical": "Yue ling ming yi",
+    "lzh": "月令明義",
+    "zh": "月令明义"
+  },
+  "author": {
+    "canonical": "Huang Daozhou",
+    "lzh": "黃道周",
+    "zh": "黄道周"
+  },
+  "aliases": [
+    "Yueling mingyi",
+    "Yuelingmingyi"
+  ],
+  "author_dates": "1585-1646",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0062",
+      "upstream_version": "fc51807",
+      "upstream_url": "https://github.com/kanripo/KR1d0062/tree/fc518071d78b386adc671e6b25311f0c3e106859",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0062",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0062/fc518071d78b386adc671e6b25311f0c3e106859",
+      "size_bytes": 130347,
+      "checksum_sha256": "21ff5de3999f17857778bddad533dc6c078bb390b4b2bbd4a151d2ab57876e18",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0062_000.txt",
+        "KR1d0062_001.txt",
+        "KR1d0062_002.txt",
+        "KR1d0062_003.txt",
+        "KR1d0062_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

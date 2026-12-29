@@ -1,0 +1,58 @@
+{
+  "id": "owr-011181",
+  "slug": "lian-zining-zhong-cheng-ji",
+  "title": {
+    "canonical": "Zhong cheng ji",
+    "lzh": "中丞集"
+  },
+  "author": {
+    "canonical": "Lian Zining",
+    "lzh": "練子寧",
+    "zh": "练子宁"
+  },
+  "aliases": [
+    "Zhongcheng ji",
+    "Zhongchengji"
+  ],
+  "author_dates": "died 1402",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0073",
+      "upstream_version": "d0773ad",
+      "upstream_url": "https://github.com/kanripo/KR4e0073/tree/d0773ada719cd62b94ee095415d6c8b5dfef1927",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0073/d0773ada719cd62b94ee095415d6c8b5dfef1927",
+      "size_bytes": 78092,
+      "checksum_sha256": "2b336a8a09cb007c01565f0ce1c62be5a43c38b1971d4e9225d32d88398e1ec0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0073_000.txt",
+        "KR4e0073_001.txt",
+        "KR4e0073_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

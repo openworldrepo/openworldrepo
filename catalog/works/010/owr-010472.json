@@ -1,0 +1,69 @@
+{
+  "id": "owr-010472",
+  "slug": "lu-wen-lu-heng-zhou-ji",
+  "title": {
+    "canonical": "Lü heng zhou ji",
+    "lzh": "呂衡州集",
+    "zh": "吕衡州集"
+  },
+  "author": {
+    "canonical": "Lü Wen",
+    "lzh": "呂溫",
+    "zh": "吕温"
+  },
+  "aliases": [
+    "Lü hengzhou ji",
+    "Lühengzhouji",
+    "呂和叔文集"
+  ],
+  "author_dates": "774-813",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0052",
+      "upstream_version": "c0fb569",
+      "upstream_url": "https://github.com/kanripo/KR4c0052/tree/c0fb569463fbdfa7106ab2084e5ce4765b59b9a1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0052/c0fb569463fbdfa7106ab2084e5ce4765b59b9a1",
+      "size_bytes": 157200,
+      "checksum_sha256": "90c41e6e35e2807efabe3906d5ee5056efd0a79be9c821aa2c4d4deab0bd7deb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0052_000.txt",
+        "KR4c0052_001.txt",
+        "KR4c0052_002.txt",
+        "KR4c0052_003.txt",
+        "KR4c0052_004.txt",
+        "KR4c0052_005.txt",
+        "KR4c0052_006.txt",
+        "KR4c0052_007.txt",
+        "KR4c0052_008.txt",
+        "KR4c0052_009.txt",
+        "KR4c0052_010.txt",
+        "KR4c0052_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

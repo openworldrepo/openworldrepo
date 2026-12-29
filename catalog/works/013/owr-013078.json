@@ -1,0 +1,57 @@
+{
+  "id": "owr-013078",
+  "slug": "anonymous-dong-zhen-tai-shang-ba-dao-ming-ji-jing",
+  "title": {
+    "canonical": "Dong zhen tai shang ba dao ming ji jing",
+    "lzh": "洞真太上八道命籍經",
+    "zh": "洞真太上八道命籍经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dong zhentaishang badao mingji jing",
+    "Dongzhentaishangbadaomingjijing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0137",
+      "upstream_version": "3a40c5e",
+      "upstream_url": "https://github.com/kanripo/KR5g0137/tree/3a40c5e5daaa2febaf8add297f8a8e269b219c80",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0137",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0137/3a40c5e5daaa2febaf8add297f8a8e269b219c80",
+      "size_bytes": 50484,
+      "checksum_sha256": "78f3552718d754779e07bf98d79a17a74d6f9edfc5f4e8414ca608fcf506d628",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0137_000.txt",
+        "KR5g0137_001.txt",
+        "KR5g0137_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

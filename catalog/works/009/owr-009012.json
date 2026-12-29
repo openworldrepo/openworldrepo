@@ -1,0 +1,64 @@
+{
+  "id": "owr-009012",
+  "slug": "yang-shen-gu-yin-pian-zi",
+  "title": {
+    "canonical": "Gu yin pian zi",
+    "lzh": "古音駢字",
+    "zh": "古音骈字"
+  },
+  "author": {
+    "canonical": "Yang Shen",
+    "lzh": "楊愼",
+    "zh": "杨愼"
+  },
+  "aliases": [
+    "Guyin pianzi",
+    "Guyinpianzi"
+  ],
+  "author_dates": "1488-1559",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0045",
+      "upstream_version": "6bed9c7",
+      "upstream_url": "https://github.com/kanripo/KR1j0045/tree/6bed9c70cccda0879395c0b1b7d2ee808682cf6e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0045/6bed9c70cccda0879395c0b1b7d2ee808682cf6e",
+      "size_bytes": 161130,
+      "checksum_sha256": "e138a1ffa0977a5d78b52b638614dd77b33ad1135a4511137bd9aa8bca8c7bc3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0045_000.txt",
+        "KR1j0045_001.txt",
+        "KR1j0045_002.txt",
+        "KR1j0045_003.txt",
+        "KR1j0045_004.txt",
+        "KR1j0045_005.txt",
+        "KR1j0045_006.txt",
+        "KR1j0045_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "owr-009104",
+  "slug": "anonymous-ji-zhong-zhou-shu",
+  "title": {
+    "canonical": "Ji zhong zhou shu",
+    "lzh": "汲冢周書",
+    "zh": "汲冢周书"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jizhongzhou shu",
+    "Jizhongzhoushu"
+  ],
+  "author_dates": "Jin dynasty (266-420)",
+  "author_century": 4,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2c0002",
+      "upstream_version": "7dbaa02",
+      "upstream_url": "https://github.com/kanripo/KR2c0002/tree/7dbaa02d546f50dc4647bc9ee31bc74f279b7ecc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2c/KR2c0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2c0002/7dbaa02d546f50dc4647bc9ee31bc74f279b7ecc",
+      "size_bytes": 149081,
+      "checksum_sha256": "f25c5507dfbade38389895fe8e1a7a1c4a8925cd11b85a8d61e48bd0c990a8fe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2c0002_000.txt",
+        "KR2c0002_001.txt",
+        "KR2c0002_002.txt",
+        "KR2c0002_003.txt",
+        "KR2c0002_004.txt",
+        "KR2c0002_005.txt",
+        "KR2c0002_006.txt",
+        "KR2c0002_007.txt",
+        "KR2c0002_008.txt",
+        "KR2c0002_009.txt",
+        "KR2c0002_010.txt",
+        "KR2c0002_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

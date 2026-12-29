@@ -1,0 +1,59 @@
+{
+  "id": "owr-010880",
+  "slug": "yang-zhizhi-wu-zhai-ji",
+  "title": {
+    "canonical": "Wu zhai ji",
+    "lzh": "勿齋集",
+    "zh": "勿斋集"
+  },
+  "author": {
+    "canonical": "Yang Zhizhi",
+    "lzh": "楊至質",
+    "zh": "杨至质"
+  },
+  "aliases": [
+    "Wu zhaiji",
+    "Wuzhaiji"
+  ],
+  "author_dates": "active 1228-1252",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0362",
+      "upstream_version": "a0c6938",
+      "upstream_url": "https://github.com/kanripo/KR4d0362/tree/a0c6938b43d1d7f4cf3c67aeda8000cd7d0769a2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0362",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0362/a0c6938b43d1d7f4cf3c67aeda8000cd7d0769a2",
+      "size_bytes": 55528,
+      "checksum_sha256": "d7f3e7ff07004965cf1101bcd66377bfea807d2ba938311a5bc2a2143d00ec60",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0362_000.txt",
+        "KR4d0362_001.txt",
+        "KR4d0362_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "owr-008841",
+  "slug": "chen-houyao-chun-qiu-chang-li",
+  "title": {
+    "canonical": "Chun qiu chang li",
+    "lzh": "春秋長歷",
+    "zh": "春秋长历"
+  },
+  "author": {
+    "canonical": "Chen Houyao",
+    "lzh": "陳厚耀",
+    "zh": "陈厚耀"
+  },
+  "aliases": [
+    "Chunqiu changli",
+    "Chunqiuchangli"
+  ],
+  "author_dates": "1648-1722",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0112",
+      "upstream_version": "64bf66a",
+      "upstream_url": "https://github.com/kanripo/KR1e0112/tree/64bf66a9cc736d5fa6452d31083205a15a4c5e9c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0112",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0112/64bf66a9cc736d5fa6452d31083205a15a4c5e9c",
+      "size_bytes": 332896,
+      "checksum_sha256": "d606c0d63a070c20fdacb948e9ccca6da62561a64588048290649c7af2511965",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0112_000.txt",
+        "KR1e0112_001.txt",
+        "KR1e0112_002.txt",
+        "KR1e0112_003.txt",
+        "KR1e0112_004.txt",
+        "KR1e0112_005.txt",
+        "KR1e0112_006.txt",
+        "KR1e0112_007.txt",
+        "KR1e0112_008.txt",
+        "KR1e0112_009.txt",
+        "KR1e0112_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

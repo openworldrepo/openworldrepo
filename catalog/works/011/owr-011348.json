@@ -1,0 +1,62 @@
+{
+  "id": "owr-011348",
+  "slug": "ling-yiqu-ling-zhong-jie-gong-ji",
+  "title": {
+    "canonical": "Ling zhong jie gong ji",
+    "lzh": "凌忠介公集"
+  },
+  "author": {
+    "canonical": "Ling Yiqu",
+    "lzh": "凌義渠",
+    "zh": "凌义渠"
+  },
+  "aliases": [
+    "Lingzhong jiegongji",
+    "Lingzhongjiegongji"
+  ],
+  "author_dates": "1593-1644",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0241",
+      "upstream_version": "b341ba0",
+      "upstream_url": "https://github.com/kanripo/KR4e0241/tree/b341ba0d2a3355e6668a0b914d50829fc86ca6bb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0241",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0241/b341ba0d2a3355e6668a0b914d50829fc86ca6bb",
+      "size_bytes": 167412,
+      "checksum_sha256": "0429a0916ba4cc8b1afdcde33c7edee4eb54954a08c2f92321115b9e82c9dc80",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0241_000.txt",
+        "KR4e0241_001.txt",
+        "KR4e0241_002.txt",
+        "KR4e0241_003.txt",
+        "KR4e0241_004.txt",
+        "KR4e0241_005.txt",
+        "KR4e0241_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

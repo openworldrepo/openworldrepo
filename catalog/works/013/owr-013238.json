@@ -1,0 +1,61 @@
+{
+  "id": "owr-013238",
+  "slug": "jiao-hong-lao-zi-yi",
+  "title": {
+    "canonical": "Lao zi yi",
+    "lzh": "老子翼"
+  },
+  "author": {
+    "canonical": "Jiao Hong (焦竤)",
+    "lzh": "焦竤"
+  },
+  "aliases": [
+    "Laozi yi",
+    "Laoziyi"
+  ],
+  "author_dates": "1541-1620",
+  "author_century": 16,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0056",
+      "upstream_version": "6be76fa",
+      "upstream_url": "https://github.com/kanripo/KR5h0056/tree/6be76fa07524a1bdbc555895240d89015dddeed7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0056",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0056/6be76fa07524a1bdbc555895240d89015dddeed7",
+      "size_bytes": 221733,
+      "checksum_sha256": "70554a17942b26fa44a8c36eb45a96546ecf2c8424c16560f8e8c44077d468d2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0056_000.txt",
+        "KR5h0056_001.txt",
+        "KR5h0056_002.txt",
+        "KR5h0056_003.txt",
+        "KR5h0056_004.txt",
+        "KR5h0056_005.txt",
+        "KR5h0056_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

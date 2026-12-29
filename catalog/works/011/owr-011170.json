@@ -1,0 +1,60 @@
+{
+  "id": "owr-011170",
+  "slug": "shi-jin-du-zui-ting-ji",
+  "title": {
+    "canonical": "Du zui ting ji",
+    "lzh": "獨醉亭集",
+    "zh": "独醉亭集"
+  },
+  "author": {
+    "canonical": "Shi Jin",
+    "lzh": "史謹",
+    "zh": "史谨"
+  },
+  "aliases": [
+    "Duzuiting ji",
+    "Duzuitingji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0062",
+      "upstream_version": "de1311b",
+      "upstream_url": "https://github.com/kanripo/KR4e0062/tree/de1311becb43493c626d1f890dd11ef8fef6a3bb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0062",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0062/de1311becb43493c626d1f890dd11ef8fef6a3bb",
+      "size_bytes": 86758,
+      "checksum_sha256": "c397a8b80ad1c9841b68ded4182fa6635bc0651948660393fcce5d219ee18ae6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0062_000.txt",
+        "KR4e0062_001.txt",
+        "KR4e0062_002.txt",
+        "KR4e0062_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

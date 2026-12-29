@@ -1,0 +1,64 @@
+{
+  "id": "owr-008879",
+  "slug": "zhu-mujie-wu-jing-ji-yi",
+  "title": {
+    "canonical": "Wu jing ji yi",
+    "lzh": "五經稽疑",
+    "zh": "五经稽疑"
+  },
+  "author": {
+    "canonical": "Zhu Mujie",
+    "lzh": "朱睦㮮"
+  },
+  "aliases": [
+    "Wujing jiyi",
+    "Wujingjiyi"
+  ],
+  "author_dates": "1517-1586",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0017",
+      "upstream_version": "312c396",
+      "upstream_url": "https://github.com/kanripo/KR1g0017/tree/312c3966622580e54e4386f81174d31bcc2cf702",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0017/312c3966622580e54e4386f81174d31bcc2cf702",
+      "size_bytes": 172748,
+      "checksum_sha256": "e9f4e6e9ffbb8bfc567163d7e03e129d662a6ca38a287c49c33cd377a3e7da11",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0017_000.txt",
+        "KR1g0017_001.txt",
+        "KR1g0017_002.txt",
+        "KR1g0017_003.txt",
+        "KR1g0017_004.txt",
+        "KR1g0017_005.txt",
+        "KR1g0017_006.txt",
+        "KR1g0017_007.txt",
+        "KR1g0017_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

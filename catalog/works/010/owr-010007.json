@@ -1,0 +1,52 @@
+{
+  "id": "owr-010007",
+  "slug": "cai-xiang-cha-lu",
+  "title": {
+    "canonical": "Cha lu",
+    "lzh": "茶錄",
+    "zh": "茶录"
+  },
+  "author": {
+    "canonical": "Cai Xiang",
+    "lzh": "蔡襄"
+  },
+  "aliases": [
+    "Chalu"
+  ],
+  "author_dates": "1012-1067",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0020",
+      "upstream_version": "4084337",
+      "upstream_url": "https://github.com/kanripo/KR3i0020/blob/408433715edd74d630dc2fe812f5b765f5fa63bd/KR3i0020_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0020/KR3i0020_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0020/408433715edd74d630dc2fe812f5b765f5fa63bd/KR3i0020_000.txt",
+      "size_bytes": 4248,
+      "checksum_sha256": "e399795713cb7b2491ea7f3ea5c40a184d27184f9c970b9ac4aeceb540a9d53c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

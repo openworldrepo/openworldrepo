@@ -1,0 +1,65 @@
+{
+  "id": "owr-008622",
+  "slug": "zhang-cizhong-dai-xuan-shi-ji",
+  "title": {
+    "canonical": "Dai xuan shi ji",
+    "lzh": "待軒詩記",
+    "zh": "待轩诗记"
+  },
+  "author": {
+    "canonical": "Zhang Cizhong",
+    "lzh": "張次仲",
+    "zh": "张次仲"
+  },
+  "aliases": [
+    "Daixuan shiji",
+    "Daixuanshiji"
+  ],
+  "author_dates": "1589-1676",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0042",
+      "upstream_version": "fd554c7",
+      "upstream_url": "https://github.com/kanripo/KR1c0042/tree/fd554c7fa478538dbdf741c46c17d6c68d61ee89",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0042/fd554c7fa478538dbdf741c46c17d6c68d61ee89",
+      "size_bytes": 1099493,
+      "checksum_sha256": "ef0f39dc6011aaeea7c6afd3231c7e9af522a701a56de508145f25a1b4d2285d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0042_000.txt",
+        "KR1c0042_001.txt",
+        "KR1c0042_002.txt",
+        "KR1c0042_003.txt",
+        "KR1c0042_004.txt",
+        "KR1c0042_005.txt",
+        "KR1c0042_006.txt",
+        "KR1c0042_007.txt",
+        "KR1c0042_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

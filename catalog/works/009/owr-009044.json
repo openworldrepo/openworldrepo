@@ -1,0 +1,58 @@
+{
+  "id": "owr-009044",
+  "slug": "gu-yanwu-gu-yin-biao",
+  "title": {
+    "canonical": "Gu yin biao",
+    "lzh": "古音表"
+  },
+  "author": {
+    "canonical": "Gu Yanwu",
+    "lzh": "顧炎武",
+    "zh": "顾炎武"
+  },
+  "aliases": [
+    "Guyin biao",
+    "Guyinbiao"
+  ],
+  "author_dates": "1613-1682",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0082",
+      "upstream_version": "e4e3ff9",
+      "upstream_url": "https://github.com/kanripo/KR1j0082/tree/e4e3ff99be8af11a8121b778064648d2016f2c8f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0082",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0082/e4e3ff99be8af11a8121b778064648d2016f2c8f",
+      "size_bytes": 4812,
+      "checksum_sha256": "522c2dc58cb3163f501df6ebff8cef0d8160233d06db1c46b46cc6fcffb5e617",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0082_000.txt",
+        "KR1j0082_001.txt",
+        "KR1j0082_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

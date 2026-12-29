@@ -1,0 +1,64 @@
+{
+  "id": "owr-011997",
+  "slug": "bai-yuchan-xiu-zhen-shi-shu-shang-qing-ji",
+  "title": {
+    "canonical": "Xiu zhen shi shu shang qing ji",
+    "lzh": "修真十書上清集",
+    "zh": "修真十书上清集"
+  },
+  "author": {
+    "canonical": "Bai Yuchan",
+    "lzh": "白玉蟾"
+  },
+  "aliases": [
+    "Xiuzhenshi shushang qingji",
+    "Xiuzhenshishushangqingji"
+  ],
+  "author_dates": "active 1194-1229",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0270",
+      "upstream_version": "01b1e12",
+      "upstream_url": "https://github.com/kanripo/KR5a0270/tree/01b1e1221e79bbbc269d6eef8a7de0e323fe0022",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0270",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0270/01b1e1221e79bbbc269d6eef8a7de0e323fe0022",
+      "size_bytes": 79502,
+      "checksum_sha256": "fb15d316b3940e5b82aacdc4c1cf1dbdbe36f7eda58d41d7d8c1965292ffc102",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0270_000.txt",
+        "KR5a0270_001.txt",
+        "KR5a0270_002.txt",
+        "KR5a0270_003.txt",
+        "KR5a0270_004.txt",
+        "KR5a0270_005.txt",
+        "KR5a0270_006.txt",
+        "KR5a0270_007.txt",
+        "KR5a0270_008.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

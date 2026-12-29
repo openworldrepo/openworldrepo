@@ -1,0 +1,61 @@
+{
+  "id": "owr-009790",
+  "slug": "chen-jue-shi-shan-yi-an",
+  "title": {
+    "canonical": "Shi shan yi an",
+    "lzh": "石山醫案",
+    "zh": "石山医案"
+  },
+  "author": {
+    "canonical": "Chen Jue",
+    "lzh": "陳桷",
+    "zh": "陈桷"
+  },
+  "aliases": [
+    "Shishan yi'an",
+    "Shishanyi'an"
+  ],
+  "author_dates": "active 1131-1162",
+  "author_century": 12,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0074",
+      "upstream_version": "cd6a007",
+      "upstream_url": "https://github.com/kanripo/KR3e0074/tree/cd6a0074beae547c53339a913505b75585410cbb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0074/cd6a0074beae547c53339a913505b75585410cbb",
+      "size_bytes": 174787,
+      "checksum_sha256": "b0ddeefe35ae9fb2b689ff144171a5a88e3e888fd4c2ef7fb599a9744910885e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0074_000.txt",
+        "KR3e0074_001.txt",
+        "KR3e0074_002.txt",
+        "KR3e0074_003.txt",
+        "KR3e0074_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

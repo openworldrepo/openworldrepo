@@ -1,0 +1,59 @@
+{
+  "id": "owr-012350",
+  "slug": "wang-songnian-xian-yuan-bian-zhu",
+  "title": {
+    "canonical": "Xian yuan bian zhu",
+    "lzh": "仙苑編珠",
+    "zh": "仙苑编珠"
+  },
+  "author": {
+    "canonical": "Wang Songnian",
+    "lzh": "王松年"
+  },
+  "aliases": [
+    "Xianyuan bianzhu",
+    "Xianyuanbianzhu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5b0301",
+      "upstream_version": "2ff6499",
+      "upstream_url": "https://github.com/kanripo/KR5b0301/tree/2ff6499c85e1ccbabe83b0c5b85dca4794646e91",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5b/KR5b0301",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5b0301/2ff6499c85e1ccbabe83b0c5b85dca4794646e91",
+      "size_bytes": 73432,
+      "checksum_sha256": "597f357a012a18bda6c45bd3bdbaab82dde014cc74e4cc4672709d25763c6426",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5b0301_000.txt",
+        "KR5b0301_001.txt",
+        "KR5b0301_002.txt",
+        "KR5b0301_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

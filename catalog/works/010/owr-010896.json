@@ -1,0 +1,57 @@
+{
+  "id": "owr-010896",
+  "slug": "xue-yu-yun-quan-shi",
+  "title": {
+    "canonical": "Yun quan shi",
+    "lzh": "雲泉詩",
+    "zh": "云泉诗"
+  },
+  "author": {
+    "canonical": "Xue Yu",
+    "lzh": "薛嵎"
+  },
+  "aliases": [
+    "Yunquan shi",
+    "Yunquanshi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0378",
+      "upstream_version": "d0d6107",
+      "upstream_url": "https://github.com/kanripo/KR4d0378/tree/d0d610791c975477fec99e907316db1b09fce428",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0378",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0378/d0d610791c975477fec99e907316db1b09fce428",
+      "size_bytes": 45688,
+      "checksum_sha256": "548f159e257bc521a838535708dd1b4ab55a7eadaeeac33d24bf83a0885da5a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0378_000.txt",
+        "KR4d0378_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

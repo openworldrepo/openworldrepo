@@ -1,0 +1,59 @@
+{
+  "id": "owr-008521",
+  "slug": "zheng-xuan-yi-wei-tong-gua-yan",
+  "title": {
+    "canonical": "Yi wei tong gua yan",
+    "lzh": "易緯通卦驗",
+    "zh": "易纬通卦验"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Yiwei tongguayan",
+    "Yiweitongguayan"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0167",
+      "upstream_version": "19a0581",
+      "upstream_url": "https://github.com/kanripo/KR1a0167/tree/19a0581f992fe342f0bb12b94119e294d0f7ff62",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0167",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0167/19a0581f992fe342f0bb12b94119e294d0f7ff62",
+      "size_bytes": 45771,
+      "checksum_sha256": "77a0aa0cc3e49e29ab612cfb92614db5785752a257f646caef7eec6eedc6ef5a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0167_000.txt",
+        "KR1a0167_001.txt",
+        "KR1a0167_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

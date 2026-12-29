@@ -1,0 +1,66 @@
+{
+  "id": "owr-011151",
+  "slug": "xu-ben-bei-guo-ji",
+  "title": {
+    "canonical": "Bei guo ji",
+    "lzh": "北郭集"
+  },
+  "author": {
+    "canonical": "Xu Ben",
+    "lzh": "徐賁",
+    "zh": "徐贲"
+  },
+  "aliases": [
+    "Bei guoji",
+    "Beiguoji"
+  ],
+  "author_dates": "1335-1380",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0043",
+      "upstream_version": "ff80b1f",
+      "upstream_url": "https://github.com/kanripo/KR4e0043/tree/ff80b1f2d682494b1dca1fde291ecd59ea655c43",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0043/ff80b1f2d682494b1dca1fde291ecd59ea655c43",
+      "size_bytes": 147026,
+      "checksum_sha256": "d5b1f204602bc074501322e644d78856289c726a396892349b25e7d929fc3e60",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0043_000.txt",
+        "KR4e0043_001.txt",
+        "KR4e0043_002.txt",
+        "KR4e0043_003.txt",
+        "KR4e0043_004.txt",
+        "KR4e0043_005.txt",
+        "KR4e0043_006.txt",
+        "KR4e0043_007.txt",
+        "KR4e0043_008.txt",
+        "KR4e0043_009.txt",
+        "KR4e0043_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

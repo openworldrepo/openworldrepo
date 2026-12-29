@@ -1,0 +1,59 @@
+{
+  "id": "owr-010169",
+  "slug": "lu-you-yan-bei-za-zhi",
+  "title": {
+    "canonical": "Yan bei za zhi",
+    "lzh": "研北雜誌",
+    "zh": "研北杂志"
+  },
+  "author": {
+    "canonical": "Lu You (陸友)",
+    "lzh": "陸友",
+    "zh": "陆友"
+  },
+  "aliases": [
+    "Yanbei zazhi",
+    "Yanbeizazhi"
+  ],
+  "author_dates": "active 1330-1338",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0143",
+      "upstream_version": "c2eb0ed",
+      "upstream_url": "https://github.com/kanripo/KR3j0143/tree/c2eb0ed8b5f437007a1cb6cd9c8af2f1dfc58214",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0143",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0143/c2eb0ed8b5f437007a1cb6cd9c8af2f1dfc58214",
+      "size_bytes": 90760,
+      "checksum_sha256": "e2cdb2dc280de45815471dc25da1929c49b4bd0cc6292c81c79f9e6a582192cc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0143_000.txt",
+        "KR3j0143_001.txt",
+        "KR3j0143_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

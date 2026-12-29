@@ -1,0 +1,64 @@
+{
+  "id": "owr-009037",
+  "slug": "yunlu-qin-ding-tong-wen-yun-tong",
+  "title": {
+    "canonical": "Qin ding tong wen yun tong",
+    "lzh": "欽定同文韻統",
+    "zh": "钦定同文韵统"
+  },
+  "author": {
+    "canonical": "Yunlu",
+    "lzh": "允祿",
+    "zh": "允禄"
+  },
+  "aliases": [
+    "Qinding tong wenyun tong",
+    "Qindingtongwenyuntong"
+  ],
+  "author_dates": "1695-1767",
+  "author_century": 18,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0075",
+      "upstream_version": "be8810e",
+      "upstream_url": "https://github.com/kanripo/KR1j0075/tree/be8810efaef8b40ac0182592fedbfaae61af8acb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0075",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0075/be8810efaef8b40ac0182592fedbfaae61af8acb",
+      "size_bytes": 81305,
+      "checksum_sha256": "0e2eaa3aac18c4b0d18f6059f1b413b2b23c0ea55137ccce1d2d884d9dfc1ba3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0075_000.txt",
+        "KR1j0075_001.txt",
+        "KR1j0075_002.txt",
+        "KR1j0075_003.txt",
+        "KR1j0075_004.txt",
+        "KR1j0075_005.txt",
+        "KR1j0075_006.txt",
+        "KR1j0075_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

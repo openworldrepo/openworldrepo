@@ -1,0 +1,68 @@
+{
+  "id": "owr-008487",
+  "slug": "li-guangdi-zhou-yi-guan-tuan",
+  "title": {
+    "canonical": "Zhou yi guan tuan",
+    "lzh": "周易觀彖",
+    "zh": "周易观彖"
+  },
+  "author": {
+    "canonical": "Li Guangdi",
+    "lzh": "李光地"
+  },
+  "aliases": [
+    "Zhouyi guan tuan",
+    "Zhouyiguantuan"
+  ],
+  "author_dates": "1642-1718",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0133",
+      "upstream_version": "b55c607",
+      "upstream_url": "https://github.com/kanripo/KR1a0133/tree/b55c6075d812e5cbf377c080eed6df9773c888f6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0133",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0133/b55c6075d812e5cbf377c080eed6df9773c888f6",
+      "size_bytes": 345451,
+      "checksum_sha256": "de8ddf8932eb061d6e3ab63bcff23ae09a470678f8445ef8ca7fe27ab25f0bef",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0133_000.txt",
+        "KR1a0133_001.txt",
+        "KR1a0133_002.txt",
+        "KR1a0133_003.txt",
+        "KR1a0133_004.txt",
+        "KR1a0133_005.txt",
+        "KR1a0133_006.txt",
+        "KR1a0133_007.txt",
+        "KR1a0133_008.txt",
+        "KR1a0133_009.txt",
+        "KR1a0133_010.txt",
+        "KR1a0133_011.txt",
+        "KR1a0133_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

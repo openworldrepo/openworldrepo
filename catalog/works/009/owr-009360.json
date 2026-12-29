@@ -1,0 +1,62 @@
+{
+  "id": "owr-009360",
+  "slug": "gui-youguang-san-wu-shui-li-lu",
+  "title": {
+    "canonical": "San wu shui li lu",
+    "lzh": "三吳水利錄",
+    "zh": "三吴水利录"
+  },
+  "author": {
+    "canonical": "Gui Youguang",
+    "lzh": "歸有光",
+    "zh": "归有光"
+  },
+  "aliases": [
+    "San wu shuili lu",
+    "Sanwushuililu"
+  ],
+  "author_dates": "1506-1571",
+  "author_century": 16,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0067",
+      "upstream_version": "1150cde",
+      "upstream_url": "https://github.com/kanripo/KR2k0067/tree/1150cde30f613f09a44c7aa71a472281ee791c2b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0067",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0067/1150cde30f613f09a44c7aa71a472281ee791c2b",
+      "size_bytes": 99120,
+      "checksum_sha256": "dc49da9956e7a5263de29be3dde9fd41bbdf6ce32955ff71bc75bc34b48d669c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0067_000.txt",
+        "KR2k0067_001.txt",
+        "KR2k0067_002.txt",
+        "KR2k0067_003.txt",
+        "KR2k0067_004.txt",
+        "KR2k0067_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

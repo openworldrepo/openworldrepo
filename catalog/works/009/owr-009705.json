@@ -1,0 +1,61 @@
+{
+  "id": "owr-009705",
+  "slug": "chen-gui-shou-cheng-lu",
+  "title": {
+    "canonical": "Shou cheng lu",
+    "lzh": "守城錄",
+    "zh": "守城录"
+  },
+  "author": {
+    "canonical": "Chen Gui",
+    "lzh": "陳規",
+    "zh": "陈规"
+  },
+  "aliases": [
+    "Shoucheng lu",
+    "Shouchenglu"
+  ],
+  "author_dates": "1071-1141",
+  "author_century": 12,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0015",
+      "upstream_version": "a9e5249",
+      "upstream_url": "https://github.com/kanripo/KR3b0015/tree/a9e5249ac4bef4027906555bc1be8dd672e1981a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3b/KR3b0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0015/a9e5249ac4bef4027906555bc1be8dd672e1981a",
+      "size_bytes": 62721,
+      "checksum_sha256": "1b843afba3632ddb27c49e504bb1991ceaec0b8765ced9bfe9afcae8249ac7c5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0015_000.txt",
+        "KR3b0015_001.txt",
+        "KR3b0015_002.txt",
+        "KR3b0015_003.txt",
+        "KR3b0015_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

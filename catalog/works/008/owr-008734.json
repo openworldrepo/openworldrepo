@@ -1,0 +1,66 @@
+{
+  "id": "owr-008734",
+  "slug": "anonymous-chun-qiu-zuo-zhuan",
+  "title": {
+    "canonical": "Chun qiu zuo zhuan",
+    "lzh": "春秋左傳",
+    "zh": "春秋左传"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Chunqiu zuozhuan",
+    "Chunqiuzuozhuan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0001",
+      "upstream_version": "dc3dc18",
+      "upstream_url": "https://github.com/kanripo/KR1e0001/tree/dc3dc18e0039e05679d98bc650c2f980f8dcabac",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0001/dc3dc18e0039e05679d98bc650c2f980f8dcabac",
+      "size_bytes": 1671115,
+      "checksum_sha256": "fba0368112ae9df9d265247b2b328e9c3ad65f2840d2ee2f9b61c5ccf3aa1e25",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0001_001.txt",
+        "KR1e0001_002.txt",
+        "KR1e0001_003.txt",
+        "KR1e0001_004.txt",
+        "KR1e0001_005.txt",
+        "KR1e0001_006.txt",
+        "KR1e0001_007.txt",
+        "KR1e0001_008.txt",
+        "KR1e0001_009.txt",
+        "KR1e0001_010.txt",
+        "KR1e0001_011.txt",
+        "KR1e0001_012.txt"
+      ],
+      "edition_note": "Thesaurus Linguae Sericae"
+    }
+  ]
+}

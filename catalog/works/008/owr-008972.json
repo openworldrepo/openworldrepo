@@ -1,0 +1,57 @@
+{
+  "id": "owr-008972",
+  "slug": "jiang-yong-lu-lu-xin-lun",
+  "title": {
+    "canonical": "Lü lü xin lun",
+    "lzh": "律呂新論",
+    "zh": "律吕新论"
+  },
+  "author": {
+    "canonical": "Jiang Yong",
+    "lzh": "江永"
+  },
+  "aliases": [
+    "Lülü xinlun",
+    "Lülüxinlun"
+  ],
+  "author_dates": "1681-1762",
+  "author_century": 18,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0020",
+      "upstream_version": "03e9852",
+      "upstream_url": "https://github.com/kanripo/KR1i0020/tree/03e9852a1294cb051c2025a43cea9ff487eea7c3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0020/03e9852a1294cb051c2025a43cea9ff487eea7c3",
+      "size_bytes": 77396,
+      "checksum_sha256": "172af20ec62dbc8e668b6ff189c80d92f05218e8d3a7a44e7c47a59e3eaf3434",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0020_000.txt",
+        "KR1i0020_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

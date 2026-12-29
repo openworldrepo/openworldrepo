@@ -1,0 +1,60 @@
+{
+  "id": "owr-010975",
+  "slug": "teng-anshang-dong-an-ji",
+  "title": {
+    "canonical": "Dong an ji",
+    "lzh": "東庵集",
+    "zh": "东庵集"
+  },
+  "author": {
+    "canonical": "Teng Anshang",
+    "lzh": "滕安上"
+  },
+  "aliases": [
+    "Dong'an ji",
+    "Dong'anji"
+  ],
+  "author_dates": "1242-1295",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0459",
+      "upstream_version": "baa8f32",
+      "upstream_url": "https://github.com/kanripo/KR4d0459/tree/baa8f32f6a923308645b62f2263c6f3658089772",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0459",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0459/baa8f32f6a923308645b62f2263c6f3658089772",
+      "size_bytes": 64539,
+      "checksum_sha256": "5d3046d2cde46a77d1cc898ec791257bccc8f1925d9880a113abb2d6a16e55fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0459_000.txt",
+        "KR4d0459_001.txt",
+        "KR4d0459_002.txt",
+        "KR4d0459_003.txt",
+        "KR4d0459_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-010946",
+  "slug": "huang-geng-yue-wu-man-gao",
+  "title": {
+    "canonical": "Yue wu man gao",
+    "lzh": "月屋漫稿"
+  },
+  "author": {
+    "canonical": "Huang Geng",
+    "lzh": "黃庚",
+    "zh": "黄庚"
+  },
+  "aliases": [
+    "Yue wumangao",
+    "Yuewumangao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0430",
+      "upstream_version": "3225910",
+      "upstream_url": "https://github.com/kanripo/KR4d0430/tree/3225910c7ecb4c48810878edab86c6a19793217d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0430",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0430/3225910c7ecb4c48810878edab86c6a19793217d",
+      "size_bytes": 76748,
+      "checksum_sha256": "a4f3dff0cb0ec972cc5d64a0c3862c50f31e743daedc1f7ef7289df590d596ab",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0430_000.txt",
+        "KR4d0430_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

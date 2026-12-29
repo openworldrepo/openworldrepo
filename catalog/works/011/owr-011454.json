@@ -1,0 +1,64 @@
+{
+  "id": "owr-011454",
+  "slug": "dong-fen-yan-ling-ji",
+  "title": {
+    "canonical": "Yan ling ji",
+    "lzh": "嚴陵集",
+    "zh": "严陵集"
+  },
+  "author": {
+    "canonical": "Dong Fen",
+    "lzh": "董弅"
+  },
+  "aliases": [
+    "Yanlingji"
+  ],
+  "author_dates": "active 1133-1162",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0036",
+      "upstream_version": "cbc9b28",
+      "upstream_url": "https://github.com/kanripo/KR4h0036/tree/cbc9b286eb6f4a1acaf64b2f585fb136ef990041",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0036/cbc9b286eb6f4a1acaf64b2f585fb136ef990041",
+      "size_bytes": 151436,
+      "checksum_sha256": "e4b3fd826d6ba34d80f381149b5c74c3e262fb40348802bff7d17f1e8266e384",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0036_000.txt",
+        "KR4h0036_001.txt",
+        "KR4h0036_002.txt",
+        "KR4h0036_003.txt",
+        "KR4h0036_004.txt",
+        "KR4h0036_005.txt",
+        "KR4h0036_006.txt",
+        "KR4h0036_007.txt",
+        "KR4h0036_008.txt",
+        "KR4h0036_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

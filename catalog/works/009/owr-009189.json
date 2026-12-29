@@ -1,0 +1,65 @@
+{
+  "id": "owr-009189",
+  "slug": "yang-tinghe-yang-wen-zhong-san-lu",
+  "title": {
+    "canonical": "Yang wen zhong san lu",
+    "lzh": "楊文忠三錄",
+    "zh": "杨文忠三录"
+  },
+  "author": {
+    "canonical": "Yang Tinghe",
+    "lzh": "楊廷和",
+    "zh": "杨廷和"
+  },
+  "aliases": [
+    "Yangwenzhong sanlu",
+    "Yangwenzhongsanlu"
+  ],
+  "author_dates": "1459-1529",
+  "author_century": 15,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2f0022",
+      "upstream_version": "110f6b5",
+      "upstream_url": "https://github.com/kanripo/KR2f0022/tree/110f6b572f805ec0383cbf01e45527ee8204d068",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2f/KR2f0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2f0022/110f6b572f805ec0383cbf01e45527ee8204d068",
+      "size_bytes": 307661,
+      "checksum_sha256": "10f5ceba7be283660e466ebb4a09e6524bbdb96b09c347f58ca959a264a08314",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2f0022_000.txt",
+        "KR2f0022_001.txt",
+        "KR2f0022_002.txt",
+        "KR2f0022_003.txt",
+        "KR2f0022_004.txt",
+        "KR2f0022_005.txt",
+        "KR2f0022_006.txt",
+        "KR2f0022_007.txt",
+        "KR2f0022_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

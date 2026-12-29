@@ -1,0 +1,65 @@
+{
+  "id": "owr-013102",
+  "slug": "anonymous-dong-zhen-tai-shang-tai-xiao-lang-shu",
+  "title": {
+    "canonical": "Dong zhen tai shang tai xiao lang shu",
+    "lzh": "洞真太上太霄琅書",
+    "zh": "洞真太上太霄琅书"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dong zhentaishang taixiaolangshu",
+    "Dongzhentaishangtaixiaolangshu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0161",
+      "upstream_version": "523ca03",
+      "upstream_url": "https://github.com/kanripo/KR5g0161/tree/523ca0371c07b89d479190f618db0b73f1903f36",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0161",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0161/523ca0371c07b89d479190f618db0b73f1903f36",
+      "size_bytes": 166678,
+      "checksum_sha256": "fc69afc9276f4db9aa613eec73858f86dafb5a56a474bbf5baa1fe84c7e9f053",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0161_000.txt",
+        "KR5g0161_001.txt",
+        "KR5g0161_002.txt",
+        "KR5g0161_003.txt",
+        "KR5g0161_004.txt",
+        "KR5g0161_005.txt",
+        "KR5g0161_006.txt",
+        "KR5g0161_007.txt",
+        "KR5g0161_008.txt",
+        "KR5g0161_009.txt",
+        "KR5g0161_010.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

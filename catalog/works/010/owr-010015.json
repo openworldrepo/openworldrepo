@@ -1,0 +1,57 @@
+{
+  "id": "owr-010015",
+  "slug": "wang-zhuo-tang-shuang-pu",
+  "title": {
+    "canonical": "Tang shuang pu",
+    "lzh": "糖霜譜",
+    "zh": "糖霜谱"
+  },
+  "author": {
+    "canonical": "Wang Zhuo (王灼)",
+    "lzh": "王灼"
+  },
+  "aliases": [
+    "Tangshuang pu",
+    "Tangshuangpu"
+  ],
+  "author_dates": "active 1145-1149",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0028",
+      "upstream_version": "ffd1779",
+      "upstream_url": "https://github.com/kanripo/KR3i0028/tree/ffd1779208465397764598d7a5058ea79c0a8652",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0028",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0028/ffd1779208465397764598d7a5058ea79c0a8652",
+      "size_bytes": 10415,
+      "checksum_sha256": "b246040f2bda509eb872ff21d9acf15d7af6061cf44a6f3c1a4b314f21b97043",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0028_000.txt",
+        "KR3i0028_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

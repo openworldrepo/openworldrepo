@@ -1,0 +1,63 @@
+{
+  "id": "owr-011435",
+  "slug": "lingche-tang-si-seng-shi",
+  "title": {
+    "canonical": "Tang si seng shi",
+    "lzh": "唐四僧詩",
+    "zh": "唐四僧诗"
+  },
+  "author": {
+    "canonical": "Lingche",
+    "lzh": "釋靈澈",
+    "zh": "释灵澈"
+  },
+  "aliases": [
+    "Tangsiseng shi",
+    "Tangsisengshi"
+  ],
+  "author_dates": "746-816",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0016",
+      "upstream_version": "beffe82",
+      "upstream_url": "https://github.com/kanripo/KR4h0016/tree/beffe8267135aa0dadb537e237900cab762fad1f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0016/beffe8267135aa0dadb537e237900cab762fad1f",
+      "size_bytes": 31202,
+      "checksum_sha256": "2ddf9891ba36daf2f9d1d987aa9b869f0f0ce1b5f1e4bbd116e529ea3b2ba9b7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0016_000.txt",
+        "KR4h0016_001.txt",
+        "KR4h0016_002.txt",
+        "KR4h0016_003.txt",
+        "KR4h0016_004.txt",
+        "KR4h0016_005.txt",
+        "KR4h0016_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

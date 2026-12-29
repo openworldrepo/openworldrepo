@@ -1,0 +1,59 @@
+{
+  "id": "owr-008864",
+  "slug": "zheng-xiaotong-zheng-zhi",
+  "title": {
+    "canonical": "Zheng zhi",
+    "lzh": "鄭志",
+    "zh": "郑志"
+  },
+  "author": {
+    "canonical": "Zheng Xiaotong",
+    "lzh": "鄭小同",
+    "zh": "郑小同"
+  },
+  "aliases": [
+    "Zhengzhi"
+  ],
+  "author_dates": "active 200-254",
+  "author_century": 3,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0002",
+      "upstream_version": "c604d51",
+      "upstream_url": "https://github.com/kanripo/KR1g0002/tree/c604d5124a18d725eaa7c6056ae872e89cfed0ed",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0002/c604d5124a18d725eaa7c6056ae872e89cfed0ed",
+      "size_bytes": 57732,
+      "checksum_sha256": "facaa9d721bce6a6cb960696227955be6d231c6b87b1113db99f8142e7919613",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0002_000.txt",
+        "KR1g0002_001.txt",
+        "KR1g0002_002.txt",
+        "KR1g0002_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

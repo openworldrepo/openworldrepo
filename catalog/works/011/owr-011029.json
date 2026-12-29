@@ -1,0 +1,61 @@
+{
+  "id": "owr-011029",
+  "slug": "sadula-yan-men-ji",
+  "title": {
+    "canonical": "Yan men ji",
+    "lzh": "雁門集",
+    "zh": "雁门集"
+  },
+  "author": {
+    "canonical": "Sadula",
+    "lzh": "薩都拉",
+    "zh": "萨都拉"
+  },
+  "aliases": [
+    "Yanmen ji",
+    "Yanmenji"
+  ],
+  "author_dates": "born 1308",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0514",
+      "upstream_version": "8a3d2cc",
+      "upstream_url": "https://github.com/kanripo/KR4d0514/tree/8a3d2ccc6cb4ab372f5a52f0c87f123df37df02b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0514",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0514/8a3d2ccc6cb4ab372f5a52f0c87f123df37df02b",
+      "size_bytes": 166639,
+      "checksum_sha256": "6571873bd13f6ec65b117dccefb985c316efa15fdbbb4cac1cc7bbbb3b544585",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0514_000.txt",
+        "KR4d0514_001.txt",
+        "KR4d0514_002.txt",
+        "KR4d0514_003.txt",
+        "KR4d0514_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

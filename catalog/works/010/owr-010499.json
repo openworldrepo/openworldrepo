@@ -1,0 +1,66 @@
+{
+  "id": "owr-010499",
+  "slug": "li-qunyu-li-qun-yu-shi-ji",
+  "title": {
+    "canonical": "Li qun yu shi ji",
+    "lzh": "李羣玉詩集",
+    "zh": "李群玉诗集"
+  },
+  "author": {
+    "canonical": "Li Qunyu",
+    "lzh": "李羣玉",
+    "zh": "李群玉"
+  },
+  "aliases": [
+    "Liqunyu shiji",
+    "Liqunyushiji"
+  ],
+  "author_dates": "active 847",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0081",
+      "upstream_version": "d72a9b9",
+      "upstream_url": "https://github.com/kanripo/KR4c0081/tree/d72a9b916cdcc55688ae1567d99f586ce5daf1d6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0081",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0081/d72a9b916cdcc55688ae1567d99f586ce5daf1d6",
+      "size_bytes": 57863,
+      "checksum_sha256": "3f223249126f726496de649e8799e2df55a815e6d732b2f3019f7b914bfbffcd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0081_000.txt",
+        "KR4c0081_001.txt",
+        "KR4c0081_002.txt",
+        "KR4c0081_003.txt",
+        "KR4c0081_004.txt",
+        "KR4c0081_005.txt",
+        "KR4c0081_006.txt",
+        "KR4c0081_007.txt",
+        "KR4c0081_008.txt",
+        "KR4c0081_009.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

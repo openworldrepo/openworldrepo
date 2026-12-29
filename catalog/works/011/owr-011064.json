@@ -1,0 +1,57 @@
+{
+  "id": "owr-011064",
+  "slug": "hu-tianyou-ao-xuan-yin-gao",
+  "title": {
+    "canonical": "Ao xuan yin gao",
+    "lzh": "傲軒吟稿",
+    "zh": "傲轩吟稿"
+  },
+  "author": {
+    "canonical": "Hu Tianyou",
+    "lzh": "胡天游"
+  },
+  "aliases": [
+    "Aoxuan yingao",
+    "Aoxuanyingao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0549",
+      "upstream_version": "5fb54f2",
+      "upstream_url": "https://github.com/kanripo/KR4d0549/tree/5fb54f262a0bf0ccf0cf4d452ee92651b70383d1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0549",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0549/5fb54f262a0bf0ccf0cf4d452ee92651b70383d1",
+      "size_bytes": 39207,
+      "checksum_sha256": "c270dafe2d7cbe71e35749565a28a94817258cb0ab00891ba617607b6bd77570",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0549_000.txt",
+        "KR4d0549_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

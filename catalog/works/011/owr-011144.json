@@ -1,0 +1,63 @@
+{
+  "id": "owr-011144",
+  "slug": "lan-ren-lan-shan-ji",
+  "title": {
+    "canonical": "Lan shan ji",
+    "lzh": "藍山集",
+    "zh": "蓝山集"
+  },
+  "author": {
+    "canonical": "Lan Ren",
+    "lzh": "藍仁",
+    "zh": "蓝仁"
+  },
+  "aliases": [
+    "Lanshan ji",
+    "Lanshanji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0036",
+      "upstream_version": "bf51527",
+      "upstream_url": "https://github.com/kanripo/KR4e0036/tree/bf515271eaadd9c7d067cbb37255ae0894b08777",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0036/bf515271eaadd9c7d067cbb37255ae0894b08777",
+      "size_bytes": 107268,
+      "checksum_sha256": "e0d9186f8633d5c38ddddc60910de07eb930d0ad8de1e076759aba16e5ae52be",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0036_000.txt",
+        "KR4e0036_001.txt",
+        "KR4e0036_002.txt",
+        "KR4e0036_003.txt",
+        "KR4e0036_004.txt",
+        "KR4e0036_005.txt",
+        "KR4e0036_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

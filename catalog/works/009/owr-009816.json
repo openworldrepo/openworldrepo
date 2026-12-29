@@ -1,0 +1,60 @@
+{
+  "id": "owr-009816",
+  "slug": "su-song-xin-yi-xiang-fa-yao",
+  "title": {
+    "canonical": "Xin yi xiang fa yao",
+    "lzh": "新儀象法要",
+    "zh": "新仪象法要"
+  },
+  "author": {
+    "canonical": "Su Song",
+    "lzh": "蘇頌",
+    "zh": "苏颂"
+  },
+  "aliases": [
+    "Xin yixiang fayao",
+    "Xinyixiangfayao"
+  ],
+  "author_dates": "1020-1121",
+  "author_century": 11,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0002",
+      "upstream_version": "0180300",
+      "upstream_url": "https://github.com/kanripo/KR3f0002/tree/0180300f00a194044bb30fa66dd9f6867c0719da",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0002/0180300f00a194044bb30fa66dd9f6867c0719da",
+      "size_bytes": 53014,
+      "checksum_sha256": "daec6b31bad2418e8f0885d08d67477f97f2ef75d614e497248e9925e0a94881",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0002_000.txt",
+        "KR3f0002_001.txt",
+        "KR3f0002_002.txt",
+        "KR3f0002_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

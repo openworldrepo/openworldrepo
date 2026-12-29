@@ -1,0 +1,60 @@
+{
+  "id": "owr-009426",
+  "slug": "na-xin-he-shuo-fang-gu-ji",
+  "title": {
+    "canonical": "He shuo fang gu ji",
+    "lzh": "河朔訪古記",
+    "zh": "河朔访古记"
+  },
+  "author": {
+    "canonical": "Na Xin",
+    "lzh": "納新",
+    "zh": "纳新"
+  },
+  "aliases": [
+    "Heshuo fanggu ji",
+    "Heshuofangguji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0134",
+      "upstream_version": "98a7219",
+      "upstream_url": "https://github.com/kanripo/KR2k0134/tree/98a721975a8934a0eec68025d5f62ab9718def59",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0134",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0134/98a721975a8934a0eec68025d5f62ab9718def59",
+      "size_bytes": 88716,
+      "checksum_sha256": "90222880711e87eb0c7dad189a0aad436b2b11cc7e02a429a4586471fe4c3b3e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0134_000.txt",
+        "KR2k0134_001.txt",
+        "KR2k0134_002.txt",
+        "KR2k0134_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

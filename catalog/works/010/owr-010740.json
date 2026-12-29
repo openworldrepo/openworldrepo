@@ -1,0 +1,60 @@
+{
+  "id": "owr-010740",
+  "slug": "zheng-qiao-jia-ji-yi-gao",
+  "title": {
+    "canonical": "Jia ji yi gao",
+    "lzh": "夾漈遺稿",
+    "zh": "夹漈遗稿"
+  },
+  "author": {
+    "canonical": "Zheng Qiao",
+    "lzh": "鄭樵",
+    "zh": "郑樵"
+  },
+  "aliases": [
+    "Jia ji yigao",
+    "Jiajiyigao"
+  ],
+  "author_dates": "1104-1162",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0218",
+      "upstream_version": "e05ba0e",
+      "upstream_url": "https://github.com/kanripo/KR4d0218/tree/e05ba0e6692639c559b9fe5142939a5ea4aac1fb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0218",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0218/e05ba0e6692639c559b9fe5142939a5ea4aac1fb",
+      "size_bytes": 45654,
+      "checksum_sha256": "4e50f2dad26417bc680566032f655eb795477dba097acd741608fb8a768873f9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0218_000.txt",
+        "KR4d0218_001.txt",
+        "KR4d0218_002.txt",
+        "KR4d0218_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

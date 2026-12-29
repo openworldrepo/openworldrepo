@@ -1,0 +1,56 @@
+{
+  "id": "owr-009616",
+  "slug": "chao-shuozhi-ru-yan",
+  "title": {
+    "canonical": "Ru yan",
+    "lzh": "儒言"
+  },
+  "author": {
+    "canonical": "Chao Shuozhi",
+    "lzh": "晁說之",
+    "zh": "晁说之"
+  },
+  "aliases": [
+    "Ruyan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0036",
+      "upstream_version": "795cc48",
+      "upstream_url": "https://github.com/kanripo/KR3a0036/tree/795cc488b23f5615fe7c1088bbf9744c3163bb63",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0036/795cc488b23f5615fe7c1088bbf9744c3163bb63",
+      "size_bytes": 27956,
+      "checksum_sha256": "0c8386757652e3cf2eb30d8f7f822a16ad0f455ae233896f74ddda6be1a1002d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0036_000.txt",
+        "KR3a0036_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

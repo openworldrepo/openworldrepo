@@ -1,0 +1,59 @@
+{
+  "id": "owr-008466",
+  "slug": "dong-shouyu-gua-bian-kao-lue",
+  "title": {
+    "canonical": "Gua bian kao lüe",
+    "lzh": "卦變考略",
+    "zh": "卦变考略"
+  },
+  "author": {
+    "canonical": "Dong Shouyu",
+    "lzh": "董守諭",
+    "zh": "董守谕"
+  },
+  "aliases": [
+    "Gua bian kaolüe",
+    "Guabiankaolüe"
+  ],
+  "author_dates": "1596-1664",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0112",
+      "upstream_version": "819c94a",
+      "upstream_url": "https://github.com/kanripo/KR1a0112/tree/819c94ae77e7d8d94275ba169b32f9defef5b798",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0112",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0112/819c94ae77e7d8d94275ba169b32f9defef5b798",
+      "size_bytes": 46261,
+      "checksum_sha256": "9e6b558e7f70b8fd11e3f8a4bc1a639e6ec583ef9f64e3d90e6c7d52b6b78d19",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0112_000.txt",
+        "KR1a0112_001.txt",
+        "KR1a0112_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

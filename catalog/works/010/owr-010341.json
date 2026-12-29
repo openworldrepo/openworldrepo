@@ -1,0 +1,61 @@
+{
+  "id": "owr-010341",
+  "slug": "wang-mingqing-yu-zhao-xin-zhi",
+  "title": {
+    "canonical": "Yu zhao xin zhi",
+    "lzh": "玉照新志"
+  },
+  "author": {
+    "canonical": "Wang Mingqing",
+    "lzh": "王明清"
+  },
+  "aliases": [
+    "Yuzhao xinzhi",
+    "Yuzhaoxinzhi"
+  ],
+  "author_dates": "born 1127",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0063",
+      "upstream_version": "aa58d29",
+      "upstream_url": "https://github.com/kanripo/KR3l0063/tree/aa58d299d954d48a5e381d3785b5c1239ce02954",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0063/aa58d299d954d48a5e381d3785b5c1239ce02954",
+      "size_bytes": 130258,
+      "checksum_sha256": "a2fa9dafd69160e5cf01c1218ea0c7f383512f5296511d0bae88f38fed3ac57a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0063_000.txt",
+        "KR3l0063_001.txt",
+        "KR3l0063_002.txt",
+        "KR3l0063_003.txt",
+        "KR3l0063_004.txt",
+        "KR3l0063_005.txt",
+        "KR3l0063_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

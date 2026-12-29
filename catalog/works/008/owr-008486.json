@@ -1,0 +1,60 @@
+{
+  "id": "owr-008486",
+  "slug": "li-guangdi-zhou-yi-tong-lun",
+  "title": {
+    "canonical": "Zhou yi tong lun",
+    "lzh": "周易通論",
+    "zh": "周易通论"
+  },
+  "author": {
+    "canonical": "Li Guangdi",
+    "lzh": "李光地"
+  },
+  "aliases": [
+    "Zhouyi tonglun",
+    "Zhouyitonglun"
+  ],
+  "author_dates": "1642-1718",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0132",
+      "upstream_version": "8c8d793",
+      "upstream_url": "https://github.com/kanripo/KR1a0132/tree/8c8d7935dec414e2b9b8b8d158e3a6fc709aaebb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0132",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0132/8c8d7935dec414e2b9b8b8d158e3a6fc709aaebb",
+      "size_bytes": 153630,
+      "checksum_sha256": "97d74baadf53c9970d34a2acc59fd84f66fce416ce5fa7362651ab64c76b7d87",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0132_000.txt",
+        "KR1a0132_001.txt",
+        "KR1a0132_002.txt",
+        "KR1a0132_003.txt",
+        "KR1a0132_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

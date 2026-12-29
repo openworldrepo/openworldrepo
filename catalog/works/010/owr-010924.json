@@ -1,0 +1,62 @@
+{
+  "id": "owr-010924",
+  "slug": "fang-feng-cun-ya-tang-yi-gao",
+  "title": {
+    "canonical": "Cun ya tang yi gao",
+    "lzh": "存雅堂遺稿",
+    "zh": "存雅堂遗稿"
+  },
+  "author": {
+    "canonical": "Fang Feng",
+    "lzh": "方鳳",
+    "zh": "方凤"
+  },
+  "aliases": [
+    "Cunyatang yigao",
+    "Cunyatangyigao"
+  ],
+  "author_dates": "1241-1322",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0407",
+      "upstream_version": "db79c71",
+      "upstream_url": "https://github.com/kanripo/KR4d0407/tree/db79c712ad6f89b3afd49a27468ecccf08ed1a35",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0407",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0407/db79c712ad6f89b3afd49a27468ecccf08ed1a35",
+      "size_bytes": 63068,
+      "checksum_sha256": "c05a67dde5471cc50ca4ddbc1d6a8ac0b0026041061282e5bee4cbfef0db4da6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0407_000.txt",
+        "KR4d0407_001.txt",
+        "KR4d0407_002.txt",
+        "KR4d0407_003.txt",
+        "KR4d0407_004.txt",
+        "KR4d0407_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

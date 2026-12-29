@@ -1,0 +1,59 @@
+{
+  "id": "owr-011044",
+  "slug": "lu-qi-gui-feng-ji",
+  "title": {
+    "canonical": "Gui feng ji",
+    "lzh": "圭峯集",
+    "zh": "圭峰集"
+  },
+  "author": {
+    "canonical": "Lu Qi",
+    "lzh": "盧琦",
+    "zh": "卢琦"
+  },
+  "aliases": [
+    "Guifengji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0529",
+      "upstream_version": "abfaace",
+      "upstream_url": "https://github.com/kanripo/KR4d0529/tree/abfaace3ceba82777fe896613f0e3211a9a033cd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0529",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0529/abfaace3ceba82777fe896613f0e3211a9a033cd",
+      "size_bytes": 136576,
+      "checksum_sha256": "ebb832cf2e9efeca377650b86cee62cb43d6261ce19770792fda7d427bea29c1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0529_000.txt",
+        "KR4d0529_001.txt",
+        "KR4d0529_002.txt",
+        "KR4d0529_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

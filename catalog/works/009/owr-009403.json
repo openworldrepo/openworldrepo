@@ -1,0 +1,66 @@
+{
+  "id": "owr-009403",
+  "slug": "meng-yuanlao-dong-jing-meng-hua-lu",
+  "title": {
+    "canonical": "Dong jing meng hua lu",
+    "lzh": "東京夢華錄",
+    "zh": "东京梦华录"
+  },
+  "author": {
+    "canonical": "Meng Yuanlao",
+    "lzh": "孟元老"
+  },
+  "aliases": [
+    "Dongjing menghua lu",
+    "Dongjingmenghualu"
+  ],
+  "author_dates": "active 1136-1147",
+  "author_century": 12,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0111",
+      "upstream_version": "2e87f7e",
+      "upstream_url": "https://github.com/kanripo/KR2k0111/tree/2e87f7ecac31c04748395b315216c43292059dfc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0111",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0111/2e87f7ecac31c04748395b315216c43292059dfc",
+      "size_bytes": 97589,
+      "checksum_sha256": "32940cfaecdab0bd7172bb3c8cfca8dd4d0501d87984481e9236a2f922d54bc4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0111_000.txt",
+        "KR2k0111_001.txt",
+        "KR2k0111_002.txt",
+        "KR2k0111_003.txt",
+        "KR2k0111_004.txt",
+        "KR2k0111_005.txt",
+        "KR2k0111_006.txt",
+        "KR2k0111_007.txt",
+        "KR2k0111_008.txt",
+        "KR2k0111_009.txt",
+        "KR2k0111_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

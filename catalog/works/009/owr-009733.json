@@ -1,0 +1,62 @@
+{
+  "id": "owr-009733",
+  "slug": "anonymous-tong-ren-zhen-jiu-jing",
+  "title": {
+    "canonical": "Tong ren zhen jiu jing",
+    "lzh": "銅人鍼灸經",
+    "zh": "铜人针灸经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Tong ren zhenjiu jing",
+    "Tongrenzhenjiujing"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0017",
+      "upstream_version": "1c1e148",
+      "upstream_url": "https://github.com/kanripo/KR3e0017/tree/1c1e148de0bbb8f8fb8e9606b8e06a7091786155",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0017/1c1e148de0bbb8f8fb8e9606b8e06a7091786155",
+      "size_bytes": 54273,
+      "checksum_sha256": "6f4096a03b650ca7bbc98da7a659df0ddc95dcc9934285ec6977996764c9356e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0017_000.txt",
+        "KR3e0017_001.txt",
+        "KR3e0017_002.txt",
+        "KR3e0017_003.txt",
+        "KR3e0017_004.txt",
+        "KR3e0017_005.txt",
+        "KR3e0017_006.txt",
+        "KR3e0017_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

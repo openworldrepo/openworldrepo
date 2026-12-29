@@ -1,0 +1,61 @@
+{
+  "id": "owr-009492",
+  "slug": "bao-ying-ao-ming-chen-shi-kao",
+  "title": {
+    "canonical": "Ming chen shi kao",
+    "lzh": "明臣謚考",
+    "zh": "明臣谥考"
+  },
+  "author": {
+    "canonical": "Bao Ying'ao",
+    "lzh": "鮑應鼇",
+    "zh": "鲍应鼇"
+  },
+  "aliases": [
+    "Mingchen shi kao",
+    "Mingchenshikao"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2m0030",
+      "upstream_version": "0624a4c",
+      "upstream_url": "https://github.com/kanripo/KR2m0030/tree/0624a4cda9c1c4f4f3a818c008f7ca5c99443ae8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2m/KR2m0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2m0030/0624a4cda9c1c4f4f3a818c008f7ca5c99443ae8",
+      "size_bytes": 101992,
+      "checksum_sha256": "22447745bea9687639dfc680914c4f1a6d3ca2a0d219a2ee644b1addf5bad21c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2m0030_000.txt",
+        "KR2m0030_001.txt",
+        "KR2m0030_002.txt",
+        "KR2m0030_003.txt",
+        "KR2m0030_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

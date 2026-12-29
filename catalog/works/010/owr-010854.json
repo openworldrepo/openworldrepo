@@ -1,0 +1,59 @@
+{
+  "id": "owr-010854",
+  "slug": "zhan-chu-han-song-ge-ji",
+  "title": {
+    "canonical": "Han song ge ji",
+    "lzh": "寒松閣集",
+    "zh": "寒松阁集"
+  },
+  "author": {
+    "canonical": "Zhan Chu",
+    "lzh": "詹初"
+  },
+  "aliases": [
+    "Hansong geji",
+    "Hansonggeji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0336",
+      "upstream_version": "5f6319d",
+      "upstream_url": "https://github.com/kanripo/KR4d0336/tree/5f6319deb6ab83d011f8603c7e7737abf675340a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0336",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0336/5f6319deb6ab83d011f8603c7e7737abf675340a",
+      "size_bytes": 44733,
+      "checksum_sha256": "e72bbdd15d5a09dac429b07d821441687c94ae32a310bd5f16e470805d283eac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0336_000.txt",
+        "KR4d0336_001.txt",
+        "KR4d0336_002.txt",
+        "KR4d0336_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

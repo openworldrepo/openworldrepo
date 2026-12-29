@@ -1,0 +1,62 @@
+{
+  "id": "owr-008930",
+  "slug": "zhang-jiucheng-zhong-yong-shuo-can",
+  "title": {
+    "canonical": "Zhong yong shuo can",
+    "lzh": "中庸說殘",
+    "zh": "中庸说残"
+  },
+  "author": {
+    "canonical": "Zhang Jiucheng",
+    "lzh": "張九成",
+    "zh": "张九成"
+  },
+  "aliases": [
+    "Zhongyong shuo can",
+    "Zhongyongshuocan",
+    "中庸説"
+  ],
+  "author_dates": "1092-1159",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0042",
+      "upstream_version": "32d4438",
+      "upstream_url": "https://github.com/kanripo/KR1h0042/tree/32d4438a81dd5af031883c3e04d138acc13b98c3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0042/32d4438a81dd5af031883c3e04d138acc13b98c3",
+      "size_bytes": 47111,
+      "checksum_sha256": "d7fa318450bd080cd76f2889a9139347bb8f5b4be1bcdf6b486109fac5a77f4c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0042_001.txt",
+        "KR1h0042_002.txt",
+        "KR1h0042_003.txt",
+        "KR1h0042_004.txt",
+        "KR1h0042_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

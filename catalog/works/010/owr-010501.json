@@ -1,0 +1,67 @@
+{
+  "id": "owr-010501",
+  "slug": "sun-qiao-sun-ke-zhi-ji",
+  "title": {
+    "canonical": "Sun ke zhi ji",
+    "lzh": "孫可之集",
+    "zh": "孙可之集"
+  },
+  "author": {
+    "canonical": "Sun Qiao",
+    "lzh": "孫樵",
+    "zh": "孙樵"
+  },
+  "aliases": [
+    "Sunkezhiji",
+    "唐孫樵集"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0083",
+      "upstream_version": "f8d4b7e",
+      "upstream_url": "https://github.com/kanripo/KR4c0083/tree/f8d4b7ec1b7e76bec3516fb0411627c69d6b9ae3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0083",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0083/f8d4b7ec1b7e76bec3516fb0411627c69d6b9ae3",
+      "size_bytes": 72307,
+      "checksum_sha256": "a5fb1ec653c95b9a32606e732f46bcddc4a83d0ce1dec9bb46d2ec179eb131fe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0083_000.txt",
+        "KR4c0083_001.txt",
+        "KR4c0083_002.txt",
+        "KR4c0083_003.txt",
+        "KR4c0083_004.txt",
+        "KR4c0083_005.txt",
+        "KR4c0083_006.txt",
+        "KR4c0083_007.txt",
+        "KR4c0083_008.txt",
+        "KR4c0083_009.txt",
+        "KR4c0083_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

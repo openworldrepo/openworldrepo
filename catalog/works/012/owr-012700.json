@@ -1,0 +1,50 @@
+{
+  "id": "owr-012700",
+  "slug": "anonymous-da-dan-pian",
+  "title": {
+    "canonical": "Da dan pian",
+    "lzh": "大丹篇"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dadanpian"
+  ],
+  "author_dates": null,
+  "author_century": 10,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0338",
+      "upstream_version": "81a9f1b",
+      "upstream_url": "https://github.com/kanripo/KR5c0338/blob/81a9f1bd69f34f8cb6c409aa567dd88f2342b522/KR5c0338_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0338/KR5c0338_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0338/81a9f1bd69f34f8cb6c409aa567dd88f2342b522/KR5c0338_000.txt",
+      "size_bytes": 10518,
+      "checksum_sha256": "3b7e51c69604f40171dc3bcc4e14db4e760590518c037acf897d1d2f8c627929",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

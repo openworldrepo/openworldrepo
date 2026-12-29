@@ -1,0 +1,60 @@
+{
+  "id": "owr-010978",
+  "slug": "an-xi-mo-an-ji",
+  "title": {
+    "canonical": "Mo an ji",
+    "lzh": "默庵集"
+  },
+  "author": {
+    "canonical": "An Xi",
+    "lzh": "安熙"
+  },
+  "aliases": [
+    "Mo'an ji",
+    "Mo'anji"
+  ],
+  "author_dates": "1268-1311",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0462",
+      "upstream_version": "99c667e",
+      "upstream_url": "https://github.com/kanripo/KR4d0462/tree/99c667e7e5410cb7d7678a1d2a551b7210941d27",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0462",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0462/99c667e7e5410cb7d7678a1d2a551b7210941d27",
+      "size_bytes": 53289,
+      "checksum_sha256": "daad6789cb285cf942bb71ca47258412b1035ef377bb89b49f4dba28f3dc5987",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0462_000.txt",
+        "KR4d0462_001.txt",
+        "KR4d0462_002.txt",
+        "KR4d0462_003.txt",
+        "KR4d0462_004.txt",
+        "KR4d0462_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

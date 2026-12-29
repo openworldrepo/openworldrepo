@@ -1,0 +1,58 @@
+{
+  "id": "owr-012417",
+  "slug": "laozi-dao-de-zhen-jing",
+  "title": {
+    "canonical": "Dao de zhen jing",
+    "lzh": "道德真經",
+    "zh": "道德真经"
+  },
+  "author": {
+    "canonical": "Laozi",
+    "lzh": "老子"
+  },
+  "aliases": [
+    "Daode zhenjing",
+    "Daodezhenjing"
+  ],
+  "author_dates": "6th century",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0045",
+      "upstream_version": "7500e10",
+      "upstream_url": "https://github.com/kanripo/KR5c0045/tree/7500e1006bffe7182a2addd0da1c9a554f762a9b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0045/7500e1006bffe7182a2addd0da1c9a554f762a9b",
+      "size_bytes": 22401,
+      "checksum_sha256": "d8cd79ecc38af978715c8b03a14da847a7953290fa9835619ae3bc3e5a301058",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0045_000.txt",
+        "KR5c0045_001.txt",
+        "KR5c0045_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

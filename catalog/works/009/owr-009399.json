@@ -1,0 +1,57 @@
+{
+  "id": "owr-009399",
+  "slug": "mo-xiufu-gui-lin-feng-tu-ji",
+  "title": {
+    "canonical": "Gui lin feng tu ji",
+    "lzh": "桂林風土記",
+    "zh": "桂林风土记"
+  },
+  "author": {
+    "canonical": "Mo Xiufu",
+    "lzh": "莫休符"
+  },
+  "aliases": [
+    "Guilin fengtu ji",
+    "Guilinfengtuji"
+  ],
+  "author_dates": "active 899",
+  "author_century": 9,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0107",
+      "upstream_version": "30b075c",
+      "upstream_url": "https://github.com/kanripo/KR2k0107/tree/30b075c170134149b00bb2be61482de50cace099",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0107",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0107/30b075c170134149b00bb2be61482de50cace099",
+      "size_bytes": 28515,
+      "checksum_sha256": "9488341097ec7c54b20476c9c864f2291a2523b5525747f08ad85189a25075f3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0107_000.txt",
+        "KR2k0107_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

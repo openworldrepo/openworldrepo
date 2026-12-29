@@ -1,0 +1,61 @@
+{
+  "id": "owr-011150",
+  "slug": "zhang-yu-jing-an-ji",
+  "title": {
+    "canonical": "Jing an ji",
+    "lzh": "靜菴集",
+    "zh": "静庵集"
+  },
+  "author": {
+    "canonical": "Zhang Yu (張羽)",
+    "lzh": "張羽",
+    "zh": "张羽"
+  },
+  "aliases": [
+    "Jing'an ji",
+    "Jing'anji"
+  ],
+  "author_dates": "1333-1385",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0042",
+      "upstream_version": "4b61952",
+      "upstream_url": "https://github.com/kanripo/KR4e0042/tree/4b6195253b624912344a7f1898915276714a73b6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0042/4b6195253b624912344a7f1898915276714a73b6",
+      "size_bytes": 102655,
+      "checksum_sha256": "341f13897b0456a5ce073ef23ce9ec2f2161dece59648c238f0fd4ed53ec7955",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0042_000.txt",
+        "KR4e0042_001.txt",
+        "KR4e0042_002.txt",
+        "KR4e0042_003.txt",
+        "KR4e0042_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

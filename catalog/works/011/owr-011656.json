@@ -1,0 +1,58 @@
+{
+  "id": "owr-011656",
+  "slug": "li-zhiyi-gu-xi-ci",
+  "title": {
+    "canonical": "Gu xi ci",
+    "lzh": "姑溪詞",
+    "zh": "姑溪词"
+  },
+  "author": {
+    "canonical": "Li Zhiyi",
+    "lzh": "李之儀",
+    "zh": "李之仪"
+  },
+  "aliases": [
+    "Guxici"
+  ],
+  "author_dates": "active 1085-1102",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0012",
+      "upstream_version": "b71a16c",
+      "upstream_url": "https://github.com/kanripo/KR4j0012/tree/b71a16cf73413922f928582d724d1782fdcae1d8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0012/b71a16cf73413922f928582d724d1782fdcae1d8",
+      "size_bytes": 24445,
+      "checksum_sha256": "036624a3d09c424e5dba3ee0a7a2d6cc269efa75773a45e4dd6510b810698787",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0012_000.txt",
+        "KR4j0012_001.txt",
+        "KR4j0012_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

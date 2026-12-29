@@ -1,0 +1,62 @@
+{
+  "id": "owr-008722",
+  "slug": "lu-longqi-du-li-zhi-yi",
+  "title": {
+    "canonical": "Du li zhi yi",
+    "lzh": "讀禮志疑",
+    "zh": "读礼志疑"
+  },
+  "author": {
+    "canonical": "Lu Longqi",
+    "lzh": "陸隴其",
+    "zh": "陆陇其"
+  },
+  "aliases": [
+    "Dulizhiyi"
+  ],
+  "author_dates": "1630-1693",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0081",
+      "upstream_version": "ab01ec0",
+      "upstream_url": "https://github.com/kanripo/KR1d0081/tree/ab01ec014f4b7d674d6623f475acbcebd492019c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0081",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0081/ab01ec014f4b7d674d6623f475acbcebd492019c",
+      "size_bytes": 185843,
+      "checksum_sha256": "4ebe2cccbb7c6803088c3fef240e4f1af138ecbf70e2397e325e884cfc340df9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0081_000.txt",
+        "KR1d0081_001.txt",
+        "KR1d0081_002.txt",
+        "KR1d0081_003.txt",
+        "KR1d0081_004.txt",
+        "KR1d0081_005.txt",
+        "KR1d0081_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

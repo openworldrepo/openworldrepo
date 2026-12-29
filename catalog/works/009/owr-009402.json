@@ -1,0 +1,57 @@
+{
+  "id": "owr-009402",
+  "slug": "fan-zhiming-yue-yang-feng-tu-ji",
+  "title": {
+    "canonical": "Yue yang feng tu ji",
+    "lzh": "岳陽風土記",
+    "zh": "岳阳风土记"
+  },
+  "author": {
+    "canonical": "Fan Zhiming",
+    "lzh": "范致明"
+  },
+  "aliases": [
+    "Yueyang fengtu ji",
+    "Yueyangfengtuji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0110",
+      "upstream_version": "7108bf0",
+      "upstream_url": "https://github.com/kanripo/KR2k0110/tree/7108bf09859d9275c8a7128c75f4917e8a2dac5d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0110",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0110/7108bf09859d9275c8a7128c75f4917e8a2dac5d",
+      "size_bytes": 29722,
+      "checksum_sha256": "6d615909165c06510d498ab614a258f7480298310145ff4ef5ca4b657424a1f4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0110_000.txt",
+        "KR2k0110_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

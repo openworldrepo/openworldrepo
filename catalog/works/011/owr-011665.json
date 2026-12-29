@@ -1,0 +1,59 @@
+{
+  "id": "owr-011665",
+  "slug": "li-mixun-yun-xi-yue-fu",
+  "title": {
+    "canonical": "Yun xi yue fu",
+    "lzh": "筠谿樂府",
+    "zh": "筠谿乐府"
+  },
+  "author": {
+    "canonical": "Li Mixun",
+    "lzh": "李彌遜",
+    "zh": "李弥逊"
+  },
+  "aliases": [
+    "Yun xi yuefu",
+    "Yunxiyuefu"
+  ],
+  "author_dates": "died 1153",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0022",
+      "upstream_version": "091b1fa",
+      "upstream_url": "https://github.com/kanripo/KR4j0022/tree/091b1fa1d644328ab620f2d3967cdd8cc81eabab",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0022/091b1fa1d644328ab620f2d3967cdd8cc81eabab",
+      "size_bytes": 36905,
+      "checksum_sha256": "5b9754f4fb6646989229a4ed70b02d85ad2da73d99e90d2950e2693b137b64d4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0022_000.txt",
+        "KR4j0022_001.txt",
+        "KR4j0022_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

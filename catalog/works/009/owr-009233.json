@@ -1,0 +1,57 @@
+{
+  "id": "owr-009233",
+  "slug": "yuan-shao-qian-tang-xian-xian-zhuan-zan",
+  "title": {
+    "canonical": "Qian tang xian xian zhuan zan",
+    "lzh": "錢塘先賢傳贊",
+    "zh": "钱塘先贤传赞"
+  },
+  "author": {
+    "canonical": "Yuan Shao",
+    "lzh": "袁韶"
+  },
+  "aliases": [
+    "Qiantang xianxian zhuanzan",
+    "Qiantangxianxianzhuanzan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0026",
+      "upstream_version": "cdf8d49",
+      "upstream_url": "https://github.com/kanripo/KR2g0026/tree/cdf8d49eb37a00712ba3f856c6fd13a10b77a83d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0026/cdf8d49eb37a00712ba3f856c6fd13a10b77a83d",
+      "size_bytes": 32007,
+      "checksum_sha256": "47a40d60ea78c320901c752a74094dd728b8b2a2013d2c8e4889cf57b027f653",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0026_000.txt",
+        "KR2g0026_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

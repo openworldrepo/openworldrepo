@@ -1,0 +1,62 @@
+{
+  "id": "owr-009581",
+  "slug": "chen-li-li-dai-tong-lue",
+  "title": {
+    "canonical": "Li dai tong lüe",
+    "lzh": "歷代通略",
+    "zh": "历代通略"
+  },
+  "author": {
+    "canonical": "Chen Li",
+    "lzh": "陳櫟",
+    "zh": "陈栎"
+  },
+  "aliases": [
+    "Lidai tonglüe",
+    "Lidaitonglüe"
+  ],
+  "author_dates": "1252-1334",
+  "author_century": 13,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0016",
+      "upstream_version": "d410fea",
+      "upstream_url": "https://github.com/kanripo/KR2o0016/tree/d410feab722f10231b80cd5e2daa2f4092259f9f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0016/d410feab722f10231b80cd5e2daa2f4092259f9f",
+      "size_bytes": 242035,
+      "checksum_sha256": "d9d104a651a6637fb051c3264eda83092f08e4ae8a460672e8105cf636b4e1af",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0016_000.txt",
+        "KR2o0016_001.txt",
+        "KR2o0016_002.txt",
+        "KR2o0016_003.txt",
+        "KR2o0016_004.txt",
+        "KR2o0016_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

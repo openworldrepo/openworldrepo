@@ -1,0 +1,58 @@
+{
+  "id": "owr-009267",
+  "slug": "gao-shiqi-song-ting-xing-ji",
+  "title": {
+    "canonical": "Song ting xing ji",
+    "lzh": "松亭行紀",
+    "zh": "松亭行纪"
+  },
+  "author": {
+    "canonical": "Gao Shiqi",
+    "lzh": "高士奇"
+  },
+  "aliases": [
+    "Songting xingji",
+    "Songtingxingji"
+  ],
+  "author_dates": "1645-1704",
+  "author_century": 17,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0060",
+      "upstream_version": "06cd298",
+      "upstream_url": "https://github.com/kanripo/KR2g0060/tree/06cd298d6fc13fd496aca4d20f8f50d5dae8b8c3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0060/06cd298d6fc13fd496aca4d20f8f50d5dae8b8c3",
+      "size_bytes": 45269,
+      "checksum_sha256": "faec5a7e8080d4e6d4f791ee5740ca07a7df7870d865419334849ce7f981d042",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0060_000.txt",
+        "KR2g0060_001.txt",
+        "KR2g0060_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

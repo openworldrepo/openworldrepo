@@ -1,0 +1,62 @@
+{
+  "id": "owr-009939",
+  "slug": "dong-you-guang-chuan-hua-ba",
+  "title": {
+    "canonical": "Guang chuan hua ba",
+    "lzh": "廣川畫跋",
+    "zh": "广川画跋"
+  },
+  "author": {
+    "canonical": "Dong You",
+    "lzh": "董逌"
+  },
+  "aliases": [
+    "Guangchuan huaba",
+    "Guangchuanhuaba"
+  ],
+  "author_dates": "active 1127",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0029",
+      "upstream_version": "aae03c7",
+      "upstream_url": "https://github.com/kanripo/KR3h0029/tree/aae03c7c28533e17915d1d4c9bf62e02b14a801e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0029/aae03c7c28533e17915d1d4c9bf62e02b14a801e",
+      "size_bytes": 114617,
+      "checksum_sha256": "25f9c9d6e74151cfb6d50a6100dbac190b260690dfb2b20c1ebf9e89ace06b47",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0029_000.txt",
+        "KR3h0029_001.txt",
+        "KR3h0029_002.txt",
+        "KR3h0029_003.txt",
+        "KR3h0029_004.txt",
+        "KR3h0029_005.txt",
+        "KR3h0029_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

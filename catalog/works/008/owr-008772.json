@@ -1,0 +1,58 @@
+{
+  "id": "owr-008772",
+  "slug": "lu-zuqian-dong-lai-lu-tai-shi-chun-qiu-zuo-zhuan-lei-bian",
+  "title": {
+    "canonical": "Dong lai lü tai shi chun qiu zuo zhuan lei bian",
+    "lzh": "東萊呂太史春秋左傳類編",
+    "zh": "东莱吕太史春秋左传类编"
+  },
+  "author": {
+    "canonical": "Lü Zuqian",
+    "lzh": "呂祖謙",
+    "zh": "吕祖谦"
+  },
+  "aliases": [
+    "Donglai lü taishi chunqiu zuozhuan leibian",
+    "Donglailütaishichunqiuzuozhuanleibian"
+  ],
+  "author_dates": "1137-1181",
+  "author_century": 12,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0043",
+      "upstream_version": "ea23254",
+      "upstream_url": "https://github.com/kanripo/KR1e0043/tree/ea232548801254191e9d47b5836f320839609a5f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0043/ea232548801254191e9d47b5836f320839609a5f",
+      "size_bytes": 257622,
+      "checksum_sha256": "ed4f9779b82f8cc79c082321dd5cbd930934bf509c6904dae2ad739ba23769dc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0043_000.txt",
+        "KR1e0043_001.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

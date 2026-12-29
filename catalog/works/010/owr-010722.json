@@ -1,0 +1,65 @@
+{
+  "id": "owr-010722",
+  "slug": "zhong-bing-fu-shan-ji",
+  "title": {
+    "canonical": "Fu shan ji",
+    "lzh": "浮山集"
+  },
+  "author": {
+    "canonical": "Zhong Bing",
+    "lzh": "仲幷"
+  },
+  "aliases": [
+    "Fushan ji",
+    "Fushanji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0200",
+      "upstream_version": "457f883",
+      "upstream_url": "https://github.com/kanripo/KR4d0200/tree/457f883bf87dbdc7f1a25588ce2aa7e41e872af3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0200",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0200/457f883bf87dbdc7f1a25588ce2aa7e41e872af3",
+      "size_bytes": 184640,
+      "checksum_sha256": "10a6a8ea5958a0c45a383b4801fc56f7552eddfdb627edde15b296bad89e1511",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0200_000.txt",
+        "KR4d0200_001.txt",
+        "KR4d0200_002.txt",
+        "KR4d0200_003.txt",
+        "KR4d0200_004.txt",
+        "KR4d0200_005.txt",
+        "KR4d0200_006.txt",
+        "KR4d0200_007.txt",
+        "KR4d0200_008.txt",
+        "KR4d0200_009.txt",
+        "KR4d0200_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

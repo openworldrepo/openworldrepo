@@ -1,0 +1,60 @@
+{
+  "id": "owr-013228",
+  "slug": "anonymous-sou-shen-ji",
+  "title": {
+    "canonical": "Sou shen ji",
+    "lzh": "搜神記",
+    "zh": "搜神记"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Soushenji"
+  ],
+  "author_dates": null,
+  "author_century": 17,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0045",
+      "upstream_version": "d272e86",
+      "upstream_url": "https://github.com/kanripo/KR5h0045/tree/d272e86195dfc1fbb531263a7162a27b1eec34f7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0045/d272e86195dfc1fbb531263a7162a27b1eec34f7",
+      "size_bytes": 130261,
+      "checksum_sha256": "f3066bf7471e836c84b6d9a66c842da0e7c3c3d5cb0320e66ea258e947bfdfd2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0045_000.txt",
+        "KR5h0045_001.txt",
+        "KR5h0045_002.txt",
+        "KR5h0045_003.txt",
+        "KR5h0045_004.txt",
+        "KR5h0045_005.txt",
+        "KR5h0045_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

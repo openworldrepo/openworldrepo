@@ -1,0 +1,56 @@
+{
+  "id": "owr-012626",
+  "slug": "anonymous-gui-gu-zi-tian-sui-ling-wen",
+  "title": {
+    "canonical": "Gui gu zi tian sui ling wen",
+    "lzh": "鬼谷子天髓靈文",
+    "zh": "鬼谷子天髓灵文"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Guiguzi tiansui lingwen",
+    "Guiguzitiansuilingwen"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0264",
+      "upstream_version": "806583f",
+      "upstream_url": "https://github.com/kanripo/KR5c0264/tree/806583f118fa85e93240ffa53e645b5ea1134197",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0264",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0264/806583f118fa85e93240ffa53e645b5ea1134197",
+      "size_bytes": 48216,
+      "checksum_sha256": "9672a9a187b95567ac45c9c73ee0b6184b301f4a60a131fd4fc6b43cc3c76f44",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0264_000.txt",
+        "KR5c0264_001.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

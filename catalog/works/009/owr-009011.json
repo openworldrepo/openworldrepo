@@ -1,0 +1,61 @@
+{
+  "id": "owr-009011",
+  "slug": "yang-shen-qi-zi-yun",
+  "title": {
+    "canonical": "Qi zi yun",
+    "lzh": "奇字韻",
+    "zh": "奇字韵"
+  },
+  "author": {
+    "canonical": "Yang Shen",
+    "lzh": "楊愼",
+    "zh": "杨愼"
+  },
+  "aliases": [
+    "Qiziyun"
+  ],
+  "author_dates": "1488-1559",
+  "author_century": 16,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0044",
+      "upstream_version": "8cdac3f",
+      "upstream_url": "https://github.com/kanripo/KR1j0044/tree/8cdac3f30b9f3502b4f64d0aa9a530adb98d73c4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0044/8cdac3f30b9f3502b4f64d0aa9a530adb98d73c4",
+      "size_bytes": 57637,
+      "checksum_sha256": "998473e4df9b5bef232e7259e77a8905d0a8bb269d566a0e0acfcb30f4d9039b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0044_000.txt",
+        "KR1j0044_001.txt",
+        "KR1j0044_002.txt",
+        "KR1j0044_003.txt",
+        "KR1j0044_004.txt",
+        "KR1j0044_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

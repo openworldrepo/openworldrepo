@@ -1,0 +1,63 @@
+{
+  "id": "owr-009211",
+  "slug": "yan-ying-yan-zi-chun-qiu",
+  "title": {
+    "canonical": "Yan zi chun qiu",
+    "lzh": "晏子春秋"
+  },
+  "author": {
+    "canonical": "Yan Ying",
+    "lzh": "晏嬰",
+    "zh": "晏婴"
+  },
+  "aliases": [
+    "Yanzichunqiu"
+  ],
+  "author_dates": "died 500 BCE",
+  "author_century": -6,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0003",
+      "upstream_version": "0911d86",
+      "upstream_url": "https://github.com/kanripo/KR2g0003/tree/0911d862bdb236b127aa9a1d9c71ab30d9983b18",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0003/0911d862bdb236b127aa9a1d9c71ab30d9983b18",
+      "size_bytes": 176579,
+      "checksum_sha256": "d40fd90a0a7646cabcf90b5772f4364763d9fa9255a3c9cf04866ace9c0f837b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0003_000.txt",
+        "KR2g0003_001.txt",
+        "KR2g0003_002.txt",
+        "KR2g0003_003.txt",
+        "KR2g0003_004.txt",
+        "KR2g0003_005.txt",
+        "KR2g0003_006.txt",
+        "KR2g0003_007.txt",
+        "KR2g0003_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

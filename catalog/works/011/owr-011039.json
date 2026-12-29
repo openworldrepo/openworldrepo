@@ -1,0 +1,67 @@
+{
+  "id": "owr-011039",
+  "slug": "yu-que-qing-yang-ji",
+  "title": {
+    "canonical": "Qing yang ji",
+    "lzh": "青陽集",
+    "zh": "青阳集"
+  },
+  "author": {
+    "canonical": "Yu Que",
+    "lzh": "余闕",
+    "zh": "余阙"
+  },
+  "aliases": [
+    "Qingyang ji",
+    "Qingyangji",
+    "青陽先生文集"
+  ],
+  "author_dates": "1303-1358",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0524",
+      "upstream_version": "c63f89e",
+      "upstream_url": "https://github.com/kanripo/KR4d0524/tree/c63f89e004863bb6cf8d785b517b0de3d9252f06",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0524",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0524/c63f89e004863bb6cf8d785b517b0de3d9252f06",
+      "size_bytes": 131194,
+      "checksum_sha256": "64fb33145fcc60d388e4684f255f7095aefc77cf55ca0a73e06242ae26b98630",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0524_000.txt",
+        "KR4d0524_001.txt",
+        "KR4d0524_002.txt",
+        "KR4d0524_003.txt",
+        "KR4d0524_004.txt",
+        "KR4d0524_005.txt",
+        "KR4d0524_006.txt",
+        "KR4d0524_007.txt",
+        "KR4d0524_008.txt",
+        "KR4d0524_009.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

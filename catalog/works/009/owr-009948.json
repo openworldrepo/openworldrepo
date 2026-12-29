@@ -1,0 +1,57 @@
+{
+  "id": "owr-009948",
+  "slug": "zheng-jin-yan-ji",
+  "title": {
+    "canonical": "Yan ji",
+    "lzh": "衍極",
+    "zh": "衍极"
+  },
+  "author": {
+    "canonical": "Zheng Jin",
+    "lzh": "鄭枃",
+    "zh": "郑枃"
+  },
+  "aliases": [
+    "Yanji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0038",
+      "upstream_version": "434ca68",
+      "upstream_url": "https://github.com/kanripo/KR3h0038/tree/434ca685c4791edf5994e72b720b5cf79b235167",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0038/434ca685c4791edf5994e72b720b5cf79b235167",
+      "size_bytes": 49668,
+      "checksum_sha256": "995b163f053633503b84ff481b7ec62831f2f91406566ff62fbecfc4befb3c14",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0038_000.txt",
+        "KR3h0038_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010049",
+  "slug": "chao-jiong-zhao-de-xin-bian",
+  "title": {
+    "canonical": "Zhao de xin bian",
+    "lzh": "昭德新編",
+    "zh": "昭德新编"
+  },
+  "author": {
+    "canonical": "Chao Jiong",
+    "lzh": "晁迥"
+  },
+  "aliases": [
+    "Zhaode xinbian",
+    "Zhaodexinbian"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0018",
+      "upstream_version": "add70c7",
+      "upstream_url": "https://github.com/kanripo/KR3j0018/tree/add70c778325e37aa45afdc7b59dddbdf81da72a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0018/add70c778325e37aa45afdc7b59dddbdf81da72a",
+      "size_bytes": 44183,
+      "checksum_sha256": "175f7d8ed01e110707463ebb97703ebb047f0c99d58d58f9ee424e77c7cbefd6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0018_000.txt",
+        "KR3j0018_001.txt",
+        "KR3j0018_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

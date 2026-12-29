@@ -1,0 +1,63 @@
+{
+  "id": "owr-009138",
+  "slug": "anonymous-yuan-chao-mi-shi",
+  "title": {
+    "canonical": "Yuan chao mi shi",
+    "lzh": "元朝秘史"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yuanchao mishi",
+    "Yuanchaomishi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2d0014",
+      "upstream_version": "a6e979d",
+      "upstream_url": "https://github.com/kanripo/KR2d0014/tree/a6e979de07d46ce6592eaf6622198b8a7909e38c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2d/KR2d0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2d0014/a6e979de07d46ce6592eaf6622198b8a7909e38c",
+      "size_bytes": 83618,
+      "checksum_sha256": "4170140f6ba736a84203830b9eae68ec0b4cbc2280cbc31f546bcf66221e0143",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2d0014_001.txt",
+        "KR2d0014_002.txt",
+        "KR2d0014_003.txt",
+        "KR2d0014_004.txt",
+        "KR2d0014_005.txt",
+        "KR2d0014_006.txt",
+        "KR2d0014_007.txt",
+        "KR2d0014_008.txt",
+        "KR2d0014_009.txt",
+        "KR2d0014_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

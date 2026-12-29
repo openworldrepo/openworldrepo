@@ -1,0 +1,62 @@
+{
+  "id": "owr-008949",
+  "slug": "mao-qiling-si-shu-sheng-yan",
+  "title": {
+    "canonical": "Si shu sheng yan",
+    "lzh": "四書賸言",
+    "zh": "四书賸言"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Sishu sheng yan",
+    "Sishushengyan"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0061",
+      "upstream_version": "480b2dd",
+      "upstream_url": "https://github.com/kanripo/KR1h0061/tree/480b2dd593d1db48d15518a13a5a63e879ea91fa",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0061/480b2dd593d1db48d15518a13a5a63e879ea91fa",
+      "size_bytes": 137800,
+      "checksum_sha256": "6447963baaa5b7dc99479878e279dcd6984ab513b154efb4cb07fc977f8e1d6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0061_000.txt",
+        "KR1h0061_001.txt",
+        "KR1h0061_002.txt",
+        "KR1h0061_003.txt",
+        "KR1h0061_004.txt",
+        "KR1h0061_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

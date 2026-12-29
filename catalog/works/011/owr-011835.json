@@ -1,0 +1,58 @@
+{
+  "id": "owr-011835",
+  "slug": "li-daochun-tai-shang-da-tong-jing-zhu",
+  "title": {
+    "canonical": "Tai shang da tong jing zhu",
+    "lzh": "太上大通經註",
+    "zh": "太上大通经注"
+  },
+  "author": {
+    "canonical": "Li Daochun",
+    "lzh": "李道純",
+    "zh": "李道纯"
+  },
+  "aliases": [
+    "Taishang da tongjing zhu",
+    "Taishangdatongjingzhu"
+  ],
+  "author_dates": "died 1306",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0106",
+      "upstream_version": "b1bd257",
+      "upstream_url": "https://github.com/kanripo/KR5a0106/tree/b1bd257667a6857e02c062b555e914c55800192d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0106",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0106/b1bd257667a6857e02c062b555e914c55800192d",
+      "size_bytes": 3869,
+      "checksum_sha256": "1a32da1618d39ce78f946943e1fa96b23a74739564f9ea24e7a9963666f44c07",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0106_000.txt",
+        "KR5a0106_001.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

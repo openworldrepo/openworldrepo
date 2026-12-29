@@ -1,0 +1,57 @@
+{
+  "id": "owr-009008",
+  "slug": "zhou-boqi-shuo-wen-zi-yuan",
+  "title": {
+    "canonical": "Shuo wen zi yuan",
+    "lzh": "說文字原",
+    "zh": "说文字原"
+  },
+  "author": {
+    "canonical": "Zhou Boqi",
+    "lzh": "周伯琦"
+  },
+  "aliases": [
+    "Shuo wenzi yuan",
+    "Shuowenziyuan"
+  ],
+  "author_dates": "1298-1369",
+  "author_century": 14,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0040",
+      "upstream_version": "ad1672d",
+      "upstream_url": "https://github.com/kanripo/KR1j0040/tree/ad1672dd59df86ddbd920514f0bc6fc82dd7ea27",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0040/ad1672dd59df86ddbd920514f0bc6fc82dd7ea27",
+      "size_bytes": 81196,
+      "checksum_sha256": "415d30b979d3e27a426bf85510e5d6271d7f226325ccb287d33efa1607fe1a13",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0040_000.txt",
+        "KR1j0040_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

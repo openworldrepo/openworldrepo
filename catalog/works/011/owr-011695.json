@@ -1,0 +1,59 @@
+{
+  "id": "owr-011695",
+  "slug": "jiang-jie-zhu-shan-ci",
+  "title": {
+    "canonical": "Zhu shan ci",
+    "lzh": "竹山詞",
+    "zh": "竹山词"
+  },
+  "author": {
+    "canonical": "Jiang Jie",
+    "lzh": "蔣捷",
+    "zh": "蒋捷"
+  },
+  "aliases": [
+    "Zhushan ci",
+    "Zhushanci"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0053",
+      "upstream_version": "9c1a7a8",
+      "upstream_url": "https://github.com/kanripo/KR4j0053/tree/9c1a7a8a15650beddb528027314f30833d383ac4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0053/9c1a7a8a15650beddb528027314f30833d383ac4",
+      "size_bytes": 33031,
+      "checksum_sha256": "d6fe51a21b8c02382da61b8c3e32d0edcfc389bae96b7d7749cadaebd752dfe8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0053_000.txt",
+        "KR4j0053_001.txt",
+        "KR4j0053_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

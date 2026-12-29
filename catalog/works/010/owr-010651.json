@@ -1,0 +1,62 @@
+{
+  "id": "owr-010651",
+  "slug": "liu-anshang-gei-shi-ji",
+  "title": {
+    "canonical": "Gei shi ji",
+    "lzh": "給事集",
+    "zh": "给事集"
+  },
+  "author": {
+    "canonical": "Liu Anshang",
+    "lzh": "劉安上",
+    "zh": "刘安上"
+  },
+  "aliases": [
+    "Gei shiji",
+    "Geishiji"
+  ],
+  "author_dates": "1069-1128",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0127",
+      "upstream_version": "e0337fd",
+      "upstream_url": "https://github.com/kanripo/KR4d0127/tree/e0337fd3d9171e28a29f5423ee064052c85286b2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0127",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0127/e0337fd3d9171e28a29f5423ee064052c85286b2",
+      "size_bytes": 101194,
+      "checksum_sha256": "e1bf885352a0a0a53d0031a4b005899d3ce638be6ebaf3be79ad32bd539d4352",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0127_000.txt",
+        "KR4d0127_001.txt",
+        "KR4d0127_002.txt",
+        "KR4d0127_003.txt",
+        "KR4d0127_004.txt",
+        "KR4d0127_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

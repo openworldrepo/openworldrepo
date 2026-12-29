@@ -1,0 +1,60 @@
+{
+  "id": "owr-009539",
+  "slug": "zeng-hongfu-shi-ke-pu-xu",
+  "title": {
+    "canonical": "Shi ke pu xu",
+    "lzh": "石刻鋪敍",
+    "zh": "石刻铺敍"
+  },
+  "author": {
+    "canonical": "Zeng Hongfu",
+    "lzh": "曾宏父"
+  },
+  "aliases": [
+    "Shike pu xu",
+    "Shikepuxu",
+    "石刻鋪叙"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0020",
+      "upstream_version": "d1d17e6",
+      "upstream_url": "https://github.com/kanripo/KR2n0020/tree/d1d17e6e507b8413672b94348700b5f0e922531d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0020/d1d17e6e507b8413672b94348700b5f0e922531d",
+      "size_bytes": 40985,
+      "checksum_sha256": "efb03a1e0754163dd6658ee2ec0b78b9d9cb103f0289860b16c1d919bce25d09",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0020_000.txt",
+        "KR2n0020_001.txt",
+        "KR2n0020_002.txt",
+        "KR2n0020_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

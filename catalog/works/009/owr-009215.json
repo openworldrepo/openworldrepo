@@ -1,0 +1,58 @@
+{
+  "id": "owr-009215",
+  "slug": "zhao-zili-du-gong-bu-nian-pu",
+  "title": {
+    "canonical": "Du gong bu nian pu",
+    "lzh": "杜工部年譜",
+    "zh": "杜工部年谱"
+  },
+  "author": {
+    "canonical": "Zhao Zili",
+    "lzh": "趙子櫟",
+    "zh": "赵子栎"
+  },
+  "aliases": [
+    "Dugongbu nianpu",
+    "Dugongbunianpu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0007",
+      "upstream_version": "c5bdb39",
+      "upstream_url": "https://github.com/kanripo/KR2g0007/tree/c5bdb391e82298514d20d679e23feebdf309a4d9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0007/c5bdb391e82298514d20d679e23feebdf309a4d9",
+      "size_bytes": 10468,
+      "checksum_sha256": "b8cec8d6629035907f197e61888c1c50af4d46ba18d7d8551511a7fedbf0e2f4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0007_000.txt",
+        "KR2g0007_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

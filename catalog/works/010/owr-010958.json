@@ -1,0 +1,60 @@
+{
+  "id": "owr-010958",
+  "slug": "wuqiu-yan-zhu-su-shan-fang-shi-ji",
+  "title": {
+    "canonical": "Zhu su shan fang shi ji",
+    "lzh": "竹素山房詩集",
+    "zh": "竹素山房诗集"
+  },
+  "author": {
+    "canonical": "Wuqiu Yan",
+    "lzh": "吾丘衍"
+  },
+  "aliases": [
+    "Zhusu shanfang shiji",
+    "Zhusushanfangshiji"
+  ],
+  "author_dates": "died 1311",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0442",
+      "upstream_version": "03a8135",
+      "upstream_url": "https://github.com/kanripo/KR4d0442/tree/03a8135eff687c43543acdc85c892de9ac9bbb77",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0442",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0442/03a8135eff687c43543acdc85c892de9ac9bbb77",
+      "size_bytes": 55477,
+      "checksum_sha256": "1bef190989c67c313ab8c8db587931f8249319840a51fb166eb049be295c328a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0442_000.txt",
+        "KR4d0442_001.txt",
+        "KR4d0442_002.txt",
+        "KR4d0442_003.txt",
+        "KR4d0442_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

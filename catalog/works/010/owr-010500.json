@@ -1,0 +1,60 @@
+{
+  "id": "owr-010500",
+  "slug": "li-pin-li-yue-ji",
+  "title": {
+    "canonical": "Li yue ji",
+    "lzh": "黎嶽集",
+    "zh": "黎岳集"
+  },
+  "author": {
+    "canonical": "Li Pin",
+    "lzh": "李頻",
+    "zh": "李频"
+  },
+  "aliases": [
+    "Liyueji",
+    "梨嶽詩集"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0082",
+      "upstream_version": "0dfbfa4",
+      "upstream_url": "https://github.com/kanripo/KR4c0082/tree/0dfbfa41dcc8691c74f6124bd77c4987bab0c1fe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0082",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0082/0dfbfa41dcc8691c74f6124bd77c4987bab0c1fe",
+      "size_bytes": 58283,
+      "checksum_sha256": "1900c2c9f29603113ef970b4e27bedb82c77f96df35ec99aed96c4fd117c1c59",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0082_000.txt",
+        "KR4c0082_001.txt",
+        "KR4c0082_002.txt",
+        "KR4c0082_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

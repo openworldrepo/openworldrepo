@@ -1,0 +1,64 @@
+{
+  "id": "owr-008426",
+  "slug": "wu-cheng-yi-zuan-yan-wai-yi",
+  "title": {
+    "canonical": "Yi zuan yan wai yi",
+    "lzh": "易纂言外翼"
+  },
+  "author": {
+    "canonical": "Wu Cheng",
+    "lzh": "吳澄",
+    "zh": "吴澄"
+  },
+  "aliases": [
+    "Yizuan yan waiyi",
+    "Yizuanyanwaiyi"
+  ],
+  "author_dates": "1249-1331",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0072",
+      "upstream_version": "dbce968",
+      "upstream_url": "https://github.com/kanripo/KR1a0072/tree/dbce9683a98aaebb9ae0767a92b4f571abb31c14",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0072/dbce9683a98aaebb9ae0767a92b4f571abb31c14",
+      "size_bytes": 182840,
+      "checksum_sha256": "8977c92228d19befcc5a70261e9ce5db4ae950e0ecf9f930ac8cbc2a43916eb4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0072_000.txt",
+        "KR1a0072_001.txt",
+        "KR1a0072_002.txt",
+        "KR1a0072_003.txt",
+        "KR1a0072_004.txt",
+        "KR1a0072_005.txt",
+        "KR1a0072_006.txt",
+        "KR1a0072_007.txt",
+        "KR1a0072_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

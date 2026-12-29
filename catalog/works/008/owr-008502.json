@@ -1,0 +1,60 @@
+{
+  "id": "owr-008502",
+  "slug": "yan-sisheng-yi-yi-zong",
+  "title": {
+    "canonical": "Yi yi zong",
+    "lzh": "易翼宗"
+  },
+  "author": {
+    "canonical": "Yan Sisheng",
+    "lzh": "晏斯盛"
+  },
+  "aliases": [
+    "Yiyizong"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0148",
+      "upstream_version": "900ed9a",
+      "upstream_url": "https://github.com/kanripo/KR1a0148/tree/900ed9a6e4e126f10a420e33dc9e8225c1602993",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0148",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0148/900ed9a6e4e126f10a420e33dc9e8225c1602993",
+      "size_bytes": 332299,
+      "checksum_sha256": "e084da74891dd29c85592cbf1a7b3556a6c5b4f24917bee317b1e505953f211c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0148_000.txt",
+        "KR1a0148_001.txt",
+        "KR1a0148_002.txt",
+        "KR1a0148_003.txt",
+        "KR1a0148_004.txt",
+        "KR1a0148_005.txt",
+        "KR1a0148_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

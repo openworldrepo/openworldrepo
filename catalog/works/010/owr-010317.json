@@ -1,0 +1,60 @@
+{
+  "id": "owr-010317",
+  "slug": "sun-sheng-sun-gong-tan-pu",
+  "title": {
+    "canonical": "Sun gong tan pu",
+    "lzh": "孫公談圃",
+    "zh": "孙公谈圃"
+  },
+  "author": {
+    "canonical": "Sun Sheng",
+    "lzh": "孫升",
+    "zh": "孙升"
+  },
+  "aliases": [
+    "Sungongtan pu",
+    "Sungongtanpu"
+  ],
+  "author_dates": "1038-1099",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0039",
+      "upstream_version": "e68d663",
+      "upstream_url": "https://github.com/kanripo/KR3l0039/tree/e68d6637bc233ef2b8c6d677a8f4c85a7087f059",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0039/e68d6637bc233ef2b8c6d677a8f4c85a7087f059",
+      "size_bytes": 43772,
+      "checksum_sha256": "0e73c03cef437151aa1ffb975766bf8ff5c7923c8b2ca5383eb4cd010e988035",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0039_000.txt",
+        "KR3l0039_001.txt",
+        "KR3l0039_002.txt",
+        "KR3l0039_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

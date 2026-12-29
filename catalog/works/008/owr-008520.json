@@ -1,0 +1,59 @@
+{
+  "id": "owr-008520",
+  "slug": "zheng-xuan-zhou-yi-gan-zao-du",
+  "title": {
+    "canonical": "Zhou yi gan zao du",
+    "lzh": "周易乾鑿度",
+    "zh": "周易干凿度"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Zhouyi ganzaodu",
+    "Zhouyiganzaodu"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0166",
+      "upstream_version": "d25bbc1",
+      "upstream_url": "https://github.com/kanripo/KR1a0166/tree/d25bbc1343472d82f1a394cd5aa99bf0bb29d3d9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0166",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0166/d25bbc1343472d82f1a394cd5aa99bf0bb29d3d9",
+      "size_bytes": 51988,
+      "checksum_sha256": "cc1e37e0a5e1699e22369ebf6fdce37cacfc01b31b8187eb46fe444f7ad567a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0166_000.txt",
+        "KR1a0166_001.txt",
+        "KR1a0166_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

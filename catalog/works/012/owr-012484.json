@@ -1,0 +1,65 @@
+{
+  "id": "owr-012484",
+  "slug": "niu-daochun-wen-shi-zhen-jing-zhu",
+  "title": {
+    "canonical": "Wen shi zhen jing zhu",
+    "lzh": "文始真經註",
+    "zh": "文始真经注"
+  },
+  "author": {
+    "canonical": "Niu Daochun",
+    "lzh": "牛道淳"
+  },
+  "aliases": [
+    "Wenshi zhenjing zhu",
+    "Wenshizhenjingzhu"
+  ],
+  "author_dates": "active 1296",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0116",
+      "upstream_version": "49afea2",
+      "upstream_url": "https://github.com/kanripo/KR5c0116/tree/49afea2b9884497441a8d9d07e804562f119f94a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0116",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0116/49afea2b9884497441a8d9d07e804562f119f94a",
+      "size_bytes": 263921,
+      "checksum_sha256": "9341b1e8ac70297c1176236c2768cd30694174372e764a5d23690291bc58eee0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0116_000.txt",
+        "KR5c0116_001.txt",
+        "KR5c0116_002.txt",
+        "KR5c0116_003.txt",
+        "KR5c0116_004.txt",
+        "KR5c0116_005.txt",
+        "KR5c0116_006.txt",
+        "KR5c0116_007.txt",
+        "KR5c0116_008.txt",
+        "KR5c0116_009.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

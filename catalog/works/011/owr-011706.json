@@ -1,0 +1,62 @@
+{
+  "id": "owr-011706",
+  "slug": "zeng-zao-yue-fu-ya-ci",
+  "title": {
+    "canonical": "Yue fu ya ci",
+    "lzh": "樂府雅詞",
+    "zh": "乐府雅词"
+  },
+  "author": {
+    "canonical": "Zeng Zao",
+    "lzh": "曾慥"
+  },
+  "aliases": [
+    "Yuefu yaci",
+    "Yuefuyaci",
+    "樂府雅詩"
+  ],
+  "author_dates": "active 1148-1154",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0065",
+      "upstream_version": "19a005b",
+      "upstream_url": "https://github.com/kanripo/KR4j0065/tree/19a005bc4811b1be2729b0da97d93d589365b05f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0065/19a005bc4811b1be2729b0da97d93d589365b05f",
+      "size_bytes": 229633,
+      "checksum_sha256": "b82afe375927ad79bdc5abda436956ad5b9b4d47b4c6b495758d3aa938e3834e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0065_000.txt",
+        "KR4j0065_001.txt",
+        "KR4j0065_002.txt",
+        "KR4j0065_003.txt",
+        "KR4j0065_004.txt",
+        "KR4j0065_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

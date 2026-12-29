@@ -1,0 +1,61 @@
+{
+  "id": "owr-008802",
+  "slug": "shi-guangji-chun-qiu-shu-fa-gou-yuan",
+  "title": {
+    "canonical": "Chun qiu shu fa gou yuan",
+    "lzh": "春秋書法鉤元",
+    "zh": "春秋书法钩元"
+  },
+  "author": {
+    "canonical": "Shi Guangji",
+    "lzh": "石光霽",
+    "zh": "石光霁"
+  },
+  "aliases": [
+    "Chunqiu shufa gou yuan",
+    "Chunqiushufagouyuan"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0073",
+      "upstream_version": "c68d9c1",
+      "upstream_url": "https://github.com/kanripo/KR1e0073/tree/c68d9c1aeb20f17e15a5327fc254d4081ac01bb5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0073/c68d9c1aeb20f17e15a5327fc254d4081ac01bb5",
+      "size_bytes": 202524,
+      "checksum_sha256": "a13e66a6fb4f434f0c53733d7026f01122d603c2b1b789b9fcf95fe3f00efafb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0073_000.txt",
+        "KR1e0073_001.txt",
+        "KR1e0073_002.txt",
+        "KR1e0073_003.txt",
+        "KR1e0073_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "owr-011225",
+  "slug": "shen-zhou-shi-tian-shi-xuan",
+  "title": {
+    "canonical": "Shi tian shi xuan",
+    "lzh": "石田詩選",
+    "zh": "石田诗选"
+  },
+  "author": {
+    "canonical": "Shen Zhou",
+    "lzh": "沈周"
+  },
+  "aliases": [
+    "Shitian shixuan",
+    "Shitianshixuan"
+  ],
+  "author_dates": "1427-1509",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0118",
+      "upstream_version": "38311da",
+      "upstream_url": "https://github.com/kanripo/KR4e0118/tree/38311dad94f2abcfdd9da1a61506fe223f81c27b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0118",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0118/38311dad94f2abcfdd9da1a61506fe223f81c27b",
+      "size_bytes": 306913,
+      "checksum_sha256": "e3033b31db49dd238aabc72c961d33f0efbda6660d994f83cb53a36c9df0670b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0118_000.txt",
+        "KR4e0118_001.txt",
+        "KR4e0118_002.txt",
+        "KR4e0118_003.txt",
+        "KR4e0118_004.txt",
+        "KR4e0118_005.txt",
+        "KR4e0118_006.txt",
+        "KR4e0118_007.txt",
+        "KR4e0118_008.txt",
+        "KR4e0118_009.txt",
+        "KR4e0118_010.txt",
+        "KR4e0118_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

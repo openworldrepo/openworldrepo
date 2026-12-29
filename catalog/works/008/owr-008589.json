@@ -1,0 +1,76 @@
+{
+  "id": "owr-008589",
+  "slug": "zhu-xi-shi-ji-zhuan",
+  "title": {
+    "canonical": "Shi ji zhuan",
+    "lzh": "詩集傳",
+    "zh": "诗集传"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Shiji zhuan",
+    "Shijizhuan"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0009",
+      "upstream_version": "efc202d",
+      "upstream_url": "https://github.com/kanripo/KR1c0009/tree/efc202d5265c368b0ea6e54850872ff4b5aef667",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0009/efc202d5265c368b0ea6e54850872ff4b5aef667",
+      "size_bytes": 550085,
+      "checksum_sha256": "3eaf33d8ddac6289725e093754c981b936fb6be16b6e7e87c4eb305266d32422",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0009_001.txt",
+        "KR1c0009_002.txt",
+        "KR1c0009_003.txt",
+        "KR1c0009_004.txt",
+        "KR1c0009_005.txt",
+        "KR1c0009_006.txt",
+        "KR1c0009_007.txt",
+        "KR1c0009_008.txt",
+        "KR1c0009_009.txt",
+        "KR1c0009_010.txt",
+        "KR1c0009_011.txt",
+        "KR1c0009_012.txt",
+        "KR1c0009_013.txt",
+        "KR1c0009_014.txt",
+        "KR1c0009_015.txt",
+        "KR1c0009_016.txt",
+        "KR1c0009_017.txt",
+        "KR1c0009_018.txt",
+        "KR1c0009_019.txt",
+        "KR1c0009_020.txt",
+        "KR1c0009_021.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

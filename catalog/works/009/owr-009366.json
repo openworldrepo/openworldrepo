@@ -1,0 +1,58 @@
+{
+  "id": "owr-009366",
+  "slug": "wan-sitong-kun-lun-he-yuan-kao",
+  "title": {
+    "canonical": "Kun lun he yuan kao",
+    "lzh": "崑崙河源考",
+    "zh": "昆仑河源考"
+  },
+  "author": {
+    "canonical": "Wan Sitong",
+    "lzh": "萬斯同",
+    "zh": "万斯同"
+  },
+  "aliases": [
+    "Kunlun heyuan kao",
+    "Kunlunheyuankao"
+  ],
+  "author_dates": "1638-1702",
+  "author_century": 17,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0073",
+      "upstream_version": "3b6d4e8",
+      "upstream_url": "https://github.com/kanripo/KR2k0073/tree/3b6d4e81deb2014c7b155c3edfaf7cf4863c6c6e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0073/3b6d4e81deb2014c7b155c3edfaf7cf4863c6c6e",
+      "size_bytes": 60346,
+      "checksum_sha256": "1b3446cd8993977e6c667209892c26f38c7fdd15bd9b92696a16008d1af3d200",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0073_000.txt",
+        "KR2k0073_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

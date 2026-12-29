@@ -1,0 +1,68 @@
+{
+  "id": "owr-008403",
+  "slug": "li-guo-xi-xi-yi-shuo",
+  "title": {
+    "canonical": "Xi xi yi shuo",
+    "lzh": "西谿易說",
+    "zh": "西谿易说"
+  },
+  "author": {
+    "canonical": "Li Guo",
+    "lzh": "李過",
+    "zh": "李过"
+  },
+  "aliases": [
+    "Xixiyishuo"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0049",
+      "upstream_version": "0ab4f2c",
+      "upstream_url": "https://github.com/kanripo/KR1a0049/tree/0ab4f2cd44f6ef384b53a9790829ddb6f54b2585",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0049/0ab4f2cd44f6ef384b53a9790829ddb6f54b2585",
+      "size_bytes": 293974,
+      "checksum_sha256": "357944b0f51c9274388f036bb5570281beed298f77760b113e4a0e5f0c75e86a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0049_000.txt",
+        "KR1a0049_001.txt",
+        "KR1a0049_002.txt",
+        "KR1a0049_003.txt",
+        "KR1a0049_004.txt",
+        "KR1a0049_005.txt",
+        "KR1a0049_006.txt",
+        "KR1a0049_007.txt",
+        "KR1a0049_008.txt",
+        "KR1a0049_009.txt",
+        "KR1a0049_010.txt",
+        "KR1a0049_011.txt",
+        "KR1a0049_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

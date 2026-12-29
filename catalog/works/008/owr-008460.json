@@ -1,0 +1,60 @@
+{
+  "id": "owr-008460",
+  "slug": "gao-panlong-zhou-yi-yi-jian-shuo",
+  "title": {
+    "canonical": "Zhou yi yi jian shuo",
+    "lzh": "周易易簡說",
+    "zh": "周易易简说"
+  },
+  "author": {
+    "canonical": "Gao Panlong",
+    "lzh": "高攀龍",
+    "zh": "高攀龙"
+  },
+  "aliases": [
+    "Zhouyi yi jianshuo",
+    "Zhouyiyijianshuo"
+  ],
+  "author_dates": "1562-1626",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0106",
+      "upstream_version": "d8cd7b9",
+      "upstream_url": "https://github.com/kanripo/KR1a0106/tree/d8cd7b9eefe8a8595fb988e40b8c733a3494538f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0106",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0106/d8cd7b9eefe8a8595fb988e40b8c733a3494538f",
+      "size_bytes": 170832,
+      "checksum_sha256": "293ed0281b3d8771439d3483310dd834d079378a3c9a25a715b54b0d818a9f9d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0106_000.txt",
+        "KR1a0106_001.txt",
+        "KR1a0106_002.txt",
+        "KR1a0106_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

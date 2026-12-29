@@ -1,0 +1,66 @@
+{
+  "id": "owr-011156",
+  "slug": "sun-fen-xi-an-ji",
+  "title": {
+    "canonical": "Xi an ji",
+    "lzh": "西菴集",
+    "zh": "西庵集"
+  },
+  "author": {
+    "canonical": "Sun Fen",
+    "lzh": "孫蕡",
+    "zh": "孙蕡"
+  },
+  "aliases": [
+    "Xi'an ji",
+    "Xi'anji"
+  ],
+  "author_dates": "1334-1389",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0048",
+      "upstream_version": "e17076a",
+      "upstream_url": "https://github.com/kanripo/KR4e0048/tree/e17076a1e3dd816242dfaf4ff1ac535675688f57",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0048/e17076a1e3dd816242dfaf4ff1ac535675688f57",
+      "size_bytes": 181193,
+      "checksum_sha256": "aa1d3529ae83b8db5aa3dc04c8495db49ed10468e613c88a18b1a416e3ed766a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0048_000.txt",
+        "KR4e0048_001.txt",
+        "KR4e0048_002.txt",
+        "KR4e0048_003.txt",
+        "KR4e0048_004.txt",
+        "KR4e0048_005.txt",
+        "KR4e0048_006.txt",
+        "KR4e0048_007.txt",
+        "KR4e0048_008.txt",
+        "KR4e0048_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

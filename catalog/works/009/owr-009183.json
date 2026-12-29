@@ -1,0 +1,60 @@
+{
+  "id": "owr-009183",
+  "slug": "lu-wu-zuo-shi-jian-cao",
+  "title": {
+    "canonical": "Zuo shi jian cao",
+    "lzh": "左史諫草",
+    "zh": "左史谏草"
+  },
+  "author": {
+    "canonical": "Lü Wu",
+    "lzh": "呂午",
+    "zh": "吕午"
+  },
+  "aliases": [
+    "Zuoshi jian cao",
+    "Zuoshijiancao"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2f0016",
+      "upstream_version": "90d7139",
+      "upstream_url": "https://github.com/kanripo/KR2f0016/tree/90d7139c4235ea95634955c7fabdf041fa758078",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2f/KR2f0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2f0016/90d7139c4235ea95634955c7fabdf041fa758078",
+      "size_bytes": 54360,
+      "checksum_sha256": "193c91fa36e4fa824838565e06e42548db6f283ec92ed030f0a5815be10516e3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2f0016_000.txt",
+        "KR2f0016_001.txt",
+        "KR2f0016_002.txt",
+        "KR2f0016_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

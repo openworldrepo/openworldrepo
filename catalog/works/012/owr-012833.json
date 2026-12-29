@@ -1,0 +1,59 @@
+{
+  "id": "owr-012833",
+  "slug": "wang-jie-huan-zhen-ji",
+  "title": {
+    "canonical": "Huan zhen ji",
+    "lzh": "還真集",
+    "zh": "还真集"
+  },
+  "author": {
+    "canonical": "Wang Jie (王玠)",
+    "lzh": "王玠"
+  },
+  "aliases": [
+    "Huan zhenji",
+    "Huanzhenji"
+  ],
+  "author_dates": "active 1331",
+  "author_century": 14,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0097",
+      "upstream_version": "098850a",
+      "upstream_url": "https://github.com/kanripo/KR5d0097/tree/098850a3f239bf6aae09bc5e37a11fe428faa0c9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0097",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0097/098850a3f239bf6aae09bc5e37a11fe428faa0c9",
+      "size_bytes": 71998,
+      "checksum_sha256": "4acec8763be807a9d7ca8e268e70f3edef94d96c63c42fa056553a556d31bd63",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0097_000.txt",
+        "KR5d0097_001.txt",
+        "KR5d0097_002.txt",
+        "KR5d0097_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

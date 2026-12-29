@@ -1,0 +1,66 @@
+{
+  "id": "owr-011234",
+  "slug": "zhuang-chang-ding-shan-ji",
+  "title": {
+    "canonical": "Ding shan ji",
+    "lzh": "定山集"
+  },
+  "author": {
+    "canonical": "Zhuang Chang",
+    "lzh": "莊㫤",
+    "zh": "庄㫤"
+  },
+  "aliases": [
+    "Dingshanji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0127",
+      "upstream_version": "08924d1",
+      "upstream_url": "https://github.com/kanripo/KR4e0127/tree/08924d102561d56d994b7ebd28c690fee183ca40",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0127",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0127/08924d102561d56d994b7ebd28c690fee183ca40",
+      "size_bytes": 413721,
+      "checksum_sha256": "afdb9f8cd5f6734e32bb7745f6ac33f1b65abddb7d71065b7edb439358759aae",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0127_000.txt",
+        "KR4e0127_001.txt",
+        "KR4e0127_002.txt",
+        "KR4e0127_003.txt",
+        "KR4e0127_004.txt",
+        "KR4e0127_005.txt",
+        "KR4e0127_006.txt",
+        "KR4e0127_007.txt",
+        "KR4e0127_008.txt",
+        "KR4e0127_009.txt",
+        "KR4e0127_010.txt",
+        "KR4e0127_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

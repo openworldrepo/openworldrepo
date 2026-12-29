@@ -1,0 +1,62 @@
+{
+  "id": "owr-010044",
+  "slug": "emperor-yuan-of-liang-jin-lou-zi",
+  "title": {
+    "canonical": "Jin lou zi",
+    "lzh": "金樓子",
+    "zh": "金楼子"
+  },
+  "author": {
+    "canonical": "Emperor Yuan of Liang",
+    "lzh": "孝元帝"
+  },
+  "aliases": [
+    "Jin louzi",
+    "Jinlouzi"
+  ],
+  "author_dates": "509-555",
+  "author_century": 6,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0012",
+      "upstream_version": "a6c34c5",
+      "upstream_url": "https://github.com/kanripo/KR3j0012/tree/a6c34c525a7d6a36a1ba9a52a3e916b2e8900ccc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0012/a6c34c525a7d6a36a1ba9a52a3e916b2e8900ccc",
+      "size_bytes": 179446,
+      "checksum_sha256": "0aad5e0cb07efd9e1221a576cc979861fd31147c203babd9bb802852fe693a20",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0012_000.txt",
+        "KR3j0012_001.txt",
+        "KR3j0012_002.txt",
+        "KR3j0012_003.txt",
+        "KR3j0012_004.txt",
+        "KR3j0012_005.txt",
+        "KR3j0012_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

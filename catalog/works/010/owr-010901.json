@@ -1,0 +1,67 @@
+{
+  "id": "owr-010901",
+  "slug": "shu-yuexiang-lang-feng-ji",
+  "title": {
+    "canonical": "Lang feng ji",
+    "lzh": "閬風集",
+    "zh": "阆风集"
+  },
+  "author": {
+    "canonical": "Shu Yuexiang",
+    "lzh": "舒岳祥"
+  },
+  "aliases": [
+    "Langfengji"
+  ],
+  "author_dates": "1219-1298",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0384",
+      "upstream_version": "2f10085",
+      "upstream_url": "https://github.com/kanripo/KR4d0384/tree/2f10085c6a99ad8de771f62c5d9b63890fa0e0d2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0384",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0384/2f10085c6a99ad8de771f62c5d9b63890fa0e0d2",
+      "size_bytes": 225209,
+      "checksum_sha256": "e241c70898154298856635d9fd069eb55a9f3a4bb3499a164b16c52d8378b1a1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0384_000.txt",
+        "KR4d0384_001.txt",
+        "KR4d0384_002.txt",
+        "KR4d0384_003.txt",
+        "KR4d0384_004.txt",
+        "KR4d0384_005.txt",
+        "KR4d0384_006.txt",
+        "KR4d0384_007.txt",
+        "KR4d0384_008.txt",
+        "KR4d0384_009.txt",
+        "KR4d0384_010.txt",
+        "KR4d0384_011.txt",
+        "KR4d0384_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

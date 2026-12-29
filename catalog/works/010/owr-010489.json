@@ -1,0 +1,64 @@
+{
+  "id": "owr-010489",
+  "slug": "bao-rong-bao-rong-shi-ji",
+  "title": {
+    "canonical": "Bao rong shi ji",
+    "lzh": "鮑溶詩集",
+    "zh": "鲍溶诗集"
+  },
+  "author": {
+    "canonical": "Bao Rong",
+    "lzh": "鮑溶",
+    "zh": "鲍溶"
+  },
+  "aliases": [
+    "Baorong shiji",
+    "Baorongshiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0071",
+      "upstream_version": "44a4fbb",
+      "upstream_url": "https://github.com/kanripo/KR4c0071/tree/44a4fbb3d0a2b9a433128b2fd9f61fd641824426",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0071",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0071/44a4fbb3d0a2b9a433128b2fd9f61fd641824426",
+      "size_bytes": 45955,
+      "checksum_sha256": "354a80ad74f3a0a1d24d7d477061d4969ed122aa3801dd39e215c85612c79ba2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0071_000.txt",
+        "KR4c0071_001.txt",
+        "KR4c0071_002.txt",
+        "KR4c0071_003.txt",
+        "KR4c0071_004.txt",
+        "KR4c0071_005.txt",
+        "KR4c0071_006.txt",
+        "KR4c0071_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

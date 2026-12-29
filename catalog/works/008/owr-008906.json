@@ -1,0 +1,58 @@
+{
+  "id": "owr-008906",
+  "slug": "shi-dun-zhong-yong-ji-lue",
+  "title": {
+    "canonical": "Zhong yong ji lüe",
+    "lzh": "中庸輯略",
+    "zh": "中庸辑略"
+  },
+  "author": {
+    "canonical": "Shi Dun",
+    "lzh": "石𡼖"
+  },
+  "aliases": [
+    "Zhongyong jilüe",
+    "Zhongyongjilüe"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0018",
+      "upstream_version": "d6aa73f",
+      "upstream_url": "https://github.com/kanripo/KR1h0018/tree/d6aa73f45d598d4718d8f41105ec18317a053666",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0018/d6aa73f45d598d4718d8f41105ec18317a053666",
+      "size_bytes": 125294,
+      "checksum_sha256": "d10d80b408bf5785c0e8c9444ab4296e1a4c0a0a7f4df5dbf8623e20cf251832",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0018_000.txt",
+        "KR1h0018_001.txt",
+        "KR1h0018_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

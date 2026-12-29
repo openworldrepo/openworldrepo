@@ -1,0 +1,59 @@
+{
+  "id": "owr-010258",
+  "slug": "chen-shiyuan-ming-yi",
+  "title": {
+    "canonical": "Ming yi",
+    "lzh": "名疑"
+  },
+  "author": {
+    "canonical": "Chen Shiyuan",
+    "lzh": "陳士元",
+    "zh": "陈士元"
+  },
+  "aliases": [
+    "Mingyi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0042",
+      "upstream_version": "848cf8e",
+      "upstream_url": "https://github.com/kanripo/KR3k0042/tree/848cf8e262b3ac8d6b6e5808dbdce46b12e29454",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0042/848cf8e262b3ac8d6b6e5808dbdce46b12e29454",
+      "size_bytes": 176298,
+      "checksum_sha256": "7e8604466a03fb8f42dc88f85c3ca0fd10e675629be8e05bd20754fc36f68193",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0042_000.txt",
+        "KR3k0042_001.txt",
+        "KR3k0042_002.txt",
+        "KR3k0042_003.txt",
+        "KR3k0042_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

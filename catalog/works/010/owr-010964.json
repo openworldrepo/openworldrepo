@@ -1,0 +1,59 @@
+{
+  "id": "owr-010964",
+  "slug": "qiu-yuan-shan-cun-yi-ji",
+  "title": {
+    "canonical": "Shan cun yi ji",
+    "lzh": "山村遺集",
+    "zh": "山村遗集"
+  },
+  "author": {
+    "canonical": "Qiu Yuan",
+    "lzh": "仇遠",
+    "zh": "仇远"
+  },
+  "aliases": [
+    "Shancun yiji",
+    "Shancunyiji"
+  ],
+  "author_dates": "born 1261",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0448",
+      "upstream_version": "c84cac2",
+      "upstream_url": "https://github.com/kanripo/KR4d0448/tree/c84cac2b29980e5acea7bed0d31fd9d673188957",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0448",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0448/c84cac2b29980e5acea7bed0d31fd9d673188957",
+      "size_bytes": 40734,
+      "checksum_sha256": "f11a5d93fc3f816c08eec6cccb349c84c0ee86eff30e057da0f193f052069092",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0448_000.txt",
+        "KR4d0448_001.txt",
+        "KR4d0448_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

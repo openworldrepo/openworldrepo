@@ -1,0 +1,58 @@
+{
+  "id": "owr-010170",
+  "slug": "chen-shilong-bei-xuan-bi-ji",
+  "title": {
+    "canonical": "Bei xuan bi ji",
+    "lzh": "北軒筆記",
+    "zh": "北轩笔记"
+  },
+  "author": {
+    "canonical": "Chen Shilong",
+    "lzh": "陳世隆",
+    "zh": "陈世隆"
+  },
+  "aliases": [
+    "Beixuan biji",
+    "Beixuanbiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0144",
+      "upstream_version": "a12190b",
+      "upstream_url": "https://github.com/kanripo/KR3j0144/tree/a12190b82f8915c17e8a1861ae28e8f0511bceb6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0144",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0144/a12190b82f8915c17e8a1861ae28e8f0511bceb6",
+      "size_bytes": 37187,
+      "checksum_sha256": "959a25f494f9572a069f986536f2d40ae62655f239040d23cade4421cae743f2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0144_000.txt",
+        "KR3j0144_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

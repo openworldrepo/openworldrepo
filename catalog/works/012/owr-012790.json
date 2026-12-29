@@ -1,0 +1,59 @@
+{
+  "id": "owr-012790",
+  "slug": "zhang-zhihe-xuan-zhen-zi",
+  "title": {
+    "canonical": "Xuan zhen zi",
+    "lzh": "玄真子"
+  },
+  "author": {
+    "canonical": "Zhang Zhihe",
+    "lzh": "張志和",
+    "zh": "张志和"
+  },
+  "aliases": [
+    "Xuanzhenzi",
+    "玄真子外篇"
+  ],
+  "author_dates": "active 757-762",
+  "author_century": 8,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0052",
+      "upstream_version": "a43980c",
+      "upstream_url": "https://github.com/kanripo/KR5d0052/tree/a43980c104c8999a6e8b381b0023c6b1b095a4c9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0052/a43980c104c8999a6e8b381b0023c6b1b095a4c9",
+      "size_bytes": 26146,
+      "checksum_sha256": "f724158867ca493ef161f4ad5c51f8654d53d832269b227e11aeb44a8086e15c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0052_000.txt",
+        "KR5d0052_001.txt",
+        "KR5d0052_002.txt",
+        "KR5d0052_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

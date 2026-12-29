@@ -1,0 +1,60 @@
+{
+  "id": "owr-011388",
+  "slug": "pan-tiancheng-tie-lu-ji",
+  "title": {
+    "canonical": "Tie lu ji",
+    "lzh": "鐵廬集",
+    "zh": "铁庐集"
+  },
+  "author": {
+    "canonical": "Pan Tiancheng",
+    "lzh": "潘天成"
+  },
+  "aliases": [
+    "Tieluji"
+  ],
+  "author_dates": "1654-1727",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0036",
+      "upstream_version": "c82497d",
+      "upstream_url": "https://github.com/kanripo/KR4f0036/tree/c82497d788b5959382ea2d1aad960e7629e6b1a5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0036/c82497d788b5959382ea2d1aad960e7629e6b1a5",
+      "size_bytes": 146918,
+      "checksum_sha256": "050c3ff33b3512395678c1d99ce1294ed51bb364fcdd51608c2a227a9c4122a6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0036_000.txt",
+        "KR4f0036_001.txt",
+        "KR4f0036_002.txt",
+        "KR4f0036_003.txt",
+        "KR4f0036_004.txt",
+        "KR4f0036_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-009998",
+  "slug": "li-xiaomei-mo-pu-fa-shi",
+  "title": {
+    "canonical": "Mo pu fa shi",
+    "lzh": "墨譜法式",
+    "zh": "墨谱法式"
+  },
+  "author": {
+    "canonical": "Li Xiaomei",
+    "lzh": "李孝美"
+  },
+  "aliases": [
+    "Mopu fashi",
+    "Mopufashi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0010",
+      "upstream_version": "f5622dd",
+      "upstream_url": "https://github.com/kanripo/KR3i0010/tree/f5622dd68e8332b23881e797a105863d5d385330",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0010/f5622dd68e8332b23881e797a105863d5d385330",
+      "size_bytes": 24043,
+      "checksum_sha256": "795d792c58f200a730eefca31b2717bbf640a2d7e0c406d8b0794184270bfffc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0010_000.txt",
+        "KR3i0010_001.txt",
+        "KR3i0010_002.txt",
+        "KR3i0010_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-012507",
+  "slug": "zhu-bian-tong-xuan-zhen-jing",
+  "title": {
+    "canonical": "Tong xuan zhen jing",
+    "lzh": "通玄真經",
+    "zh": "通玄真经"
+  },
+  "author": {
+    "canonical": "Zhu Bian",
+    "lzh": "朱弁"
+  },
+  "aliases": [
+    "Tongxuan zhenjing",
+    "Tongxuanzhenjing"
+  ],
+  "author_dates": "died 1144",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0145",
+      "upstream_version": "8c74120",
+      "upstream_url": "https://github.com/kanripo/KR5c0145/tree/8c74120edf6af656f4325d5cf742f3a349d10df3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0145",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0145/8c74120edf6af656f4325d5cf742f3a349d10df3",
+      "size_bytes": 170938,
+      "checksum_sha256": "846abb79b0a660336883a3e84d93010b7ef374140de6bea17abe4b06e79008c7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0145_000.txt",
+        "KR5c0145_001.txt",
+        "KR5c0145_002.txt",
+        "KR5c0145_003.txt",
+        "KR5c0145_004.txt",
+        "KR5c0145_005.txt",
+        "KR5c0145_006.txt",
+        "KR5c0145_007.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

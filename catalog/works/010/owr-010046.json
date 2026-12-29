@@ -1,0 +1,67 @@
+{
+  "id": "owr-010046",
+  "slug": "zhao-rui-chang-duan-jing",
+  "title": {
+    "canonical": "Chang duan jing",
+    "lzh": "長短經",
+    "zh": "长短经"
+  },
+  "author": {
+    "canonical": "Zhao Rui",
+    "lzh": "趙蕤",
+    "zh": "赵蕤"
+  },
+  "aliases": [
+    "Changduan jing",
+    "Changduanjing"
+  ],
+  "author_dates": "active 716",
+  "author_century": 8,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0015",
+      "upstream_version": "ee44cfe",
+      "upstream_url": "https://github.com/kanripo/KR3j0015/tree/ee44cfee0ad81d7eb6b98bb1ce5cf6a5302e1c5c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0015/ee44cfee0ad81d7eb6b98bb1ce5cf6a5302e1c5c",
+      "size_bytes": 613202,
+      "checksum_sha256": "500fcef54c6fd7526be21ab48d2acc6594c3fceb2d6c7dba717f6a53e50217a2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0015_000.txt",
+        "KR3j0015_001.txt",
+        "KR3j0015_002.txt",
+        "KR3j0015_003.txt",
+        "KR3j0015_004.txt",
+        "KR3j0015_005.txt",
+        "KR3j0015_006.txt",
+        "KR3j0015_007.txt",
+        "KR3j0015_008.txt",
+        "KR3j0015_009.txt",
+        "KR3j0015_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

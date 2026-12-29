@@ -1,0 +1,64 @@
+{
+  "id": "owr-008552",
+  "slug": "dong-ding-shu-zhuan-ji-lu-zuan-zhu",
+  "title": {
+    "canonical": "Shu zhuan ji lu zuan zhu",
+    "lzh": "書傳輯錄纂註",
+    "zh": "书传辑录纂注"
+  },
+  "author": {
+    "canonical": "Dong Ding",
+    "lzh": "董鼎"
+  },
+  "aliases": [
+    "Shuzhuan jilu zuanzhu",
+    "Shuzhuanjiluzuanzhu"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0029",
+      "upstream_version": "1846ddc",
+      "upstream_url": "https://github.com/kanripo/KR1b0029/tree/1846ddc54edf24ecfef9bf54d54a47441ce98234",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0029/1846ddc54edf24ecfef9bf54d54a47441ce98234",
+      "size_bytes": 1185407,
+      "checksum_sha256": "5ea411f79ca2a7606296b7c076cf5308a602e5a4a1880339e2341bafcb6834e7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0029_000.txt",
+        "KR1b0029_001.txt",
+        "KR1b0029_002.txt",
+        "KR1b0029_003.txt",
+        "KR1b0029_004.txt",
+        "KR1b0029_005.txt",
+        "KR1b0029_006.txt",
+        "KR1b0029_007.txt",
+        "KR1b0029_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

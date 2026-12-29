@@ -1,0 +1,59 @@
+{
+  "id": "owr-012044",
+  "slug": "zhang-lu-tai-hua-xi-yi-zhi",
+  "title": {
+    "canonical": "Tai hua xi yi zhi",
+    "lzh": "太華希夷誌",
+    "zh": "太华希夷志"
+  },
+  "author": {
+    "canonical": "Zhang Lu",
+    "lzh": "張輅",
+    "zh": "张辂"
+  },
+  "aliases": [
+    "Taihua xiyi zhi",
+    "Taihuaxiyizhi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0318",
+      "upstream_version": "9d98e82",
+      "upstream_url": "https://github.com/kanripo/KR5a0318/tree/9d98e8226536301b3228e72720de9b6fe2a8f4ca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0318",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0318/9d98e8226536301b3228e72720de9b6fe2a8f4ca",
+      "size_bytes": 33576,
+      "checksum_sha256": "8f875f61e41b5680df8dffbfe4e5ec13d845b293959bf9a34c826e888d13949f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0318_000.txt",
+        "KR5a0318_001.txt",
+        "KR5a0318_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

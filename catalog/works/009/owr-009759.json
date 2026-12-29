@@ -1,0 +1,62 @@
+{
+  "id": "owr-009759",
+  "slug": "yan-yonghe-ji-sheng-fang",
+  "title": {
+    "canonical": "Ji sheng fang",
+    "lzh": "濟生方",
+    "zh": "济生方"
+  },
+  "author": {
+    "canonical": "Yan Yonghe",
+    "lzh": "嚴用和",
+    "zh": "严用和"
+  },
+  "aliases": [
+    "Jishengfang"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0043",
+      "upstream_version": "c4b76ee",
+      "upstream_url": "https://github.com/kanripo/KR3e0043/tree/c4b76ee4eb7c1d237f447923057a94fd0ceb58e5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0043/c4b76ee4eb7c1d237f447923057a94fd0ceb58e5",
+      "size_bytes": 108830,
+      "checksum_sha256": "97e415da36c4e8150118197d2ebcf91c3262943f96a4c5cf1276158f1ff745c2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0043_000.txt",
+        "KR3e0043_001.txt",
+        "KR3e0043_002.txt",
+        "KR3e0043_003.txt",
+        "KR3e0043_004.txt",
+        "KR3e0043_005.txt",
+        "KR3e0043_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

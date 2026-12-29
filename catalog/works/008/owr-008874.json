@@ -1,0 +1,57 @@
+{
+  "id": "owr-008874",
+  "slug": "anonymous-ming-ben-pai-zi-jiu-jing-zhi-yin",
+  "title": {
+    "canonical": "Ming ben pai zi jiu jing zhi yin",
+    "lzh": "明本排字九經直音",
+    "zh": "明本排字九经直音"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Mingben paizi jiujing zhiyin",
+    "Mingbenpaizijiujingzhiyin"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0012",
+      "upstream_version": "0d895bb",
+      "upstream_url": "https://github.com/kanripo/KR1g0012/tree/0d895bb6bd9106395ca1192b0e03f5900f456f09",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0012/0d895bb6bd9106395ca1192b0e03f5900f456f09",
+      "size_bytes": 325277,
+      "checksum_sha256": "e053665aaf4b29f7f09dd0d114bdc6aec86107c8d1dac7681aba1c28abcecc93",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0012_000.txt",
+        "KR1g0012_001.txt",
+        "KR1g0012_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

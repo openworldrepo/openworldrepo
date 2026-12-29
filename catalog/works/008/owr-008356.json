@@ -1,0 +1,67 @@
+{
+  "id": "owr-008356",
+  "slug": "bu-shang-zi-xia-yi-zhuan",
+  "title": {
+    "canonical": "Zi xia yi zhuan",
+    "lzh": "子夏易傳",
+    "zh": "子夏易传"
+  },
+  "author": {
+    "canonical": "Bu Shang",
+    "lzh": "卜商"
+  },
+  "aliases": [
+    "Zixia yizhuan",
+    "Zixiayizhuan"
+  ],
+  "author_dates": "507-400 BCE",
+  "author_century": -5,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0002",
+      "upstream_version": "00dfb84",
+      "upstream_url": "https://github.com/kanripo/KR1a0002/tree/00dfb84f8e8762b1468561767c25ad72130a03d8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0002/00dfb84f8e8762b1468561767c25ad72130a03d8",
+      "size_bytes": 237124,
+      "checksum_sha256": "4cc2c5cec90167610537e0d13f27961738ffd4ab3845debb5f27936af7999af6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0002_000.txt",
+        "KR1a0002_001.txt",
+        "KR1a0002_002.txt",
+        "KR1a0002_003.txt",
+        "KR1a0002_004.txt",
+        "KR1a0002_005.txt",
+        "KR1a0002_006.txt",
+        "KR1a0002_007.txt",
+        "KR1a0002_008.txt",
+        "KR1a0002_009.txt",
+        "KR1a0002_010.txt",
+        "KR1a0002_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

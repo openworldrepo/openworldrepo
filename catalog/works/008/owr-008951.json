@@ -1,0 +1,65 @@
+{
+  "id": "owr-008951",
+  "slug": "yan-ruoqu-si-shu-shi-di",
+  "title": {
+    "canonical": "Si shu shi di",
+    "lzh": "四書釋地",
+    "zh": "四书释地"
+  },
+  "author": {
+    "canonical": "Yan Ruoqu",
+    "lzh": "閻若璩",
+    "zh": "阎若璩"
+  },
+  "aliases": [
+    "Sishu shidi",
+    "Sishushidi"
+  ],
+  "author_dates": "1636-1704",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0063",
+      "upstream_version": "482eee7",
+      "upstream_url": "https://github.com/kanripo/KR1h0063/tree/482eee72f6fd76f316ae812e0b3acd8dd21a9318",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0063/482eee72f6fd76f316ae812e0b3acd8dd21a9318",
+      "size_bytes": 326407,
+      "checksum_sha256": "875aed77f5e618308706f88f64bba00d7b5dd8783a376869c2790d94f02d392b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0063_000.txt",
+        "KR1h0063_001.txt",
+        "KR1h0063_002.txt",
+        "KR1h0063_003.txt",
+        "KR1h0063_004.txt",
+        "KR1h0063_005.txt",
+        "KR1h0063_006.txt",
+        "KR1h0063_007.txt",
+        "KR1h0063_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-012891",
+  "slug": "anonymous-dao-dian-lun",
+  "title": {
+    "canonical": "Dao dian lun",
+    "lzh": "道典論",
+    "zh": "道典论"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Dao dianlun",
+    "Daodianlun"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0032",
+      "upstream_version": "fdc50ed",
+      "upstream_url": "https://github.com/kanripo/KR5e0032/tree/fdc50ed8d4a0af1c224584d4df264e38eafc674b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0032/fdc50ed8d4a0af1c224584d4df264e38eafc674b",
+      "size_bytes": 61533,
+      "checksum_sha256": "215aeaf42f246259eb96dc609fea797776ff4d274c51942b99fdbc32bc436e21",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0032_000.txt",
+        "KR5e0032_001.txt",
+        "KR5e0032_002.txt",
+        "KR5e0032_003.txt",
+        "KR5e0032_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

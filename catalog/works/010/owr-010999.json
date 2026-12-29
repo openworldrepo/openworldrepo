@@ -1,0 +1,61 @@
+{
+  "id": "owr-010999",
+  "slug": "he-zhong-zhi-fei-tang-gao",
+  "title": {
+    "canonical": "Zhi fei tang gao",
+    "lzh": "知非堂稿"
+  },
+  "author": {
+    "canonical": "He Zhong",
+    "lzh": "何中"
+  },
+  "aliases": [
+    "Zhifeitang gao",
+    "Zhifeitanggao"
+  ],
+  "author_dates": "1265-1332",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0483",
+      "upstream_version": "b8483ed",
+      "upstream_url": "https://github.com/kanripo/KR4d0483/tree/b8483ed590d5a9face3fd3fad1b44352a1f9c2e3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0483",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0483/b8483ed590d5a9face3fd3fad1b44352a1f9c2e3",
+      "size_bytes": 118973,
+      "checksum_sha256": "290122dda6fc3a8734763064c118cf1b7f109f8f7691173165e2c48d652e1896",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0483_000.txt",
+        "KR4d0483_001.txt",
+        "KR4d0483_002.txt",
+        "KR4d0483_003.txt",
+        "KR4d0483_004.txt",
+        "KR4d0483_005.txt",
+        "KR4d0483_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

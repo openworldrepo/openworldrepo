@@ -1,0 +1,57 @@
+{
+  "id": "owr-011069",
+  "slug": "jin-juan-qing-cun-yi-gao",
+  "title": {
+    "canonical": "Qing cun yi gao",
+    "lzh": "青村遺稿",
+    "zh": "青村遗稿"
+  },
+  "author": {
+    "canonical": "Jin Juan",
+    "lzh": "金涓"
+  },
+  "aliases": [
+    "Qingcun yigao",
+    "Qingcunyigao"
+  ],
+  "author_dates": "active 1368",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0556",
+      "upstream_version": "302b2c9",
+      "upstream_url": "https://github.com/kanripo/KR4d0556/tree/302b2c92994c89a9b546577cf5a9cc7feb1653b2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0556",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0556/302b2c92994c89a9b546577cf5a9cc7feb1653b2",
+      "size_bytes": 31163,
+      "checksum_sha256": "08ec58990c79a4254e84951fd7c61b39acb692ac78fb2d13cfd65c69098901a7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0556_000.txt",
+        "KR4d0556_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

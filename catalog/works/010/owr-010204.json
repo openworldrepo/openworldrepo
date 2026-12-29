@@ -1,0 +1,93 @@
+{
+  "id": "owr-010204",
+  "slug": "ma-zong-yi-lin",
+  "title": {
+    "canonical": "Yi lin",
+    "lzh": "意林"
+  },
+  "author": {
+    "canonical": "Ma Zong",
+    "lzh": "馬總",
+    "zh": "马总"
+  },
+  "aliases": [
+    "Yilin"
+  ],
+  "author_dates": "died 823",
+  "author_century": 9,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0178",
+      "upstream_version": "69ef7c7",
+      "upstream_url": "https://github.com/kanripo/KR3j0178/tree/69ef7c7232ab00762805b7ea03d00b8e6bf5c649",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0178",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0178/69ef7c7232ab00762805b7ea03d00b8e6bf5c649",
+      "size_bytes": 157371,
+      "checksum_sha256": "372997ddebac4d0d19b96c68095fbaa19959383c63719557108e987e4dd29774",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0178_000.txt",
+        "KR3j0178_001.txt",
+        "KR3j0178_002.txt",
+        "KR3j0178_003.txt",
+        "KR3j0178_004.txt",
+        "KR3j0178_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5g0071",
+      "upstream_version": "0c4dc0e",
+      "upstream_url": "https://github.com/kanripo/KR5g0071/tree/0c4dc0e6d97500733a81f4e33878c01dac47ba9c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0071",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0071/0c4dc0e6d97500733a81f4e33878c01dac47ba9c",
+      "size_bytes": 174839,
+      "checksum_sha256": "492fdb12647944b70a7f9871b5d4900c07d94c538d375e36303195ab31876562",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0071_000.txt",
+        "KR5g0071_001.txt",
+        "KR5g0071_002.txt",
+        "KR5g0071_003.txt",
+        "KR5g0071_004.txt",
+        "KR5g0071_005.txt",
+        "KR5g0071_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "owr-010325",
+  "slug": "zhao-lingzhi-hou-qing-lu",
+  "title": {
+    "canonical": "Hou qing lu",
+    "lzh": "侯鯖錄",
+    "zh": "侯鲭录"
+  },
+  "author": {
+    "canonical": "Zhao Lingzhi",
+    "lzh": "趙令畤",
+    "zh": "赵令畤"
+  },
+  "aliases": [
+    "Houqinglu"
+  ],
+  "author_dates": "died 1134",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0047",
+      "upstream_version": "f9266ce",
+      "upstream_url": "https://github.com/kanripo/KR3l0047/tree/f9266cea08897a9851bbca7fdf0123cdba164df8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0047/f9266cea08897a9851bbca7fdf0123cdba164df8",
+      "size_bytes": 117004,
+      "checksum_sha256": "4f7fb4b003c9b7f529515a23b2d0c0b3a3f0b8b02bdab6fba5a1b48f9452f9ed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0047_000.txt",
+        "KR3l0047_001.txt",
+        "KR3l0047_002.txt",
+        "KR3l0047_003.txt",
+        "KR3l0047_004.txt",
+        "KR3l0047_005.txt",
+        "KR3l0047_006.txt",
+        "KR3l0047_007.txt",
+        "KR3l0047_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

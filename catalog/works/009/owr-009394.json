@@ -1,0 +1,62 @@
+{
+  "id": "owr-009394",
+  "slug": "zheng-yuanqing-shi-zhu-ji-jian-shi",
+  "title": {
+    "canonical": "Shi zhu ji jian shi",
+    "lzh": "石柱記箋釋",
+    "zh": "石柱记笺释"
+  },
+  "author": {
+    "canonical": "Zheng Yuanqing",
+    "lzh": "鄭元慶",
+    "zh": "郑元庆"
+  },
+  "aliases": [
+    "Shizhu jijianshi",
+    "Shizhujijianshi"
+  ],
+  "author_dates": "born 1660",
+  "author_century": 17,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0102",
+      "upstream_version": "764cc3a",
+      "upstream_url": "https://github.com/kanripo/KR2k0102/tree/764cc3a409623f7f84fcc54bb0d0a4ca79bd6b62",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0102",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0102/764cc3a409623f7f84fcc54bb0d0a4ca79bd6b62",
+      "size_bytes": 110028,
+      "checksum_sha256": "0725071577448fc5b1b46533a911e82218114eda117ae77fe1b50db57e4540a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0102_000.txt",
+        "KR2k0102_001.txt",
+        "KR2k0102_002.txt",
+        "KR2k0102_003.txt",
+        "KR2k0102_004.txt",
+        "KR2k0102_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-012738",
+  "slug": "song-luan-dao-de-pian-zhang-xuan-song",
+  "title": {
+    "canonical": "Dao de pian zhang xuan song",
+    "lzh": "道德篇章玄頌",
+    "zh": "道德篇章玄颂"
+  },
+  "author": {
+    "canonical": "Song Luan",
+    "lzh": "宋鸞",
+    "zh": "宋鸾"
+  },
+  "aliases": [
+    "Daode pianzhang xuansong",
+    "Daodepianzhangxuansong"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0377",
+      "upstream_version": "03ac899",
+      "upstream_url": "https://github.com/kanripo/KR5c0377/tree/03ac899d280346e929df5a11d752f3e0ca0b14cd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0377",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0377/03ac899d280346e929df5a11d752f3e0ca0b14cd",
+      "size_bytes": 60194,
+      "checksum_sha256": "c52aaa378d08c6bdd04466f46b184c8011467816aed552ab2f98df04ce85356b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0377_000.txt",
+        "KR5c0377_001.txt",
+        "KR5c0377_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

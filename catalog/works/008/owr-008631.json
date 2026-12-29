@@ -1,0 +1,61 @@
+{
+  "id": "owr-008631",
+  "slug": "mao-qiling-mao-shi-xie-guan-ji",
+  "title": {
+    "canonical": "Mao shi xie guan ji",
+    "lzh": "毛詩寫官記",
+    "zh": "毛诗写官记"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Maoshi xie guanji",
+    "Maoshixieguanji"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0051",
+      "upstream_version": "8718e28",
+      "upstream_url": "https://github.com/kanripo/KR1c0051/tree/8718e28b528ba0f559baa2d25c865b98374cdd85",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0051/8718e28b528ba0f559baa2d25c865b98374cdd85",
+      "size_bytes": 85464,
+      "checksum_sha256": "3c788ae2accdc30c264ea4ac80fca414c567f3a79a9fe8b60c941bf58c0d0be7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0051_000.txt",
+        "KR1c0051_001.txt",
+        "KR1c0051_002.txt",
+        "KR1c0051_003.txt",
+        "KR1c0051_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

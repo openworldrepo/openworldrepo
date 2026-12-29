@@ -1,0 +1,58 @@
+{
+  "id": "owr-008522",
+  "slug": "zheng-xuan-yi-wei-qian-yuan-xu-zhi-ji",
+  "title": {
+    "canonical": "Yi wei qian yuan xu zhi ji",
+    "lzh": "易緯乾元序制記",
+    "zh": "易纬乾元序制记"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Yiwei qianyuanxu zhiji",
+    "Yiweiqianyuanxuzhiji"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0168",
+      "upstream_version": "58d8c74",
+      "upstream_url": "https://github.com/kanripo/KR1a0168/tree/58d8c7444b1065b08b9da9d98ab6e1ae0c00b3d7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0168",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0168/58d8c7444b1065b08b9da9d98ab6e1ae0c00b3d7",
+      "size_bytes": 9993,
+      "checksum_sha256": "69d552ab5fa9df176d42e87d465d93368a976ab4b53491eb6e1d8a03ac309180",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0168_000.txt",
+        "KR1a0168_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

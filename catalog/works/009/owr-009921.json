@@ -1,0 +1,60 @@
+{
+  "id": "owr-009921",
+  "slug": "wei-xu-mo-sou",
+  "title": {
+    "canonical": "Mo sou",
+    "lzh": "墨藪",
+    "zh": "墨薮"
+  },
+  "author": {
+    "canonical": "Wei Xu",
+    "lzh": "韋續",
+    "zh": "韦续"
+  },
+  "aliases": [
+    "Mosou"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0011",
+      "upstream_version": "3b8ba3e",
+      "upstream_url": "https://github.com/kanripo/KR3h0011/tree/3b8ba3ee7988f1c05a2fe729e798ee436e4173d4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0011/3b8ba3ee7988f1c05a2fe729e798ee436e4173d4",
+      "size_bytes": 82065,
+      "checksum_sha256": "b7ead951c2a4393e6f13164dae6e6b73419a795f863ca051e845d48399a25431",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0011_000.txt",
+        "KR3h0011_001.txt",
+        "KR3h0011_002.txt",
+        "KR3h0011_003.txt",
+        "KR3h0011_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

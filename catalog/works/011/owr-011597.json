@@ -1,0 +1,59 @@
+{
+  "id": "owr-011597",
+  "slug": "wang-zhi-si-liu-hua",
+  "title": {
+    "canonical": "Si liu hua",
+    "lzh": "四六話",
+    "zh": "四六话"
+  },
+  "author": {
+    "canonical": "Wang Zhi (王銍)",
+    "lzh": "王銍",
+    "zh": "王铚"
+  },
+  "aliases": [
+    "Siliu hua",
+    "Siliuhua"
+  ],
+  "author_dates": "active 1122-1144",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0016",
+      "upstream_version": "43fa3a2",
+      "upstream_url": "https://github.com/kanripo/KR4i0016/tree/43fa3a25a13e21b67f97c57da88152bf42f4e311",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0016/43fa3a25a13e21b67f97c57da88152bf42f4e311",
+      "size_bytes": 35805,
+      "checksum_sha256": "8cf6164153697f58d4e00652efe5aeabbac19c4a3366f13cb21fbf38647eace9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0016_000.txt",
+        "KR4i0016_001.txt",
+        "KR4i0016_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

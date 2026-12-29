@@ -1,0 +1,59 @@
+{
+  "id": "owr-012810",
+  "slug": "wu-yun-zong-xuan-xian-sheng-wen-ji",
+  "title": {
+    "canonical": "Zong xuan xian sheng wen ji",
+    "lzh": "宗玄先生文集"
+  },
+  "author": {
+    "canonical": "Wu Yun",
+    "lzh": "吳筠",
+    "zh": "吴筠"
+  },
+  "aliases": [
+    "Zongxuan xiansheng wenji",
+    "Zongxuanxianshengwenji"
+  ],
+  "author_dates": "died 778",
+  "author_century": 8,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0074",
+      "upstream_version": "9a8d0a1",
+      "upstream_url": "https://github.com/kanripo/KR5d0074/tree/9a8d0a16adb5d931caa196c4ab00da2dddc56d5f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0074/9a8d0a16adb5d931caa196c4ab00da2dddc56d5f",
+      "size_bytes": 63862,
+      "checksum_sha256": "fe270f90db9d1bb0bc460c2f85a70e66d9bad9d3f1c6c5027faddb85e3dbd35e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0074_000.txt",
+        "KR5d0074_001.txt",
+        "KR5d0074_002.txt",
+        "KR5d0074_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

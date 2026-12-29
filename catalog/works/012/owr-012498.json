@@ -1,0 +1,60 @@
+{
+  "id": "owr-012498",
+  "slug": "wu-cheng-zhuang-zi-nei-pian-ding-zheng",
+  "title": {
+    "canonical": "Zhuang zi nei pian ding zheng",
+    "lzh": "莊子內篇訂正",
+    "zh": "庄子内篇订正"
+  },
+  "author": {
+    "canonical": "Wu Cheng",
+    "lzh": "吳澄",
+    "zh": "吴澄"
+  },
+  "aliases": [
+    "Zhuangzi nei pian dingzheng",
+    "Zhuangzineipiandingzheng",
+    "南華內篇訂正"
+  ],
+  "author_dates": "1249-1331",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0134",
+      "upstream_version": "47c63df",
+      "upstream_url": "https://github.com/kanripo/KR5c0134/tree/47c63dfd445a763c52bdf252057d10fb8a5654f2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0134",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0134/47c63dfd445a763c52bdf252057d10fb8a5654f2",
+      "size_bytes": 48633,
+      "checksum_sha256": "09ca89f8dfe7430a3a753f7de56ba0a4b0fa1ce8a48e64c66a44cda7cd7398e2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0134_000.txt",
+        "KR5c0134_001.txt",
+        "KR5c0134_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-009024",
+  "slug": "mao-huang-zeng-xiu-hu-zhu-li-bu-yun-lue",
+  "title": {
+    "canonical": "Zeng xiu hu zhu li bu yun lüe",
+    "lzh": "增修互註禮部韻略",
+    "zh": "增修互注礼部韵略"
+  },
+  "author": {
+    "canonical": "Mao Huang",
+    "lzh": "毛晃"
+  },
+  "aliases": [
+    "Zengxiu huzhu libu yunlüe",
+    "Zengxiuhuzhulibuyunlüe"
+  ],
+  "author_dates": "active 1162",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0061",
+      "upstream_version": "a29a9a0",
+      "upstream_url": "https://github.com/kanripo/KR1j0061/tree/a29a9a08eb6df16e9fadaa9602d4a85827cd612b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0061/a29a9a08eb6df16e9fadaa9602d4a85827cd612b",
+      "size_bytes": 1038173,
+      "checksum_sha256": "be91023d09fa078b9b031499a15fca1b91a7f680d06ad771001b3d2dbd92043e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0061_000.txt",
+        "KR1j0061_001.txt",
+        "KR1j0061_002.txt",
+        "KR1j0061_003.txt",
+        "KR1j0061_004.txt",
+        "KR1j0061_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

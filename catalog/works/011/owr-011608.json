@@ -1,0 +1,58 @@
+{
+  "id": "owr-011608",
+  "slug": "xie-ji-si-liu-tan-zhu",
+  "title": {
+    "canonical": "Si liu tan zhu",
+    "lzh": "四六談麈",
+    "zh": "四六谈麈"
+  },
+  "author": {
+    "canonical": "Xie Ji",
+    "lzh": "謝伋",
+    "zh": "谢伋"
+  },
+  "aliases": [
+    "Siliu tan zhu",
+    "Siliutanzhu"
+  ],
+  "author_dates": "active 1141",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0027",
+      "upstream_version": "0f27ee8",
+      "upstream_url": "https://github.com/kanripo/KR4i0027/tree/0f27ee858556b740d7d7b119daf61367a04fc0ce",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0027/0f27ee858556b740d7d7b119daf61367a04fc0ce",
+      "size_bytes": 14417,
+      "checksum_sha256": "6d2de6cd4c40b4128f1b59ed13143b4777da390700410b0dfa22c1a53f111179",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0027_000.txt",
+        "KR4i0027_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

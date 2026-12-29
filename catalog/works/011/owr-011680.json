@@ -1,0 +1,57 @@
+{
+  "id": "owr-011680",
+  "slug": "ge-lifang-gui-yu-ci",
+  "title": {
+    "canonical": "Gui yu ci",
+    "lzh": "歸愚詞",
+    "zh": "归愚词"
+  },
+  "author": {
+    "canonical": "Ge Lifang",
+    "lzh": "葛立方"
+  },
+  "aliases": [
+    "Guiyu ci",
+    "Guiyuci"
+  ],
+  "author_dates": "active 1164",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0037",
+      "upstream_version": "05b7a13",
+      "upstream_url": "https://github.com/kanripo/KR4j0037/tree/05b7a1362109994f4e07259399ff91b5894632fe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0037/05b7a1362109994f4e07259399ff91b5894632fe",
+      "size_bytes": 16206,
+      "checksum_sha256": "8717049176c426bb20f228adf5d7ea8dbace57dd6b44328f23501cdaa5303bb5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0037_000.txt",
+        "KR4j0037_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-008399",
+  "slug": "lin-zhi-yi-bi-zhuan",
+  "title": {
+    "canonical": "Yi bi zhuan",
+    "lzh": "易裨傳",
+    "zh": "易裨传"
+  },
+  "author": {
+    "canonical": "Lin Zhi",
+    "lzh": "林至"
+  },
+  "aliases": [
+    "Yibizhuan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0045",
+      "upstream_version": "8f2eb79",
+      "upstream_url": "https://github.com/kanripo/KR1a0045/tree/8f2eb7992074bf9a708e67a937624e64f1e40d87",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0045/8f2eb7992074bf9a708e67a937624e64f1e40d87",
+      "size_bytes": 50605,
+      "checksum_sha256": "cc5a0ff254f4f61f435f7f295ebd2b2579ef1e8896dc093436799f90bb7b6036",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0045_000.txt",
+        "KR1a0045_001.txt",
+        "KR1a0045_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

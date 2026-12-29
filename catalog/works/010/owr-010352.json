@@ -1,0 +1,67 @@
+{
+  "id": "owr-010352",
+  "slug": "chen-gu-qi-jiu-xu-wen",
+  "title": {
+    "canonical": "Qi jiu xu wen",
+    "lzh": "耆舊續聞",
+    "zh": "耆旧续闻"
+  },
+  "author": {
+    "canonical": "Chen Gu",
+    "lzh": "陳鵠",
+    "zh": "陈鹄"
+  },
+  "aliases": [
+    "Qi jiuxu wen",
+    "Qijiuxuwen"
+  ],
+  "author_dates": "active 1184",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0074",
+      "upstream_version": "e486e1a",
+      "upstream_url": "https://github.com/kanripo/KR3l0074/tree/e486e1a4d689daa5935094970b21f48ecf922cbf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0074/e486e1a4d689daa5935094970b21f48ecf922cbf",
+      "size_bytes": 99734,
+      "checksum_sha256": "c2df57e758040494985aaa809e9e2bcc609edb380fff36092f1dad2da9c3ac2d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0074_000.txt",
+        "KR3l0074_001.txt",
+        "KR3l0074_002.txt",
+        "KR3l0074_003.txt",
+        "KR3l0074_004.txt",
+        "KR3l0074_005.txt",
+        "KR3l0074_006.txt",
+        "KR3l0074_007.txt",
+        "KR3l0074_008.txt",
+        "KR3l0074_009.txt",
+        "KR3l0074_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

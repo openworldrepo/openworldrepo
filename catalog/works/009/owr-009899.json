@@ -1,0 +1,56 @@
+{
+  "id": "owr-009899",
+  "slug": "anonymous-yan-qin-tong-zuan",
+  "title": {
+    "canonical": "Yan qin tong zuan",
+    "lzh": "演禽通纂"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yanqin tongzuan",
+    "Yanqintongzuan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0040",
+      "upstream_version": "c3f9930",
+      "upstream_url": "https://github.com/kanripo/KR3g0040/tree/c3f9930fa0eb3bf6a096143c12c4d04083cab9fa",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0040/c3f9930fa0eb3bf6a096143c12c4d04083cab9fa",
+      "size_bytes": 84757,
+      "checksum_sha256": "06b196a8d54715b70a8c188a395f3b2952182dae58808980c724981618f703b6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0040_000.txt",
+        "KR3g0040_001.txt",
+        "KR3g0040_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

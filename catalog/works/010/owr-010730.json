@@ -1,0 +1,61 @@
+{
+  "id": "owr-010730",
+  "slug": "huang-gongguang-zhi-jia-weng-ji",
+  "title": {
+    "canonical": "Zhi jia weng ji",
+    "lzh": "知稼翁集"
+  },
+  "author": {
+    "canonical": "Huang Gongguang",
+    "lzh": "黃公廣",
+    "zh": "黄公广"
+  },
+  "aliases": [
+    "Zhijia wengji",
+    "Zhijiawengji"
+  ],
+  "author_dates": "1109-1156",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0208",
+      "upstream_version": "c211785",
+      "upstream_url": "https://github.com/kanripo/KR4d0208/tree/c2117851f5cdf33d7f91139bb742299d3e921c81",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0208",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0208/c2117851f5cdf33d7f91139bb742299d3e921c81",
+      "size_bytes": 136628,
+      "checksum_sha256": "cc445805aec38977270be0f8a63153c999b01e4d1f1d64ce28f84a81eb90f67d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0208_000.txt",
+        "KR4d0208_001.txt",
+        "KR4d0208_002.txt",
+        "KR4d0208_003.txt",
+        "KR4d0208_004.txt",
+        "KR4d0208_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010140",
+  "slug": "su-zhou-luan-cheng-yi-yan",
+  "title": {
+    "canonical": "Luan cheng yi yan",
+    "lzh": "欒城遺言",
+    "zh": "栾城遗言"
+  },
+  "author": {
+    "canonical": "Su Zhou",
+    "lzh": "蘇籀",
+    "zh": "苏籀"
+  },
+  "aliases": [
+    "Luancheng yiyan",
+    "Luanchengyiyan"
+  ],
+  "author_dates": "active 1126",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0114",
+      "upstream_version": "664bb8b",
+      "upstream_url": "https://github.com/kanripo/KR3j0114/tree/664bb8bf8dd64b61da363247bd43ecf6aa436128",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0114",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0114/664bb8bf8dd64b61da363247bd43ecf6aa436128",
+      "size_bytes": 16771,
+      "checksum_sha256": "aa0b027a45b6f82b4ada583818af35dec98536f87f58f85183674c0006b901ce",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0114_000.txt",
+        "KR3j0114_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

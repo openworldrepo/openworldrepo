@@ -1,0 +1,58 @@
+{
+  "id": "owr-010665",
+  "slug": "hong-chu-lao-pu-ji",
+  "title": {
+    "canonical": "Lao pu ji",
+    "lzh": "老圃集"
+  },
+  "author": {
+    "canonical": "Hong Chu",
+    "lzh": "洪芻",
+    "zh": "洪刍"
+  },
+  "aliases": [
+    "Laopu ji",
+    "Laopuji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0142",
+      "upstream_version": "cb9dc4f",
+      "upstream_url": "https://github.com/kanripo/KR4d0142/tree/cb9dc4fea5c8ac014baae56b52d956e2588a2df2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0142",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0142/cb9dc4fea5c8ac014baae56b52d956e2588a2df2",
+      "size_bytes": 33283,
+      "checksum_sha256": "8aa569992e9c02eb1445b28fa408d61472d1638fe306b877716871dc48d65e0a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0142_000.txt",
+        "KR4d0142_001.txt",
+        "KR4d0142_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-009781",
+  "slug": "dai-qizong-mai-jue-kan-wu",
+  "title": {
+    "canonical": "Mai jue kan wu",
+    "lzh": "脉訣刊誤",
+    "zh": "脉诀刊误"
+  },
+  "author": {
+    "canonical": "Dai Qizong",
+    "lzh": "戴啟宗",
+    "zh": "戴启宗"
+  },
+  "aliases": [
+    "Maijue kanwu",
+    "Maijuekanwu"
+  ],
+  "author_dates": "14th century",
+  "author_century": 14,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0065",
+      "upstream_version": "68461a5",
+      "upstream_url": "https://github.com/kanripo/KR3e0065/tree/68461a5886d4cdd9d377fb7e0be5b682c5cd1c09",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0065/68461a5886d4cdd9d377fb7e0be5b682c5cd1c09",
+      "size_bytes": 157470,
+      "checksum_sha256": "91b108e215498838f0f880992a1ef7f28c3a310e064cebcb7c7697d606d29d96",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0065_000.txt",
+        "KR3e0065_001.txt",
+        "KR3e0065_002.txt",
+        "KR3e0065_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

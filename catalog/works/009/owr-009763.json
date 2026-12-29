@@ -1,0 +1,58 @@
+{
+  "id": "owr-009763",
+  "slug": "liu-wansu-su-wen-xuan-ji-yuan-bing-shi",
+  "title": {
+    "canonical": "Su wen xuan ji yuan bing shi",
+    "lzh": "素問玄機原病式",
+    "zh": "素问玄机原病式"
+  },
+  "author": {
+    "canonical": "Liu Wansu",
+    "lzh": "劉完素",
+    "zh": "刘完素"
+  },
+  "aliases": [
+    "Suwen xuanji yuanbingshi",
+    "Suwenxuanjiyuanbingshi"
+  ],
+  "author_dates": "active 1186",
+  "author_century": 12,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0047",
+      "upstream_version": "ef2396e",
+      "upstream_url": "https://github.com/kanripo/KR3e0047/tree/ef2396e5ab0ebcfa0af12837b19f67a08d50a539",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0047/ef2396e5ab0ebcfa0af12837b19f67a08d50a539",
+      "size_bytes": 85589,
+      "checksum_sha256": "aee0686de052235857c327d1f90a3c571c80d0fb683291deb50066f55e45aac9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0047_000.txt",
+        "KR3e0047_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

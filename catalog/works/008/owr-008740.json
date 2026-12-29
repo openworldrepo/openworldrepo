@@ -1,0 +1,58 @@
+{
+  "id": "owr-008740",
+  "slug": "zheng-xuan-zhen-gao-huang",
+  "title": {
+    "canonical": "Zhen gao huang",
+    "lzh": "箴膏肓"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Zhen gaohuang",
+    "Zhengaohuang"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0011",
+      "upstream_version": "d8f2728",
+      "upstream_url": "https://github.com/kanripo/KR1e0011/tree/d8f2728ddc5364750509715f92e9aaba15534a43",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0011/d8f2728ddc5364750509715f92e9aaba15534a43",
+      "size_bytes": 11476,
+      "checksum_sha256": "aa88f051a75d5fe67742ef4ac9df6506db1fcc76ac5c862ea498b0244ad12744",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0011_000.txt",
+        "KR1e0011_001.txt",
+        "KR1e0011_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

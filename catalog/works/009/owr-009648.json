@@ -1,0 +1,61 @@
+{
+  "id": "owr-009648",
+  "slug": "zhang-hong-zhu-zi-du-shu-fa",
+  "title": {
+    "canonical": "Zhu zi du shu fa",
+    "lzh": "朱子讀書法",
+    "zh": "朱子读书法"
+  },
+  "author": {
+    "canonical": "Zhang Hong",
+    "lzh": "張洪",
+    "zh": "张洪"
+  },
+  "aliases": [
+    "Zhuzi dushu fa",
+    "Zhuzidushufa"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0070",
+      "upstream_version": "f0b99c8",
+      "upstream_url": "https://github.com/kanripo/KR3a0070/tree/f0b99c8918c76bec53a7cb00abd7c0060578bd60",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0070",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0070/f0b99c8918c76bec53a7cb00abd7c0060578bd60",
+      "size_bytes": 146427,
+      "checksum_sha256": "cafff45ca0fe64380de843fbc9040271a37dfae136d0670bad31c437af9b1ba9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0070_000.txt",
+        "KR3a0070_001.txt",
+        "KR3a0070_002.txt",
+        "KR3a0070_003.txt",
+        "KR3a0070_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

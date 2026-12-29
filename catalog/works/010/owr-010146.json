@@ -1,0 +1,64 @@
+{
+  "id": "owr-010146",
+  "slug": "xie-caibo-mi-zhai-bi-ji",
+  "title": {
+    "canonical": "Mi zhai bi ji",
+    "lzh": "密齋筆記",
+    "zh": "密斋笔记"
+  },
+  "author": {
+    "canonical": "Xie Caibo",
+    "lzh": "謝采伯",
+    "zh": "谢采伯"
+  },
+  "aliases": [
+    "Mizhai biji",
+    "Mizhaibiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0120",
+      "upstream_version": "464b41d",
+      "upstream_url": "https://github.com/kanripo/KR3j0120/tree/464b41d5217cca2a86e604a8e01593546869f304",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0120",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0120/464b41d5217cca2a86e604a8e01593546869f304",
+      "size_bytes": 90073,
+      "checksum_sha256": "5f10a83f03acf1a033bf0d7a4da7910ae1832eb0475eb18f12d87f3d192272e1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0120_000.txt",
+        "KR3j0120_001.txt",
+        "KR3j0120_002.txt",
+        "KR3j0120_003.txt",
+        "KR3j0120_004.txt",
+        "KR3j0120_005.txt",
+        "KR3j0120_006.txt",
+        "KR3j0120_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-010504",
+  "slug": "anonymous-bi-yun-ji",
+  "title": {
+    "canonical": "Bi yun ji",
+    "lzh": "碧雲集",
+    "zh": "碧云集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Bi yunji",
+    "Biyunji"
+  ],
+  "author_dates": "Southern Tang",
+  "author_century": 10,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0086",
+      "upstream_version": "f9a5deb",
+      "upstream_url": "https://github.com/kanripo/KR4c0086/tree/f9a5debe7cc9d112bbd295f2d970766fd0516f8a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0086",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0086/f9a5debe7cc9d112bbd295f2d970766fd0516f8a",
+      "size_bytes": 68345,
+      "checksum_sha256": "d641e5a9beb26887116e52ddace1bd27524b7aa0add946dbb8cf130c1f83802c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0086_000.txt",
+        "KR4c0086_001.txt",
+        "KR4c0086_002.txt",
+        "KR4c0086_003.txt",
+        "KR4c0086_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

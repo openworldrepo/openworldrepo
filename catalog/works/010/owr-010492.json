@@ -1,0 +1,63 @@
+{
+  "id": "owr-010492",
+  "slug": "li-shangyin-li-yi-shan-shi-ji",
+  "title": {
+    "canonical": "Li yi shan shi ji",
+    "lzh": "李義山詩集",
+    "zh": "李义山诗集"
+  },
+  "author": {
+    "canonical": "Li Shangyin",
+    "lzh": "李商隱",
+    "zh": "李商隐"
+  },
+  "aliases": [
+    "Liyishan shiji",
+    "Liyishanshiji",
+    "唐李義山詩集"
+  ],
+  "author_dates": "813-858",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0074",
+      "upstream_version": "17d00e0",
+      "upstream_url": "https://github.com/kanripo/KR4c0074/tree/17d00e01a5f3be8f5e91ed3349addec834d4a110",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0074/17d00e01a5f3be8f5e91ed3349addec834d4a110",
+      "size_bytes": 128686,
+      "checksum_sha256": "5c4a9d741ec1b641905f829998599c2308cd57884e2474161a9eef4b3f839c2b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0074_001.txt",
+        "KR4c0074_002.txt",
+        "KR4c0074_003.txt",
+        "KR4c0074_004.txt",
+        "KR4c0074_005.txt",
+        "KR4c0074_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

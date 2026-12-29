@@ -1,0 +1,60 @@
+{
+  "id": "owr-011722",
+  "slug": "chen-ting-zhu-shan-tang-ci-hua",
+  "title": {
+    "canonical": "Zhu shan tang ci hua",
+    "lzh": "渚山堂詞話",
+    "zh": "渚山堂词话"
+  },
+  "author": {
+    "canonical": "Chen Ting",
+    "lzh": "陳霆",
+    "zh": "陈霆"
+  },
+  "aliases": [
+    "Zhu shantang cihua",
+    "Zhushantangcihua"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0083",
+      "upstream_version": "7549c8b",
+      "upstream_url": "https://github.com/kanripo/KR4j0083/tree/7549c8b4aa4a5c6c7facddfa7e8270e700f7bd29",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0083",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0083/7549c8b4aa4a5c6c7facddfa7e8270e700f7bd29",
+      "size_bytes": 35908,
+      "checksum_sha256": "c888c5e45575b7eebc420be3fb7980b2f267249449f565318e3d4b6a18307499",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0083_000.txt",
+        "KR4j0083_001.txt",
+        "KR4j0083_002.txt",
+        "KR4j0083_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

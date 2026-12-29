@@ -1,0 +1,67 @@
+{
+  "id": "owr-010130",
+  "slug": "he-tuo-chun-zhu-ji-wen",
+  "title": {
+    "canonical": "Chun zhu ji wen",
+    "lzh": "春渚紀聞",
+    "zh": "春渚纪闻"
+  },
+  "author": {
+    "canonical": "He Tuo",
+    "lzh": "何薳",
+    "zh": "何䓕"
+  },
+  "aliases": [
+    "Chunzhu jiwen",
+    "Chunzhujiwen"
+  ],
+  "author_dates": "active 1094",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0104",
+      "upstream_version": "55486e9",
+      "upstream_url": "https://github.com/kanripo/KR3j0104/tree/55486e94bc00a15f772c36af7be02aadb0c80b74",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0104",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0104/55486e94bc00a15f772c36af7be02aadb0c80b74",
+      "size_bytes": 159211,
+      "checksum_sha256": "f7666ea9127f8b2d8e849f704c616020b896f9527e8e38310944d66e6e9711ee",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0104_000.txt",
+        "KR3j0104_001.txt",
+        "KR3j0104_002.txt",
+        "KR3j0104_003.txt",
+        "KR3j0104_004.txt",
+        "KR3j0104_005.txt",
+        "KR3j0104_006.txt",
+        "KR3j0104_007.txt",
+        "KR3j0104_008.txt",
+        "KR3j0104_009.txt",
+        "KR3j0104_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

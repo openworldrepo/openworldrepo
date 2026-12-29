@@ -1,0 +1,66 @@
+{
+  "id": "owr-009708",
+  "slug": "zheng-ruoceng-jiang-nan-jing-lue",
+  "title": {
+    "canonical": "Jiang nan jing lüe",
+    "lzh": "江南經畧",
+    "zh": "江南经畧"
+  },
+  "author": {
+    "canonical": "Zheng Ruoceng",
+    "lzh": "鄭若曾",
+    "zh": "郑若曾"
+  },
+  "aliases": [
+    "Jiangnan jing lüe",
+    "Jiangnanjinglüe",
+    "江南經略"
+  ],
+  "author_dates": "active 1505-1580",
+  "author_century": 16,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0018",
+      "upstream_version": "9100f42",
+      "upstream_url": "https://github.com/kanripo/KR3b0018/tree/9100f42aae8bd6679fc7c24853ac484c1b9cebc4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3b/KR3b0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0018/9100f42aae8bd6679fc7c24853ac484c1b9cebc4",
+      "size_bytes": 713822,
+      "checksum_sha256": "786a8b6ca5f68cac6ee761a780e5785e618bce38b0fda4ca7e8832fb153d6395",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0018_000.txt",
+        "KR3b0018_001.txt",
+        "KR3b0018_002.txt",
+        "KR3b0018_003.txt",
+        "KR3b0018_004.txt",
+        "KR3b0018_005.txt",
+        "KR3b0018_006.txt",
+        "KR3b0018_007.txt",
+        "KR3b0018_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

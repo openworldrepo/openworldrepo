@@ -1,0 +1,63 @@
+{
+  "id": "owr-009406",
+  "slug": "gong-mingzhi-zhong-wu-ji-wen",
+  "title": {
+    "canonical": "Zhong wu ji wen",
+    "lzh": "中吳紀聞",
+    "zh": "中吴纪闻"
+  },
+  "author": {
+    "canonical": "Gong Mingzhi",
+    "lzh": "龔明之",
+    "zh": "龚明之"
+  },
+  "aliases": [
+    "Zhong wu jiwen",
+    "Zhongwujiwen"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0114",
+      "upstream_version": "3371690",
+      "upstream_url": "https://github.com/kanripo/KR2k0114/tree/33716902ebdbccdd1abed9ad56ca94a19ab7d93a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0114",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0114/33716902ebdbccdd1abed9ad56ca94a19ab7d93a",
+      "size_bytes": 142639,
+      "checksum_sha256": "06ff0a9303fa3ef17fbedf06d0468484885292eadb94a37d5f87f29b7e9c5c73",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0114_000.txt",
+        "KR2k0114_001.txt",
+        "KR2k0114_002.txt",
+        "KR2k0114_003.txt",
+        "KR2k0114_004.txt",
+        "KR2k0114_005.txt",
+        "KR2k0114_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

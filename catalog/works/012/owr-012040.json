@@ -1,0 +1,60 @@
+{
+  "id": "owr-012040",
+  "slug": "zhou-ziliang-zhou-shi-ming-tong-ji",
+  "title": {
+    "canonical": "Zhou shi ming tong ji",
+    "lzh": "周氏冥通記",
+    "zh": "周氏冥通记"
+  },
+  "author": {
+    "canonical": "Zhou Ziliang",
+    "lzh": "周子良"
+  },
+  "aliases": [
+    "Zhoushi ming tongji",
+    "Zhoushimingtongji"
+  ],
+  "author_dates": "497-516",
+  "author_century": 6,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0314",
+      "upstream_version": "9ea17d9",
+      "upstream_url": "https://github.com/kanripo/KR5a0314/tree/9ea17d975a0695f3d246105d13149d4c9eb31225",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0314",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0314/9ea17d975a0695f3d246105d13149d4c9eb31225",
+      "size_bytes": 89250,
+      "checksum_sha256": "450a025526e62893d58f050a7764131ea77549f817dd2bf0b58bd03d1f2a7063",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0314_000.txt",
+        "KR5a0314_001.txt",
+        "KR5a0314_002.txt",
+        "KR5a0314_003.txt",
+        "KR5a0314_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

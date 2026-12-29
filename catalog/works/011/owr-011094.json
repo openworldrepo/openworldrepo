@@ -1,0 +1,61 @@
+{
+  "id": "owr-011094",
+  "slug": "zhou-xun-xing-qing-ji",
+  "title": {
+    "canonical": "Xing qing ji",
+    "lzh": "性情集"
+  },
+  "author": {
+    "canonical": "Zhou Xun",
+    "lzh": "周巽"
+  },
+  "aliases": [
+    "Xingqing ji",
+    "Xingqingji"
+  ],
+  "author_dates": "active 1376",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0581",
+      "upstream_version": "983fb21",
+      "upstream_url": "https://github.com/kanripo/KR4d0581/tree/983fb21dc123f799f7e4a51cf05d4ebd0804e82d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0581",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0581/983fb21dc123f799f7e4a51cf05d4ebd0804e82d",
+      "size_bytes": 71792,
+      "checksum_sha256": "98aa992903b778480aed13d96028dc952ea6aea6d3d0a7497f720d74a8a09ad9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0581_000.txt",
+        "KR4d0581_001.txt",
+        "KR4d0581_002.txt",
+        "KR4d0581_003.txt",
+        "KR4d0581_004.txt",
+        "KR4d0581_005.txt",
+        "KR4d0581_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

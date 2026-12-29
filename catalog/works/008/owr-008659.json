@@ -1,0 +1,73 @@
+{
+  "id": "owr-008659",
+  "slug": "wang-yingdian-zhou-li-zhuan",
+  "title": {
+    "canonical": "Zhou li zhuan",
+    "lzh": "周禮傳",
+    "zh": "周礼传"
+  },
+  "author": {
+    "canonical": "Wang Yingdian",
+    "lzh": "王應電",
+    "zh": "王应电"
+  },
+  "aliases": [
+    "Zhouli zhuan",
+    "Zhoulizhuan"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0015",
+      "upstream_version": "54b10cd",
+      "upstream_url": "https://github.com/kanripo/KR1d0015/tree/54b10cdffb1561976b5cd0739668442b4cae9d36",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0015/54b10cdffb1561976b5cd0739668442b4cae9d36",
+      "size_bytes": 1176981,
+      "checksum_sha256": "bc4dcbad903f5ca71f254cdeb41ad81f6a02cf6061d5c45ae50a2f7e181449ef",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0015_000.txt",
+        "KR1d0015_001.txt",
+        "KR1d0015_002.txt",
+        "KR1d0015_003.txt",
+        "KR1d0015_004.txt",
+        "KR1d0015_005.txt",
+        "KR1d0015_006.txt",
+        "KR1d0015_007.txt",
+        "KR1d0015_008.txt",
+        "KR1d0015_009.txt",
+        "KR1d0015_010.txt",
+        "KR1d0015_011.txt",
+        "KR1d0015_012.txt",
+        "KR1d0015_013.txt",
+        "KR1d0015_014.txt",
+        "KR1d0015_015.txt",
+        "KR1d0015_016.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

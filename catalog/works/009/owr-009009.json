@@ -1,0 +1,62 @@
+{
+  "id": "owr-009009",
+  "slug": "anonymous-han-li-fen-yun",
+  "title": {
+    "canonical": "Han li fen yun",
+    "lzh": "漢隸分韻",
+    "zh": "汉隶分韵"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Hanli fenyun",
+    "Hanlifenyun"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0042",
+      "upstream_version": "d6dba27",
+      "upstream_url": "https://github.com/kanripo/KR1j0042/tree/d6dba271fa6270a31dc418e24c4fd23ca43ef661",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0042/d6dba271fa6270a31dc418e24c4fd23ca43ef661",
+      "size_bytes": 228357,
+      "checksum_sha256": "c770131ab5f9cebe56181a692c051eb6ae562fd8b60f8be38cec448f875d2472",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0042_000.txt",
+        "KR1j0042_001.txt",
+        "KR1j0042_002.txt",
+        "KR1j0042_003.txt",
+        "KR1j0042_004.txt",
+        "KR1j0042_005.txt",
+        "KR1j0042_006.txt",
+        "KR1j0042_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

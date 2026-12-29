@@ -1,0 +1,67 @@
+{
+  "id": "owr-008469",
+  "slug": "fu-yijian-yi-jing-tong-zhu",
+  "title": {
+    "canonical": "Yi jing tong zhu",
+    "lzh": "易經通注",
+    "zh": "易经通注"
+  },
+  "author": {
+    "canonical": "Fu Yijian",
+    "lzh": "傅以漸",
+    "zh": "傅以渐"
+  },
+  "aliases": [
+    "Yijing tongzhu",
+    "Yijingtongzhu"
+  ],
+  "author_dates": "1609-1665",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0115",
+      "upstream_version": "94afdc4",
+      "upstream_url": "https://github.com/kanripo/KR1a0115/tree/94afdc4cfd3b650f15d55f7a8b181509fb93e03e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0115",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0115/94afdc4cfd3b650f15d55f7a8b181509fb93e03e",
+      "size_bytes": 347219,
+      "checksum_sha256": "23a8dd53ecc13033fd780bcd6bd5c7ece66926d26a38f8a1981da2365e6aab04",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0115_000.txt",
+        "KR1a0115_001.txt",
+        "KR1a0115_002.txt",
+        "KR1a0115_003.txt",
+        "KR1a0115_004.txt",
+        "KR1a0115_005.txt",
+        "KR1a0115_006.txt",
+        "KR1a0115_007.txt",
+        "KR1a0115_008.txt",
+        "KR1a0115_009.txt",
+        "KR1a0115_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

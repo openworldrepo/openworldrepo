@@ -1,0 +1,58 @@
+{
+  "id": "owr-011652",
+  "slug": "qin-guan-huai-hai-ci",
+  "title": {
+    "canonical": "Huai hai ci",
+    "lzh": "淮海詞",
+    "zh": "淮海词"
+  },
+  "author": {
+    "canonical": "Qin Guan",
+    "lzh": "秦觀",
+    "zh": "秦观"
+  },
+  "aliases": [
+    "Huaihai ci",
+    "Huaihaici"
+  ],
+  "author_dates": "1049-1101",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0008",
+      "upstream_version": "4a12c11",
+      "upstream_url": "https://github.com/kanripo/KR4j0008/tree/4a12c1172ceb912347b973022548628e8e6728b1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0008/4a12c1172ceb912347b973022548628e8e6728b1",
+      "size_bytes": 25787,
+      "checksum_sha256": "5042f6e0a96c5c4b4c4dff06b5a0285ee5e838a16bba4d26d53c83e24cf50e8d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0008_000.txt",
+        "KR4j0008_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

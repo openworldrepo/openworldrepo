@@ -1,0 +1,59 @@
+{
+  "id": "owr-009746",
+  "slug": "wang-kuang-quan-sheng-zhi-mi-fang",
+  "title": {
+    "canonical": "Quan sheng zhi mi fang",
+    "lzh": "全生指迷方"
+  },
+  "author": {
+    "canonical": "Wang Kuang",
+    "lzh": "王貺",
+    "zh": "王贶"
+  },
+  "aliases": [
+    "Quansheng zhimi fang",
+    "Quanshengzhimifang"
+  ],
+  "author_dates": "12th century",
+  "author_century": 12,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0030",
+      "upstream_version": "e7c94f5",
+      "upstream_url": "https://github.com/kanripo/KR3e0030/tree/e7c94f558dbcc920ffa099bc8da026c102f513c3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0030/e7c94f558dbcc920ffa099bc8da026c102f513c3",
+      "size_bytes": 61194,
+      "checksum_sha256": "6e1a53b33acbfae2447fdf806fdae2d91f657332326882fa432d0d44800237b9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0030_000.txt",
+        "KR3e0030_001.txt",
+        "KR3e0030_002.txt",
+        "KR3e0030_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010369",
+  "slug": "dongfang-shuo-shen-yi-jing",
+  "title": {
+    "canonical": "Shen yi jing",
+    "lzh": "神異經",
+    "zh": "神异经"
+  },
+  "author": {
+    "canonical": "Dongfang Shuo",
+    "lzh": "東方朔",
+    "zh": "东方朔"
+  },
+  "aliases": [
+    "Shenyi jing",
+    "Shenyijing"
+  ],
+  "author_dates": "154-93 BCE",
+  "author_century": -2,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0093",
+      "upstream_version": "10a3ad5",
+      "upstream_url": "https://github.com/kanripo/KR3l0093/tree/10a3ad53f42138b35b1d0210306843082d95de97",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0093",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0093/10a3ad53f42138b35b1d0210306843082d95de97",
+      "size_bytes": 13115,
+      "checksum_sha256": "4da0899c8b434eddfce3aff0b1f3898faf43f86849016a5846964501caa339b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0093_000.txt",
+        "KR3l0093_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-009884",
+  "slug": "he-pu-ling-cheng-jing-yi",
+  "title": {
+    "canonical": "Ling cheng jing yi",
+    "lzh": "靈城精義",
+    "zh": "灵城精义"
+  },
+  "author": {
+    "canonical": "He Pu",
+    "lzh": "何溥"
+  },
+  "aliases": [
+    "Lingcheng jingyi",
+    "Lingchengjingyi"
+  ],
+  "author_dates": "Southern Tang",
+  "author_century": 10,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0025",
+      "upstream_version": "fafe893",
+      "upstream_url": "https://github.com/kanripo/KR3g0025/tree/fafe8939ed8019ee407bc64c60a22b28cd79b5ce",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0025/fafe8939ed8019ee407bc64c60a22b28cd79b5ce",
+      "size_bytes": 83690,
+      "checksum_sha256": "3255396be47fe53ec04372c571b854a9a076c255319dd4f077d45d79c9c1eac6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0025_000.txt",
+        "KR3g0025_001.txt",
+        "KR3g0025_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "owr-009716",
+  "slug": "si-nongsi-nong-sang-ji-yao",
+  "title": {
+    "canonical": "Nong sang ji yao",
+    "lzh": "農桑輯要",
+    "zh": "农桑辑要"
+  },
+  "author": {
+    "canonical": "Si Nongsi",
+    "lzh": "司農司",
+    "zh": "司农司"
+  },
+  "aliases": [
+    "Nongsangji yao",
+    "Nongsangjiyao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "science",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3d0003",
+      "upstream_version": "49ccbd8",
+      "upstream_url": "https://github.com/kanripo/KR3d0003/tree/49ccbd81f9275877a492b3960aab9e8f99178f7c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3d/KR3d0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3d0003/49ccbd81f9275877a492b3960aab9e8f99178f7c",
+      "size_bytes": 215383,
+      "checksum_sha256": "0e178014b4a31e974af8e3b7396789cf42f4b49d85a887f6b64b3553586604bd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3d0003_000.txt",
+        "KR3d0003_001.txt",
+        "KR3d0003_002.txt",
+        "KR3d0003_003.txt",
+        "KR3d0003_004.txt",
+        "KR3d0003_005.txt",
+        "KR3d0003_006.txt",
+        "KR3d0003_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

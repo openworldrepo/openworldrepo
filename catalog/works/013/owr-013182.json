@@ -1,0 +1,60 @@
+{
+  "id": "owr-013182",
+  "slug": "anonymous-da-ming-dao-zang-jing-mu-lu",
+  "title": {
+    "canonical": "Da ming dao zang jing mu lu",
+    "lzh": "大明道藏經目錄",
+    "zh": "大明道藏经目录"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Daming dao zangjing mulu",
+    "Damingdaozangjingmulu",
+    "道藏經目錄"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0243",
+      "upstream_version": "292a9f1",
+      "upstream_url": "https://github.com/kanripo/KR5g0243/tree/292a9f1c601617c82edebc5ac499b99af7b3650c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0243",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0243/292a9f1c601617c82edebc5ac499b99af7b3650c",
+      "size_bytes": 93611,
+      "checksum_sha256": "5dd2490cd95f50039e7cf3712adfb836cee2b3f6a546aa6ed73d4f97a6999573",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0243_000.txt",
+        "KR5g0243_001.txt",
+        "KR5g0243_002.txt",
+        "KR5g0243_003.txt",
+        "KR5g0243_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

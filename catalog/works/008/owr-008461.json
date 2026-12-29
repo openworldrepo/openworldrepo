@@ -1,0 +1,64 @@
+{
+  "id": "owr-008461",
+  "slug": "wei-jun-yi-yi-gu-xiang-tong",
+  "title": {
+    "canonical": "Yi yi gu xiang tong",
+    "lzh": "易義古象通",
+    "zh": "易义古象通"
+  },
+  "author": {
+    "canonical": "Wei Jun",
+    "lzh": "魏濬"
+  },
+  "aliases": [
+    "Yiyi guxiangtong",
+    "Yiyiguxiangtong"
+  ],
+  "author_dates": "active 1612",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0107",
+      "upstream_version": "d52ad9d",
+      "upstream_url": "https://github.com/kanripo/KR1a0107/tree/d52ad9d6a243fc69946da3d8cf26071e3f5aae12",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0107",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0107/d52ad9d6a243fc69946da3d8cf26071e3f5aae12",
+      "size_bytes": 364637,
+      "checksum_sha256": "c94d3f6fd61bb5c7a2ba55c17287dc06f9c24488211c897a0ddf0d8e9caa5d2b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0107_000.txt",
+        "KR1a0107_001.txt",
+        "KR1a0107_002.txt",
+        "KR1a0107_003.txt",
+        "KR1a0107_004.txt",
+        "KR1a0107_005.txt",
+        "KR1a0107_006.txt",
+        "KR1a0107_007.txt",
+        "KR1a0107_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

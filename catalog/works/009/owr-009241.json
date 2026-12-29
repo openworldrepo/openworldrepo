@@ -1,0 +1,61 @@
+{
+  "id": "owr-009241",
+  "slug": "song-lian-pu-yang-ren-wu-ji",
+  "title": {
+    "canonical": "Pu yang ren wu ji",
+    "lzh": "浦陽人物記",
+    "zh": "浦阳人物记"
+  },
+  "author": {
+    "canonical": "Song Lian",
+    "lzh": "宋濂"
+  },
+  "aliases": [
+    "Puyang renwu ji",
+    "Puyangrenwuji"
+  ],
+  "author_dates": "1310-1381",
+  "author_century": 14,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0034",
+      "upstream_version": "201a672",
+      "upstream_url": "https://github.com/kanripo/KR2g0034/tree/201a672da2227bf42bc0efa04fcfe3bf381b1319",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0034/201a672da2227bf42bc0efa04fcfe3bf381b1319",
+      "size_bytes": 67428,
+      "checksum_sha256": "898827d3d428ebb66fac9eb1d4709deece566b476e90ae72ae1aa05825027ce9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0034_000.txt",
+        "KR2g0034_001.txt",
+        "KR2g0034_002.txt",
+        "KR2g0034_003.txt",
+        "KR2g0034_004.txt",
+        "KR2g0034_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-008943",
+  "slug": "huang-zongyi-meng-zi-shi-shuo",
+  "title": {
+    "canonical": "Meng zi shi shuo",
+    "lzh": "孟子師說",
+    "zh": "孟子师说"
+  },
+  "author": {
+    "canonical": "Huang Zongyi",
+    "lzh": "黃宗義",
+    "zh": "黄宗义"
+  },
+  "aliases": [
+    "Mengzi shishuo",
+    "Mengzishishuo"
+  ],
+  "author_dates": "1610-1695",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0055",
+      "upstream_version": "ec4bab6",
+      "upstream_url": "https://github.com/kanripo/KR1h0055/tree/ec4bab6fdeb94884a255800a72c89ef0d3c8aaf0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0055/ec4bab6fdeb94884a255800a72c89ef0d3c8aaf0",
+      "size_bytes": 129700,
+      "checksum_sha256": "e2a968fe62b1088ed1c7de835aeac9c40ea4e9619d89c0938fc2bf86287adf54",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0055_000.txt",
+        "KR1h0055_001.txt",
+        "KR1h0055_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-008548",
+  "slug": "jin-luxiang-shang-shu-biao-zhu",
+  "title": {
+    "canonical": "Shang shu biao zhu",
+    "lzh": "尚書表注",
+    "zh": "尚书表注"
+  },
+  "author": {
+    "canonical": "Jin Lüxiang",
+    "lzh": "金履祥"
+  },
+  "aliases": [
+    "Shangshu biaozhu",
+    "Shangshubiaozhu"
+  ],
+  "author_dates": "1232-1303",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0025",
+      "upstream_version": "fb99de4",
+      "upstream_url": "https://github.com/kanripo/KR1b0025/tree/fb99de4cdde258497e7019d1f58368afba4a74a4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0025/fb99de4cdde258497e7019d1f58368afba4a74a4",
+      "size_bytes": 95371,
+      "checksum_sha256": "80a019c4205c0ca9649cdd9735f1c488a787ddbc886eaa5b34b12eb642bae684",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0025_000.txt",
+        "KR1b0025_001.txt",
+        "KR1b0025_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

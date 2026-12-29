@@ -1,0 +1,61 @@
+{
+  "id": "owr-009162",
+  "slug": "wang-e-ru-nan-yi-shi",
+  "title": {
+    "canonical": "Ru nan yi shi",
+    "lzh": "汝南遺事",
+    "zh": "汝南遗事"
+  },
+  "author": {
+    "canonical": "Wang E",
+    "lzh": "王鶚",
+    "zh": "王鹗"
+  },
+  "aliases": [
+    "Runan yishi",
+    "Runanyishi"
+  ],
+  "author_dates": "died 1273",
+  "author_century": 13,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0017",
+      "upstream_version": "08285d1",
+      "upstream_url": "https://github.com/kanripo/KR2e0017/tree/08285d1364a244b83e0d6773063a47f60533b351",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0017/08285d1364a244b83e0d6773063a47f60533b351",
+      "size_bytes": 52788,
+      "checksum_sha256": "b1d3b1284a6f870c128424f8143dbeaeb106c7292684ec5c7d1055c277fe7ffd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0017_000.txt",
+        "KR2e0017_001.txt",
+        "KR2e0017_002.txt",
+        "KR2e0017_003.txt",
+        "KR2e0017_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

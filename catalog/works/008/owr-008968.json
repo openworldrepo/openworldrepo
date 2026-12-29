@@ -1,0 +1,65 @@
+{
+  "id": "owr-008968",
+  "slug": "mao-qiling-huang-yan-ding-sheng-lu",
+  "title": {
+    "canonical": "Huang yan ding sheng lu",
+    "lzh": "皇言定聲錄",
+    "zh": "皇言定声录"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Huangyanding shenglu",
+    "Huangyandingshenglu"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0016",
+      "upstream_version": "8f042e9",
+      "upstream_url": "https://github.com/kanripo/KR1i0016/tree/8f042e95e6a7507ab0fe1f98d9fe871231bbd3cd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0016",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0016/8f042e95e6a7507ab0fe1f98d9fe871231bbd3cd",
+      "size_bytes": 149854,
+      "checksum_sha256": "84629c3d5774b087fbe62ea2bc9b97296ddf5e7c8ac3424eaf1da4cc0f06e3dd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0016_000.txt",
+        "KR1i0016_001.txt",
+        "KR1i0016_002.txt",
+        "KR1i0016_003.txt",
+        "KR1i0016_004.txt",
+        "KR1i0016_005.txt",
+        "KR1i0016_006.txt",
+        "KR1i0016_007.txt",
+        "KR1i0016_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

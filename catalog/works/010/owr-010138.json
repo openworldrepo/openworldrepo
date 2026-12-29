@@ -1,0 +1,68 @@
+{
+  "id": "owr-010138",
+  "slug": "zhang-bangji-mo-zhuang-man-lu",
+  "title": {
+    "canonical": "Mo zhuang man lu",
+    "lzh": "墨莊漫錄",
+    "zh": "墨庄漫录"
+  },
+  "author": {
+    "canonical": "Zhang Bangji",
+    "lzh": "張邦基",
+    "zh": "张邦基"
+  },
+  "aliases": [
+    "Mozhuang manlu",
+    "Mozhuangmanlu",
+    "墨荘漫錄"
+  ],
+  "author_dates": "active 1123-1148",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0112",
+      "upstream_version": "a50538c",
+      "upstream_url": "https://github.com/kanripo/KR3j0112/tree/a50538cf8d638efe23abc4068021f23789aa25d6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0112",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0112/a50538cf8d638efe23abc4068021f23789aa25d6",
+      "size_bytes": 201252,
+      "checksum_sha256": "597e2351c3d0f2b4ba8fa2566db722c36787bf187d0030954801c70d6d1fffc8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0112_001.txt",
+        "KR3j0112_002.txt",
+        "KR3j0112_003.txt",
+        "KR3j0112_004.txt",
+        "KR3j0112_005.txt",
+        "KR3j0112_006.txt",
+        "KR3j0112_007.txt",
+        "KR3j0112_008.txt",
+        "KR3j0112_009.txt",
+        "KR3j0112_010.txt",
+        "KR3j0112_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

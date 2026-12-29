@@ -1,0 +1,61 @@
+{
+  "id": "owr-009511",
+  "slug": "lu-cengyu-qin-ding-kang-ji-lu",
+  "title": {
+    "canonical": "Qin ding kang ji lu",
+    "lzh": "欽定康濟錄",
+    "zh": "钦定康济录"
+  },
+  "author": {
+    "canonical": "Lu Cengyu",
+    "lzh": "陸曾禹",
+    "zh": "陆曾禹"
+  },
+  "aliases": [
+    "Qinding kangjilu",
+    "Qindingkangjilu"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2m0049",
+      "upstream_version": "1b99ae4",
+      "upstream_url": "https://github.com/kanripo/KR2m0049/tree/1b99ae47b849faeba541cd7ce89b9f6727e58974",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2m/KR2m0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2m0049/1b99ae47b849faeba541cd7ce89b9f6727e58974",
+      "size_bytes": 405957,
+      "checksum_sha256": "77eb90f9c6b9c28decfce462cddf85d5f2fae3fe923135c344dff4e44dc1aa07",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2m0049_000.txt",
+        "KR2m0049_001.txt",
+        "KR2m0049_002.txt",
+        "KR2m0049_003.txt",
+        "KR2m0049_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

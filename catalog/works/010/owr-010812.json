@@ -1,0 +1,56 @@
+{
+  "id": "owr-010812",
+  "slug": "gao-zhu-ju-jian-ji",
+  "title": {
+    "canonical": "Ju jian ji",
+    "lzh": "菊磵集"
+  },
+  "author": {
+    "canonical": "Gao Zhu",
+    "lzh": "高翥"
+  },
+  "aliases": [
+    "Jujianji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0293",
+      "upstream_version": "d74a3b2",
+      "upstream_url": "https://github.com/kanripo/KR4d0293/tree/d74a3b28e7dc974991f0bf36d57429e53d0e4d9c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0293",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0293/d74a3b28e7dc974991f0bf36d57429e53d0e4d9c",
+      "size_bytes": 49700,
+      "checksum_sha256": "33ab975ccc7f0e847b96f8c9c74e4ac82a03c1f3dbb8f307ff61479b71dfc2f6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0293_000.txt",
+        "KR4d0293_001.txt",
+        "KR4d0293_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

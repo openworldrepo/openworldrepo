@@ -1,0 +1,63 @@
+{
+  "id": "owr-010932",
+  "slug": "pu-shoucheng-xin-quan-xue-shi-gao",
+  "title": {
+    "canonical": "Xin quan xue shi gao",
+    "lzh": "心泉學詩稿",
+    "zh": "心泉学诗稿"
+  },
+  "author": {
+    "canonical": "Pu Shoucheng",
+    "lzh": "蒲壽宬",
+    "zh": "蒲寿宬"
+  },
+  "aliases": [
+    "Xinquan xue shigao",
+    "Xinquanxueshigao"
+  ],
+  "author_dates": "active 1272",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0415",
+      "upstream_version": "fa620cc",
+      "upstream_url": "https://github.com/kanripo/KR4d0415/tree/fa620cc9e56579951354b245bbab0ead350c8ccf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0415",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0415/fa620cc9e56579951354b245bbab0ead350c8ccf",
+      "size_bytes": 63885,
+      "checksum_sha256": "797197e4fb1909573d24a286dd1bd97f69fefc7d8baef923f6e72cb3ed1b5b1a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0415_000.txt",
+        "KR4d0415_001.txt",
+        "KR4d0415_002.txt",
+        "KR4d0415_003.txt",
+        "KR4d0415_004.txt",
+        "KR4d0415_005.txt",
+        "KR4d0415_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "owr-008787",
+  "slug": "chen-zetong-chun-qiu-ti-gang",
+  "title": {
+    "canonical": "Chun qiu ti gang",
+    "lzh": "春秋提綱",
+    "zh": "春秋提纲"
+  },
+  "author": {
+    "canonical": "Chen Zetong",
+    "lzh": "陳則通",
+    "zh": "陈则通"
+  },
+  "aliases": [
+    "Chunqiu tigang",
+    "Chunqiutigang"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0058",
+      "upstream_version": "9dcbac9",
+      "upstream_url": "https://github.com/kanripo/KR1e0058/tree/9dcbac95a7e55bb502b465ffb92e67feded08f89",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0058",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0058/9dcbac95a7e55bb502b465ffb92e67feded08f89",
+      "size_bytes": 221796,
+      "checksum_sha256": "5d685b0b0f7ebf6244421909eca3c758ce71694aeb8a103d60096bbc5ddbbd5e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0058_000.txt",
+        "KR1e0058_001.txt",
+        "KR1e0058_002.txt",
+        "KR1e0058_003.txt",
+        "KR1e0058_004.txt",
+        "KR1e0058_005.txt",
+        "KR1e0058_006.txt",
+        "KR1e0058_007.txt",
+        "KR1e0058_008.txt",
+        "KR1e0058_009.txt",
+        "KR1e0058_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

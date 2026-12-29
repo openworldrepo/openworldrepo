@@ -1,0 +1,57 @@
+{
+  "id": "owr-008827",
+  "slug": "yu-ruyan-chun-qiu-si-zhuan-jiu-zheng",
+  "title": {
+    "canonical": "Chun qiu si zhuan jiu zheng",
+    "lzh": "春秋四傳糾正",
+    "zh": "春秋四传纠正"
+  },
+  "author": {
+    "canonical": "Yu Ruyan",
+    "lzh": "兪汝言"
+  },
+  "aliases": [
+    "Chunqiu sizhuan jiuzheng",
+    "Chunqiusizhuanjiuzheng"
+  ],
+  "author_dates": "1614-1679",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0098",
+      "upstream_version": "bb652af",
+      "upstream_url": "https://github.com/kanripo/KR1e0098/tree/bb652afa925ade15aebdda96aa6bb5a881011e0f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0098",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0098/bb652afa925ade15aebdda96aa6bb5a881011e0f",
+      "size_bytes": 44183,
+      "checksum_sha256": "b06b2e4f0ea6359183b18bfbbb045f1688697876cc1101ad10844a37b9611f41",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0098_000.txt",
+        "KR1e0098_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

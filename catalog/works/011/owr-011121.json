@@ -1,0 +1,58 @@
+{
+  "id": "owr-011121",
+  "slug": "wei-su-yun-lin-ji",
+  "title": {
+    "canonical": "Yun lin ji",
+    "lzh": "雲林集",
+    "zh": "云林集"
+  },
+  "author": {
+    "canonical": "Wei Su",
+    "lzh": "危素"
+  },
+  "aliases": [
+    "Yunlin ji",
+    "Yunlinji"
+  ],
+  "author_dates": "1295-1372",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0013",
+      "upstream_version": "3a8c8c1",
+      "upstream_url": "https://github.com/kanripo/KR4e0013/tree/3a8c8c18c64ee53d35e71816f898f9d820ce85e7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0013/3a8c8c18c64ee53d35e71816f898f9d820ce85e7",
+      "size_bytes": 32615,
+      "checksum_sha256": "a67586abd59bd36ddcdb7fe663c24930e2da00d85ddae339c82c17d70774465e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0013_000.txt",
+        "KR4e0013_001.txt",
+        "KR4e0013_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

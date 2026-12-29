@@ -1,0 +1,56 @@
+{
+  "id": "owr-009941",
+  "slug": "jiang-kui-xu-shu-pu",
+  "title": {
+    "canonical": "Xu shu pu",
+    "lzh": "續書譜",
+    "zh": "续书谱"
+  },
+  "author": {
+    "canonical": "Jiang Kui",
+    "lzh": "姜夔"
+  },
+  "aliases": [
+    "Xushupu"
+  ],
+  "author_dates": "ca. 1155-1235",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0031",
+      "upstream_version": "7b0fc06",
+      "upstream_url": "https://github.com/kanripo/KR3h0031/tree/7b0fc0683768fe2f036794cb18dfbe475a6d123a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0031/7b0fc0683768fe2f036794cb18dfbe475a6d123a",
+      "size_bytes": 17031,
+      "checksum_sha256": "a4d5fb89c48b3ad71ba3bdbd6e0b9084d458705071c46c3aee9cf88f65c1359f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0031_000.txt",
+        "KR3h0031_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-008801",
+  "slug": "zhang-yining-chun-qiu-chun-wang-zheng-yue-kao",
+  "title": {
+    "canonical": "Chun qiu chun wang zheng yue kao",
+    "lzh": "春秋春王正月考"
+  },
+  "author": {
+    "canonical": "Zhang Yining",
+    "lzh": "張以寧",
+    "zh": "张以宁"
+  },
+  "aliases": [
+    "Chunqiu chunwang zhengyue kao",
+    "Chunqiuchunwangzhengyuekao"
+  ],
+  "author_dates": "1301-1370",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0072",
+      "upstream_version": "80c1379",
+      "upstream_url": "https://github.com/kanripo/KR1e0072/tree/80c1379822b66292bf2d0faeb2514cdf8d9a7dc2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0072/80c1379822b66292bf2d0faeb2514cdf8d9a7dc2",
+      "size_bytes": 100081,
+      "checksum_sha256": "a4cbc2ec91d7f71377e7ee7f463ed78e1e999a654d61bdde7b92f2cf44db4d8a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0072_000.txt",
+        "KR1e0072_001.txt",
+        "KR1e0072_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

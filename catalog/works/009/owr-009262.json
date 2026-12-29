@@ -1,0 +1,57 @@
+{
+  "id": "owr-009262",
+  "slug": "fan-chengda-wu-chuan-lu",
+  "title": {
+    "canonical": "Wu chuan lu",
+    "lzh": "吳船錄",
+    "zh": "吴船录"
+  },
+  "author": {
+    "canonical": "Fan Chengda",
+    "lzh": "范成大"
+  },
+  "aliases": [
+    "Wuchuanlu"
+  ],
+  "author_dates": "1126-1193",
+  "author_century": 12,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0055",
+      "upstream_version": "a4a66d1",
+      "upstream_url": "https://github.com/kanripo/KR2g0055/tree/a4a66d1a9bd83d1af079355242e0a54af01f4829",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0055",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0055/a4a66d1a9bd83d1af079355242e0a54af01f4829",
+      "size_bytes": 57917,
+      "checksum_sha256": "fb6132443ed9760320da01620e95ffd2db456538fa281bb81b32a6b8583c2588",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0055_000.txt",
+        "KR2g0055_001.txt",
+        "KR2g0055_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

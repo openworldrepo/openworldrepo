@@ -1,0 +1,63 @@
+{
+  "id": "owr-010874",
+  "slug": "yue-leifa-xue-ji-cong-gao",
+  "title": {
+    "canonical": "Xue ji cong gao",
+    "lzh": "雪磯叢稿",
+    "zh": "雪矶丛稿"
+  },
+  "author": {
+    "canonical": "Yue Leifa",
+    "lzh": "樂雷發",
+    "zh": "乐雷发"
+  },
+  "aliases": [
+    "Xueji conggao",
+    "Xuejiconggao"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0356",
+      "upstream_version": "d765461",
+      "upstream_url": "https://github.com/kanripo/KR4d0356/tree/d765461b25c4be1cfcb9b3821a4f4551737c6f95",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0356",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0356/d765461b25c4be1cfcb9b3821a4f4551737c6f95",
+      "size_bytes": 43072,
+      "checksum_sha256": "22face186ae87a3df6facf74e7bb90b3d7c71b627eadc869790cf153e368acd6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0356_000.txt",
+        "KR4d0356_001.txt",
+        "KR4d0356_002.txt",
+        "KR4d0356_003.txt",
+        "KR4d0356_004.txt",
+        "KR4d0356_005.txt",
+        "KR4d0356_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

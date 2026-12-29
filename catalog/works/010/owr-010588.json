@@ -1,0 +1,63 @@
+{
+  "id": "owr-010588",
+  "slug": "wang-anli-wang-wei-gong-ji",
+  "title": {
+    "canonical": "Wang wei gong ji",
+    "lzh": "王魏公集"
+  },
+  "author": {
+    "canonical": "Wang Anli",
+    "lzh": "王安禮",
+    "zh": "王安礼"
+  },
+  "aliases": [
+    "Wangwei gongji",
+    "Wangweigongji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0059",
+      "upstream_version": "91b4ead",
+      "upstream_url": "https://github.com/kanripo/KR4d0059/tree/91b4eadb965ea59b0ebaed89fddcd20fe6320341",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0059/91b4eadb965ea59b0ebaed89fddcd20fe6320341",
+      "size_bytes": 153319,
+      "checksum_sha256": "f2b507638230cd0bec46990c2ba2cdd2c128e834a3243f2ed20615bfed2ef9ae",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0059_000.txt",
+        "KR4d0059_001.txt",
+        "KR4d0059_002.txt",
+        "KR4d0059_003.txt",
+        "KR4d0059_004.txt",
+        "KR4d0059_005.txt",
+        "KR4d0059_006.txt",
+        "KR4d0059_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

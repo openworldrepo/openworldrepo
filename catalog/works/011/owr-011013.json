@@ -1,0 +1,56 @@
+{
+  "id": "owr-011013",
+  "slug": "song-wu-cui-han-ji",
+  "title": {
+    "canonical": "Cui han ji",
+    "lzh": "翠寒集"
+  },
+  "author": {
+    "canonical": "Song Wu",
+    "lzh": "宋無",
+    "zh": "宋无"
+  },
+  "aliases": [
+    "Cuihanji"
+  ],
+  "author_dates": "1260-1340",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0498",
+      "upstream_version": "efa4b28",
+      "upstream_url": "https://github.com/kanripo/KR4d0498/tree/efa4b28934616e91a46b0a6bc36c57c4fb1a6dda",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0498",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0498/efa4b28934616e91a46b0a6bc36c57c4fb1a6dda",
+      "size_bytes": 53037,
+      "checksum_sha256": "f550d0223b3069024ebad7d037c8aae2bf53d688fe2eed5d14a3a5b4b19b7cf3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0498_000.txt",
+        "KR4d0498_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

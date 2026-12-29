@@ -1,0 +1,57 @@
+{
+  "id": "owr-013226",
+  "slug": "anonymous-gu-yi-kao-yuan",
+  "title": {
+    "canonical": "Gu yi kao yuan",
+    "lzh": "古易考原"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Guyi kaoyuan",
+    "Guyikaoyuan"
+  ],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0043",
+      "upstream_version": "3a79207",
+      "upstream_url": "https://github.com/kanripo/KR5h0043/tree/3a7920703d3613b0befcff2b140d0f649a70c7ff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0043/3a7920703d3613b0befcff2b140d0f649a70c7ff",
+      "size_bytes": 61157,
+      "checksum_sha256": "7cf30a10adf9b9eb1a844daeb3844710ff93c14a026196626a81bd73af4fdb4e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0043_000.txt",
+        "KR5h0043_001.txt",
+        "KR5h0043_002.txt",
+        "KR5h0043_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

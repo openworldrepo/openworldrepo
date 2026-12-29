@@ -1,0 +1,60 @@
+{
+  "id": "owr-011223",
+  "slug": "xu-pu-qian-zhai-wen-lu",
+  "title": {
+    "canonical": "Qian zhai wen lu",
+    "lzh": "謙齋文錄",
+    "zh": "谦斋文录"
+  },
+  "author": {
+    "canonical": "Xu Pu",
+    "lzh": "徐溥"
+  },
+  "aliases": [
+    "Qianzhai wenlu",
+    "Qianzhaiwenlu"
+  ],
+  "author_dates": "1428-1499",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0116",
+      "upstream_version": "b79000f",
+      "upstream_url": "https://github.com/kanripo/KR4e0116/tree/b79000f57e3391f33cfb324ecec882aa883878d3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0116",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0116/b79000f57e3391f33cfb324ecec882aa883878d3",
+      "size_bytes": 303276,
+      "checksum_sha256": "a3de41c5612145cb6b8b8e880baa58137c21473a4791df15c7c7339bd7dce754",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0116_000.txt",
+        "KR4e0116_001.txt",
+        "KR4e0116_002.txt",
+        "KR4e0116_003.txt",
+        "KR4e0116_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

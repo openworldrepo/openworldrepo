@@ -1,0 +1,57 @@
+{
+  "id": "owr-010657",
+  "slug": "li-ruoshui-zhong-min-ji",
+  "title": {
+    "canonical": "Zhong min ji",
+    "lzh": "忠愍集"
+  },
+  "author": {
+    "canonical": "Li Ruoshui",
+    "lzh": "李若水"
+  },
+  "aliases": [
+    "Zhongminji"
+  ],
+  "author_dates": "1092-1126",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0133",
+      "upstream_version": "b44d20d",
+      "upstream_url": "https://github.com/kanripo/KR4d0133/tree/b44d20df038c7e0534c2c346509ef77482b753d0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0133",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0133/b44d20df038c7e0534c2c346509ef77482b753d0",
+      "size_bytes": 71243,
+      "checksum_sha256": "d81f4f2fad265a958dff3a6239daa8ba1c84a336f30f26dedfd5c7a967492be6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0133_000.txt",
+        "KR4d0133_001.txt",
+        "KR4d0133_002.txt",
+        "KR4d0133_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

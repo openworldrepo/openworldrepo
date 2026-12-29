@@ -1,0 +1,59 @@
+{
+  "id": "owr-009075",
+  "slug": "chen-jingyun-tong-jian-hu-zhu-ju-zheng",
+  "title": {
+    "canonical": "Tong jian hu zhu ju zheng",
+    "lzh": "通鑑胡注擧正",
+    "zh": "通鉴胡注擧正"
+  },
+  "author": {
+    "canonical": "Chen Jingyun",
+    "lzh": "陳景雲",
+    "zh": "陈景云"
+  },
+  "aliases": [
+    "Tongjianhu zhuju zheng",
+    "Tongjianhuzhujuzheng"
+  ],
+  "author_dates": "1670-1747",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0013",
+      "upstream_version": "22548e3",
+      "upstream_url": "https://github.com/kanripo/KR2b0013/tree/22548e38a8093e1464d94c069e277b523b990f5a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2b/KR2b0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0013/22548e38a8093e1464d94c069e277b523b990f5a",
+      "size_bytes": 17696,
+      "checksum_sha256": "e39fa8786fd69621c07cbe534d65abebc9a76f8f58f3d855e5c709564c5a2d9d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0013_000.txt",
+        "KR2b0013_001.txt",
+        "KR2b0013_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

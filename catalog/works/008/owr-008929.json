@@ -1,0 +1,58 @@
+{
+  "id": "owr-008929",
+  "slug": "jing-xing-da-xue-zhong-yong-ji-shuo-qi-meng",
+  "title": {
+    "canonical": "Da xue zhong yong ji shuo qi meng",
+    "lzh": "大學中庸集說啟蒙",
+    "zh": "大学中庸集说启蒙"
+  },
+  "author": {
+    "canonical": "Jing Xing",
+    "lzh": "景星"
+  },
+  "aliases": [
+    "Daxue zhongyong jishuo qimeng",
+    "Daxuezhongyongjishuoqimeng"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0041",
+      "upstream_version": "194d5d1",
+      "upstream_url": "https://github.com/kanripo/KR1h0041/tree/194d5d169167a9a526842c841a1115b2b2226582",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0041",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0041/194d5d169167a9a526842c841a1115b2b2226582",
+      "size_bytes": 260585,
+      "checksum_sha256": "6e8924cdb0561cfa721a1c222532157cdb3d725f2441673265f097b5acce9a58",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0041_000.txt",
+        "KR1h0041_001.txt",
+        "KR1h0041_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "owr-012423",
+  "slug": "zhuangzi-nan-hua-zhen-jing",
+  "title": {
+    "canonical": "Nan hua zhen jing",
+    "lzh": "南華真經",
+    "zh": "南华真经"
+  },
+  "author": {
+    "canonical": "Zhuangzi",
+    "lzh": "莊周",
+    "zh": "庄周"
+  },
+  "aliases": [
+    "Nanhua zhenjing",
+    "Nanhuazhenjing"
+  ],
+  "author_dates": "4th century",
+  "author_century": 4,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0051",
+      "upstream_version": "0269b65",
+      "upstream_url": "https://github.com/kanripo/KR5c0051/tree/0269b65be625e681da14430a515bcb1f5da9cf27",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0051/0269b65be625e681da14430a515bcb1f5da9cf27",
+      "size_bytes": 209773,
+      "checksum_sha256": "43c6f54603033dff5c79d623aa60696469962b274a488950346c4b2ee64d6f4d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0051_000.txt",
+        "KR5c0051_001.txt",
+        "KR5c0051_002.txt",
+        "KR5c0051_003.txt",
+        "KR5c0051_004.txt",
+        "KR5c0051_005.txt",
+        "KR5c0051_006.txt",
+        "KR5c0051_007.txt",
+        "KR5c0051_008.txt",
+        "KR5c0051_009.txt",
+        "KR5c0051_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

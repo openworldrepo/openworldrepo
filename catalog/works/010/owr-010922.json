@@ -1,0 +1,57 @@
+{
+  "id": "owr-010922",
+  "slug": "wang-zi-yue-dong-yin",
+  "title": {
+    "canonical": "Yue dong yin",
+    "lzh": "月洞吟"
+  },
+  "author": {
+    "canonical": "Wang Zi",
+    "lzh": "王鎡",
+    "zh": "王镃"
+  },
+  "aliases": [
+    "Yue dongyin",
+    "Yuedongyin"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0405",
+      "upstream_version": "edc2d5a",
+      "upstream_url": "https://github.com/kanripo/KR4d0405/tree/edc2d5a74895b7b62364fa84348a0fb9917b5f68",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0405",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0405/edc2d5a74895b7b62364fa84348a0fb9917b5f68",
+      "size_bytes": 14873,
+      "checksum_sha256": "644b278e807a654b60571dc0a316b3b414e4717add0808ee3317745f2e92a81b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0405_000.txt",
+        "KR4d0405_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-008474",
+  "slug": "wang-fuzhi-zhou-yi-bai-shu",
+  "title": {
+    "canonical": "Zhou yi bai shu",
+    "lzh": "周易稗疏"
+  },
+  "author": {
+    "canonical": "Wang Fuzhi",
+    "lzh": "王夫之"
+  },
+  "aliases": [
+    "Zhouyi bai shu",
+    "Zhouyibaishu"
+  ],
+  "author_dates": "1619-1692",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0120",
+      "upstream_version": "15e7440",
+      "upstream_url": "https://github.com/kanripo/KR1a0120/tree/15e7440ae08fd775ae86d8ae3cfadd8a12784900",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0120",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0120/15e7440ae08fd775ae86d8ae3cfadd8a12784900",
+      "size_bytes": 61199,
+      "checksum_sha256": "724c6fb13127418c4d29d5cdd391110649b50e080598a9420f6efc0c2cae8fda",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0120_000.txt",
+        "KR1a0120_001.txt",
+        "KR1a0120_002.txt",
+        "KR1a0120_003.txt",
+        "KR1a0120_004.txt",
+        "KR1a0120_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

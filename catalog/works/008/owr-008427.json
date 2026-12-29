@@ -1,0 +1,64 @@
+{
+  "id": "owr-008427",
+  "slug": "baoba-yi-yuan-ao-yi",
+  "title": {
+    "canonical": "Yi yuan ao yi",
+    "lzh": "易源奧義",
+    "zh": "易源奥义"
+  },
+  "author": {
+    "canonical": "Baoba",
+    "lzh": "保巴"
+  },
+  "aliases": [
+    "Yiyuan aoyi",
+    "Yiyuan'aoyi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0073",
+      "upstream_version": "ed0a009",
+      "upstream_url": "https://github.com/kanripo/KR1a0073/tree/ed0a00959eb62572642906bed068101fd01bce72",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0073/ed0a00959eb62572642906bed068101fd01bce72",
+      "size_bytes": 388537,
+      "checksum_sha256": "d51be0844f7d489dd644c83bec0dabf002c1222fafb5aae616b53db06fd659ed",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0073_000.txt",
+        "KR1a0073_001.txt",
+        "KR1a0073_002.txt",
+        "KR1a0073_003.txt",
+        "KR1a0073_004.txt",
+        "KR1a0073_005.txt",
+        "KR1a0073_006.txt",
+        "KR1a0073_007.txt",
+        "KR1a0073_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

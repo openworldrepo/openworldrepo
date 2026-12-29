@@ -1,0 +1,58 @@
+{
+  "id": "owr-011686",
+  "slug": "huang-gongdu-zhi-jia-weng-ci",
+  "title": {
+    "canonical": "Zhi jia weng ci",
+    "lzh": "知稼翁詞",
+    "zh": "知稼翁词"
+  },
+  "author": {
+    "canonical": "Huang Gongdu",
+    "lzh": "黃公度",
+    "zh": "黄公度"
+  },
+  "aliases": [
+    "Zhijiaweng ci",
+    "Zhijiawengci"
+  ],
+  "author_dates": "1109-1156",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0044",
+      "upstream_version": "5b1b033",
+      "upstream_url": "https://github.com/kanripo/KR4j0044/tree/5b1b033cd25bfe47a0f31ce42255cc34f8ec9ff5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0044/5b1b033cd25bfe47a0f31ce42255cc34f8ec9ff5",
+      "size_bytes": 13161,
+      "checksum_sha256": "7f627a2f121d095c43ae8a02fd80fd5e03dd6c779fa4e8696fe2d64a06cbba39",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0044_000.txt",
+        "KR4j0044_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

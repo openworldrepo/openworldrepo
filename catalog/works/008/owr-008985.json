@@ -1,0 +1,59 @@
+{
+  "id": "owr-008985",
+  "slug": "hang-shijun-xu-fang-yan",
+  "title": {
+    "canonical": "Xu fang yan",
+    "lzh": "續方言",
+    "zh": "续方言"
+  },
+  "author": {
+    "canonical": "Hang Shijun",
+    "lzh": "杭世駿",
+    "zh": "杭世骏"
+  },
+  "aliases": [
+    "Xu fangyan",
+    "Xufangyan"
+  ],
+  "author_dates": "1696-1773",
+  "author_century": 18,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0015",
+      "upstream_version": "9068879",
+      "upstream_url": "https://github.com/kanripo/KR1j0015/tree/9068879a2118057737cc866a06d71a0e6ba5d3be",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0015/9068879a2118057737cc866a06d71a0e6ba5d3be",
+      "size_bytes": 41760,
+      "checksum_sha256": "3220b15a1dd22bd0db2f97e3ccece97e30a44073b3af83dbaf39eaafda98c725",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0015_000.txt",
+        "KR1j0015_001.txt",
+        "KR1j0015_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

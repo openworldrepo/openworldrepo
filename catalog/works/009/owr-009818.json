@@ -1,0 +1,60 @@
+{
+  "id": "owr-009818",
+  "slug": "zhao-youqin-ge-xiang-xin-shu",
+  "title": {
+    "canonical": "Ge xiang xin shu",
+    "lzh": "革象新書",
+    "zh": "革象新书"
+  },
+  "author": {
+    "canonical": "Zhao Youqin",
+    "lzh": "趙友欽",
+    "zh": "赵友钦"
+  },
+  "aliases": [
+    "Gexiang xinshu",
+    "Gexiangxinshu",
+    "重修革象新書"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0004",
+      "upstream_version": "7c24498",
+      "upstream_url": "https://github.com/kanripo/KR3f0004/tree/7c2449815bbf20eaf8a1ae7ae6dd57e47409737d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0004/7c2449815bbf20eaf8a1ae7ae6dd57e47409737d",
+      "size_bytes": 34429,
+      "checksum_sha256": "9817e0fe670e3880839fa2bb06588e6477bcd9a03db8169b4e0a846e8359db25",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0004_000.txt",
+        "KR3f0004_001.txt",
+        "KR3f0004_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-008804",
+  "slug": "tong-pin-chun-qiu-jing-zhuan-bian-yi",
+  "title": {
+    "canonical": "Chun qiu jing zhuan bian yi",
+    "lzh": "春秋經傳辨疑",
+    "zh": "春秋经传辨疑"
+  },
+  "author": {
+    "canonical": "Tong Pin",
+    "lzh": "童品"
+  },
+  "aliases": [
+    "Chunqiu jingzhuan bianyi",
+    "Chunqiujingzhuanbianyi"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0075",
+      "upstream_version": "60b5da6",
+      "upstream_url": "https://github.com/kanripo/KR1e0075/tree/60b5da63cce202e0e53169a25ac03f6b8c1b7ddf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0075",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0075/60b5da63cce202e0e53169a25ac03f6b8c1b7ddf",
+      "size_bytes": 65273,
+      "checksum_sha256": "e5932276fedac3f5af6174ff2ca21391c978182c8ea220463b6ee0755fd7f925",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0075_000.txt",
+        "KR1e0075_001.txt",
+        "KR1e0075_002.txt",
+        "KR1e0075_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-011491",
+  "slug": "feng-zizhen-mei-hua-bai-yong",
+  "title": {
+    "canonical": "Mei hua bai yong",
+    "lzh": "梅花百詠",
+    "zh": "梅花百咏"
+  },
+  "author": {
+    "canonical": "Feng Zizhen",
+    "lzh": "馮子振",
+    "zh": "冯子振"
+  },
+  "aliases": [
+    "Meihua baiyong",
+    "Meihuabaiyong"
+  ],
+  "author_dates": "born 1257",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0075",
+      "upstream_version": "14723b9",
+      "upstream_url": "https://github.com/kanripo/KR4h0075/tree/14723b99519a62889ff6d9d087eb2847ac6448ee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0075",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0075/14723b99519a62889ff6d9d087eb2847ac6448ee",
+      "size_bytes": 47173,
+      "checksum_sha256": "0c1b8b6ecdf6197a855a013ff79a99f9ab84487eb9cd6925d14fb9c4f4f87e5b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0075_000.txt",
+        "KR4h0075_001.txt",
+        "KR4h0075_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

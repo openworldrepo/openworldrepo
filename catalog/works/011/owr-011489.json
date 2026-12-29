@@ -1,0 +1,65 @@
+{
+  "id": "owr-011489",
+  "slug": "fang-qi-he-fen-zhu-lao-shi-ji",
+  "title": {
+    "canonical": "He fen zhu lao shi ji",
+    "lzh": "河汾諸老詩集",
+    "zh": "河汾诸老诗集"
+  },
+  "author": {
+    "canonical": "Fang Qi",
+    "lzh": "房祺"
+  },
+  "aliases": [
+    "Hefen zhu lao shiji",
+    "Hefenzhulaoshiji"
+  ],
+  "author_dates": "active 1301",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0073",
+      "upstream_version": "b3e2fae",
+      "upstream_url": "https://github.com/kanripo/KR4h0073/tree/b3e2faeee1ac27a45a27087203f4f6116bb2d7b6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0073/b3e2faeee1ac27a45a27087203f4f6116bb2d7b6",
+      "size_bytes": 57605,
+      "checksum_sha256": "0a6ffd248e7d314c3e2af1809bfa854a72f088da00fd8c2acfb233abc86c61f0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0073_001.txt",
+        "KR4h0073_002.txt",
+        "KR4h0073_003.txt",
+        "KR4h0073_004.txt",
+        "KR4h0073_005.txt",
+        "KR4h0073_006.txt",
+        "KR4h0073_007.txt",
+        "KR4h0073_008.txt",
+        "KR4h0073_009.txt",
+        "KR4h0073_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-008833",
+  "slug": "mao-qiling-chun-qiu-zhu-ci-bi-shi-ji",
+  "title": {
+    "canonical": "Chun qiu zhu ci bi shi ji",
+    "lzh": "春秋屬辭比事記",
+    "zh": "春秋属辞比事记"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Chunqiu zhucibishi ji",
+    "Chunqiuzhucibishiji"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0104",
+      "upstream_version": "5acec1d",
+      "upstream_url": "https://github.com/kanripo/KR1e0104/tree/5acec1de710bba6b6a8e7e551efc9f6b9db2428f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0104",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0104/5acec1de710bba6b6a8e7e551efc9f6b9db2428f",
+      "size_bytes": 57867,
+      "checksum_sha256": "712d8a6294deaea52fd765b74ea786c1354c4523966edea533c715a4ab630454",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0104_000.txt",
+        "KR1e0104_001.txt",
+        "KR1e0104_002.txt",
+        "KR1e0104_003.txt",
+        "KR1e0104_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

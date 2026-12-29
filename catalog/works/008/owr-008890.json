@@ -1,0 +1,57 @@
+{
+  "id": "owr-008890",
+  "slug": "chen-zufan-jing-zhi",
+  "title": {
+    "canonical": "Jing zhi",
+    "lzh": "經咫",
+    "zh": "经咫"
+  },
+  "author": {
+    "canonical": "Chen Zufan",
+    "lzh": "陳祖范",
+    "zh": "陈祖范"
+  },
+  "aliases": [
+    "Jingzhi"
+  ],
+  "author_dates": "1676-1754",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0029",
+      "upstream_version": "3d6d095",
+      "upstream_url": "https://github.com/kanripo/KR1g0029/tree/3d6d0955a485869df10a3de08cb71bbce20d52bd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0029",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0029/3d6d0955a485869df10a3de08cb71bbce20d52bd",
+      "size_bytes": 65852,
+      "checksum_sha256": "13a5508ae800f7d87d6484c93dadd9e906cfe2e56c59820ad51aaa7f72c9851b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0029_000.txt",
+        "KR1g0029_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

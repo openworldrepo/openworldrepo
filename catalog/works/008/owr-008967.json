@@ -1,0 +1,59 @@
+{
+  "id": "owr-008967",
+  "slug": "mao-qiling-sheng-yu-yue-ben-jie-shuo",
+  "title": {
+    "canonical": "Sheng yu yue ben jie shuo",
+    "lzh": "聖諭樂本解說",
+    "zh": "圣谕乐本解说"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Shengyu yueben jieshuo",
+    "Shengyuyuebenjieshuo"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0015",
+      "upstream_version": "de08c56",
+      "upstream_url": "https://github.com/kanripo/KR1i0015/tree/de08c5673fa411b498642734828283bc27c70f3c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0015/de08c5673fa411b498642734828283bc27c70f3c",
+      "size_bytes": 42856,
+      "checksum_sha256": "17d6a624e7a795754e3842f99e529278a22efd6348cdfc2853544521f5393454",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0015_000.txt",
+        "KR1i0015_001.txt",
+        "KR1i0015_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

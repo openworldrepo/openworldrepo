@@ -9,7 +9,9 @@
   },
   "author": {
     "canonical": "Lie Yukou",
-    "tr": "Lie Yukou"
+    "tr": "Lie Yukou",
+    "lzh": "列禦寇",
+    "zh": "列御寇"
   },
   "aliases": [],
   "author_dates": null,
@@ -56,6 +58,40 @@
         "KR5c0125_008.txt"
       ],
       "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5c0124",
+      "upstream_version": "5596213",
+      "upstream_url": "https://github.com/kanripo/KR5c0124/tree/5596213218c7da1449dd65ef78db533d51ccd9bc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0124",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0124/5596213218c7da1449dd65ef78db533d51ccd9bc",
+      "size_bytes": 157735,
+      "checksum_sha256": "910c0f3b9b5e23b367f4dbd84dd485cf81236d743c18dc5fe884979ee878f41a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0124_001.txt",
+        "KR5c0124_002.txt",
+        "KR5c0124_003.txt",
+        "KR5c0124_004.txt",
+        "KR5c0124_005.txt",
+        "KR5c0124_006.txt",
+        "KR5c0124_007.txt",
+        "KR5c0124_008.txt"
+      ],
+      "edition_note": "Thesaurus Linguae Sericae"
     }
   ]
 }

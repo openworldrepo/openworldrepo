@@ -1,0 +1,57 @@
+{
+  "id": "owr-008886",
+  "slug": "zheng-fangkun-jing-bai",
+  "title": {
+    "canonical": "Jing bai",
+    "lzh": "經稗",
+    "zh": "经稗"
+  },
+  "author": {
+    "canonical": "Zheng Fangkun",
+    "lzh": "鄭方坤",
+    "zh": "郑方坤"
+  },
+  "aliases": [
+    "Jingbai"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0025",
+      "upstream_version": "c9973f1",
+      "upstream_url": "https://github.com/kanripo/KR1g0025/tree/c9973f18005989b9ab0093b08c659dd337bd468a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0025",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0025/c9973f18005989b9ab0093b08c659dd337bd468a",
+      "size_bytes": 37227,
+      "checksum_sha256": "9da57b772007c8abc7c42499b91fa62446610a1f6b3cac3d22f4cb744df35c38",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0025_000.txt",
+        "KR1g0025_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

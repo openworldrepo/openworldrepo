@@ -1,0 +1,59 @@
+{
+  "id": "owr-011188",
+  "slug": "gong-xu-ye-gu-ji",
+  "title": {
+    "canonical": "Ye gu ji",
+    "lzh": "野古集"
+  },
+  "author": {
+    "canonical": "Gong Xu",
+    "lzh": "龔詡",
+    "zh": "龚诩"
+  },
+  "aliases": [
+    "Yeguji"
+  ],
+  "author_dates": "1382-1467",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0080",
+      "upstream_version": "3f38f17",
+      "upstream_url": "https://github.com/kanripo/KR4e0080/tree/3f38f17b447b8855ea8e9314d469b4085ee95e7c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0080",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0080/3f38f17b447b8855ea8e9314d469b4085ee95e7c",
+      "size_bytes": 135581,
+      "checksum_sha256": "388737a21f2da4d74c14d25052c4824bc4fdab8c55000e02803e1ca4510c36d0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0080_000.txt",
+        "KR4e0080_001.txt",
+        "KR4e0080_002.txt",
+        "KR4e0080_003.txt",
+        "KR4e0080_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

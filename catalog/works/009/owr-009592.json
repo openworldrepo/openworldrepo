@@ -1,0 +1,60 @@
+{
+  "id": "owr-009592",
+  "slug": "xu-gan-zhong-lun",
+  "title": {
+    "canonical": "Zhong lun",
+    "lzh": "中論",
+    "zh": "中论"
+  },
+  "author": {
+    "canonical": "Xu Gan",
+    "lzh": "徐幹",
+    "zh": "徐干"
+  },
+  "aliases": [
+    "Zhonglun",
+    "徐幹中論"
+  ],
+  "author_dates": "170-217",
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0012",
+      "upstream_version": "0a79395",
+      "upstream_url": "https://github.com/kanripo/KR3a0012/tree/0a79395a3c124ffac04e768b35b51ccd8733d770",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0012/0a79395a3c124ffac04e768b35b51ccd8733d770",
+      "size_bytes": 80926,
+      "checksum_sha256": "00bc3f26b95720616d2e8b96435c9ae67f424c23967fac9dc2b19dfa9efa9a15",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0012_000.txt",
+        "KR3a0012_001.txt",
+        "KR3a0012_002.txt",
+        "KR3a0012_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

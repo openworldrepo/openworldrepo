@@ -1,0 +1,59 @@
+{
+  "id": "owr-008707",
+  "slug": "huang-daozhou-ru-xing-ji-zhuan",
+  "title": {
+    "canonical": "Ru xing ji zhuan",
+    "lzh": "儒行集傳",
+    "zh": "儒行集传"
+  },
+  "author": {
+    "canonical": "Huang Daozhou",
+    "lzh": "黃道周",
+    "zh": "黄道周"
+  },
+  "aliases": [
+    "Ruxing jizhuan",
+    "Ruxingjizhuan"
+  ],
+  "author_dates": "1585-1646",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0066",
+      "upstream_version": "c964608",
+      "upstream_url": "https://github.com/kanripo/KR1d0066/tree/c964608140981b293a4f1d3c2576e2dadfc95462",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0066",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0066/c964608140981b293a4f1d3c2576e2dadfc95462",
+      "size_bytes": 245838,
+      "checksum_sha256": "da8e95b557c873c2a93e43c03e6b2b90f1f543d503fb104ceff70cd232ef4d54",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0066_000.txt",
+        "KR1d0066_001.txt",
+        "KR1d0066_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

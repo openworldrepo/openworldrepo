@@ -1,0 +1,57 @@
+{
+  "id": "owr-008528",
+  "slug": "hu-yuan-hong-fan-kou-yi",
+  "title": {
+    "canonical": "Hong fan kou yi",
+    "lzh": "洪範口義",
+    "zh": "洪范口义"
+  },
+  "author": {
+    "canonical": "Hu Yuan",
+    "lzh": "胡瑗"
+  },
+  "aliases": [
+    "Hongfankouyi"
+  ],
+  "author_dates": "993-1059",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0005",
+      "upstream_version": "a5ded47",
+      "upstream_url": "https://github.com/kanripo/KR1b0005/tree/a5ded47361fd4054cf37a712d55426371d614491",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0005/a5ded47361fd4054cf37a712d55426371d614491",
+      "size_bytes": 62855,
+      "checksum_sha256": "0a5d6a3d9b35e7add09b720e7caed7414144e534b7f04b676363cf2a25a6d3af",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0005_000.txt",
+        "KR1b0005_001.txt",
+        "KR1b0005_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

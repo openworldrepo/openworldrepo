@@ -1,0 +1,67 @@
+{
+  "id": "owr-008939",
+  "slug": "liu-zongzhou-lun-yu-xue-an",
+  "title": {
+    "canonical": "Lun yu xue an",
+    "lzh": "論語學案",
+    "zh": "论语学案"
+  },
+  "author": {
+    "canonical": "Liu Zongzhou",
+    "lzh": "劉宗周",
+    "zh": "刘宗周"
+  },
+  "aliases": [
+    "Lunyu xue'an",
+    "Lunyuxue'an"
+  ],
+  "author_dates": "1578-1645",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0051",
+      "upstream_version": "e5f8c62",
+      "upstream_url": "https://github.com/kanripo/KR1h0051/tree/e5f8c62cc76fff16aa7b2c93b4a893b263f51ef5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0051/e5f8c62cc76fff16aa7b2c93b4a893b263f51ef5",
+      "size_bytes": 409068,
+      "checksum_sha256": "948df2a85a2dec954424c377201f01a141783f4bc480c1585910d4b831136bdf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0051_000.txt",
+        "KR1h0051_001.txt",
+        "KR1h0051_002.txt",
+        "KR1h0051_003.txt",
+        "KR1h0051_004.txt",
+        "KR1h0051_005.txt",
+        "KR1h0051_006.txt",
+        "KR1h0051_007.txt",
+        "KR1h0051_008.txt",
+        "KR1h0051_009.txt",
+        "KR1h0051_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

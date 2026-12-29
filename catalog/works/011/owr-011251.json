@@ -1,0 +1,57 @@
+{
+  "id": "owr-011251",
+  "slug": "hu-juren-hu-wen-jing-ji",
+  "title": {
+    "canonical": "Hu wen jing ji",
+    "lzh": "胡文敬集"
+  },
+  "author": {
+    "canonical": "Hu Juren",
+    "lzh": "胡居仁"
+  },
+  "aliases": [
+    "Huwenjingji"
+  ],
+  "author_dates": "1434-1484",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0144",
+      "upstream_version": "f6935b7",
+      "upstream_url": "https://github.com/kanripo/KR4e0144/tree/f6935b7561f7a7cb8f07f73cac7b710e33e68385",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0144",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0144/f6935b7561f7a7cb8f07f73cac7b710e33e68385",
+      "size_bytes": 148806,
+      "checksum_sha256": "87a9b76f0f617fa58e3f39a4cbbe20abe10e11a1a4e6f767720aaec7718217fb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0144_000.txt",
+        "KR4e0144_001.txt",
+        "KR4e0144_002.txt",
+        "KR4e0144_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

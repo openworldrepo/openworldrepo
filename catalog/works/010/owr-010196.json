@@ -1,0 +1,59 @@
+{
+  "id": "owr-010196",
+  "slug": "cao-zhao-ge-gu-yao-lun",
+  "title": {
+    "canonical": "Ge gu yao lun",
+    "lzh": "格古要論",
+    "zh": "格古要论"
+  },
+  "author": {
+    "canonical": "Cao Zhao",
+    "lzh": "曹昭"
+  },
+  "aliases": [
+    "Geguyao lun",
+    "Geguyaolun"
+  ],
+  "author_dates": "active 1387-1399",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0170",
+      "upstream_version": "fb87c92",
+      "upstream_url": "https://github.com/kanripo/KR3j0170/tree/fb87c92e77ebca6e8c6617b47ffa776265dbe3ca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0170",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0170/fb87c92e77ebca6e8c6617b47ffa776265dbe3ca",
+      "size_bytes": 45510,
+      "checksum_sha256": "42660a667560cd286cde613ac4c12fa0c1fa79a36539ac803ae1908c48992f4e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0170_000.txt",
+        "KR3j0170_001.txt",
+        "KR3j0170_002.txt",
+        "KR3j0170_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

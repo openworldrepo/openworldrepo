@@ -1,0 +1,60 @@
+{
+  "id": "owr-009377",
+  "slug": "chen-shunyu-lu-shan-ji",
+  "title": {
+    "canonical": "Lu shan ji",
+    "lzh": "廬山記",
+    "zh": "庐山记"
+  },
+  "author": {
+    "canonical": "Chen Shunyu",
+    "lzh": "陳舜兪",
+    "zh": "陈舜兪"
+  },
+  "aliases": [
+    "Lushan ji",
+    "Lushanji"
+  ],
+  "author_dates": "died 1074",
+  "author_century": 11,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0084",
+      "upstream_version": "643b50b",
+      "upstream_url": "https://github.com/kanripo/KR2k0084/tree/643b50beefe463d41687916128017de47ebbf173",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0084",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0084/643b50beefe463d41687916128017de47ebbf173",
+      "size_bytes": 65621,
+      "checksum_sha256": "d1d0f7f174b89a9e8f5b15782269826afa8f7ba76bef340509d865ba91f172d3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0084_000.txt",
+        "KR2k0084_001.txt",
+        "KR2k0084_002.txt",
+        "KR2k0084_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

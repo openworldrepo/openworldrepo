@@ -1,0 +1,61 @@
+{
+  "id": "owr-012823",
+  "slug": "changquanzi-dong-yuan-ji",
+  "title": {
+    "canonical": "Dong yuan ji",
+    "lzh": "洞淵集",
+    "zh": "洞渊集"
+  },
+  "author": {
+    "canonical": "Changquanzi",
+    "lzh": "長筌子",
+    "zh": "长筌子"
+  },
+  "aliases": [
+    "Dongyuanji"
+  ],
+  "author_dates": "active 1231",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0087",
+      "upstream_version": "480d2e9",
+      "upstream_url": "https://github.com/kanripo/KR5d0087/tree/480d2e9d7ab36b156f9687ba0a599f6868e571c3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0087",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0087/480d2e9d7ab36b156f9687ba0a599f6868e571c3",
+      "size_bytes": 105845,
+      "checksum_sha256": "6b01d5289badbbd053ca8b12785a2d297a628e3c2c168825ff388bc5290baf4d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0087_000.txt",
+        "KR5d0087_001.txt",
+        "KR5d0087_002.txt",
+        "KR5d0087_003.txt",
+        "KR5d0087_004.txt",
+        "KR5d0087_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

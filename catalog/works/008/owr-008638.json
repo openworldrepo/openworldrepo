@@ -1,0 +1,58 @@
+{
+  "id": "owr-008638",
+  "slug": "yang-mingshi-shi-jing-zha-ji",
+  "title": {
+    "canonical": "Shi jing zha ji",
+    "lzh": "詩經劄記",
+    "zh": "诗经劄记"
+  },
+  "author": {
+    "canonical": "Yang Mingshi",
+    "lzh": "楊名時",
+    "zh": "杨名时"
+  },
+  "aliases": [
+    "Shijing zhaji",
+    "Shijingzhaji"
+  ],
+  "author_dates": "1660-1736",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0058",
+      "upstream_version": "6301eb4",
+      "upstream_url": "https://github.com/kanripo/KR1c0058/tree/6301eb46aff8c227e3ad1b5441fc28e355d05e7e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0058",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0058/6301eb46aff8c227e3ad1b5441fc28e355d05e7e",
+      "size_bytes": 31196,
+      "checksum_sha256": "e678d244eeb3c8b3be58763ff4a2e450e795777b928200b14fa2672ccb186679",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0058_000.txt",
+        "KR1c0058_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

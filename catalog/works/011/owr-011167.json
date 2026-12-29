@@ -1,0 +1,65 @@
+{
+  "id": "owr-011167",
+  "slug": "chen-mo-hai-sang-ji",
+  "title": {
+    "canonical": "Hai sang ji",
+    "lzh": "海桑集"
+  },
+  "author": {
+    "canonical": "Chen Mo (陳謨)",
+    "lzh": "陳謨",
+    "zh": "陈谟"
+  },
+  "aliases": [
+    "Haisangji"
+  ],
+  "author_dates": "1305-1400",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0059",
+      "upstream_version": "74c9f37",
+      "upstream_url": "https://github.com/kanripo/KR4e0059/tree/74c9f37e0b87a526b51bded23154515b375bb340",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0059/74c9f37e0b87a526b51bded23154515b375bb340",
+      "size_bytes": 369971,
+      "checksum_sha256": "76dea3d7802f3a241ba0d700338b3860254ce648c904e6be0963e533212d028e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0059_000.txt",
+        "KR4e0059_001.txt",
+        "KR4e0059_002.txt",
+        "KR4e0059_003.txt",
+        "KR4e0059_004.txt",
+        "KR4e0059_005.txt",
+        "KR4e0059_006.txt",
+        "KR4e0059_007.txt",
+        "KR4e0059_008.txt",
+        "KR4e0059_009.txt",
+        "KR4e0059_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

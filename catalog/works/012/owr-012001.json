@@ -1,0 +1,59 @@
+{
+  "id": "owr-012001",
+  "slug": "bai-luzhong-xiu-zhen-shi-shu-huang-ting-nei-jing-yu-jing-zhu",
+  "title": {
+    "canonical": "Xiu zhen shi shu huang ting nei jing yu jing zhu",
+    "lzh": "修真十書黃庭內景玉經註",
+    "zh": "修真十书黄庭内景玉经注"
+  },
+  "author": {
+    "canonical": "Bai Lüzhong",
+    "lzh": "白履忠"
+  },
+  "aliases": [
+    "Xiuzhenshishu huangting neijing yujingzhu",
+    "Xiuzhenshishuhuangtingneijingyujingzhu"
+  ],
+  "author_dates": "active 722-729",
+  "author_century": 8,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0274",
+      "upstream_version": "0b52e68",
+      "upstream_url": "https://github.com/kanripo/KR5a0274/tree/0b52e681e8ed832be580f4765278ee6261060474",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0274",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0274/0b52e681e8ed832be580f4765278ee6261060474",
+      "size_bytes": 62842,
+      "checksum_sha256": "640776b80e5f273d48321d2f75b56aa016056ab8179df02ca8b655969023826b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0274_000.txt",
+        "KR5a0274_001.txt",
+        "KR5a0274_002.txt",
+        "KR5a0274_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

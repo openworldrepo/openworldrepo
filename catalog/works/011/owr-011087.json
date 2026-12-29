@@ -1,0 +1,57 @@
+{
+  "id": "owr-011087",
+  "slug": "gu-ying-yu-shan-pu-gao",
+  "title": {
+    "canonical": "Yu shan pu gao",
+    "lzh": "玉山璞稿"
+  },
+  "author": {
+    "canonical": "Gu Ying",
+    "lzh": "顧瑛",
+    "zh": "顾瑛"
+  },
+  "aliases": [
+    "Yushan pu gao",
+    "Yushanpugao"
+  ],
+  "author_dates": "1310-1369",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0574",
+      "upstream_version": "ffba884",
+      "upstream_url": "https://github.com/kanripo/KR4d0574/tree/ffba8846ff1a62540aaf9cb3590bcafe333b99b3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0574",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0574/ffba8846ff1a62540aaf9cb3590bcafe333b99b3",
+      "size_bytes": 41959,
+      "checksum_sha256": "b180b675de55fd3f47f37a60796c939703504e7af84b7e81b14c04fca65ecbde",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0574_000.txt",
+        "KR4d0574_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

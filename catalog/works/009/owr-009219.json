@@ -1,0 +1,62 @@
+{
+  "id": "owr-009219",
+  "slug": "hu-zhirou-xiang-tai-shou-mo",
+  "title": {
+    "canonical": "Xiang tai shou mo",
+    "lzh": "象臺首末",
+    "zh": "象台首末"
+  },
+  "author": {
+    "canonical": "Hu Zhirou",
+    "lzh": "胡知柔"
+  },
+  "aliases": [
+    "Xiangtai shoumo",
+    "Xiangtaishoumo"
+  ],
+  "author_dates": "active 1256",
+  "author_century": 13,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0011",
+      "upstream_version": "d371292",
+      "upstream_url": "https://github.com/kanripo/KR2g0011/tree/d371292fb8fe4487cf214c6ef76789bfe7e74e27",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0011/d371292fb8fe4487cf214c6ef76789bfe7e74e27",
+      "size_bytes": 103730,
+      "checksum_sha256": "5d296c33d224d96dacb2e9a68bb4fb9e4fc043badf6288fc5a28b92c42fa44bf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0011_000.txt",
+        "KR2g0011_001.txt",
+        "KR2g0011_002.txt",
+        "KR2g0011_003.txt",
+        "KR2g0011_004.txt",
+        "KR2g0011_005.txt",
+        "KR2g0011_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

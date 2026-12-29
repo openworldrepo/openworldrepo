@@ -1,0 +1,59 @@
+{
+  "id": "owr-009629",
+  "slug": "lu-zuqian-shao-yi-wai-zhuan",
+  "title": {
+    "canonical": "Shao yi wai zhuan",
+    "lzh": "少儀外傳",
+    "zh": "少仪外传"
+  },
+  "author": {
+    "canonical": "Lü Zuqian",
+    "lzh": "呂祖謙",
+    "zh": "吕祖谦"
+  },
+  "aliases": [
+    "Shaoyi waizhuan",
+    "Shaoyiwaizhuan"
+  ],
+  "author_dates": "1137-1181",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3a0051",
+      "upstream_version": "4aa10d2",
+      "upstream_url": "https://github.com/kanripo/KR3a0051/tree/4aa10d2a5c08cfc9e6c6a2147a84f4eaae96dfbb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3a/KR3a0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3a0051/4aa10d2a5c08cfc9e6c6a2147a84f4eaae96dfbb",
+      "size_bytes": 92563,
+      "checksum_sha256": "bf7a79978965f5b8e5a5d5b3d9a9b70d0b03b387977708b1609e4c2216f78326",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3a0051_000.txt",
+        "KR3a0051_001.txt",
+        "KR3a0051_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

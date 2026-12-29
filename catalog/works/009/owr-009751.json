@@ -1,0 +1,60 @@
+{
+  "id": "owr-009751",
+  "slug": "dongxuan-jushi-wei-ji-bao-shu",
+  "title": {
+    "canonical": "Wei ji bao shu",
+    "lzh": "衞濟寶書",
+    "zh": "衞济宝书"
+  },
+  "author": {
+    "canonical": "Dongxuan Jushi",
+    "lzh": "東軒居士",
+    "zh": "东轩居士"
+  },
+  "aliases": [
+    "Weijibaoshu",
+    "衛濟寶書"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0035",
+      "upstream_version": "6cb75a1",
+      "upstream_url": "https://github.com/kanripo/KR3e0035/tree/6cb75a1318bae590354df36cceb19d74fcbf05c8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0035/6cb75a1318bae590354df36cceb19d74fcbf05c8",
+      "size_bytes": 35874,
+      "checksum_sha256": "f6191ad7d4e96284eebec1a12c5e8e4823d59380d0cd5c8103de2c5d28f2a533",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0035_000.txt",
+        "KR3e0035_001.txt",
+        "KR3e0035_002.txt",
+        "KR3e0035_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

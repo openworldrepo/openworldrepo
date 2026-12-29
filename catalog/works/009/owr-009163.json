@@ -1,0 +1,67 @@
+{
+  "id": "owr-009163",
+  "slug": "liu-yiqing-qian-tang-yi-shi",
+  "title": {
+    "canonical": "Qian tang yi shi",
+    "lzh": "錢塘遺事",
+    "zh": "钱塘遗事"
+  },
+  "author": {
+    "canonical": "Liu Yiqing (劉一清)",
+    "lzh": "劉一清",
+    "zh": "刘一清"
+  },
+  "aliases": [
+    "Qiantang yishi",
+    "Qiantangyishi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0018",
+      "upstream_version": "b6976e0",
+      "upstream_url": "https://github.com/kanripo/KR2e0018/tree/b6976e0a0210a55b674b8547f645f6d6afeeecac",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0018/b6976e0a0210a55b674b8547f645f6d6afeeecac",
+      "size_bytes": 135756,
+      "checksum_sha256": "6f21fe5292ddaf0b63b42684dca9190194448ecde12c235c74b09ef1d619c639",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0018_000.txt",
+        "KR2e0018_001.txt",
+        "KR2e0018_002.txt",
+        "KR2e0018_003.txt",
+        "KR2e0018_004.txt",
+        "KR2e0018_005.txt",
+        "KR2e0018_006.txt",
+        "KR2e0018_007.txt",
+        "KR2e0018_008.txt",
+        "KR2e0018_009.txt",
+        "KR2e0018_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "owr-008508",
+  "slug": "wang-xinjing-feng-chuan-yi-shuo",
+  "title": {
+    "canonical": "Feng chuan yi shuo",
+    "lzh": "豐川易說",
+    "zh": "丰川易说"
+  },
+  "author": {
+    "canonical": "Wang Xinjing",
+    "lzh": "王心敬"
+  },
+  "aliases": [
+    "Fengchuanyi shuo",
+    "Fengchuanyishuo"
+  ],
+  "author_dates": "1656-1738",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0154",
+      "upstream_version": "ac4148f",
+      "upstream_url": "https://github.com/kanripo/KR1a0154/tree/ac4148fef43fe2fdecd27eec47620334f34952a6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0154",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0154/ac4148fef43fe2fdecd27eec47620334f34952a6",
+      "size_bytes": 504635,
+      "checksum_sha256": "800a4de694b6139fe4f8f511786c46020f632906c3a2acad472154a77590c184",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0154_000.txt",
+        "KR1a0154_001.txt",
+        "KR1a0154_002.txt",
+        "KR1a0154_003.txt",
+        "KR1a0154_004.txt",
+        "KR1a0154_005.txt",
+        "KR1a0154_006.txt",
+        "KR1a0154_007.txt",
+        "KR1a0154_008.txt",
+        "KR1a0154_009.txt",
+        "KR1a0154_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

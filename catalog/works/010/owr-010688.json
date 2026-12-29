@@ -1,0 +1,61 @@
+{
+  "id": "owr-010688",
+  "slug": "huang-yanping-san-yu-ji",
+  "title": {
+    "canonical": "San yu ji",
+    "lzh": "三餘集",
+    "zh": "三余集"
+  },
+  "author": {
+    "canonical": "Huang Yanping",
+    "lzh": "黃彥平",
+    "zh": "黄彦平"
+  },
+  "aliases": [
+    "San yuji",
+    "Sanyuji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0165",
+      "upstream_version": "dac32da",
+      "upstream_url": "https://github.com/kanripo/KR4d0165/tree/dac32da828f0c7c880f52de5ad4052ee579892ee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0165",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0165/dac32da828f0c7c880f52de5ad4052ee579892ee",
+      "size_bytes": 57990,
+      "checksum_sha256": "44db314b6266acc743a6df64d1b0e10e3c2acc0a618d2fd005dfbc2e8fffbf25",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0165_000.txt",
+        "KR4d0165_001.txt",
+        "KR4d0165_002.txt",
+        "KR4d0165_003.txt",
+        "KR4d0165_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

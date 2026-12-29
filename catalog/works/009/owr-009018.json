@@ -1,0 +1,61 @@
+{
+  "id": "owr-009018",
+  "slug": "anonymous-yuan-ben-guang-yun",
+  "title": {
+    "canonical": "Yuan ben guang yun",
+    "lzh": "原本廣韻",
+    "zh": "原本广韵"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yuanben guangyun",
+    "Yuanbenguangyun",
+    "廣韻"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0054",
+      "upstream_version": "daf1b32",
+      "upstream_url": "https://github.com/kanripo/KR1j0054/tree/daf1b3202be530fe4625384ef092360a66be8f8f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0054/daf1b3202be530fe4625384ef092360a66be8f8f",
+      "size_bytes": 741763,
+      "checksum_sha256": "6136c6bd22c46670ef132e859393d06e79542854353333d4be7d880c7f6bf39f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0054_000.txt",
+        "KR1j0054_001.txt",
+        "KR1j0054_002.txt",
+        "KR1j0054_003.txt",
+        "KR1j0054_004.txt",
+        "KR1j0054_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

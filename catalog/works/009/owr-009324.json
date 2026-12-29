@@ -1,0 +1,59 @@
+{
+  "id": "owr-009324",
+  "slug": "kang-hai-wu-gong-xian-zhi",
+  "title": {
+    "canonical": "Wu gong xian zhi",
+    "lzh": "武功縣志",
+    "zh": "武功县志"
+  },
+  "author": {
+    "canonical": "Kang Hai",
+    "lzh": "康海"
+  },
+  "aliases": [
+    "Wugong xianzhi",
+    "Wugongxianzhi"
+  ],
+  "author_dates": "1475-1540",
+  "author_century": 16,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0030",
+      "upstream_version": "8cdbf96",
+      "upstream_url": "https://github.com/kanripo/KR2k0030/tree/8cdbf969e44abdf319f313d2764749bb1c1333d2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0030/8cdbf969e44abdf319f313d2764749bb1c1333d2",
+      "size_bytes": 103507,
+      "checksum_sha256": "fd3f95a50ad61c8658d7035232af3457eed9720c82628df69c86760e71778f0a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0030_000.txt",
+        "KR2k0030_001.txt",
+        "KR2k0030_002.txt",
+        "KR2k0030_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

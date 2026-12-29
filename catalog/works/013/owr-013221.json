@@ -1,0 +1,58 @@
+{
+  "id": "owr-013221",
+  "slug": "anonymous-zan-ling-ji",
+  "title": {
+    "canonical": "Zan ling ji",
+    "lzh": "贊靈集",
+    "zh": "赞灵集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zanlingji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0038",
+      "upstream_version": "75aaa28",
+      "upstream_url": "https://github.com/kanripo/KR5h0038/tree/75aaa282f7d752be8b1f8b1a67735ec4266ab988",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0038/75aaa282f7d752be8b1f8b1a67735ec4266ab988",
+      "size_bytes": 53119,
+      "checksum_sha256": "2b81a1a06018147897fc178b31c46884b133b0c0bd911dc96bf48987ab33b5c9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0038_000.txt",
+        "KR5h0038_001.txt",
+        "KR5h0038_002.txt",
+        "KR5h0038_003.txt",
+        "KR5h0038_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

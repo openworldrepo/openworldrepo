@@ -1,0 +1,57 @@
+{
+  "id": "owr-008723",
+  "slug": "mao-qiling-jiao-she-di-xia-wen",
+  "title": {
+    "canonical": "Jiao she di xia wen",
+    "lzh": "郊社禘祫問",
+    "zh": "郊社禘祫问"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Jiaoshedixiawen"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0082",
+      "upstream_version": "5e9229d",
+      "upstream_url": "https://github.com/kanripo/KR1d0082/tree/5e9229d09ca94917b13b2ffea20d9841230041a5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0082",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0082/5e9229d09ca94917b13b2ffea20d9841230041a5",
+      "size_bytes": 32432,
+      "checksum_sha256": "178e726d593b8dfc6c0aceb64698c1580f6abd136539ea05a4fe236724559186",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0082_000.txt",
+        "KR1d0082_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-011142",
+  "slug": "zhao-huiqian-zhao-kao-gu-wen-ji",
+  "title": {
+    "canonical": "Zhao kao gu wen ji",
+    "lzh": "趙考古文集",
+    "zh": "赵考古文集"
+  },
+  "author": {
+    "canonical": "Zhao Huiqian",
+    "lzh": "趙撝謙",
+    "zh": "赵㧑谦"
+  },
+  "aliases": [
+    "Zhao kaogu wenji",
+    "Zhaokaoguwenji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0034",
+      "upstream_version": "0358773",
+      "upstream_url": "https://github.com/kanripo/KR4e0034/tree/0358773c192ae197a215d158c2cf26cccfd663e7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0034/0358773c192ae197a215d158c2cf26cccfd663e7",
+      "size_bytes": 115102,
+      "checksum_sha256": "88953892413ded632adaf0349805f62bd73577cd2c6210b169c1a806888b96ff",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0034_000.txt",
+        "KR4e0034_001.txt",
+        "KR4e0034_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

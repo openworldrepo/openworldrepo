@@ -1,0 +1,63 @@
+{
+  "id": "owr-011126",
+  "slug": "zhu-tong-fu-bu-ji",
+  "title": {
+    "canonical": "Fu bu ji",
+    "lzh": "覆瓿集",
+    "zh": "复瓿集"
+  },
+  "author": {
+    "canonical": "Zhu Tong",
+    "lzh": "朱同"
+  },
+  "aliases": [
+    "Fubuji"
+  ],
+  "author_dates": "active 1380",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0018",
+      "upstream_version": "780fa25",
+      "upstream_url": "https://github.com/kanripo/KR4e0018/tree/780fa25b8a253efa0587b3378fd8de7dfac6f4c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0018/780fa25b8a253efa0587b3378fd8de7dfac6f4c5",
+      "size_bytes": 156073,
+      "checksum_sha256": "0fda1d6db91196691bb1edf132f603f12f8e868ae0777cf3742c8f1567b63cfe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0018_000.txt",
+        "KR4e0018_001.txt",
+        "KR4e0018_002.txt",
+        "KR4e0018_003.txt",
+        "KR4e0018_004.txt",
+        "KR4e0018_005.txt",
+        "KR4e0018_006.txt",
+        "KR4e0018_007.txt",
+        "KR4e0018_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

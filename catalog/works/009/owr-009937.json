@@ -1,0 +1,59 @@
+{
+  "id": "owr-009937",
+  "slug": "han-zhuo-shan-shui-chun-quan-ji",
+  "title": {
+    "canonical": "Shan shui chun quan ji",
+    "lzh": "山水純全集",
+    "zh": "山水纯全集"
+  },
+  "author": {
+    "canonical": "Han Zhuo",
+    "lzh": "韓拙",
+    "zh": "韩拙"
+  },
+  "aliases": [
+    "Shanshui chun quanji",
+    "Shanshuichunquanji"
+  ],
+  "author_dates": "active 1097-1119",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0027",
+      "upstream_version": "faeb383",
+      "upstream_url": "https://github.com/kanripo/KR3h0027/tree/faeb3833f4b73fdf7b8ae713295176b685fb16be",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0027",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0027/faeb3833f4b73fdf7b8ae713295176b685fb16be",
+      "size_bytes": 28197,
+      "checksum_sha256": "b2854590ca60d3e59c69494b6777ce236c5d9f04d9e1d876f2fd3096201503bf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0027_000.txt",
+        "KR3h0027_001.txt",
+        "KR3h0027_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

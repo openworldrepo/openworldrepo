@@ -1,0 +1,59 @@
+{
+  "id": "owr-009429",
+  "slug": "zhao-rushi-zhu-fan-zhi",
+  "title": {
+    "canonical": "Zhu fan zhi",
+    "lzh": "諸蕃志",
+    "zh": "诸蕃志"
+  },
+  "author": {
+    "canonical": "Zhao Rushi",
+    "lzh": "趙汝适",
+    "zh": "赵汝适"
+  },
+  "aliases": [
+    "Zhufan zhi",
+    "Zhufanzhi"
+  ],
+  "author_dates": "13th century",
+  "author_century": 13,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0139",
+      "upstream_version": "88aaed5",
+      "upstream_url": "https://github.com/kanripo/KR2k0139/tree/88aaed593f006ba87d30bcb8d13bbfb7a0c438f2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0139",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0139/88aaed593f006ba87d30bcb8d13bbfb7a0c438f2",
+      "size_bytes": 79181,
+      "checksum_sha256": "1a6295053f30a098f1cabbf2357266a5b68d1cb1a107f532dfc5e54cf1549757",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0139_000.txt",
+        "KR2k0139_001.txt",
+        "KR2k0139_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

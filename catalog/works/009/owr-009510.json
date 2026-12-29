@@ -1,0 +1,68 @@
+{
+  "id": "owr-009510",
+  "slug": "yu-sen-huang-zheng-cong-shu",
+  "title": {
+    "canonical": "Huang zheng cong shu",
+    "lzh": "荒政叢書",
+    "zh": "荒政丛书"
+  },
+  "author": {
+    "canonical": "Yu Sen",
+    "lzh": "俞森"
+  },
+  "aliases": [
+    "Huangzheng congshu",
+    "Huangzhengcongshu"
+  ],
+  "author_dates": "active 1690",
+  "author_century": 17,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2m0048",
+      "upstream_version": "37723e1",
+      "upstream_url": "https://github.com/kanripo/KR2m0048/tree/37723e12c351ae009021b1f4f600e8ba870fbf45",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2m/KR2m0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2m0048/37723e12c351ae009021b1f4f600e8ba870fbf45",
+      "size_bytes": 429604,
+      "checksum_sha256": "05d434769df1aaf25a10754d9eaca228287735f09f0991a41c8fa8f05945fbe7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2m0048_000.txt",
+        "KR2m0048_001.txt",
+        "KR2m0048_002.txt",
+        "KR2m0048_003.txt",
+        "KR2m0048_004.txt",
+        "KR2m0048_005.txt",
+        "KR2m0048_006.txt",
+        "KR2m0048_007.txt",
+        "KR2m0048_008.txt",
+        "KR2m0048_009.txt",
+        "KR2m0048_010.txt",
+        "KR2m0048_011.txt",
+        "KR2m0048_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-009883",
+  "slug": "yang-yunsong-tian-yu-jing",
+  "title": {
+    "canonical": "Tian yu jing",
+    "lzh": "天玉經",
+    "zh": "天玉经"
+  },
+  "author": {
+    "canonical": "Yang Yunsong",
+    "lzh": "楊筠松",
+    "zh": "杨筠松"
+  },
+  "aliases": [
+    "Tianyujing"
+  ],
+  "author_dates": "active 874-888",
+  "author_century": 9,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0024",
+      "upstream_version": "34fa8e4",
+      "upstream_url": "https://github.com/kanripo/KR3g0024/tree/34fa8e48c9139a9334f5b0fa204edfca4c0e4eff",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0024/34fa8e48c9139a9334f5b0fa204edfca4c0e4eff",
+      "size_bytes": 41557,
+      "checksum_sha256": "d3d0716dcb9816d7a769d05471af15177c83a314098e026ef892dbd5e2328b89",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0024_000.txt",
+        "KR3g0024_001.txt",
+        "KR3g0024_002.txt",
+        "KR3g0024_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

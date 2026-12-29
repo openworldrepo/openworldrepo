@@ -1,0 +1,58 @@
+{
+  "id": "owr-009184",
+  "slug": "shang-lu-shang-wen-yi-shu-gao",
+  "title": {
+    "canonical": "Shang wen yi shu gao",
+    "lzh": "商文毅疏稿"
+  },
+  "author": {
+    "canonical": "Shang Lu",
+    "lzh": "商輅",
+    "zh": "商辂"
+  },
+  "aliases": [
+    "Shangwenyi shugao",
+    "Shangwenyishugao"
+  ],
+  "author_dates": "1414-1486",
+  "author_century": 15,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2f0017",
+      "upstream_version": "36a22b6",
+      "upstream_url": "https://github.com/kanripo/KR2f0017/tree/36a22b64bee14af1508b06d31a23da28054c7367",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2f/KR2f0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2f0017/36a22b64bee14af1508b06d31a23da28054c7367",
+      "size_bytes": 73136,
+      "checksum_sha256": "fd236ff254d66b9e04ecadb5358a0b00aec28789e0ec223f530c56200cd90ffc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2f0017_000.txt",
+        "KR2f0017_001.txt",
+        "KR2f0017_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

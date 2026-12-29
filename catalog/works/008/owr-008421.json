@@ -1,0 +1,97 @@
+{
+  "id": "owr-008421",
+  "slug": "lei-siqi-yi-tu-tong-bian",
+  "title": {
+    "canonical": "Yi tu tong bian",
+    "lzh": "易圖通變",
+    "zh": "易图通变"
+  },
+  "author": {
+    "canonical": "Lei Siqi",
+    "lzh": "雷思齊",
+    "zh": "雷思齐"
+  },
+  "aliases": [
+    "Yitu tongbian",
+    "Yitutongbian"
+  ],
+  "author_dates": "1230-1301",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0067",
+      "upstream_version": "1bc2514",
+      "upstream_url": "https://github.com/kanripo/KR1a0067/tree/1bc251499412ca40752194714aa16cbf99d03187",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0067",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0067/1bc251499412ca40752194714aa16cbf99d03187",
+      "size_bytes": 103027,
+      "checksum_sha256": "fa70de55f57f2c7e11dbf0042807845f181cb33f5148d6066a28e61dfd9ba376",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0067_000.txt",
+        "KR1a0067_001.txt",
+        "KR1a0067_002.txt",
+        "KR1a0067_003.txt",
+        "KR1a0067_004.txt",
+        "KR1a0067_005.txt",
+        "KR1a0067_006.txt",
+        "KR1a0067_007.txt",
+        "KR1a0067_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5d0034",
+      "upstream_version": "9024093",
+      "upstream_url": "https://github.com/kanripo/KR5d0034/tree/9024093b8f3a6750dd423255d5fef7380c761fe6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0034",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0034/9024093b8f3a6750dd423255d5fef7380c761fe6",
+      "size_bytes": 55951,
+      "checksum_sha256": "a23ef9dc326db194db67fbfbc1256437777bb8b52d04f3826d2c77623891f8da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0034_000.txt",
+        "KR5d0034_001.txt",
+        "KR5d0034_002.txt",
+        "KR5d0034_003.txt",
+        "KR5d0034_004.txt",
+        "KR5d0034_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

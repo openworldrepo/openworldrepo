@@ -1,0 +1,59 @@
+{
+  "id": "owr-013275",
+  "slug": "anonymous-nan-hua-zhen-jing-zhu-shu",
+  "title": {
+    "canonical": "Nan hua zhen jing zhu shu",
+    "lzh": "南華真經註疏",
+    "zh": "南华真经注疏"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Nanhua zhenjing zhushu",
+    "Nanhuazhenjingzhushu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0036",
+      "upstream_version": "473f89d",
+      "upstream_url": "https://github.com/kanripo/KR5i0036/tree/473f89d58ffc7b69f969e89e7ef557909b3d0853",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0036/473f89d58ffc7b69f969e89e7ef557909b3d0853",
+      "size_bytes": 718786,
+      "checksum_sha256": "130ced039c307f85eba6e70e27cba674272d8d110f4e9a2ae9e21df59df98d68",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0036_001.txt",
+        "KR5i0036_002.txt",
+        "KR5i0036_003.txt",
+        "KR5i0036_004.txt",
+        "KR5i0036_005.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

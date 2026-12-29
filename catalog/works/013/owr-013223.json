@@ -1,0 +1,63 @@
+{
+  "id": "owr-013223",
+  "slug": "anonymous-ru-men-chong-li-zhe-zhong-kan-yu-wan-xiao-lu",
+  "title": {
+    "canonical": "Ru men chong li zhe zhong kan yu wan xiao lu",
+    "lzh": "儒門崇理折衷堪輿完孝錄",
+    "zh": "儒门崇理折衷堪舆完孝录"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Rumen chongli zhezhong kanyu wanxiaolu",
+    "Rumenchonglizhezhongkanyuwanxiaolu"
+  ],
+  "author_dates": null,
+  "author_century": 16,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0040",
+      "upstream_version": "14c4fd6",
+      "upstream_url": "https://github.com/kanripo/KR5h0040/tree/14c4fd62c1fa92c5bb4764d46fd162c325f9896c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0040/14c4fd62c1fa92c5bb4764d46fd162c325f9896c",
+      "size_bytes": 312654,
+      "checksum_sha256": "7e64176a363793f54576e61cadda74ffd11102cdea78b53fd2651798cddfea6b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0040_000.txt",
+        "KR5h0040_001.txt",
+        "KR5h0040_002.txt",
+        "KR5h0040_003.txt",
+        "KR5h0040_004.txt",
+        "KR5h0040_005.txt",
+        "KR5h0040_006.txt",
+        "KR5h0040_007.txt",
+        "KR5h0040_008.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

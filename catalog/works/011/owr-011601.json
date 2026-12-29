@@ -1,0 +1,59 @@
+{
+  "id": "owr-011601",
+  "slug": "zhu-bian-feng-yue-tang-shi-hua",
+  "title": {
+    "canonical": "Feng yue tang shi hua",
+    "lzh": "風月堂詩話",
+    "zh": "风月堂诗话"
+  },
+  "author": {
+    "canonical": "Zhu Bian",
+    "lzh": "朱弁"
+  },
+  "aliases": [
+    "Fengyue tang shihua",
+    "Fengyuetangshihua"
+  ],
+  "author_dates": "died 1144",
+  "author_century": 12,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0020",
+      "upstream_version": "b77d499",
+      "upstream_url": "https://github.com/kanripo/KR4i0020/tree/b77d4993e8a4d90cf60aa030ea487bec5550faf3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0020/b77d4993e8a4d90cf60aa030ea487bec5550faf3",
+      "size_bytes": 31719,
+      "checksum_sha256": "749a4de23545ebbdb24a6807f5232a81aff7fcc0da05c753778d89072d2d9140",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0020_000.txt",
+        "KR4i0020_001.txt",
+        "KR4i0020_002.txt",
+        "KR4i0020_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

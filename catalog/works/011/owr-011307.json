@@ -1,0 +1,60 @@
+{
+  "id": "owr-011307",
+  "slug": "yang-jisheng-yang-zhong-min-ji",
+  "title": {
+    "canonical": "Yang zhong min ji",
+    "lzh": "楊忠愍集",
+    "zh": "杨忠愍集"
+  },
+  "author": {
+    "canonical": "Yang Jisheng",
+    "lzh": "楊繼盛",
+    "zh": "杨继盛"
+  },
+  "aliases": [
+    "Yangzhongminji"
+  ],
+  "author_dates": "1516-1555",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0200",
+      "upstream_version": "a73d9d3",
+      "upstream_url": "https://github.com/kanripo/KR4e0200/tree/a73d9d3a13f5278fe89e0a5bc88521c77b9ff6ca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0200",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0200/a73d9d3a13f5278fe89e0a5bc88521c77b9ff6ca",
+      "size_bytes": 183257,
+      "checksum_sha256": "11b2534ed6c462f34ddb5d63e15fdda605a4c9acc6e916b02d1930a4a99a9e09",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0200_000.txt",
+        "KR4e0200_001.txt",
+        "KR4e0200_002.txt",
+        "KR4e0200_003.txt",
+        "KR4e0200_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

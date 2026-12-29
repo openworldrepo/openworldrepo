@@ -1,0 +1,57 @@
+{
+  "id": "owr-009454",
+  "slug": "anonymous-tu-guan-di-bu",
+  "title": {
+    "canonical": "Tu guan di bu",
+    "lzh": "土官底簿"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Tuguandi bu",
+    "Tuguandibu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2l0012",
+      "upstream_version": "17e4bc2",
+      "upstream_url": "https://github.com/kanripo/KR2l0012/tree/17e4bc245c2be45083a443d3fa4c78927326a8dd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2l/KR2l0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2l0012/17e4bc245c2be45083a443d3fa4c78927326a8dd",
+      "size_bytes": 181306,
+      "checksum_sha256": "c5fa7f4647b7db476058132d9b9595f0efdec8a884650db6d0b62fcd412017cd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2l0012_000.txt",
+        "KR2l0012_001.txt",
+        "KR2l0012_002.txt",
+        "KR2l0012_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

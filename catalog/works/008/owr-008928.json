@@ -1,0 +1,65 @@
+{
+  "id": "owr-008928",
+  "slug": "shi-boxuan-si-shu-guan-kui",
+  "title": {
+    "canonical": "Si shu guan kui",
+    "lzh": "四書管窺",
+    "zh": "四书管窥"
+  },
+  "author": {
+    "canonical": "Shi Boxuan",
+    "lzh": "史伯璿",
+    "zh": "史伯璇"
+  },
+  "aliases": [
+    "Sishu guankui",
+    "Sishuguankui"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0040",
+      "upstream_version": "6f5a1a5",
+      "upstream_url": "https://github.com/kanripo/KR1h0040/tree/6f5a1a542a835ab60094240f4e911b65af5692dd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0040",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0040/6f5a1a542a835ab60094240f4e911b65af5692dd",
+      "size_bytes": 575278,
+      "checksum_sha256": "c74b3d96a6a590bd9f86772090691b0d71f89e3cde7f25fa7be87c0f9fac552e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0040_000.txt",
+        "KR1h0040_001.txt",
+        "KR1h0040_002.txt",
+        "KR1h0040_003.txt",
+        "KR1h0040_004.txt",
+        "KR1h0040_005.txt",
+        "KR1h0040_006.txt",
+        "KR1h0040_007.txt",
+        "KR1h0040_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

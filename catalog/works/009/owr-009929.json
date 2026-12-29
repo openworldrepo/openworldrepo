@@ -1,0 +1,63 @@
+{
+  "id": "owr-009929",
+  "slug": "zhu-zhangwen-mo-chi-bian",
+  "title": {
+    "canonical": "Mo chi bian",
+    "lzh": "墨池編",
+    "zh": "墨池编"
+  },
+  "author": {
+    "canonical": "Zhu Zhangwen",
+    "lzh": "朱長文",
+    "zh": "朱长文"
+  },
+  "aliases": [
+    "Mochi bian",
+    "Mochibian"
+  ],
+  "author_dates": "1041-1100",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0019",
+      "upstream_version": "ab9ce2e",
+      "upstream_url": "https://github.com/kanripo/KR3h0019/tree/ab9ce2e263962bf7ecfd119937594d54973c72b8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0019/ab9ce2e263962bf7ecfd119937594d54973c72b8",
+      "size_bytes": 689557,
+      "checksum_sha256": "89af74ae98447f61b5f9338f688d10f69d2639d443c0f0f295c173604f6fbe04",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0019_000.txt",
+        "KR3h0019_001.txt",
+        "KR3h0019_002.txt",
+        "KR3h0019_003.txt",
+        "KR3h0019_004.txt",
+        "KR3h0019_005.txt",
+        "KR3h0019_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

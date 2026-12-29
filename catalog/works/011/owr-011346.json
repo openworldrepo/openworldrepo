@@ -1,0 +1,58 @@
+{
+  "id": "owr-011346",
+  "slug": "lu-xiangsheng-zhong-su-ji",
+  "title": {
+    "canonical": "Zhong su ji",
+    "lzh": "忠肅集",
+    "zh": "忠肃集"
+  },
+  "author": {
+    "canonical": "Lu Xiangsheng",
+    "lzh": "盧象昇",
+    "zh": "卢象升"
+  },
+  "aliases": [
+    "Zhongsuji"
+  ],
+  "author_dates": "1600-1638",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0239",
+      "upstream_version": "af8b078",
+      "upstream_url": "https://github.com/kanripo/KR4e0239/tree/af8b078f3ec59ea0fc79ba273fdd40501bb6874e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0239",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0239/af8b078f3ec59ea0fc79ba273fdd40501bb6874e",
+      "size_bytes": 62517,
+      "checksum_sha256": "f206ad53c5fd5bcc980b420b031f3a56a6c2e2f1aa7cbafc5bce9056b166a2dd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0239_000.txt",
+        "KR4e0239_001.txt",
+        "KR4e0239_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

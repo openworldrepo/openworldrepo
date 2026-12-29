@@ -1,0 +1,61 @@
+{
+  "id": "owr-010873",
+  "slug": "liu-fu-meng-chuan-yi-gao",
+  "title": {
+    "canonical": "Meng chuan yi gao",
+    "lzh": "蒙川遺稿",
+    "zh": "蒙川遗稿"
+  },
+  "author": {
+    "canonical": "Liu Fu",
+    "lzh": "劉黻",
+    "zh": "刘黻"
+  },
+  "aliases": [
+    "Mengchuan yigao",
+    "Mengchuanyigao"
+  ],
+  "author_dates": "died 1276",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0355",
+      "upstream_version": "1a173e8",
+      "upstream_url": "https://github.com/kanripo/KR4d0355/tree/1a173e8f092d98f25b5c19a15a402d635dd08c99",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0355",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0355/1a173e8f092d98f25b5c19a15a402d635dd08c99",
+      "size_bytes": 85403,
+      "checksum_sha256": "40061efc0ade7b751f8161afc785f2027f456e1b659bd408199181e71e36137d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0355_000.txt",
+        "KR4d0355_001.txt",
+        "KR4d0355_002.txt",
+        "KR4d0355_003.txt",
+        "KR4d0355_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-011596",
+  "slug": "lu-benzhong-zi-wei-shi-hua",
+  "title": {
+    "canonical": "Zi wei shi hua",
+    "lzh": "紫薇詩話",
+    "zh": "紫薇诗话"
+  },
+  "author": {
+    "canonical": "Lü Benzhong",
+    "lzh": "呂本中",
+    "zh": "吕本中"
+  },
+  "aliases": [
+    "Ziwei shihua",
+    "Ziweishihua"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0015",
+      "upstream_version": "c0af838",
+      "upstream_url": "https://github.com/kanripo/KR4i0015/tree/c0af838725d2039376b29410021a5d24f54e4d8b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0015/c0af838725d2039376b29410021a5d24f54e4d8b",
+      "size_bytes": 24503,
+      "checksum_sha256": "5bffdc62aa7aa4d32a6762e1369dddf355e90121c67448c55969b28879be3a6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0015_000.txt",
+        "KR4i0015_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

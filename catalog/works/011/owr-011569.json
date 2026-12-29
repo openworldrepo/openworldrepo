@@ -1,0 +1,58 @@
+{
+  "id": "owr-011569",
+  "slug": "wang-shizhen-er-jia-shi-xuan",
+  "title": {
+    "canonical": "Er jia shi xuan",
+    "lzh": "二家詩選",
+    "zh": "二家诗选"
+  },
+  "author": {
+    "canonical": "Wang Shizhen (王士禛)",
+    "lzh": "王士禛"
+  },
+  "aliases": [
+    "Erjia shixuan",
+    "Erjiashixuan"
+  ],
+  "author_dates": "1634-1711",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0154",
+      "upstream_version": "35b3d81",
+      "upstream_url": "https://github.com/kanripo/KR4h0154/tree/35b3d81cb0fcb3da4d0c375c49f9d84d96191203",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0154",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0154/35b3d81cb0fcb3da4d0c375c49f9d84d96191203",
+      "size_bytes": 39681,
+      "checksum_sha256": "3afe2172c662d68d4b7ac0bb4eeb8d4d8ca66e6b2a7c9cc4bc464d1e54e4d117",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0154_000.txt",
+        "KR4h0154_001.txt",
+        "KR4h0154_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

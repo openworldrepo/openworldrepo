@@ -1,0 +1,62 @@
+{
+  "id": "owr-011152",
+  "slug": "lin-hong-ming-sheng-ji",
+  "title": {
+    "canonical": "Ming sheng ji",
+    "lzh": "鳴盛集",
+    "zh": "鸣盛集"
+  },
+  "author": {
+    "canonical": "Lin Hong",
+    "lzh": "林鴻",
+    "zh": "林鸿"
+  },
+  "aliases": [
+    "Mingshengji"
+  ],
+  "author_dates": "14th century",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0044",
+      "upstream_version": "de14915",
+      "upstream_url": "https://github.com/kanripo/KR4e0044/tree/de14915409234301a3aebca94b9ceff59f4e62e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0044/de14915409234301a3aebca94b9ceff59f4e62e0",
+      "size_bytes": 140178,
+      "checksum_sha256": "916c0f566fc3062b1237c2c47817c636415bd445e4bf8dba30cde6535b0e7214",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0044_000.txt",
+        "KR4e0044_001.txt",
+        "KR4e0044_002.txt",
+        "KR4e0044_003.txt",
+        "KR4e0044_004.txt",
+        "KR4e0044_005.txt",
+        "KR4e0044_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

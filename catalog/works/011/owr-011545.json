@@ -1,0 +1,64 @@
+{
+  "id": "owr-011545",
+  "slug": "mei-dingzuo-hou-zhou-wen-ji",
+  "title": {
+    "canonical": "Hou zhou wen ji",
+    "lzh": "後周文紀",
+    "zh": "后周文纪"
+  },
+  "author": {
+    "canonical": "Mei Dingzuo",
+    "lzh": "梅鼎祚"
+  },
+  "aliases": [
+    "Houzhou wenji",
+    "Houzhouwenji"
+  ],
+  "author_dates": "1549-1618",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0129",
+      "upstream_version": "7cc0f03",
+      "upstream_url": "https://github.com/kanripo/KR4h0129/tree/7cc0f033b3abdb7bb8b07567294c7162230ba771",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0129",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0129/7cc0f033b3abdb7bb8b07567294c7162230ba771",
+      "size_bytes": 288739,
+      "checksum_sha256": "15855a40c3f480f48d03a7d5264558ec83b030a3387eb7bf14a499507b35db24",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0129_000.txt",
+        "KR4h0129_001.txt",
+        "KR4h0129_002.txt",
+        "KR4h0129_003.txt",
+        "KR4h0129_004.txt",
+        "KR4h0129_005.txt",
+        "KR4h0129_006.txt",
+        "KR4h0129_007.txt",
+        "KR4h0129_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

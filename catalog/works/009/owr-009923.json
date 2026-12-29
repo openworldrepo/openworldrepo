@@ -1,0 +1,57 @@
+{
+  "id": "owr-009923",
+  "slug": "emperor-gaozong-of-song-si-ling-han-mo-zhi",
+  "title": {
+    "canonical": "Si ling han mo zhi",
+    "lzh": "思陵翰墨志"
+  },
+  "author": {
+    "canonical": "Emperor Gaozong of Song",
+    "lzh": "高宗趙構",
+    "zh": "高宗赵构"
+  },
+  "aliases": [
+    "Siling hanmo zhi",
+    "Silinghanmozhi"
+  ],
+  "author_dates": "1107-1187",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0013",
+      "upstream_version": "09ba848",
+      "upstream_url": "https://github.com/kanripo/KR3h0013/tree/09ba84838debc615fc8b8c71b4a9c9fa21cfec36",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0013/09ba84838debc615fc8b8c71b4a9c9fa21cfec36",
+      "size_bytes": 11639,
+      "checksum_sha256": "eae7e801727b23f75d06ec1925de7787135068be4a8b58dba60b80c9642074f9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0013_000.txt",
+        "KR3h0013_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

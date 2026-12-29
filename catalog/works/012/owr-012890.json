@@ -1,0 +1,65 @@
+{
+  "id": "owr-012890",
+  "slug": "meng-anpai-dao-jiao-yi-shu",
+  "title": {
+    "canonical": "Dao jiao yi shu",
+    "lzh": "道教義樞",
+    "zh": "道教义枢"
+  },
+  "author": {
+    "canonical": "Meng Anpai",
+    "lzh": "孟安排"
+  },
+  "aliases": [
+    "Dao jiaoyi shu",
+    "Daojiaoyishu"
+  ],
+  "author_dates": "active 699",
+  "author_century": 7,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0031",
+      "upstream_version": "c4b2619",
+      "upstream_url": "https://github.com/kanripo/KR5e0031/tree/c4b2619e5d5f96af3b05be91e549bd8e4e3511e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0031/c4b2619e5d5f96af3b05be91e549bd8e4e3511e4",
+      "size_bytes": 113357,
+      "checksum_sha256": "aa1b6bdc5d6e9498b29364e364e33f357a367d4f57fb2c2a224935b829f81b3f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0031_000.txt",
+        "KR5e0031_001.txt",
+        "KR5e0031_002.txt",
+        "KR5e0031_003.txt",
+        "KR5e0031_004.txt",
+        "KR5e0031_005.txt",
+        "KR5e0031_006.txt",
+        "KR5e0031_007.txt",
+        "KR5e0031_008.txt",
+        "KR5e0031_009.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

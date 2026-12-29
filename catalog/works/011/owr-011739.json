@@ -1,0 +1,58 @@
+{
+  "id": "owr-011739",
+  "slug": "anonymous-gao-shang-yu-huang-ben-xing-ji-jing",
+  "title": {
+    "canonical": "Gao shang yu huang ben xing ji jing",
+    "lzh": "高上玉皇本行集經",
+    "zh": "高上玉皇本行集经"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Gao shangyuhuang benxing jijing",
+    "Gaoshangyuhuangbenxingjijing"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0010",
+      "upstream_version": "d3da4a4",
+      "upstream_url": "https://github.com/kanripo/KR5a0010/tree/d3da4a4f4a6ab717d8e00dec2ffa8d8c6acf176a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0010/d3da4a4f4a6ab717d8e00dec2ffa8d8c6acf176a",
+      "size_bytes": 42264,
+      "checksum_sha256": "c5533c69dd433f4cc85e64296d1905538ae63580477daef28a75f818b7060dd8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0010_000.txt",
+        "KR5a0010_001.txt",
+        "KR5a0010_002.txt",
+        "KR5a0010_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

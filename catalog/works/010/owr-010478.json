@@ -1,0 +1,66 @@
+{
+  "id": "owr-010478",
+  "slug": "meng-jiao-meng-dong-ye-shi-ji",
+  "title": {
+    "canonical": "Meng dong ye shi ji",
+    "lzh": "孟東野詩集",
+    "zh": "孟东野诗集"
+  },
+  "author": {
+    "canonical": "Meng Jiao",
+    "lzh": "孟郊"
+  },
+  "aliases": [
+    "Mengdongye shiji",
+    "Mengdongyeshiji"
+  ],
+  "author_dates": "766-794",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0058",
+      "upstream_version": "a76e70e",
+      "upstream_url": "https://github.com/kanripo/KR4c0058/tree/a76e70eff6efee82704220bbb3ee5b96436315d8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0058",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0058/a76e70eff6efee82704220bbb3ee5b96436315d8",
+      "size_bytes": 142073,
+      "checksum_sha256": "8fad11fb6fc41f8a74060fe06d80645640844503fe8753aee6d11e7ae49f69e1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0058_000.txt",
+        "KR4c0058_001.txt",
+        "KR4c0058_002.txt",
+        "KR4c0058_003.txt",
+        "KR4c0058_004.txt",
+        "KR4c0058_005.txt",
+        "KR4c0058_006.txt",
+        "KR4c0058_007.txt",
+        "KR4c0058_008.txt",
+        "KR4c0058_009.txt",
+        "KR4c0058_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-010219",
+  "slug": "yuan-di-gu-jin-tong-xing-ming-lu",
+  "title": {
+    "canonical": "Gu jin tong xing ming lu",
+    "lzh": "古今同姓名錄",
+    "zh": "古今同姓名录"
+  },
+  "author": {
+    "canonical": "Yuan Di",
+    "lzh": "元帝"
+  },
+  "aliases": [
+    "Gujin tongxing minglu",
+    "Gujintongxingminglu"
+  ],
+  "author_dates": "509-555",
+  "author_century": 6,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0001",
+      "upstream_version": "9d5df90",
+      "upstream_url": "https://github.com/kanripo/KR3k0001/tree/9d5df90a7e3b7147fbe1a8e2993d46eeb690a6ae",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0001/9d5df90a7e3b7147fbe1a8e2993d46eeb690a6ae",
+      "size_bytes": 51775,
+      "checksum_sha256": "549083fc2ede949cd1ed415d7104611c6ac29b2fe37614dda92692151437b8c4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0001_000.txt",
+        "KR3k0001_001.txt",
+        "KR3k0001_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "owr-010279",
+  "slug": "ge-wanli-bie-hao-lu",
+  "title": {
+    "canonical": "Bie hao lu",
+    "lzh": "別號錄",
+    "zh": "别号录"
+  },
+  "author": {
+    "canonical": "Ge Wanli",
+    "lzh": "葛萬里",
+    "zh": "葛万里"
+  },
+  "aliases": [
+    "Biehao lu",
+    "Biehaolu"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0064",
+      "upstream_version": "92e7d9f",
+      "upstream_url": "https://github.com/kanripo/KR3k0064/tree/92e7d9f9f1ea139bf7d924e7e83d25889705f11e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0064",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0064/92e7d9f9f1ea139bf7d924e7e83d25889705f11e",
+      "size_bytes": 184052,
+      "checksum_sha256": "5854f63e8b3580658709c2a2bee0a71e7d1ee8d775ed9d0c24be52da5e93e30d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0064_000.txt",
+        "KR3k0064_001.txt",
+        "KR3k0064_002.txt",
+        "KR3k0064_003.txt",
+        "KR3k0064_004.txt",
+        "KR3k0064_005.txt",
+        "KR3k0064_006.txt",
+        "KR3k0064_007.txt",
+        "KR3k0064_008.txt",
+        "KR3k0064_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

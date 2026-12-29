@@ -1,0 +1,60 @@
+{
+  "id": "owr-012913",
+  "slug": "wang-chuyi-yun-guang-ji",
+  "title": {
+    "canonical": "Yun guang ji",
+    "lzh": "雲光集",
+    "zh": "云光集"
+  },
+  "author": {
+    "canonical": "Wang Chuyi",
+    "lzh": "王處一",
+    "zh": "王处一"
+  },
+  "aliases": [
+    "Yunguangji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0054",
+      "upstream_version": "f958f45",
+      "upstream_url": "https://github.com/kanripo/KR5e0054/tree/f958f45eb966778fd4ba00e852a3e3a1ed598371",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0054",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0054/f958f45eb966778fd4ba00e852a3e3a1ed598371",
+      "size_bytes": 113314,
+      "checksum_sha256": "1fb65a83b5b72586bdcf20f2c279dc5a2a49ac1683d67d98f64b4dcda0ecf073",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0054_000.txt",
+        "KR5e0054_001.txt",
+        "KR5e0054_002.txt",
+        "KR5e0054_003.txt",
+        "KR5e0054_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

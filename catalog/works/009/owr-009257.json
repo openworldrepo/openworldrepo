@@ -1,0 +1,68 @@
+{
+  "id": "owr-009257",
+  "slug": "shen-jia-ming-ru-yan-xing-lu",
+  "title": {
+    "canonical": "Ming ru yan xing lu",
+    "lzh": "明儒言行錄",
+    "zh": "明儒言行录"
+  },
+  "author": {
+    "canonical": "Shen Jia",
+    "lzh": "沈佳"
+  },
+  "aliases": [
+    "Mingru yanxinglu",
+    "Mingruyanxinglu"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0050",
+      "upstream_version": "ec5f303",
+      "upstream_url": "https://github.com/kanripo/KR2g0050/tree/ec5f30388be87748c85bea517228fbb699bc745b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0050/ec5f30388be87748c85bea517228fbb699bc745b",
+      "size_bytes": 950737,
+      "checksum_sha256": "2ea283c238dc2b090167627515538632a3709b9697e294073771081e15a4fd4c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0050_000.txt",
+        "KR2g0050_001.txt",
+        "KR2g0050_002.txt",
+        "KR2g0050_003.txt",
+        "KR2g0050_004.txt",
+        "KR2g0050_005.txt",
+        "KR2g0050_006.txt",
+        "KR2g0050_007.txt",
+        "KR2g0050_008.txt",
+        "KR2g0050_009.txt",
+        "KR2g0050_010.txt",
+        "KR2g0050_011.txt",
+        "KR2g0050_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

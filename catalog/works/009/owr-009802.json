@@ -1,0 +1,59 @@
+{
+  "id": "owr-009802",
+  "slug": "wu-youxing-wen-yi-lun",
+  "title": {
+    "canonical": "Wen yi lun",
+    "lzh": "瘟疫論",
+    "zh": "瘟疫论"
+  },
+  "author": {
+    "canonical": "Wu Youxing",
+    "lzh": "吳有性",
+    "zh": "吴有性"
+  },
+  "aliases": [
+    "Wenyilun"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0087",
+      "upstream_version": "b7f7916",
+      "upstream_url": "https://github.com/kanripo/KR3e0087/tree/b7f79163f7e42b4301d2fce59b3cd0a7a29f8423",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0087",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0087/b7f79163f7e42b4301d2fce59b3cd0a7a29f8423",
+      "size_bytes": 119038,
+      "checksum_sha256": "e0edd1c12825d23ffacba51cee530ea05f07b2f0ea35ec84bcd351ac387b0ddf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0087_000.txt",
+        "KR3e0087_001.txt",
+        "KR3e0087_002.txt",
+        "KR3e0087_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

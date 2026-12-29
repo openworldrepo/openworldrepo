@@ -1,0 +1,57 @@
+{
+  "id": "owr-009006",
+  "slug": "wuqiu-yan-zhou-qin-ke-shi-shi-yin",
+  "title": {
+    "canonical": "Zhou qin ke shi shi yin",
+    "lzh": "周秦刻石釋音",
+    "zh": "周秦刻石释音"
+  },
+  "author": {
+    "canonical": "Wuqiu Yan",
+    "lzh": "吾丘衍"
+  },
+  "aliases": [
+    "Zhouqin keshi shiyin",
+    "Zhouqinkeshishiyin"
+  ],
+  "author_dates": "died 1311",
+  "author_century": 13,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0038",
+      "upstream_version": "37203e4",
+      "upstream_url": "https://github.com/kanripo/KR1j0038/tree/37203e4c4c70b13610ab6a84cb4055aa8cdd4dbc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0038/37203e4c4c70b13610ab6a84cb4055aa8cdd4dbc",
+      "size_bytes": 28289,
+      "checksum_sha256": "2f71e15ecda5040a5dd9909c1cf5c48c71a3de296cc67556a326add28baaf5d9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0038_000.txt",
+        "KR1j0038_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

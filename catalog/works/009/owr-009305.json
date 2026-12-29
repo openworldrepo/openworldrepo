@@ -1,0 +1,59 @@
+{
+  "id": "owr-009305",
+  "slug": "zhou-cong-qian-dao-lin-an-zhi",
+  "title": {
+    "canonical": "Qian dao lin an zhi",
+    "lzh": "乾道臨安志",
+    "zh": "乾道临安志"
+  },
+  "author": {
+    "canonical": "Zhou Cong",
+    "lzh": "周淙"
+  },
+  "aliases": [
+    "Qiandao lin'an zhi",
+    "Qiandaolin'anzhi"
+  ],
+  "author_dates": "active 1140-1170",
+  "author_century": 12,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0011",
+      "upstream_version": "f8d1357",
+      "upstream_url": "https://github.com/kanripo/KR2k0011/tree/f8d1357d64904278c96292f467a20d1b3735112b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0011/f8d1357d64904278c96292f467a20d1b3735112b",
+      "size_bytes": 88649,
+      "checksum_sha256": "b2feed707c2b3087ca71b4023613c1561e7435d476901c7e545948c6035bf4a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0011_000.txt",
+        "KR2k0011_001.txt",
+        "KR2k0011_002.txt",
+        "KR2k0011_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

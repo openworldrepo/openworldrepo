@@ -1,0 +1,60 @@
+{
+  "id": "owr-009831",
+  "slug": "wang-yingming-li-ti-lue",
+  "title": {
+    "canonical": "Li ti lüe",
+    "lzh": "歷體畧",
+    "zh": "历体畧"
+  },
+  "author": {
+    "canonical": "Wang Yingming",
+    "lzh": "王英明"
+  },
+  "aliases": [
+    "Liti lüe",
+    "Litilüe",
+    "歷體略"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0017",
+      "upstream_version": "8df1da0",
+      "upstream_url": "https://github.com/kanripo/KR3f0017/tree/8df1da0529d230270b7d789b2f0c4f3dbd73e3cc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0017/8df1da0529d230270b7d789b2f0c4f3dbd73e3cc",
+      "size_bytes": 93500,
+      "checksum_sha256": "7edc2837c6d274c506b5eb13b732e7b19e4a893e8a8ac0c9da25ad4ab903d400",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0017_000.txt",
+        "KR3f0017_001.txt",
+        "KR3f0017_002.txt",
+        "KR3f0017_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

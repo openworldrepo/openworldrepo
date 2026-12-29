@@ -1,0 +1,55 @@
+{
+  "id": "owr-010174",
+  "slug": "wang-kui-li-hai-ji",
+  "title": {
+    "canonical": "Li hai ji",
+    "lzh": "蠡海集"
+  },
+  "author": {
+    "canonical": "Wang Kui",
+    "lzh": "王逵"
+  },
+  "aliases": [
+    "Lihaiji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0148",
+      "upstream_version": "e6e644c",
+      "upstream_url": "https://github.com/kanripo/KR3j0148/tree/e6e644cc71db28cb1513864facc58e334a3836dd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0148",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0148/e6e644cc71db28cb1513864facc58e334a3836dd",
+      "size_bytes": 67200,
+      "checksum_sha256": "eccd83fd61ad43a9d4323d39aa85d0823e5731c76de2a761e34240bc3328c70b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0148_000.txt",
+        "KR3j0148_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

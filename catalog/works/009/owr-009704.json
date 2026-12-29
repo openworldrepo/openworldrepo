@@ -1,0 +1,59 @@
+{
+  "id": "owr-009704",
+  "slug": "he-qufei-he-bo-shi-bei-lun",
+  "title": {
+    "canonical": "He bo shi bei lun",
+    "lzh": "何博士備論",
+    "zh": "何博士备论"
+  },
+  "author": {
+    "canonical": "He Qufei",
+    "lzh": "何去非"
+  },
+  "aliases": [
+    "He boshi beilun",
+    "Heboshibeilun"
+  ],
+  "author_dates": "active 1082-1090",
+  "author_century": 11,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0014",
+      "upstream_version": "f29ad95",
+      "upstream_url": "https://github.com/kanripo/KR3b0014/tree/f29ad95859161482f5e6490bd09d42d492c96563",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3b/KR3b0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0014/f29ad95859161482f5e6490bd09d42d492c96563",
+      "size_bytes": 90189,
+      "checksum_sha256": "a79ae8850e8bf51af1bcf0f47ee10e684d8cf42587d8f231de084e9ea393ff4e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0014_000.txt",
+        "KR3b0014_001.txt",
+        "KR3b0014_002.txt",
+        "KR3b0014_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

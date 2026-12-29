@@ -1,0 +1,58 @@
+{
+  "id": "owr-011851",
+  "slug": "tang-chun-huang-di-yin-fu-jing-zhu",
+  "title": {
+    "canonical": "Huang di yin fu jing zhu",
+    "lzh": "黃帝陰符經註",
+    "zh": "黄帝阴符经注"
+  },
+  "author": {
+    "canonical": "Tang Chun",
+    "lzh": "唐淳"
+  },
+  "aliases": [
+    "Huangdi yinfu jingzhu",
+    "Huangdiyinfujingzhu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0122",
+      "upstream_version": "4deeb94",
+      "upstream_url": "https://github.com/kanripo/KR5a0122/tree/4deeb940e514533d8cac9081aaf3d86cd855bf90",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0122",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0122/4deeb940e514533d8cac9081aaf3d86cd855bf90",
+      "size_bytes": 25715,
+      "checksum_sha256": "6a5fba634905cb4921f6188a7e64fedaf071926154311e2741afdc59a3383ed3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0122_000.txt",
+        "KR5a0122_001.txt",
+        "KR5a0122_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

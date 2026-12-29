@@ -1,0 +1,63 @@
+{
+  "id": "owr-013290",
+  "slug": "anonymous-chun-yang-san-shu",
+  "title": {
+    "canonical": "Chun yang san shu",
+    "lzh": "純陽三書",
+    "zh": "纯阳三书"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Chunyang sanshu",
+    "Chunyangsanshu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0051",
+      "upstream_version": "f9f2507",
+      "upstream_url": "https://github.com/kanripo/KR5i0051/tree/f9f2507eb09cff674c068b3f8658fc8d09e25fb3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0051/f9f2507eb09cff674c068b3f8658fc8d09e25fb3",
+      "size_bytes": 182808,
+      "checksum_sha256": "222aad445515e4e5e36fc10abc1d39d1ab7d2de9d7364b993922bf5e4fa0b76a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0051_001.txt",
+        "KR5i0051_002.txt",
+        "KR5i0051_003.txt",
+        "KR5i0051_004.txt",
+        "KR5i0051_005.txt",
+        "KR5i0051_006.txt",
+        "KR5i0051_007.txt",
+        "KR5i0051_008.txt",
+        "KR5i0051_009.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

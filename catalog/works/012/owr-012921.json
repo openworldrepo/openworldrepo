@@ -1,0 +1,61 @@
+{
+  "id": "owr-012921",
+  "slug": "tan-chuduan-shui-yun-ji",
+  "title": {
+    "canonical": "Shui yun ji",
+    "lzh": "水雲集",
+    "zh": "水云集"
+  },
+  "author": {
+    "canonical": "Tan Chuduan",
+    "lzh": "譚處端",
+    "zh": "谭处端"
+  },
+  "aliases": [
+    "Shui yunji",
+    "Shuiyunji",
+    "譚先生水雲集"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0062",
+      "upstream_version": "36b0024",
+      "upstream_url": "https://github.com/kanripo/KR5e0062/tree/36b0024a8ae068869b328eb37841c4b215bf79fe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0062",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0062/36b0024a8ae068869b328eb37841c4b215bf79fe",
+      "size_bytes": 57780,
+      "checksum_sha256": "fda20913ed01910f318d301126536851fdd4e332dc95ebfd149a1398db53d02f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0062_000.txt",
+        "KR5e0062_001.txt",
+        "KR5e0062_002.txt",
+        "KR5e0062_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

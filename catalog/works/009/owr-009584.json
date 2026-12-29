@@ -1,0 +1,62 @@
+{
+  "id": "owr-009584",
+  "slug": "zhu-minggao-shi-jiu",
+  "title": {
+    "canonical": "Shi jiu",
+    "lzh": "史糾",
+    "zh": "史纠"
+  },
+  "author": {
+    "canonical": "Zhu Minggao",
+    "lzh": "朱明鎬",
+    "zh": "朱明镐"
+  },
+  "aliases": [
+    "Shijiu"
+  ],
+  "author_dates": "1607-1652",
+  "author_century": 17,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0019",
+      "upstream_version": "a946cf0",
+      "upstream_url": "https://github.com/kanripo/KR2o0019/tree/a946cf08b8a5af745d30c3538b699962e321df8f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0019/a946cf08b8a5af745d30c3538b699962e321df8f",
+      "size_bytes": 155871,
+      "checksum_sha256": "c01ebdd33e10a1942f135d5b09f5d6f7c9b22c0d56700254d692c2ea68eb210a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0019_000.txt",
+        "KR2o0019_001.txt",
+        "KR2o0019_002.txt",
+        "KR2o0019_003.txt",
+        "KR2o0019_004.txt",
+        "KR2o0019_005.txt",
+        "KR2o0019_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

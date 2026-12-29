@@ -1,0 +1,59 @@
+{
+  "id": "owr-010251",
+  "slug": "chen-si-xiao-zi-lu",
+  "title": {
+    "canonical": "Xiao zi lu",
+    "lzh": "小字錄",
+    "zh": "小字录"
+  },
+  "author": {
+    "canonical": "Chen Si",
+    "lzh": "陳思",
+    "zh": "陈思"
+  },
+  "aliases": [
+    "Xiaozi lu",
+    "Xiaozilu"
+  ],
+  "author_dates": "active 1259",
+  "author_century": 13,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0035",
+      "upstream_version": "9d7720a",
+      "upstream_url": "https://github.com/kanripo/KR3k0035/tree/9d7720aaf49b9e93348f65222397ffda7fffa43e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0035/9d7720aaf49b9e93348f65222397ffda7fffa43e",
+      "size_bytes": 46495,
+      "checksum_sha256": "a10ddf817f46de0fad17632ce805d8fccca9bf9a7e90a9557f2006287b5c0d11",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0035_001.txt",
+        "KR3k0035_002.txt",
+        "KR3k0035_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

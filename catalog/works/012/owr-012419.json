@@ -1,0 +1,58 @@
+{
+  "id": "owr-012419",
+  "slug": "emperor-huizong-of-song-xi-sheng-jing",
+  "title": {
+    "canonical": "Xi sheng jing",
+    "lzh": "西昇經",
+    "zh": "西升经"
+  },
+  "author": {
+    "canonical": "Emperor Huizong of Song",
+    "lzh": "徽宗"
+  },
+  "aliases": [
+    "Xishengjing"
+  ],
+  "author_dates": "1082-1135",
+  "author_century": 12,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0047",
+      "upstream_version": "54c73ff",
+      "upstream_url": "https://github.com/kanripo/KR5c0047/tree/54c73fffacb59d7ab18b7a4c1b5fcbe0d397c885",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0047/54c73fffacb59d7ab18b7a4c1b5fcbe0d397c885",
+      "size_bytes": 70115,
+      "checksum_sha256": "881718c60f318fbb8ca5f1c84a9a3b14e39337cd088eb902fcda1921f8f411b5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0047_000.txt",
+        "KR5c0047_001.txt",
+        "KR5c0047_002.txt",
+        "KR5c0047_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

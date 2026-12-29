@@ -1,0 +1,60 @@
+{
+  "id": "owr-010762",
+  "slug": "wei-bo-ding-an-lei-gao",
+  "title": {
+    "canonical": "Ding an lei gao",
+    "lzh": "定庵類稿",
+    "zh": "定庵类稿"
+  },
+  "author": {
+    "canonical": "Wei Bo",
+    "lzh": "衞博"
+  },
+  "aliases": [
+    "Ding'an leigao",
+    "Ding'anleigao"
+  ],
+  "author_dates": "active 1168",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0241",
+      "upstream_version": "8276f77",
+      "upstream_url": "https://github.com/kanripo/KR4d0241/tree/8276f776026b7462c5e0ca883d03f69cb6b8f881",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0241",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0241/8276f776026b7462c5e0ca883d03f69cb6b8f881",
+      "size_bytes": 147518,
+      "checksum_sha256": "2acef0d21d2bd550df160829b395e7eb8de24df60d93912f2b12cda959509ebf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0241_000.txt",
+        "KR4d0241_001.txt",
+        "KR4d0241_002.txt",
+        "KR4d0241_003.txt",
+        "KR4d0241_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

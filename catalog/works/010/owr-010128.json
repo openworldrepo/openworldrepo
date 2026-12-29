@@ -1,0 +1,61 @@
+{
+  "id": "owr-010128",
+  "slug": "ma-yongqing-yuan-cheng-yu-lu-jie",
+  "title": {
+    "canonical": "Yuan cheng yu lu jie",
+    "lzh": "元城語錄解",
+    "zh": "元城语录解"
+  },
+  "author": {
+    "canonical": "Ma Yongqing",
+    "lzh": "馬永卿",
+    "zh": "马永卿"
+  },
+  "aliases": [
+    "Yuancheng yulu jie",
+    "Yuanchengyulujie"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0102",
+      "upstream_version": "3123b26",
+      "upstream_url": "https://github.com/kanripo/KR3j0102/tree/3123b268ca11667d1737158d89a07cf96e3b7f49",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0102",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0102/3123b268ca11667d1737158d89a07cf96e3b7f49",
+      "size_bytes": 107843,
+      "checksum_sha256": "c28a5bb25d9bb4aafbf02ec9b83cc566a50ec433ba7c48d3e853d14fc0de5992",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0102_000.txt",
+        "KR3j0102_001.txt",
+        "KR3j0102_002.txt",
+        "KR3j0102_003.txt",
+        "KR3j0102_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

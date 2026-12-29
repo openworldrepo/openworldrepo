@@ -1,0 +1,61 @@
+{
+  "id": "owr-011048",
+  "slug": "dagui-meng-guan-ji",
+  "title": {
+    "canonical": "Meng guan ji",
+    "lzh": "夢觀集",
+    "zh": "梦观集"
+  },
+  "author": {
+    "canonical": "Dagui",
+    "lzh": "釋大圭",
+    "zh": "释大圭"
+  },
+  "aliases": [
+    "Mengguanji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0533",
+      "upstream_version": "badb090",
+      "upstream_url": "https://github.com/kanripo/KR4d0533/tree/badb090bda02f70072dffa40621b7a3ba634a9e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0533",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0533/badb090bda02f70072dffa40621b7a3ba634a9e0",
+      "size_bytes": 54524,
+      "checksum_sha256": "6ee40505902e47664601a5f1d1543322bf3842cca1c1b7f4d2875bfd2d704522",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0533_000.txt",
+        "KR4d0533_001.txt",
+        "KR4d0533_002.txt",
+        "KR4d0533_003.txt",
+        "KR4d0533_004.txt",
+        "KR4d0533_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

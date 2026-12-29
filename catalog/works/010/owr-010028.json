@@ -1,0 +1,57 @@
+{
+  "id": "owr-010028",
+  "slug": "zanning-sun-pu",
+  "title": {
+    "canonical": "Sun pu",
+    "lzh": "筍譜",
+    "zh": "笋谱"
+  },
+  "author": {
+    "canonical": "Zanning",
+    "lzh": "釋贊寧",
+    "zh": "释赞宁"
+  },
+  "aliases": [
+    "Sunpu"
+  ],
+  "author_dates": "918-999",
+  "author_century": 10,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0041",
+      "upstream_version": "0a31fe6",
+      "upstream_url": "https://github.com/kanripo/KR3i0041/tree/0a31fe63be04f2e40b90c374225c7d5324eeb229",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0041",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0041/0a31fe63be04f2e40b90c374225c7d5324eeb229",
+      "size_bytes": 39610,
+      "checksum_sha256": "1d5fa345dd6fb27a1440be07cfee157100f52f0c0b60743d87d86c301f9ba892",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0041_000.txt",
+        "KR3i0041_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

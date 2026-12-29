@@ -1,0 +1,59 @@
+{
+  "id": "owr-009448",
+  "slug": "zhou-bida-yu-tang-za-ji",
+  "title": {
+    "canonical": "Yu tang za ji",
+    "lzh": "玉堂雜記",
+    "zh": "玉堂杂记"
+  },
+  "author": {
+    "canonical": "Zhou Bida",
+    "lzh": "周必大"
+  },
+  "aliases": [
+    "Yutang zaji",
+    "Yutangzaji"
+  ],
+  "author_dates": "1126-1206",
+  "author_century": 12,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2l0006",
+      "upstream_version": "a3319a2",
+      "upstream_url": "https://github.com/kanripo/KR2l0006/tree/a3319a2781802da421a834699f3ff73ac5a6b46a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2l/KR2l0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2l0006/a3319a2781802da421a834699f3ff73ac5a6b46a",
+      "size_bytes": 47982,
+      "checksum_sha256": "db899614056f73d21698b9360fb12854d8a045ea2972a2e1d67c47dd8714de68",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2l0006_000.txt",
+        "KR2l0006_001.txt",
+        "KR2l0006_002.txt",
+        "KR2l0006_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

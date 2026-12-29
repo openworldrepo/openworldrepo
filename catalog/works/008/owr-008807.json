@@ -1,0 +1,59 @@
+{
+  "id": "owr-008807",
+  "slug": "lu-can-chun-qiu-hu-shi-zhuan-bian-yi",
+  "title": {
+    "canonical": "Chun qiu hu shi zhuan bian yi",
+    "lzh": "春秋胡氏傳辨疑",
+    "zh": "春秋胡氏传辨疑"
+  },
+  "author": {
+    "canonical": "Lu Can",
+    "lzh": "陸粲",
+    "zh": "陆粲"
+  },
+  "aliases": [
+    "Chunqiu hushi zhuanbianyi",
+    "Chunqiuhushizhuanbianyi"
+  ],
+  "author_dates": "1494-1551",
+  "author_century": 16,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0078",
+      "upstream_version": "4a622bf",
+      "upstream_url": "https://github.com/kanripo/KR1e0078/tree/4a622bf9fbb58e96b97d1c3842cf8797f7aa5d83",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0078",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0078/4a622bf9fbb58e96b97d1c3842cf8797f7aa5d83",
+      "size_bytes": 52436,
+      "checksum_sha256": "d13362de6ce91bc9071999c046c04cd273187ac6689dc24e7b37a666fecbddcc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0078_000.txt",
+        "KR1e0078_001.txt",
+        "KR1e0078_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

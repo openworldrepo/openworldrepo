@@ -1,0 +1,59 @@
+{
+  "id": "owr-008752",
+  "slug": "liu-chang-liu-shi-chun-qiu-yi-lin",
+  "title": {
+    "canonical": "Liu shi chun qiu yi lin",
+    "lzh": "劉氏春秋意林",
+    "zh": "刘氏春秋意林"
+  },
+  "author": {
+    "canonical": "Liu Chang (劉敞)",
+    "lzh": "劉敞",
+    "zh": "刘敞"
+  },
+  "aliases": [
+    "Liushi chunqiu yilin",
+    "Liushichunqiuyilin"
+  ],
+  "author_dates": "1019-1068",
+  "author_century": 11,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0023",
+      "upstream_version": "39ab11c",
+      "upstream_url": "https://github.com/kanripo/KR1e0023/tree/39ab11c3cdef3e5575a6ab9de69cad0caca8726f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0023",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0023/39ab11c3cdef3e5575a6ab9de69cad0caca8726f",
+      "size_bytes": 112970,
+      "checksum_sha256": "204713e9c522767e36b7204514d9e7645f3cafbb5366b2956aa2856b14f5639a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0023_000.txt",
+        "KR1e0023_001.txt",
+        "KR1e0023_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

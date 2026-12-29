@@ -1,0 +1,60 @@
+{
+  "id": "owr-011413",
+  "slug": "anonymous-rong-fu-xian-sheng-yi-shi",
+  "title": {
+    "canonical": "Rong fu xian sheng yi shi",
+    "lzh": "容甫先生遺詩",
+    "zh": "容甫先生遗诗"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Rongfu xiansheng yishi",
+    "Rongfuxianshengyishi"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4f0061",
+      "upstream_version": "df080dc",
+      "upstream_url": "https://github.com/kanripo/KR4f0061/tree/df080dcdaf6c1adfcda1cc56c5d21d8b43f3fd59",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4f/KR4f0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4f0061/df080dcdaf6c1adfcda1cc56c5d21d8b43f3fd59",
+      "size_bytes": 65364,
+      "checksum_sha256": "94ec2d0f3c5a76f08ab9eba84370a6f4c436136877e77fa28df62c1bd2376d62",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4f0061_000.txt",
+        "KR4f0061_001.txt",
+        "KR4f0061_002.txt",
+        "KR4f0061_003.txt",
+        "KR4f0061_004.txt",
+        "KR4f0061_005.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

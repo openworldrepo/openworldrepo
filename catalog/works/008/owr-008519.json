@@ -1,0 +1,58 @@
+{
+  "id": "owr-008519",
+  "slug": "zheng-xuan-yi-wei-bian-zhong-bei",
+  "title": {
+    "canonical": "Yi wei bian zhong bei",
+    "lzh": "易緯辨終備",
+    "zh": "易纬辨终备"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Yiweibian zhongbei",
+    "Yiweibianzhongbei"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0165",
+      "upstream_version": "bcb09f4",
+      "upstream_url": "https://github.com/kanripo/KR1a0165/tree/bcb09f46de52ec2a0b21e4cca9e26e00ebecf95a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0165",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0165/bcb09f46de52ec2a0b21e4cca9e26e00ebecf95a",
+      "size_bytes": 4154,
+      "checksum_sha256": "f551331cfff2013a546a2b0ae464436e8a337d2b095a9bbb50cf65bb883550fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0165_000.txt",
+        "KR1a0165_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-010638",
+  "slug": "you-cu-you-zhi-shan-ji",
+  "title": {
+    "canonical": "You zhi shan ji",
+    "lzh": "游廌山集"
+  },
+  "author": {
+    "canonical": "You Cu",
+    "lzh": "游酢"
+  },
+  "aliases": [
+    "You zhi shanji",
+    "Youzhishanji"
+  ],
+  "author_dates": "1045-1115",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0114",
+      "upstream_version": "2c3a037",
+      "upstream_url": "https://github.com/kanripo/KR4d0114/tree/2c3a03716f5e0fafdf8a094392664edd64a0c32e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0114",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0114/2c3a03716f5e0fafdf8a094392664edd64a0c32e",
+      "size_bytes": 150762,
+      "checksum_sha256": "7961fa9376896e280a97a20ab7185ce7a614897726b91db23892fea1b27de32c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0114_000.txt",
+        "KR4d0114_001.txt",
+        "KR4d0114_002.txt",
+        "KR4d0114_003.txt",
+        "KR4d0114_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-009945",
+  "slug": "dong-geng-shu-lu",
+  "title": {
+    "canonical": "Shu lu",
+    "lzh": "書錄",
+    "zh": "书录"
+  },
+  "author": {
+    "canonical": "Dong Geng",
+    "lzh": "董更"
+  },
+  "aliases": [
+    "Shulu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0035",
+      "upstream_version": "a46be09",
+      "upstream_url": "https://github.com/kanripo/KR3h0035/tree/a46be09b202470007591d6182b297f3c10845d0a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0035/a46be09b202470007591d6182b297f3c10845d0a",
+      "size_bytes": 56081,
+      "checksum_sha256": "bb4581e75eac43b640d662f915b9771c6e4662cb159e43f923e181b73de6563b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0035_000.txt",
+        "KR3h0035_001.txt",
+        "KR3h0035_002.txt",
+        "KR3h0035_003.txt",
+        "KR3h0035_004.txt",
+        "KR3h0035_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

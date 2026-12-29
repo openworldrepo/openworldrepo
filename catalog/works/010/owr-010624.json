@@ -1,0 +1,59 @@
+{
+  "id": "owr-010624",
+  "slug": "rao-jie-yi-song-shi-ji",
+  "title": {
+    "canonical": "Yi song shi ji",
+    "lzh": "倚松詩集",
+    "zh": "倚松诗集"
+  },
+  "author": {
+    "canonical": "Rao Jie",
+    "lzh": "饒節",
+    "zh": "饶节"
+  },
+  "aliases": [
+    "Yisong shiji",
+    "Yisongshiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0100",
+      "upstream_version": "b9c8be6",
+      "upstream_url": "https://github.com/kanripo/KR4d0100/tree/b9c8be6c6a3e709551e842af40651dfc288cf03e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0100",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0100/b9c8be6c6a3e709551e842af40651dfc288cf03e",
+      "size_bytes": 103214,
+      "checksum_sha256": "5315ec4006568095c3adc7b02f0beaa405d742073081a73c14fe5cb53f1cae7e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0100_000.txt",
+        "KR4d0100_001.txt",
+        "KR4d0100_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

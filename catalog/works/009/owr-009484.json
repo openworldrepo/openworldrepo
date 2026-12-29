@@ -1,0 +1,59 @@
+{
+  "id": "owr-009484",
+  "slug": "su-xun-shi-fa",
+  "title": {
+    "canonical": "Shi fa",
+    "lzh": "謚法",
+    "zh": "谥法"
+  },
+  "author": {
+    "canonical": "Su Xun",
+    "lzh": "蘇洵",
+    "zh": "苏洵"
+  },
+  "aliases": [
+    "Shifa"
+  ],
+  "author_dates": "1009-1066",
+  "author_century": 11,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2m0022",
+      "upstream_version": "b53a6af",
+      "upstream_url": "https://github.com/kanripo/KR2m0022/tree/b53a6afe1451b55ea603310da9531ccc6b092e54",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2m/KR2m0022",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2m0022/b53a6afe1451b55ea603310da9531ccc6b092e54",
+      "size_bytes": 30387,
+      "checksum_sha256": "0005dfbb16a2e43092ae2e0c358bca8bb56753c3c5b617abd374cb8ed3dbb87f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2m0022_000.txt",
+        "KR2m0022_001.txt",
+        "KR2m0022_002.txt",
+        "KR2m0022_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

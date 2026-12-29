@@ -1,0 +1,53 @@
+{
+  "id": "owr-010371",
+  "slug": "ban-gu-han-wu-gu-shi",
+  "title": {
+    "canonical": "Han wu gu shi",
+    "lzh": "漢武故事",
+    "zh": "汉武故事"
+  },
+  "author": {
+    "canonical": "Ban Gu",
+    "lzh": "班固"
+  },
+  "aliases": [
+    "Hanwu gushi",
+    "Hanwugushi"
+  ],
+  "author_dates": "32-92",
+  "author_century": 1,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0095",
+      "upstream_version": "b0468b3",
+      "upstream_url": "https://github.com/kanripo/KR3l0095/blob/b0468b33cd591269e8b96cb16aeb30772fbaa7ec/KR3l0095_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0095/KR3l0095_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0095/b0468b33cd591269e8b96cb16aeb30772fbaa7ec/KR3l0095_000.txt",
+      "size_bytes": 13201,
+      "checksum_sha256": "fd0823faa9e66d011daa81ddb749ba220615d4876f160f27853ff0365ef9e386",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

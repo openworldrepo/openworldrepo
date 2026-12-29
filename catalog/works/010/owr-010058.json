@@ -1,0 +1,59 @@
+{
+  "id": "owr-010058",
+  "slug": "su-e-su-shi-yan-yi",
+  "title": {
+    "canonical": "Su shi yan yi",
+    "lzh": "蘇氏演義",
+    "zh": "苏氏演义"
+  },
+  "author": {
+    "canonical": "Su E",
+    "lzh": "蘇鶚",
+    "zh": "苏鹗"
+  },
+  "aliases": [
+    "Sushi yanyi",
+    "Sushiyanyi"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0028",
+      "upstream_version": "ddd334a",
+      "upstream_url": "https://github.com/kanripo/KR3j0028/tree/ddd334a1b67c4b3dae40dfe0d5752186168ae2e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0028",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0028/ddd334a1b67c4b3dae40dfe0d5752186168ae2e4",
+      "size_bytes": 48561,
+      "checksum_sha256": "78ee8c258b8e27e9a6989d27703271054a57406af30ea7d35c8d597a47af4ece",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0028_000.txt",
+        "KR3j0028_001.txt",
+        "KR3j0028_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

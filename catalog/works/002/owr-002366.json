@@ -7,7 +7,9 @@
     "lzh": "淮南鴻烈解"
   },
   "author": {
-    "canonical": "Liu An"
+    "canonical": "Liu An",
+    "lzh": "劉安",
+    "zh": "刘安"
   },
   "aliases": [
     "Huainan Honglie Jie"
@@ -69,6 +71,62 @@
         "KR3j0010_021.txt"
       ],
       "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5f0018",
+      "upstream_version": "7193124",
+      "upstream_url": "https://github.com/kanripo/KR5f0018/tree/7193124d7517f291ca01d7138c602e7487daaf30",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5f/KR5f0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5f0018/7193124d7517f291ca01d7138c602e7487daaf30",
+      "size_bytes": 690353,
+      "checksum_sha256": "41afe61647be89aeb2cba33dc16afc92e84e931ba15da945bf271652f7146975",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5f0018_000.txt",
+        "KR5f0018_001.txt",
+        "KR5f0018_002.txt",
+        "KR5f0018_003.txt",
+        "KR5f0018_004.txt",
+        "KR5f0018_005.txt",
+        "KR5f0018_006.txt",
+        "KR5f0018_007.txt",
+        "KR5f0018_008.txt",
+        "KR5f0018_009.txt",
+        "KR5f0018_010.txt",
+        "KR5f0018_011.txt",
+        "KR5f0018_012.txt",
+        "KR5f0018_013.txt",
+        "KR5f0018_014.txt",
+        "KR5f0018_015.txt",
+        "KR5f0018_016.txt",
+        "KR5f0018_017.txt",
+        "KR5f0018_018.txt",
+        "KR5f0018_019.txt",
+        "KR5f0018_020.txt",
+        "KR5f0018_021.txt",
+        "KR5f0018_022.txt",
+        "KR5f0018_023.txt",
+        "KR5f0018_024.txt",
+        "KR5f0018_025.txt",
+        "KR5f0018_026.txt",
+        "KR5f0018_027.txt",
+        "KR5f0018_028.txt",
+        "KR5f0018_029.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
     }
   ]
 }

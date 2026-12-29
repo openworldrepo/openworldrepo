@@ -1,0 +1,61 @@
+{
+  "id": "owr-010323",
+  "slug": "wenying-xiang-shan-ye-lu",
+  "title": {
+    "canonical": "Xiang shan ye lu",
+    "lzh": "湘山野錄",
+    "zh": "湘山野录"
+  },
+  "author": {
+    "canonical": "Wenying",
+    "lzh": "釋文瑩",
+    "zh": "释文莹"
+  },
+  "aliases": [
+    "Xiang shanye lu",
+    "Xiangshanyelu"
+  ],
+  "author_dates": "10th century",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0045",
+      "upstream_version": "d3ff9a1",
+      "upstream_url": "https://github.com/kanripo/KR3l0045/tree/d3ff9a199c77f1e151e6b123e7c0b7045c411200",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0045",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0045/d3ff9a199c77f1e151e6b123e7c0b7045c411200",
+      "size_bytes": 118904,
+      "checksum_sha256": "c4dae0556323b6b582f8e780de12e4317e2378ed32c19f193ffe7ed4f1b928ce",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0045_000.txt",
+        "KR3l0045_001.txt",
+        "KR3l0045_002.txt",
+        "KR3l0045_003.txt",
+        "KR3l0045_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

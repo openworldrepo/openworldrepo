@@ -1,0 +1,60 @@
+{
+  "id": "owr-010006",
+  "slug": "du-wan-yun-lin-shi-pu",
+  "title": {
+    "canonical": "Yun lin shi pu",
+    "lzh": "雲林石譜",
+    "zh": "云林石谱"
+  },
+  "author": {
+    "canonical": "Du Wan",
+    "lzh": "杜綰",
+    "zh": "杜绾"
+  },
+  "aliases": [
+    "Yunlin shipu",
+    "Yunlinshipu"
+  ],
+  "author_dates": "active 1126",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0018",
+      "upstream_version": "02c50a9",
+      "upstream_url": "https://github.com/kanripo/KR3i0018/tree/02c50a9b721aa46a0ef356d21bcc1479df95a2f4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0018/02c50a9b721aa46a0ef356d21bcc1479df95a2f4",
+      "size_bytes": 42616,
+      "checksum_sha256": "a95fd35816a65e3187c40e13a1ed9782de349c12dcd58a1b578c6800788c34da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0018_000.txt",
+        "KR3i0018_001.txt",
+        "KR3i0018_002.txt",
+        "KR3i0018_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

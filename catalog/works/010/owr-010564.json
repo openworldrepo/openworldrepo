@@ -1,0 +1,58 @@
+{
+  "id": "owr-010564",
+  "slug": "anonymous-xue-dou-xian-he-shang-ming-jue-da-shi-song-gu-ji",
+  "title": {
+    "canonical": "Xue dou xian he shang ming jue da shi song gu ji",
+    "lzh": "雪竇顯和尚明覺大師頌古集",
+    "zh": "雪窦显和尚明觉大师颂古集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Xuedouxian heshang mingjue dashi songguji",
+    "Xuedouxianheshangmingjuedashisongguji",
+    "雪竇四集"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0033",
+      "upstream_version": "9e2c039",
+      "upstream_url": "https://github.com/kanripo/KR4d0033/tree/9e2c039f0ad2d6e8e96afb78f6e669190a7b33cc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0033/9e2c039f0ad2d6e8e96afb78f6e669190a7b33cc",
+      "size_bytes": 147712,
+      "checksum_sha256": "e7cc405bc41a3a21c5cf5847d20f9bc95e648558ff27718e4cbbba4da6b29603",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0033_000.txt",
+        "KR4d0033_001.txt",
+        "KR4d0033_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

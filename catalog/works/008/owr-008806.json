@@ -1,0 +1,63 @@
+{
+  "id": "owr-008806",
+  "slug": "lu-can-zuo-zhuan-fu-zhu",
+  "title": {
+    "canonical": "Zuo zhuan fu zhu",
+    "lzh": "左傳附注",
+    "zh": "左传附注"
+  },
+  "author": {
+    "canonical": "Lu Can",
+    "lzh": "陸粲",
+    "zh": "陆粲"
+  },
+  "aliases": [
+    "Zuozhuan fuzhu",
+    "Zuozhuanfuzhu"
+  ],
+  "author_dates": "1494-1551",
+  "author_century": 16,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0077",
+      "upstream_version": "9f651d9",
+      "upstream_url": "https://github.com/kanripo/KR1e0077/tree/9f651d955e1ef4a9216e4959a90d190af97faa1c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0077",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0077/9f651d955e1ef4a9216e4959a90d190af97faa1c",
+      "size_bytes": 187339,
+      "checksum_sha256": "e3de7f99e104f8236f78a7d1abd35f4bc4cdeebee0c81801b709b9b215f4b593",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0077_000.txt",
+        "KR1e0077_001.txt",
+        "KR1e0077_002.txt",
+        "KR1e0077_003.txt",
+        "KR1e0077_004.txt",
+        "KR1e0077_005.txt",
+        "KR1e0077_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

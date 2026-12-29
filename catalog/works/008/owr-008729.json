@@ -1,0 +1,66 @@
+{
+  "id": "owr-008729",
+  "slug": "sima-guang-shu-yi",
+  "title": {
+    "canonical": "Shu yi",
+    "lzh": "書儀",
+    "zh": "书仪"
+  },
+  "author": {
+    "canonical": "Sima Guang",
+    "lzh": "司馬光",
+    "zh": "司马光"
+  },
+  "aliases": [
+    "Shuyi"
+  ],
+  "author_dates": "1019-1086",
+  "author_century": 11,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0088",
+      "upstream_version": "c06435a",
+      "upstream_url": "https://github.com/kanripo/KR1d0088/tree/c06435a8ea741a5d968208653bfb730e84038a0e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0088/c06435a8ea741a5d968208653bfb730e84038a0e",
+      "size_bytes": 182293,
+      "checksum_sha256": "7d074227b149b8417b462e861b4c4a80c0fedb7c9c8d375f934e9775373df385",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0088_000.txt",
+        "KR1d0088_001.txt",
+        "KR1d0088_002.txt",
+        "KR1d0088_003.txt",
+        "KR1d0088_004.txt",
+        "KR1d0088_005.txt",
+        "KR1d0088_006.txt",
+        "KR1d0088_007.txt",
+        "KR1d0088_008.txt",
+        "KR1d0088_009.txt",
+        "KR1d0088_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

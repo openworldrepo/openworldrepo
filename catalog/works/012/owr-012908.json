@@ -1,0 +1,61 @@
+{
+  "id": "owr-012908",
+  "slug": "guo-zhicheng-xi-yun-ji",
+  "title": {
+    "canonical": "Xi yun ji",
+    "lzh": "西雲集",
+    "zh": "西云集"
+  },
+  "author": {
+    "canonical": "Guo Zhicheng",
+    "lzh": "郭志誠",
+    "zh": "郭志诚"
+  },
+  "aliases": [
+    "Xi yunji",
+    "Xiyunji",
+    "西雲雪"
+  ],
+  "author_dates": "1219-1293",
+  "author_century": 13,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0049",
+      "upstream_version": "6fb2c89",
+      "upstream_url": "https://github.com/kanripo/KR5e0049/tree/6fb2c89385c057463507a5acf310347e3c71af97",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0049",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0049/6fb2c89385c057463507a5acf310347e3c71af97",
+      "size_bytes": 27778,
+      "checksum_sha256": "ee7199699a3c325ddfb3406a00d5b84de9cc1d7e39886dfdf77ac4ad4b5e50a3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0049_000.txt",
+        "KR5e0049_001.txt",
+        "KR5e0049_002.txt",
+        "KR5e0049_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "owr-011661",
+  "slug": "cai-shen-you-gu-ci",
+  "title": {
+    "canonical": "You gu ci",
+    "lzh": "友古詞",
+    "zh": "友古词"
+  },
+  "author": {
+    "canonical": "Cai Shen (蔡伸)",
+    "lzh": "蔡伸"
+  },
+  "aliases": [
+    "Youguci"
+  ],
+  "author_dates": "died 1156",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0018",
+      "upstream_version": "0086368",
+      "upstream_url": "https://github.com/kanripo/KR4j0018/tree/00863683420739e99d9a16f7703a4fd3dab154ea",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0018",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0018/00863683420739e99d9a16f7703a4fd3dab154ea",
+      "size_bytes": 41403,
+      "checksum_sha256": "6bf7a8ff04e214719b069887e186989a3775b48007b11a9fd17131dbe29492f4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0018_000.txt",
+        "KR4j0018_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

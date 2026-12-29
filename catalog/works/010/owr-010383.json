@@ -1,0 +1,58 @@
+{
+  "id": "owr-010383",
+  "slug": "fengyizi-gui-yuan-cong-tan",
+  "title": {
+    "canonical": "Gui yuan cong tan",
+    "lzh": "桂苑叢談",
+    "zh": "桂苑丛谈"
+  },
+  "author": {
+    "canonical": "Fengyizi",
+    "lzh": "馮翊子",
+    "zh": "冯翊子"
+  },
+  "aliases": [
+    "Guiyuan congtan",
+    "Guiyuancongtan"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0108",
+      "upstream_version": "9452ed9",
+      "upstream_url": "https://github.com/kanripo/KR3l0108/tree/9452ed9ee97f9d7ecb2d3a21ab7b865de424eb8a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0108",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0108/9452ed9ee97f9d7ecb2d3a21ab7b865de424eb8a",
+      "size_bytes": 20069,
+      "checksum_sha256": "afc38c5d5b6765a41012d74c37518fef17d840c6f76d5f4ca70652766127b510",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0108_000.txt",
+        "KR3l0108_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

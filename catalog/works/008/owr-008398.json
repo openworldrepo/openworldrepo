@@ -1,0 +1,61 @@
+{
+  "id": "owr-008398",
+  "slug": "xu-zonggan-yi-chuan-deng",
+  "title": {
+    "canonical": "Yi chuan deng",
+    "lzh": "易傳燈",
+    "zh": "易传灯"
+  },
+  "author": {
+    "canonical": "Xu Zonggan",
+    "lzh": "徐總幹",
+    "zh": "徐总干"
+  },
+  "aliases": [
+    "Yichuan deng",
+    "Yichuandeng"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0044",
+      "upstream_version": "5067bd7",
+      "upstream_url": "https://github.com/kanripo/KR1a0044/tree/5067bd7aceda608efe7336da511b035ff14c7ed4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0044",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0044/5067bd7aceda608efe7336da511b035ff14c7ed4",
+      "size_bytes": 81828,
+      "checksum_sha256": "81b87386d816e228504058188817b22b8ed5cc112a4c92c26879a96ac4de5fbf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0044_000.txt",
+        "KR1a0044_001.txt",
+        "KR1a0044_002.txt",
+        "KR1a0044_003.txt",
+        "KR1a0044_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

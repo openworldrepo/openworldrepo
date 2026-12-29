@@ -1,0 +1,59 @@
+{
+  "id": "owr-010119",
+  "slug": "su-shi-chou-chi-bi-ji",
+  "title": {
+    "canonical": "Chou chi bi ji",
+    "lzh": "仇池筆記",
+    "zh": "仇池笔记"
+  },
+  "author": {
+    "canonical": "Su Shi",
+    "lzh": "蘇軾",
+    "zh": "苏轼"
+  },
+  "aliases": [
+    "Chouchi biji",
+    "Chouchibiji"
+  ],
+  "author_dates": "1036-1101",
+  "author_century": 11,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0093",
+      "upstream_version": "1309024",
+      "upstream_url": "https://github.com/kanripo/KR3j0093/tree/1309024b132adf8e74029855f0aef70004509781",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0093",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0093/1309024b132adf8e74029855f0aef70004509781",
+      "size_bytes": 31483,
+      "checksum_sha256": "000193991074bcd2eb171bbd427394afb419585f007cecfe874e28079ab8608b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0093_000.txt",
+        "KR3j0093_001.txt",
+        "KR3j0093_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

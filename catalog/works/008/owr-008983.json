@@ -1,0 +1,63 @@
+{
+  "id": "owr-008983",
+  "slug": "zhu-mouwei-pian-ya",
+  "title": {
+    "canonical": "Pian ya",
+    "lzh": "駢雅",
+    "zh": "骈雅"
+  },
+  "author": {
+    "canonical": "Zhu Mouwei",
+    "lzh": "朱謀㙔",
+    "zh": "朱谋㙔"
+  },
+  "aliases": [
+    "Pianya"
+  ],
+  "author_dates": "died 1624",
+  "author_century": 17,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0013",
+      "upstream_version": "47201aa",
+      "upstream_url": "https://github.com/kanripo/KR1j0013/tree/47201aa84243465620e5044ea29bc5448d1b27e3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0013/47201aa84243465620e5044ea29bc5448d1b27e3",
+      "size_bytes": 62731,
+      "checksum_sha256": "15ab008a6ccfbec74efd8bc8548bbb5202bddf05861f16e771d4efd4860e6a90",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0013_000.txt",
+        "KR1j0013_001.txt",
+        "KR1j0013_002.txt",
+        "KR1j0013_003.txt",
+        "KR1j0013_004.txt",
+        "KR1j0013_005.txt",
+        "KR1j0013_006.txt",
+        "KR1j0013_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

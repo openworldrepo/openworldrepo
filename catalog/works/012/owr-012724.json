@@ -1,0 +1,60 @@
+{
+  "id": "owr-012724",
+  "slug": "liu-daoming-wu-dang-fu-di-zong-zhen-ji",
+  "title": {
+    "canonical": "Wu dang fu di zong zhen ji",
+    "lzh": "武當福地總真集",
+    "zh": "武当福地总真集"
+  },
+  "author": {
+    "canonical": "Liu Daoming",
+    "lzh": "劉道明",
+    "zh": "刘道明"
+  },
+  "aliases": [
+    "Wudang fudi zongzhenji",
+    "Wudangfudizongzhenji"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0362",
+      "upstream_version": "2c4f779",
+      "upstream_url": "https://github.com/kanripo/KR5c0362/tree/2c4f779736abebfb73c0cc215b240a7798736288",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0362",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0362/2c4f779736abebfb73c0cc215b240a7798736288",
+      "size_bytes": 62489,
+      "checksum_sha256": "8ccb89f9072afcc82450aac09b53794eb979c0c27b5e8f6f2777f054f0005d77",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0362_000.txt",
+        "KR5c0362_001.txt",
+        "KR5c0362_002.txt",
+        "KR5c0362_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

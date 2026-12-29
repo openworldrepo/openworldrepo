@@ -1,0 +1,62 @@
+{
+  "id": "owr-010436",
+  "slug": "li-yong-li-bei-hai-ji",
+  "title": {
+    "canonical": "Li bei hai ji",
+    "lzh": "李北海集"
+  },
+  "author": {
+    "canonical": "Li Yong",
+    "lzh": "李邕"
+  },
+  "aliases": [
+    "Libeihai ji",
+    "Libeihaiji"
+  ],
+  "author_dates": "678-747",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0010",
+      "upstream_version": "a516add",
+      "upstream_url": "https://github.com/kanripo/KR4c0010/tree/a516addfb8561b2830fd93bfb5873e6aff859c2e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0010/a516addfb8561b2830fd93bfb5873e6aff859c2e",
+      "size_bytes": 108281,
+      "checksum_sha256": "554e34cac9b8a6058301422a6be1dba1129c429e6802ca5d0665a9208b1c6ddc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0010_000.txt",
+        "KR4c0010_001.txt",
+        "KR4c0010_002.txt",
+        "KR4c0010_003.txt",
+        "KR4c0010_004.txt",
+        "KR4c0010_005.txt",
+        "KR4c0010_006.txt",
+        "KR4c0010_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

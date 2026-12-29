@@ -1,0 +1,68 @@
+{
+  "id": "owr-010991",
+  "slug": "ma-zhen-xia-wai-shi-ji",
+  "title": {
+    "canonical": "Xia wai shi ji",
+    "lzh": "霞外詩集",
+    "zh": "霞外诗集"
+  },
+  "author": {
+    "canonical": "Ma Zhen",
+    "lzh": "馬臻",
+    "zh": "马臻"
+  },
+  "aliases": [
+    "Xiawai shiji",
+    "Xiawaishiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0475",
+      "upstream_version": "204b78c",
+      "upstream_url": "https://github.com/kanripo/KR4d0475/tree/204b78cfc275cb30f985bce8be58773bc64a5c6e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0475",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0475/204b78cfc275cb30f985bce8be58773bc64a5c6e",
+      "size_bytes": 193242,
+      "checksum_sha256": "ffd0a04289780bc295835b45c68bcb2690d9bdbd665b4d26f80c42b6525adc7d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0475_000.txt",
+        "KR4d0475_001.txt",
+        "KR4d0475_002.txt",
+        "KR4d0475_003.txt",
+        "KR4d0475_004.txt",
+        "KR4d0475_005.txt",
+        "KR4d0475_006.txt",
+        "KR4d0475_007.txt",
+        "KR4d0475_008.txt",
+        "KR4d0475_009.txt",
+        "KR4d0475_010.txt",
+        "KR4d0475_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

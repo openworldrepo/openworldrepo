@@ -1,0 +1,57 @@
+{
+  "id": "owr-008650",
+  "slug": "yu-tingchun-zhou-li-fu-gu-bian",
+  "title": {
+    "canonical": "Zhou li fu gu bian",
+    "lzh": "周禮復古編",
+    "zh": "周礼复古编"
+  },
+  "author": {
+    "canonical": "Yu Tingchun",
+    "lzh": "兪庭椿"
+  },
+  "aliases": [
+    "Zhouli fugu bian",
+    "Zhoulifugubian"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0006",
+      "upstream_version": "bb072b4",
+      "upstream_url": "https://github.com/kanripo/KR1d0006/tree/bb072b4f9bf90045e04db51bfe9256887c2294ee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0006/bb072b4f9bf90045e04db51bfe9256887c2294ee",
+      "size_bytes": 41389,
+      "checksum_sha256": "0217d64d651fa9f501d16c9c05a1bb9cfd089c1c9448ec25249a04fb9d99c944",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0006_000.txt",
+        "KR1d0006_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

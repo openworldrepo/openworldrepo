@@ -1,0 +1,58 @@
+{
+  "id": "owr-008862",
+  "slug": "mao-qiling-xiao-jing-wen",
+  "title": {
+    "canonical": "Xiao jing wen",
+    "lzh": "孝經問",
+    "zh": "孝经问"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Xiaojing wen",
+    "Xiaojingwen"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1f0013",
+      "upstream_version": "4873aa3",
+      "upstream_url": "https://github.com/kanripo/KR1f0013/tree/4873aa3c13fc9226d57941068eabf425524ecb95",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1f/KR1f0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1f0013/4873aa3c13fc9226d57941068eabf425524ecb95",
+      "size_bytes": 26460,
+      "checksum_sha256": "30d0acf18c85d81e228f6756b191c1d39a41295bac7a55554d52d8a9ec347c95",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1f0013_000.txt",
+        "KR1f0013_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

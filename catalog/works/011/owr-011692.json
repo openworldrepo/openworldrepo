@@ -1,0 +1,58 @@
+{
+  "id": "owr-011692",
+  "slug": "liu-guo-long-zhou-ci",
+  "title": {
+    "canonical": "Long zhou ci",
+    "lzh": "龍洲詞",
+    "zh": "龙洲词"
+  },
+  "author": {
+    "canonical": "Liu Guo",
+    "lzh": "劉過",
+    "zh": "刘过"
+  },
+  "aliases": [
+    "Longzhou ci",
+    "Longzhouci"
+  ],
+  "author_dates": "1154-1206",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0050",
+      "upstream_version": "dd57c42",
+      "upstream_url": "https://github.com/kanripo/KR4j0050/tree/dd57c422f5a738ca9b17786dfaf5d1d960c8baca",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0050/dd57c422f5a738ca9b17786dfaf5d1d960c8baca",
+      "size_bytes": 20274,
+      "checksum_sha256": "1f0bdffd78504fe5fbff90179cd5813ae15cee834efebc2044e222e3a47aa02c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0050_000.txt",
+        "KR4j0050_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

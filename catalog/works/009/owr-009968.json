@@ -1,0 +1,59 @@
+{
+  "id": "owr-009968",
+  "slug": "zhang-chou-nan-yang-shu-hua-biao",
+  "title": {
+    "canonical": "Nan yang shu hua biao",
+    "lzh": "南陽書畫表",
+    "zh": "南阳书画表"
+  },
+  "author": {
+    "canonical": "Zhang Chou",
+    "lzh": "張丑",
+    "zh": "张丑"
+  },
+  "aliases": [
+    "Nanyang shuhua biao",
+    "Nanyangshuhuabiao"
+  ],
+  "author_dates": "1577-1635",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0059",
+      "upstream_version": "efd5288",
+      "upstream_url": "https://github.com/kanripo/KR3h0059/tree/efd528855d0a7be4cdf838f2c91e2abaade17f46",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0059/efd528855d0a7be4cdf838f2c91e2abaade17f46",
+      "size_bytes": 7280,
+      "checksum_sha256": "90130ef08786e275a121c6b8f6baa832025387e88c4054f086535670cfa6d7e8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0059_000.txt",
+        "KR3h0059_001.txt",
+        "KR3h0059_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

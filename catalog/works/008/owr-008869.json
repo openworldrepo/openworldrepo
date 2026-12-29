@@ -1,0 +1,62 @@
+{
+  "id": "owr-008869",
+  "slug": "mao-juzheng-liu-jing-zheng-wu",
+  "title": {
+    "canonical": "Liu jing zheng wu",
+    "lzh": "六經正誤",
+    "zh": "六经正误"
+  },
+  "author": {
+    "canonical": "Mao Juzheng",
+    "lzh": "毛居正"
+  },
+  "aliases": [
+    "Liujing zhengwu",
+    "Liujingzhengwu"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0007",
+      "upstream_version": "530a3fa",
+      "upstream_url": "https://github.com/kanripo/KR1g0007/tree/530a3fa22f50f9853bb2dcf7ca372c09c0169c6b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0007/530a3fa22f50f9853bb2dcf7ca372c09c0169c6b",
+      "size_bytes": 172721,
+      "checksum_sha256": "21012b311cb4e3b53398a02cbd30c468c61cb583b28723e316fa79e0ae237940",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0007_000.txt",
+        "KR1g0007_001.txt",
+        "KR1g0007_002.txt",
+        "KR1g0007_003.txt",
+        "KR1g0007_004.txt",
+        "KR1g0007_005.txt",
+        "KR1g0007_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

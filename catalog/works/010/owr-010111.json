@@ -1,0 +1,58 @@
+{
+  "id": "owr-010111",
+  "slug": "li-chuo-shang-shu-gu-shi",
+  "title": {
+    "canonical": "Shang shu gu shi",
+    "lzh": "尚書故實",
+    "zh": "尚书故实"
+  },
+  "author": {
+    "canonical": "Li Chuo",
+    "lzh": "李綽",
+    "zh": "李绰"
+  },
+  "aliases": [
+    "Shangshu gushi",
+    "Shangshugushi"
+  ],
+  "author_dates": "ca. 805-862",
+  "author_century": 9,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0084",
+      "upstream_version": "e63a88b",
+      "upstream_url": "https://github.com/kanripo/KR3j0084/tree/e63a88b7e5b0427c8a37aed0583d45e5bad99600",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0084",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0084/e63a88b7e5b0427c8a37aed0583d45e5bad99600",
+      "size_bytes": 26118,
+      "checksum_sha256": "8904c6d83f5ea640ee4e6da4a189ba10e9bab7f3fb3773bc95c1d4f0e1cbb740",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0084_000.txt",
+        "KR3j0084_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

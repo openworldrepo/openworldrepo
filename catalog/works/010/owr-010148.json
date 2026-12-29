@@ -1,0 +1,60 @@
+{
+  "id": "owr-010148",
+  "slug": "han-biao-jian-quan-ri-ji",
+  "title": {
+    "canonical": "Jian quan ri ji",
+    "lzh": "澗泉日記",
+    "zh": "涧泉日记"
+  },
+  "author": {
+    "canonical": "Han Biao",
+    "lzh": "韓淲",
+    "zh": "韩淲"
+  },
+  "aliases": [
+    "Jian quan riji",
+    "Jianquanriji"
+  ],
+  "author_dates": "1160-1224",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0122",
+      "upstream_version": "2897f64",
+      "upstream_url": "https://github.com/kanripo/KR3j0122/tree/2897f64b6899dc3d91286c84dfdb6c852e85f728",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0122",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0122/2897f64b6899dc3d91286c84dfdb6c852e85f728",
+      "size_bytes": 60156,
+      "checksum_sha256": "871e9855debdd72be894b0445afac5a7f8da6c759577f9d4fa77ef89fbfeee20",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0122_000.txt",
+        "KR3j0122_001.txt",
+        "KR3j0122_002.txt",
+        "KR3j0122_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

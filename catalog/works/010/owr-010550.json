@@ -1,0 +1,65 @@
+{
+  "id": "owr-010550",
+  "slug": "wei-ye-dong-guan-ji",
+  "title": {
+    "canonical": "Dong guan ji",
+    "lzh": "東觀集",
+    "zh": "东观集"
+  },
+  "author": {
+    "canonical": "Wei Ye",
+    "lzh": "魏野"
+  },
+  "aliases": [
+    "Dongguanji"
+  ],
+  "author_dates": "960-1019",
+  "author_century": 10,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0019",
+      "upstream_version": "637c6c0",
+      "upstream_url": "https://github.com/kanripo/KR4d0019/tree/637c6c07333aec1583e59411866ab0f82674987a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0019/637c6c07333aec1583e59411866ab0f82674987a",
+      "size_bytes": 87030,
+      "checksum_sha256": "e78679b8603743569a9fac52ffe9cf88e110bd56a4033deebb85d9da4191f5f3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0019_000.txt",
+        "KR4d0019_001.txt",
+        "KR4d0019_002.txt",
+        "KR4d0019_003.txt",
+        "KR4d0019_004.txt",
+        "KR4d0019_005.txt",
+        "KR4d0019_006.txt",
+        "KR4d0019_007.txt",
+        "KR4d0019_008.txt",
+        "KR4d0019_009.txt",
+        "KR4d0019_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

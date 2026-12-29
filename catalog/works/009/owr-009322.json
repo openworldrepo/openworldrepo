@@ -1,0 +1,59 @@
+{
+  "id": "owr-009322",
+  "slug": "anonymous-wu-xi-xian-zhi",
+  "title": {
+    "canonical": "Wu xi xian zhi",
+    "lzh": "無錫縣志",
+    "zh": "无锡县志"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Wuxixian zhi",
+    "Wuxixianzhi"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0028",
+      "upstream_version": "70106ab",
+      "upstream_url": "https://github.com/kanripo/KR2k0028/tree/70106ab0cfc3440546b83ca35e29090c1167dd53",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0028",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0028/70106ab0cfc3440546b83ca35e29090c1167dd53",
+      "size_bytes": 258471,
+      "checksum_sha256": "4a83b1c953825508f151107298d17a08d9b53a006e4bbcf8b581d820b8a20ebe",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0028_000.txt",
+        "KR2k0028_001.txt",
+        "KR2k0028_002.txt",
+        "KR2k0028_003.txt",
+        "KR2k0028_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-008923",
+  "slug": "zhang-cunzhong-si-shu-tong-zheng",
+  "title": {
+    "canonical": "Si shu tong zheng",
+    "lzh": "四書通證",
+    "zh": "四书通证"
+  },
+  "author": {
+    "canonical": "Zhang Cunzhong",
+    "lzh": "張存中",
+    "zh": "张存中"
+  },
+  "aliases": [
+    "Sishu tongzheng",
+    "Sishutongzheng"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0035",
+      "upstream_version": "730480f",
+      "upstream_url": "https://github.com/kanripo/KR1h0035/tree/730480fa7fee71317466f236c1fc492a4f1f3cd3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0035/730480fa7fee71317466f236c1fc492a4f1f3cd3",
+      "size_bytes": 219551,
+      "checksum_sha256": "12f3995b6e52bad3a4f54d34822ab5d7bc8f59fd4e6d15a331f4a190eeab8160",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0035_000.txt",
+        "KR1h0035_001.txt",
+        "KR1h0035_002.txt",
+        "KR1h0035_003.txt",
+        "KR1h0035_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-012607",
+  "slug": "liu-ci-hun-su-yi-sheng-lu",
+  "title": {
+    "canonical": "Hun su yi sheng lu",
+    "lzh": "混俗頤生錄",
+    "zh": "混俗颐生录"
+  },
+  "author": {
+    "canonical": "Liu Ci",
+    "lzh": "劉詞",
+    "zh": "刘词"
+  },
+  "aliases": [
+    "Hunsu yi shenglu",
+    "Hunsuyishenglu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0245",
+      "upstream_version": "4a704d4",
+      "upstream_url": "https://github.com/kanripo/KR5c0245/tree/4a704d40579dfe033ad75b01d2789618fc3a6621",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0245",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0245/4a704d40579dfe033ad75b01d2789618fc3a6621",
+      "size_bytes": 24974,
+      "checksum_sha256": "dfedf724d65f737299d3eaa8034e3c2eb57c4dd47a75066aa22a9d553d18deac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0245_000.txt",
+        "KR5c0245_001.txt",
+        "KR5c0245_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

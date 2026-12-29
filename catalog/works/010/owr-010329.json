@@ -1,0 +1,63 @@
+{
+  "id": "owr-010329",
+  "slug": "cai-tao-tie-wei-shan-cong-tan",
+  "title": {
+    "canonical": "Tie wei shan cong tan",
+    "lzh": "鐵圍山叢談",
+    "zh": "铁围山丛谈"
+  },
+  "author": {
+    "canonical": "Cai Tao",
+    "lzh": "蔡絛",
+    "zh": "蔡绦"
+  },
+  "aliases": [
+    "Tieweishan congtan",
+    "Tieweishancongtan"
+  ],
+  "author_dates": "active 1124-1150",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0051",
+      "upstream_version": "a4077f6",
+      "upstream_url": "https://github.com/kanripo/KR3l0051/tree/a4077f6bd315dc8e3375efa51195d0eb43fa0a62",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0051",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0051/a4077f6bd315dc8e3375efa51195d0eb43fa0a62",
+      "size_bytes": 164869,
+      "checksum_sha256": "cb1ce70a98b126cb32ceef37b3d6114818fa2631b90842be6bd5903c60c72135",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0051_000.txt",
+        "KR3l0051_001.txt",
+        "KR3l0051_002.txt",
+        "KR3l0051_003.txt",
+        "KR3l0051_004.txt",
+        "KR3l0051_005.txt",
+        "KR3l0051_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

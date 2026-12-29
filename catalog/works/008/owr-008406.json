@@ -1,0 +1,59 @@
+{
+  "id": "owr-008406",
+  "slug": "cai-yuan-zhou-yi-gua-yao-jing-zhuan-xun-jie",
+  "title": {
+    "canonical": "Zhou yi gua yao jing zhuan xun jie",
+    "lzh": "周易卦爻經傳訓解",
+    "zh": "周易卦爻经传训解"
+  },
+  "author": {
+    "canonical": "Cai Yuan",
+    "lzh": "蔡淵",
+    "zh": "蔡渊"
+  },
+  "aliases": [
+    "Zhouyi guayao jingzhuan xunjie",
+    "Zhouyiguayaojingzhuanxunjie"
+  ],
+  "author_dates": "1148-1236",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0052",
+      "upstream_version": "9805f72",
+      "upstream_url": "https://github.com/kanripo/KR1a0052/tree/9805f72470f650dcbe244b38d22d2fc26e7f8994",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0052",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0052/9805f72470f650dcbe244b38d22d2fc26e7f8994",
+      "size_bytes": 177085,
+      "checksum_sha256": "ee9a51a22ce7ad2e45e09a9b7f8a495c863c864558ca38eca7acb73f0bfb618e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0052_000.txt",
+        "KR1a0052_001.txt",
+        "KR1a0052_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

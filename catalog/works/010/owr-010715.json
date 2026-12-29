@@ -1,0 +1,60 @@
+{
+  "id": "owr-010715",
+  "slug": "wang-zhi-xue-xi-ji",
+  "title": {
+    "canonical": "Xue xi ji",
+    "lzh": "雪溪集"
+  },
+  "author": {
+    "canonical": "Wang Zhi (王銍)",
+    "lzh": "王銍",
+    "zh": "王铚"
+  },
+  "aliases": [
+    "Xuexiji"
+  ],
+  "author_dates": "active 1122-1144",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0193",
+      "upstream_version": "ab0af84",
+      "upstream_url": "https://github.com/kanripo/KR4d0193/tree/ab0af84dfc28d935304ae4ddf922e43275542251",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0193",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0193/ab0af84dfc28d935304ae4ddf922e43275542251",
+      "size_bytes": 57110,
+      "checksum_sha256": "42a3f52bcdec195b33fb0f29e42bae1eaeff33c0f2140d1566027a0e40e14fb1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0193_000.txt",
+        "KR4d0193_001.txt",
+        "KR4d0193_002.txt",
+        "KR4d0193_003.txt",
+        "KR4d0193_004.txt",
+        "KR4d0193_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

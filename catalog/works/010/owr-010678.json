@@ -1,0 +1,56 @@
+{
+  "id": "owr-010678",
+  "slug": "anonymous-jian-zhai-shi-wai-ji",
+  "title": {
+    "canonical": "Jian zhai shi wai ji",
+    "lzh": "簡齋詩外集",
+    "zh": "简斋诗外集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jianzhai shi waiji",
+    "Jianzhaishiwaiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0155",
+      "upstream_version": "40856eb",
+      "upstream_url": "https://github.com/kanripo/KR4d0155/tree/40856ebbf91cb8ba48136f61cb7df4fc8fe903a5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0155",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0155/40856ebbf91cb8ba48136f61cb7df4fc8fe903a5",
+      "size_bytes": 26767,
+      "checksum_sha256": "68cc5e243e7d483ccdc5ab2db75cb455692e15c07c2ad6a7fab2791170650480",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0155_000.txt",
+        "KR4d0155_001.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

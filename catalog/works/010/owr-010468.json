@@ -1,0 +1,64 @@
+{
+  "id": "owr-010468",
+  "slug": "chen-jingyun-han-ji-dian-kan",
+  "title": {
+    "canonical": "Han ji dian kan",
+    "lzh": "韓集點勘",
+    "zh": "韩集点勘"
+  },
+  "author": {
+    "canonical": "Chen Jingyun",
+    "lzh": "陳景雲",
+    "zh": "陈景云"
+  },
+  "aliases": [
+    "Hanji diankan",
+    "Hanjidiankan"
+  ],
+  "author_dates": "1670-1747",
+  "author_century": 18,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0047",
+      "upstream_version": "d9cb247",
+      "upstream_url": "https://github.com/kanripo/KR4c0047/tree/d9cb247ee4a288817db517dbc8d31727f93f76e3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0047",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0047/d9cb247ee4a288817db517dbc8d31727f93f76e3",
+      "size_bytes": 88846,
+      "checksum_sha256": "a4bc77e48a6c4d954d3161471a7e5e5accce82d7ccb1fdf12d25b3d6a65cf16f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0047_000.txt",
+        "KR4c0047_001.txt",
+        "KR4c0047_002.txt",
+        "KR4c0047_003.txt",
+        "KR4c0047_004.txt",
+        "KR4c0047_005.txt",
+        "KR4c0047_006.txt",
+        "KR4c0047_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

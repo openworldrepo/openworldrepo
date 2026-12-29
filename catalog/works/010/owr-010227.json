@@ -1,0 +1,58 @@
+{
+  "id": "owr-010227",
+  "slug": "li-han-meng-qiu-ji-zhu",
+  "title": {
+    "canonical": "Meng qiu ji zhu",
+    "lzh": "蒙求集註",
+    "zh": "蒙求集注"
+  },
+  "author": {
+    "canonical": "Li Han",
+    "lzh": "李瀚"
+  },
+  "aliases": [
+    "Mengqiu jizhu",
+    "Mengqiujizhu"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0010",
+      "upstream_version": "2273c39",
+      "upstream_url": "https://github.com/kanripo/KR3k0010/tree/2273c3941ea0dc1cee902eb608c03c3d01ec18b0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0010/2273c3941ea0dc1cee902eb608c03c3d01ec18b0",
+      "size_bytes": 300831,
+      "checksum_sha256": "c25ee897092f3040f74051a7f12071b3e5343a8f9a383ea3dffbc1226e8297fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0010_000.txt",
+        "KR3k0010_001.txt",
+        "KR3k0010_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

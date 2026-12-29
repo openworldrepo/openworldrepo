@@ -1,0 +1,63 @@
+{
+  "id": "owr-008873",
+  "slug": "zheng-qiao-liu-jing-ao-lun",
+  "title": {
+    "canonical": "Liu jing ao lun",
+    "lzh": "六經奧論",
+    "zh": "六经奥论"
+  },
+  "author": {
+    "canonical": "Zheng Qiao",
+    "lzh": "鄭樵",
+    "zh": "郑樵"
+  },
+  "aliases": [
+    "Liujing aolun",
+    "Liujing'aolun"
+  ],
+  "author_dates": "1104-1162",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0011",
+      "upstream_version": "98275f2",
+      "upstream_url": "https://github.com/kanripo/KR1g0011/tree/98275f267e04b46365cc69fc0cb777464134c37f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0011/98275f267e04b46365cc69fc0cb777464134c37f",
+      "size_bytes": 227400,
+      "checksum_sha256": "0f7bf3506f80a5bbf1dde4716a0b24c4700179ce19b99db7117490680ed29ec8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0011_000.txt",
+        "KR1g0011_001.txt",
+        "KR1g0011_002.txt",
+        "KR1g0011_003.txt",
+        "KR1g0011_004.txt",
+        "KR1g0011_005.txt",
+        "KR1g0011_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

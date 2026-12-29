@@ -1,0 +1,64 @@
+{
+  "id": "owr-009806",
+  "slug": "yu-chang-shang-lun-pian",
+  "title": {
+    "canonical": "Shang lun pian",
+    "lzh": "尚論篇",
+    "zh": "尚论篇"
+  },
+  "author": {
+    "canonical": "Yu Chang",
+    "lzh": "喻昌"
+  },
+  "aliases": [
+    "Shanglun pian",
+    "Shanglunpian"
+  ],
+  "author_dates": "born 1585",
+  "author_century": 17,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0091",
+      "upstream_version": "0af44ad",
+      "upstream_url": "https://github.com/kanripo/KR3e0091/tree/0af44ad1bfbaaa832c4f2cd4af107f4e9b4bcc19",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0091",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0091/0af44ad1bfbaaa832c4f2cd4af107f4e9b4bcc19",
+      "size_bytes": 522526,
+      "checksum_sha256": "b749a8b0bdf864f3ce96954106b6a12233c6ad0aee07414a8a153a8dff6f32b2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0091_000.txt",
+        "KR3e0091_001.txt",
+        "KR3e0091_002.txt",
+        "KR3e0091_003.txt",
+        "KR3e0091_004.txt",
+        "KR3e0091_005.txt",
+        "KR3e0091_006.txt",
+        "KR3e0091_007.txt",
+        "KR3e0091_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

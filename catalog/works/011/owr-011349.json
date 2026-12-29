@@ -1,0 +1,62 @@
+{
+  "id": "owr-011349",
+  "slug": "shen-jiayin-shen-zhong-min-shi-ji",
+  "title": {
+    "canonical": "Shen zhong min shi ji",
+    "lzh": "申忠愍詩集",
+    "zh": "申忠愍诗集"
+  },
+  "author": {
+    "canonical": "Shen Jiayin",
+    "lzh": "申佳胤"
+  },
+  "aliases": [
+    "Shenzhong min shiji",
+    "Shenzhongminshiji"
+  ],
+  "author_dates": "died 1644",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0242",
+      "upstream_version": "9edd145",
+      "upstream_url": "https://github.com/kanripo/KR4e0242/tree/9edd145b44bde552fee6f8c80eb4ce673b41cd67",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0242",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0242/9edd145b44bde552fee6f8c80eb4ce673b41cd67",
+      "size_bytes": 52809,
+      "checksum_sha256": "9e2a644832468aa541ea1f497ae2be6a742e1299f59dd27ba78d62a43db876f1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0242_000.txt",
+        "KR4e0242_001.txt",
+        "KR4e0242_002.txt",
+        "KR4e0242_003.txt",
+        "KR4e0242_004.txt",
+        "KR4e0242_005.txt",
+        "KR4e0242_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

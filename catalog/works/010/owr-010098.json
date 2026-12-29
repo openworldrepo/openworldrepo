@@ -1,0 +1,58 @@
+{
+  "id": "owr-010098",
+  "slug": "huang-sheng-yi-fu",
+  "title": {
+    "canonical": "Yi fu",
+    "lzh": "義府",
+    "zh": "义府"
+  },
+  "author": {
+    "canonical": "Huang Sheng (黃生)",
+    "lzh": "黃生",
+    "zh": "黄生"
+  },
+  "aliases": [
+    "Yifu"
+  ],
+  "author_dates": "born 1622",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0069",
+      "upstream_version": "0689e1e",
+      "upstream_url": "https://github.com/kanripo/KR3j0069/tree/0689e1e62a6702095c5c136e375dc8c2ba36886d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0069",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0069/0689e1e62a6702095c5c136e375dc8c2ba36886d",
+      "size_bytes": 135747,
+      "checksum_sha256": "e10e1c213d7fec2420b434fcfaf24e74f6b3b22be83a2a6c4a741d92a9f3f705",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0069_000.txt",
+        "KR3j0069_001.txt",
+        "KR3j0069_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "owr-009776",
+  "slug": "zhu-zhenheng-ge-zhi-yu-lun",
+  "title": {
+    "canonical": "Ge zhi yu lun",
+    "lzh": "格致餘論",
+    "zh": "格致余论"
+  },
+  "author": {
+    "canonical": "Zhu Zhenheng",
+    "lzh": "朱震亨"
+  },
+  "aliases": [
+    "Gezhiyulun"
+  ],
+  "author_dates": "1281-1358",
+  "author_century": 14,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0060",
+      "upstream_version": "135c8b3",
+      "upstream_url": "https://github.com/kanripo/KR3e0060/tree/135c8b38b098304c462b7827fe0455842aa0baaf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0060",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0060/135c8b38b098304c462b7827fe0455842aa0baaf",
+      "size_bytes": 76636,
+      "checksum_sha256": "16fd6c13b538e0a6b07c63809fbfd800c1549698ea8ea52544a14d944cb10c1c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0060_000.txt",
+        "KR3e0060_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

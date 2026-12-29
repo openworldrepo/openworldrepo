@@ -1,0 +1,57 @@
+{
+  "id": "owr-009433",
+  "slug": "dong-yue-chao-xian-fu",
+  "title": {
+    "canonical": "Chao xian fu",
+    "lzh": "朝鮮賦",
+    "zh": "朝鲜赋"
+  },
+  "author": {
+    "canonical": "Dong Yue",
+    "lzh": "董越"
+  },
+  "aliases": [
+    "Chaoxian fu",
+    "Chaoxianfu"
+  ],
+  "author_dates": "1431-1502",
+  "author_century": 15,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0143",
+      "upstream_version": "69f9676",
+      "upstream_url": "https://github.com/kanripo/KR2k0143/tree/69f9676b431e4a5beff48141ac0f102f559f281f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0143",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0143/69f9676b431e4a5beff48141ac0f102f559f281f",
+      "size_bytes": 28165,
+      "checksum_sha256": "a11e5ba6a8db34c47f6376a719e27cc738dffdbd32be650de6f9d62bae4f653b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0143_000.txt",
+        "KR2k0143_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

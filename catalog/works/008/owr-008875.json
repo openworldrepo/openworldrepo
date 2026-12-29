@@ -1,0 +1,65 @@
+{
+  "id": "owr-008875",
+  "slug": "xiong-minglai-wu-jing-shuo",
+  "title": {
+    "canonical": "Wu jing shuo",
+    "lzh": "五經說",
+    "zh": "五经说"
+  },
+  "author": {
+    "canonical": "Xiong Minglai",
+    "lzh": "熊明來",
+    "zh": "熊明来"
+  },
+  "aliases": [
+    "Wujing shuo",
+    "Wujingshuo",
+    "經說"
+  ],
+  "author_dates": "1246-1323",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1g0013",
+      "upstream_version": "a8c1b36",
+      "upstream_url": "https://github.com/kanripo/KR1g0013/tree/a8c1b365c887c75010d3dcfaece4899b9e06ea5e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1g/KR1g0013",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1g0013/a8c1b365c887c75010d3dcfaece4899b9e06ea5e",
+      "size_bytes": 189871,
+      "checksum_sha256": "47de150c91d58a698107864e7411a3a13e9f05273e31ae36d9b4b98b9f6916d4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1g0013_000.txt",
+        "KR1g0013_001.txt",
+        "KR1g0013_002.txt",
+        "KR1g0013_003.txt",
+        "KR1g0013_004.txt",
+        "KR1g0013_005.txt",
+        "KR1g0013_006.txt",
+        "KR1g0013_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

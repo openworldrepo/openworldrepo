@@ -1,0 +1,66 @@
+{
+  "id": "owr-010910",
+  "slug": "hu-ciyan-mei-yan-wen-ji",
+  "title": {
+    "canonical": "Mei yan wen ji",
+    "lzh": "梅巖文集",
+    "zh": "梅岩文集"
+  },
+  "author": {
+    "canonical": "Hu Ciyan",
+    "lzh": "胡次焱"
+  },
+  "aliases": [
+    "Meiyan wenji",
+    "Meiyanwenji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0393",
+      "upstream_version": "a11d36f",
+      "upstream_url": "https://github.com/kanripo/KR4d0393/tree/a11d36f74ea03edf6e1e457a3b6804a2160e7445",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0393",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0393/a11d36f74ea03edf6e1e457a3b6804a2160e7445",
+      "size_bytes": 120587,
+      "checksum_sha256": "960254ab48876d1385501a24e9e3b261a6f4dc1f1fe80f3a487a5ec9e8e549ad",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0393_000.txt",
+        "KR4d0393_001.txt",
+        "KR4d0393_002.txt",
+        "KR4d0393_003.txt",
+        "KR4d0393_004.txt",
+        "KR4d0393_005.txt",
+        "KR4d0393_006.txt",
+        "KR4d0393_007.txt",
+        "KR4d0393_008.txt",
+        "KR4d0393_009.txt",
+        "KR4d0393_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

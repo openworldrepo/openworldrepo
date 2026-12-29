@@ -1,0 +1,59 @@
+{
+  "id": "owr-010077",
+  "slug": "wei-leweng-jing-wai-za-chao",
+  "title": {
+    "canonical": "Jing wai za chao",
+    "lzh": "經外雜抄",
+    "zh": "经外杂抄"
+  },
+  "author": {
+    "canonical": "Wei Leweng",
+    "lzh": "魏了翁"
+  },
+  "aliases": [
+    "Jingwai zachao",
+    "Jingwaizachao",
+    "經外雜鈔"
+  ],
+  "author_dates": "1178-1237",
+  "author_century": 13,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0048",
+      "upstream_version": "b15e035",
+      "upstream_url": "https://github.com/kanripo/KR3j0048/tree/b15e0357a7b5d4298d2de0e27c9b69903afe3305",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0048/b15e0357a7b5d4298d2de0e27c9b69903afe3305",
+      "size_bytes": 74752,
+      "checksum_sha256": "2a7c3abb52780f9f71c1f9606478bb2146250eaa4113216823032a8ae7425a72",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0048_000.txt",
+        "KR3j0048_001.txt",
+        "KR3j0048_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

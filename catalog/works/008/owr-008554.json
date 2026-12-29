@@ -1,0 +1,63 @@
+{
+  "id": "owr-008554",
+  "slug": "chen-shikai-shu-cai-shi-zhuan-pang-tong",
+  "title": {
+    "canonical": "Shu cai shi zhuan pang tong",
+    "lzh": "書蔡氏傳旁通",
+    "zh": "书蔡氏传旁通"
+  },
+  "author": {
+    "canonical": "Chen Shikai",
+    "lzh": "陳師凱",
+    "zh": "陈师凯"
+  },
+  "aliases": [
+    "Shu caishizhuan pangtong",
+    "Shucaishizhuanpangtong"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0031",
+      "upstream_version": "3f2bd1e",
+      "upstream_url": "https://github.com/kanripo/KR1b0031/tree/3f2bd1e4f1a87434ff4835f631e31bdc8e250f92",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0031/3f2bd1e4f1a87434ff4835f631e31bdc8e250f92",
+      "size_bytes": 414387,
+      "checksum_sha256": "21579f6cd9435248e394463b1be738f57955b7ac1f68b6b19933d4738ffd0e85",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0031_000.txt",
+        "KR1b0031_001.txt",
+        "KR1b0031_002.txt",
+        "KR1b0031_003.txt",
+        "KR1b0031_004.txt",
+        "KR1b0031_005.txt",
+        "KR1b0031_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

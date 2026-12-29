@@ -1,0 +1,61 @@
+{
+  "id": "owr-010735",
+  "slug": "zeng-xie-yun-zhuang-ji",
+  "title": {
+    "canonical": "Yun zhuang ji",
+    "lzh": "雲莊集",
+    "zh": "云庄集"
+  },
+  "author": {
+    "canonical": "Zeng Xie",
+    "lzh": "曾協",
+    "zh": "曾协"
+  },
+  "aliases": [
+    "Yunzhuangji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0213",
+      "upstream_version": "c883557",
+      "upstream_url": "https://github.com/kanripo/KR4d0213/tree/c8835571a52f5ae10847a18bbda4c75f7d5e7c80",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0213",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0213/c8835571a52f5ae10847a18bbda4c75f7d5e7c80",
+      "size_bytes": 163864,
+      "checksum_sha256": "6f4f08500fa640a65ab574d74a594cee4697e3cd6042e359b705e7b52cfd1bd1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0213_000.txt",
+        "KR4d0213_001.txt",
+        "KR4d0213_002.txt",
+        "KR4d0213_003.txt",
+        "KR4d0213_004.txt",
+        "KR4d0213_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

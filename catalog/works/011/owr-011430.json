@@ -1,0 +1,57 @@
+{
+  "id": "owr-011430",
+  "slug": "linghu-chu-yu-lan-shi",
+  "title": {
+    "canonical": "Yu lan shi",
+    "lzh": "御覽詩",
+    "zh": "御览诗"
+  },
+  "author": {
+    "canonical": "Linghu Chu",
+    "lzh": "令狐楚"
+  },
+  "aliases": [
+    "Yulan shi",
+    "Yulanshi"
+  ],
+  "author_dates": "765-836",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0011",
+      "upstream_version": "f5a4758",
+      "upstream_url": "https://github.com/kanripo/KR4h0011/tree/f5a47588d86f26e099bea7d5802f633033954085",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0011/f5a47588d86f26e099bea7d5802f633033954085",
+      "size_bytes": 44172,
+      "checksum_sha256": "b3a5eaa6daf2ef1b7bcfd05c903fdb60d2393e72ba5989b0bc4a7bf5260374c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0011_000.txt",
+        "KR4h0011_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

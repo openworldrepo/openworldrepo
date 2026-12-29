@@ -1,0 +1,59 @@
+{
+  "id": "owr-009780",
+  "slug": "qi-dezhi-wai-ke-jing-yi",
+  "title": {
+    "canonical": "Wai ke jing yi",
+    "lzh": "外科精義",
+    "zh": "外科精义"
+  },
+  "author": {
+    "canonical": "Qi Dezhi",
+    "lzh": "齊德之",
+    "zh": "齐德之"
+  },
+  "aliases": [
+    "Waike jingyi",
+    "Waikejingyi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0064",
+      "upstream_version": "b551d77",
+      "upstream_url": "https://github.com/kanripo/KR3e0064/tree/b551d77d36b851cc4ebf7df25549b06efaf42277",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0064",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0064/b551d77d36b851cc4ebf7df25549b06efaf42277",
+      "size_bytes": 114548,
+      "checksum_sha256": "e52db986a8470557c5c484230feb491183c9d2a48cae074e38d87f59fe42b175",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0064_000.txt",
+        "KR3e0064_001.txt",
+        "KR3e0064_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

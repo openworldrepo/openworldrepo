@@ -1,0 +1,63 @@
+{
+  "id": "owr-008994",
+  "slug": "guo-zhongshu-han-jian",
+  "title": {
+    "canonical": "Han jian",
+    "lzh": "汗簡",
+    "zh": "汗简"
+  },
+  "author": {
+    "canonical": "Guo Zhongshu",
+    "lzh": "郭忠恕"
+  },
+  "aliases": [
+    "Hanjian"
+  ],
+  "author_dates": "died 977",
+  "author_century": 10,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0026",
+      "upstream_version": "9ce4629",
+      "upstream_url": "https://github.com/kanripo/KR1j0026/tree/9ce46291023befbbc46034644a06f9c636952d1c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0026/9ce46291023befbbc46034644a06f9c636952d1c",
+      "size_bytes": 80949,
+      "checksum_sha256": "fb9f73426b51946420745c75d689dcd8c9097065ea824d3c9c7a1fdd6c1e9e2c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0026_000.txt",
+        "KR1j0026_001.txt",
+        "KR1j0026_002.txt",
+        "KR1j0026_003.txt",
+        "KR1j0026_004.txt",
+        "KR1j0026_005.txt",
+        "KR1j0026_006.txt",
+        "KR1j0026_007.txt",
+        "KR1j0026_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

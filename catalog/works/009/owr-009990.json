@@ -1,0 +1,63 @@
+{
+  "id": "owr-009990",
+  "slug": "su-yijian-wen-fang-si-pu",
+  "title": {
+    "canonical": "Wen fang si pu",
+    "lzh": "文房四譜",
+    "zh": "文房四谱"
+  },
+  "author": {
+    "canonical": "Su Yijian",
+    "lzh": "蘇易簡",
+    "zh": "苏易简"
+  },
+  "aliases": [
+    "Wenfang sipu",
+    "Wenfangsipu"
+  ],
+  "author_dates": "957-995",
+  "author_century": 10,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0002",
+      "upstream_version": "7933870",
+      "upstream_url": "https://github.com/kanripo/KR3i0002/tree/79338709eed0c74a35726eda4a6ab3bf849241c9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0002",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0002/79338709eed0c74a35726eda4a6ab3bf849241c9",
+      "size_bytes": 114808,
+      "checksum_sha256": "8eabed0eafa3fb5b6eebc459efbe1740eeac9e0bdf63a71c89330df24aa3de99",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0002_000.txt",
+        "KR3i0002_001.txt",
+        "KR3i0002_002.txt",
+        "KR3i0002_003.txt",
+        "KR3i0002_004.txt",
+        "KR3i0002_005.txt",
+        "KR3i0002_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

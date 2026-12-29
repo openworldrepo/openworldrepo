@@ -1,0 +1,61 @@
+{
+  "id": "owr-010939",
+  "slug": "liu-bingzhong-cang-chun-ji",
+  "title": {
+    "canonical": "Cang chun ji",
+    "lzh": "藏春集"
+  },
+  "author": {
+    "canonical": "Liu Bingzhong",
+    "lzh": "劉秉忠",
+    "zh": "刘秉忠"
+  },
+  "aliases": [
+    "Cangchunji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0422",
+      "upstream_version": "0763aa3",
+      "upstream_url": "https://github.com/kanripo/KR4d0422/tree/0763aa38ea722c1446605def5455c7a65b7bd76f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0422",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0422/0763aa38ea722c1446605def5455c7a65b7bd76f",
+      "size_bytes": 108291,
+      "checksum_sha256": "1f29a53787092a2570667e0f43a1e1f1ca7f48066031d5ba2f27072dce551c46",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0422_000.txt",
+        "KR4d0422_001.txt",
+        "KR4d0422_002.txt",
+        "KR4d0422_003.txt",
+        "KR4d0422_004.txt",
+        "KR4d0422_005.txt",
+        "KR4d0422_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

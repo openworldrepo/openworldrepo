@@ -1,0 +1,58 @@
+{
+  "id": "owr-009992",
+  "slug": "tang-ji-she-zhou-yan-pu",
+  "title": {
+    "canonical": "She zhou yan pu",
+    "lzh": "歙州硯譜",
+    "zh": "歙州砚谱"
+  },
+  "author": {
+    "canonical": "Tang Ji",
+    "lzh": "唐積",
+    "zh": "唐积"
+  },
+  "aliases": [
+    "Shezhou yan pu",
+    "Shezhouyanpu"
+  ],
+  "author_dates": "active 1066",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0004",
+      "upstream_version": "60655aa",
+      "upstream_url": "https://github.com/kanripo/KR3i0004/tree/60655aac894ec9d126e11d6501796f898f007cfb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0004",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0004/60655aac894ec9d126e11d6501796f898f007cfb",
+      "size_bytes": 7376,
+      "checksum_sha256": "adfef39aa8bc4e178366a362bd52dc96b6669aea37b82f510a4d7a5000fb3185",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0004_000.txt",
+        "KR3i0004_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

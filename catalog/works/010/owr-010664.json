@@ -1,0 +1,60 @@
+{
+  "id": "owr-010664",
+  "slug": "hong-yan-xi-du-ji",
+  "title": {
+    "canonical": "Xi du ji",
+    "lzh": "西渡集"
+  },
+  "author": {
+    "canonical": "Hong Yan",
+    "lzh": "洪炎"
+  },
+  "aliases": [
+    "Xidu ji",
+    "Xiduji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0141",
+      "upstream_version": "3c97693",
+      "upstream_url": "https://github.com/kanripo/KR4d0141/tree/3c97693263f5e631ee8abbbe2ff78899e2cde3e6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0141",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0141/3c97693263f5e631ee8abbbe2ff78899e2cde3e6",
+      "size_bytes": 38853,
+      "checksum_sha256": "f45ca0502429868f587b3ac80f6504d45cb11fd5cfb0cc9a5dd0a91c49f044bd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0141_000.txt",
+        "KR4d0141_001.txt",
+        "KR4d0141_002.txt",
+        "KR4d0141_003.txt",
+        "KR4d0141_004.txt",
+        "KR4d0141_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

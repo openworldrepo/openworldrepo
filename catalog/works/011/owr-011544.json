@@ -1,0 +1,59 @@
+{
+  "id": "owr-011544",
+  "slug": "mei-dingzuo-bei-qi-wen-ji",
+  "title": {
+    "canonical": "Bei qi wen ji",
+    "lzh": "北齊文紀",
+    "zh": "北齐文纪"
+  },
+  "author": {
+    "canonical": "Mei Dingzuo",
+    "lzh": "梅鼎祚"
+  },
+  "aliases": [
+    "Beiqi wenji",
+    "Beiqiwenji"
+  ],
+  "author_dates": "1549-1618",
+  "author_century": 16,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0128",
+      "upstream_version": "23b2f25",
+      "upstream_url": "https://github.com/kanripo/KR4h0128/tree/23b2f25b183ea7ac9d0cd5cbca6c04a471a2b1c4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0128",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0128/23b2f25b183ea7ac9d0cd5cbca6c04a471a2b1c4",
+      "size_bytes": 117245,
+      "checksum_sha256": "7c551349f21b78673e90df2e913e5cd1947412425ab3d0bfe8f4a4c9610baee4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0128_000.txt",
+        "KR4h0128_001.txt",
+        "KR4h0128_002.txt",
+        "KR4h0128_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-010893",
+  "slug": "liu-chenweng-xu-xi-si-jing-shi-ji",
+  "title": {
+    "canonical": "Xu xi si jing shi ji",
+    "lzh": "須溪四景詩集",
+    "zh": "须溪四景诗集"
+  },
+  "author": {
+    "canonical": "Liu Chenweng",
+    "lzh": "劉辰翁",
+    "zh": "刘辰翁"
+  },
+  "aliases": [
+    "Xuxi sijing shiji",
+    "Xuxisijingshiji"
+  ],
+  "author_dates": "1234-1297",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0375",
+      "upstream_version": "ddd2c12",
+      "upstream_url": "https://github.com/kanripo/KR4d0375/tree/ddd2c12364916df1c94e10748fd805422262bbc7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0375",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0375/ddd2c12364916df1c94e10748fd805422262bbc7",
+      "size_bytes": 44783,
+      "checksum_sha256": "2a70e5b94347144088f2429c5f40583abc0c7a642ff0b81155e7b86a71eb6175",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0375_000.txt",
+        "KR4d0375_001.txt",
+        "KR4d0375_002.txt",
+        "KR4d0375_003.txt",
+        "KR4d0375_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

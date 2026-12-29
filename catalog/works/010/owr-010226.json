@@ -1,0 +1,59 @@
+{
+  "id": "owr-010226",
+  "slug": "lu-guimeng-xiao-ming-lu",
+  "title": {
+    "canonical": "Xiao ming lu",
+    "lzh": "小名錄",
+    "zh": "小名录"
+  },
+  "author": {
+    "canonical": "Lu Guimeng",
+    "lzh": "陸龜蒙",
+    "zh": "陆龟蒙"
+  },
+  "aliases": [
+    "Xiao minglu",
+    "Xiaominglu"
+  ],
+  "author_dates": "died 881",
+  "author_century": 9,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0009",
+      "upstream_version": "688e266",
+      "upstream_url": "https://github.com/kanripo/KR3k0009/tree/688e26666758fbed907e35d98c510ee3b2805dcc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0009/688e26666758fbed907e35d98c510ee3b2805dcc",
+      "size_bytes": 53228,
+      "checksum_sha256": "3395b798d6079ddc4755b49488e1af3bf30380c200f8f684f89579f2ea69182e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0009_000.txt",
+        "KR3k0009_001.txt",
+        "KR3k0009_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

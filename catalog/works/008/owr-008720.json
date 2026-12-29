@@ -1,0 +1,60 @@
+{
+  "id": "owr-008720",
+  "slug": "liu-ji-san-li-tu",
+  "title": {
+    "canonical": "San li tu",
+    "lzh": "三禮圖",
+    "zh": "三礼图"
+  },
+  "author": {
+    "canonical": "Liu Ji (劉績)",
+    "lzh": "劉績",
+    "zh": "刘绩"
+  },
+  "aliases": [
+    "Sanlitu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0079",
+      "upstream_version": "f74653d",
+      "upstream_url": "https://github.com/kanripo/KR1d0079/tree/f74653d3d2e6e54c976c722c3db07b5c9d0a74be",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0079",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0079/f74653d3d2e6e54c976c722c3db07b5c9d0a74be",
+      "size_bytes": 150499,
+      "checksum_sha256": "44b7dac5d205cdb0e93204c5fbe7a3a16bb2f75ef94181b1bd6e0d8f5ea244b9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0079_000.txt",
+        "KR1d0079_001.txt",
+        "KR1d0079_002.txt",
+        "KR1d0079_003.txt",
+        "KR1d0079_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

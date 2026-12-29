@@ -1,0 +1,60 @@
+{
+  "id": "owr-008535",
+  "slug": "fu-yin-yu-gong-shuo-duan",
+  "title": {
+    "canonical": "Yu gong shuo duan",
+    "lzh": "禹貢說斷",
+    "zh": "禹贡说断"
+  },
+  "author": {
+    "canonical": "Fu Yin",
+    "lzh": "傅寅"
+  },
+  "aliases": [
+    "Yu gongshuo duan",
+    "Yugongshuoduan"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0012",
+      "upstream_version": "652ab58",
+      "upstream_url": "https://github.com/kanripo/KR1b0012/tree/652ab58629845eb5c92d9157067df2b954e448c4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0012/652ab58629845eb5c92d9157067df2b954e448c4",
+      "size_bytes": 252637,
+      "checksum_sha256": "fa9066a15a702c818e167246c93e97b578ba565b52c4942bbf83210d712f5730",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0012_000.txt",
+        "KR1b0012_001.txt",
+        "KR1b0012_002.txt",
+        "KR1b0012_003.txt",
+        "KR1b0012_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

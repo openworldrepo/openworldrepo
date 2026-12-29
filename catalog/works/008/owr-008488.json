@@ -1,0 +1,66 @@
+{
+  "id": "owr-008488",
+  "slug": "chen-menglei-zhou-yi-qian-shu",
+  "title": {
+    "canonical": "Zhou yi qian shu",
+    "lzh": "周易淺述",
+    "zh": "周易浅述"
+  },
+  "author": {
+    "canonical": "Chen Menglei",
+    "lzh": "陳夢雷",
+    "zh": "陈梦雷"
+  },
+  "aliases": [
+    "Zhouyi qianshu",
+    "Zhouyiqianshu"
+  ],
+  "author_dates": "died 1741",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0134",
+      "upstream_version": "35d9f3c",
+      "upstream_url": "https://github.com/kanripo/KR1a0134/tree/35d9f3c4ecdc581f7983a054427cbeee04bbf29d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0134",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0134/35d9f3c4ecdc581f7983a054427cbeee04bbf29d",
+      "size_bytes": 631706,
+      "checksum_sha256": "3b961576db93493f65b2377b85600406d7a754a7252dbde6fe6dfcd604ba8477",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0134_000.txt",
+        "KR1a0134_001.txt",
+        "KR1a0134_002.txt",
+        "KR1a0134_003.txt",
+        "KR1a0134_004.txt",
+        "KR1a0134_005.txt",
+        "KR1a0134_006.txt",
+        "KR1a0134_007.txt",
+        "KR1a0134_008.txt",
+        "KR1a0134_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

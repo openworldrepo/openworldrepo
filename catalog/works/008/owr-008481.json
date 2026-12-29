@@ -1,0 +1,60 @@
+{
+  "id": "owr-008481",
+  "slug": "mao-qiling-tui-yi-shi-mo",
+  "title": {
+    "canonical": "Tui yi shi mo",
+    "lzh": "推易始末"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Tuiyi shimo",
+    "Tuiyishimo"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0127",
+      "upstream_version": "864cbeb",
+      "upstream_url": "https://github.com/kanripo/KR1a0127/tree/864cbeb1f6726664b6a0dff8316447bac49e4659",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0127",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0127/864cbeb1f6726664b6a0dff8316447bac49e4659",
+      "size_bytes": 70981,
+      "checksum_sha256": "1633155113fef9e444919a355d4f27056b3af5e0bb028ad2a88cb68c4280b692",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0127_000.txt",
+        "KR1a0127_001.txt",
+        "KR1a0127_002.txt",
+        "KR1a0127_003.txt",
+        "KR1a0127_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-008996",
+  "slug": "xia-song-gu-wen-si-sheng-yun",
+  "title": {
+    "canonical": "Gu wen si sheng yun",
+    "lzh": "古文四聲韻",
+    "zh": "古文四声韵"
+  },
+  "author": {
+    "canonical": "Xia Song",
+    "lzh": "夏竦"
+  },
+  "aliases": [
+    "Guwen si shengyun",
+    "Guwensishengyun"
+  ],
+  "author_dates": "died 1051",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0028",
+      "upstream_version": "d8a0c33",
+      "upstream_url": "https://github.com/kanripo/KR1j0028/tree/d8a0c33b2132c846a7438a9aff06d113d1a56967",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0028",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0028/d8a0c33b2132c846a7438a9aff06d113d1a56967",
+      "size_bytes": 190098,
+      "checksum_sha256": "cd1155ea53be9127d478882b6ecfbad3fcf5ed7a8a5166b4bf8094c9ba44e164",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0028_000.txt",
+        "KR1j0028_001.txt",
+        "KR1j0028_002.txt",
+        "KR1j0028_003.txt",
+        "KR1j0028_004.txt",
+        "KR1j0028_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "owr-011524",
+  "slug": "feng-shu-shi-ji-kuang-miu",
+  "title": {
+    "canonical": "Shi ji kuang miu",
+    "lzh": "詩紀匡謬",
+    "zh": "诗纪匡谬"
+  },
+  "author": {
+    "canonical": "Feng Shu",
+    "lzh": "馮舒",
+    "zh": "冯舒"
+  },
+  "aliases": [
+    "Shijikuangmiu"
+  ],
+  "author_dates": "born 1593",
+  "author_century": 17,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0108",
+      "upstream_version": "fdd7af5",
+      "upstream_url": "https://github.com/kanripo/KR4h0108/tree/fdd7af5e63ce7cc885e2c0a76e9399b776d01640",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0108",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0108/fdd7af5e63ce7cc885e2c0a76e9399b776d01640",
+      "size_bytes": 29086,
+      "checksum_sha256": "24a74caa0c7388ddac3ce191b46559d7bf2b5ce49225aa9a572f76bbcfa6795e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0108_000.txt",
+        "KR4h0108_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

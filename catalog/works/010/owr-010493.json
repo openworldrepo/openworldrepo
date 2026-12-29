@@ -1,0 +1,61 @@
+{
+  "id": "owr-010493",
+  "slug": "li-shangyin-li-yi-shan-shi-ji-zhu",
+  "title": {
+    "canonical": "Li yi shan shi ji zhu",
+    "lzh": "李義山詩集注",
+    "zh": "李义山诗集注"
+  },
+  "author": {
+    "canonical": "Li Shangyin",
+    "lzh": "李商隱",
+    "zh": "李商隐"
+  },
+  "aliases": [
+    "Liyishan shiji zhu",
+    "Liyishanshijizhu"
+  ],
+  "author_dates": "813-858",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0075",
+      "upstream_version": "942003d",
+      "upstream_url": "https://github.com/kanripo/KR4c0075/tree/942003d865b787f8ccd3ecda5646b5256ec899e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0075",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0075/942003d865b787f8ccd3ecda5646b5256ec899e4",
+      "size_bytes": 434831,
+      "checksum_sha256": "ca272d94de9741804e4024142e7f8404854465c5e4581c23a4d453446363f56f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0075_000.txt",
+        "KR4c0075_001.txt",
+        "KR4c0075_002.txt",
+        "KR4c0075_003.txt",
+        "KR4c0075_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

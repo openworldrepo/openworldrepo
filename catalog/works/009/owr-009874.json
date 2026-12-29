@@ -1,0 +1,62 @@
+{
+  "id": "owr-009874",
+  "slug": "zhang-li-yi-xiang-tu-shuo",
+  "title": {
+    "canonical": "Yi xiang tu shuo",
+    "lzh": "易象圖說",
+    "zh": "易象图说"
+  },
+  "author": {
+    "canonical": "Zhang Li (張理)",
+    "lzh": "張理",
+    "zh": "张理"
+  },
+  "aliases": [
+    "Yixiang tushuo",
+    "Yixiangtushuo"
+  ],
+  "author_dates": "active 1314-1364",
+  "author_century": 14,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0015",
+      "upstream_version": "54cb116",
+      "upstream_url": "https://github.com/kanripo/KR3g0015/tree/54cb1164af1ccb05af894cc850b969588e7841b1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0015/54cb1164af1ccb05af894cc850b969588e7841b1",
+      "size_bytes": 107736,
+      "checksum_sha256": "6ed713cecf67e90d9c5a394ee40711af94dc9b4f0aff6898765fa748298455fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0015_000.txt",
+        "KR3g0015_001.txt",
+        "KR3g0015_002.txt",
+        "KR3g0015_003.txt",
+        "KR3g0015_004.txt",
+        "KR3g0015_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

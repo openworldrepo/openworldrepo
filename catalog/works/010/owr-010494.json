@@ -1,0 +1,67 @@
+{
+  "id": "owr-010494",
+  "slug": "li-shangyin-li-yi-shan-wen-ji-jian-zhu",
+  "title": {
+    "canonical": "Li yi shan wen ji jian zhu",
+    "lzh": "李義山文集箋註",
+    "zh": "李义山文集笺注"
+  },
+  "author": {
+    "canonical": "Li Shangyin",
+    "lzh": "李商隱",
+    "zh": "李商隐"
+  },
+  "aliases": [
+    "Liyishan wenji jianzhu",
+    "Liyishanwenjijianzhu"
+  ],
+  "author_dates": "813-858",
+  "author_century": 9,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0076",
+      "upstream_version": "89b9a0a",
+      "upstream_url": "https://github.com/kanripo/KR4c0076/tree/89b9a0abbb22e6df03c142e74eb82ce5be8c6cba",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0076",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0076/89b9a0abbb22e6df03c142e74eb82ce5be8c6cba",
+      "size_bytes": 667704,
+      "checksum_sha256": "867f81163e565cba5929e64e8383b7f6fce37e3317d505d75dc89ab02c2369dc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0076_000.txt",
+        "KR4c0076_001.txt",
+        "KR4c0076_002.txt",
+        "KR4c0076_003.txt",
+        "KR4c0076_004.txt",
+        "KR4c0076_005.txt",
+        "KR4c0076_006.txt",
+        "KR4c0076_007.txt",
+        "KR4c0076_008.txt",
+        "KR4c0076_009.txt",
+        "KR4c0076_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

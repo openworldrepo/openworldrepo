@@ -1,0 +1,59 @@
+{
+  "id": "owr-010923",
+  "slug": "deng-mu-bo-ya-qin",
+  "title": {
+    "canonical": "Bo ya qin",
+    "lzh": "伯牙琴"
+  },
+  "author": {
+    "canonical": "Deng Mu",
+    "lzh": "鄧牧",
+    "zh": "邓牧"
+  },
+  "aliases": [
+    "Boya qin",
+    "Boyaqin"
+  ],
+  "author_dates": "1247-1306",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0406",
+      "upstream_version": "d2d119c",
+      "upstream_url": "https://github.com/kanripo/KR4d0406/tree/d2d119cf2d3345e39bd1a19bb5275fb88abb81eb",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0406",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0406/d2d119cf2d3345e39bd1a19bb5275fb88abb81eb",
+      "size_bytes": 42584,
+      "checksum_sha256": "635c0a8cdea1c76d8702966e4390c2f53a83d425dbd3dcd934bbbc3f413c4f01",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0406_000.txt",
+        "KR4d0406_001.txt",
+        "KR4d0406_002.txt",
+        "KR4d0406_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

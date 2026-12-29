@@ -1,0 +1,62 @@
+{
+  "id": "owr-008498",
+  "slug": "hui-shiqi-hui-shi-yi-shuo",
+  "title": {
+    "canonical": "Hui shi yi shuo",
+    "lzh": "惠氏易說",
+    "zh": "惠氏易说"
+  },
+  "author": {
+    "canonical": "Hui Shiqi",
+    "lzh": "惠士奇"
+  },
+  "aliases": [
+    "Huishiyi shuo",
+    "Huishiyishuo"
+  ],
+  "author_dates": "1670-1741",
+  "author_century": 18,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0144",
+      "upstream_version": "8177dfb",
+      "upstream_url": "https://github.com/kanripo/KR1a0144/tree/8177dfbb384bf17b2b4e23748a7db47b8cf350fd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0144",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0144/8177dfbb384bf17b2b4e23748a7db47b8cf350fd",
+      "size_bytes": 180014,
+      "checksum_sha256": "0d7bce595c31636a692ff77f6bc20456d18957e69b8a169af2fa39e8afa6692d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0144_000.txt",
+        "KR1a0144_001.txt",
+        "KR1a0144_002.txt",
+        "KR1a0144_003.txt",
+        "KR1a0144_004.txt",
+        "KR1a0144_005.txt",
+        "KR1a0144_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

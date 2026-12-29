@@ -1,0 +1,67 @@
+{
+  "id": "owr-008560",
+  "slug": "hu-guang-shu-jing-da-quan",
+  "title": {
+    "canonical": "Shu jing da quan",
+    "lzh": "書經大全",
+    "zh": "书经大全"
+  },
+  "author": {
+    "canonical": "Hu Guang",
+    "lzh": "胡廣",
+    "zh": "胡广"
+  },
+  "aliases": [
+    "Shu jing daquan",
+    "Shujingdaquan"
+  ],
+  "author_dates": "1370-1418",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0037",
+      "upstream_version": "a031a1d",
+      "upstream_url": "https://github.com/kanripo/KR1b0037/tree/a031a1de0574b15dbabf1afbf9733d73b69b8d3b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0037/a031a1de0574b15dbabf1afbf9733d73b69b8d3b",
+      "size_bytes": 1290011,
+      "checksum_sha256": "5292da503ca347bd76b6ddbf93b6bcbc36268cfbc5df283a6c5904071cda58af",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0037_000.txt",
+        "KR1b0037_001.txt",
+        "KR1b0037_002.txt",
+        "KR1b0037_003.txt",
+        "KR1b0037_004.txt",
+        "KR1b0037_005.txt",
+        "KR1b0037_006.txt",
+        "KR1b0037_007.txt",
+        "KR1b0037_008.txt",
+        "KR1b0037_009.txt",
+        "KR1b0037_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

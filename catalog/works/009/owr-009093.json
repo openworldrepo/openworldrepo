@@ -1,0 +1,60 @@
+{
+  "id": "owr-009093",
+  "slug": "anonymous-song-ji-san-chao-zheng-yao",
+  "title": {
+    "canonical": "Song ji san chao zheng yao",
+    "lzh": "宋季三朝政要"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Songji san chaozheng yao",
+    "Songjisanchaozhengyao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0031",
+      "upstream_version": "9e33f4b",
+      "upstream_url": "https://github.com/kanripo/KR2b0031/tree/9e33f4b1bdd508565e1726a7c2d22fa9f1d4cb3e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2b/KR2b0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0031/9e33f4b1bdd508565e1726a7c2d22fa9f1d4cb3e",
+      "size_bytes": 132458,
+      "checksum_sha256": "4e42d4acc3019cb21e4cb8d6339eee84c58eecfe8e000fea106c4a6faf417910",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0031_000.txt",
+        "KR2b0031_001.txt",
+        "KR2b0031_002.txt",
+        "KR2b0031_003.txt",
+        "KR2b0031_004.txt",
+        "KR2b0031_005.txt",
+        "KR2b0031_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

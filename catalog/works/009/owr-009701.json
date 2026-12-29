@@ -1,0 +1,63 @@
+{
+  "id": "owr-009701",
+  "slug": "li-quan-tai-bai-yin-jing",
+  "title": {
+    "canonical": "Tai bai yin jing",
+    "lzh": "太白陰經",
+    "zh": "太白阴经"
+  },
+  "author": {
+    "canonical": "Li Quan",
+    "lzh": "李筌"
+  },
+  "aliases": [
+    "Taibaiyinjing"
+  ],
+  "author_dates": "active 759",
+  "author_century": 8,
+  "category": "military",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3b0011",
+      "upstream_version": "adce6e3",
+      "upstream_url": "https://github.com/kanripo/KR3b0011/tree/adce6e39e211ab2d4e7c2bcd2befd0cb2d6f2cc4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3b/KR3b0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3b0011/adce6e39e211ab2d4e7c2bcd2befd0cb2d6f2cc4",
+      "size_bytes": 135173,
+      "checksum_sha256": "a84b4ab5f941b03da0dde033f50bda91e77c14dedb5d647f65b254de68659284",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3b0011_000.txt",
+        "KR3b0011_001.txt",
+        "KR3b0011_002.txt",
+        "KR3b0011_003.txt",
+        "KR3b0011_004.txt",
+        "KR3b0011_005.txt",
+        "KR3b0011_006.txt",
+        "KR3b0011_007.txt",
+        "KR3b0011_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

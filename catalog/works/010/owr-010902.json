@@ -1,0 +1,58 @@
+{
+  "id": "owr-010902",
+  "slug": "wang-mengdou-bei-you-ji",
+  "title": {
+    "canonical": "Bei you ji",
+    "lzh": "北遊集",
+    "zh": "北游集"
+  },
+  "author": {
+    "canonical": "Wang Mengdou",
+    "lzh": "汪夢斗",
+    "zh": "汪梦斗"
+  },
+  "aliases": [
+    "Beiyouji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0385",
+      "upstream_version": "6e4c429",
+      "upstream_url": "https://github.com/kanripo/KR4d0385/tree/6e4c429ad7ad786150031b7d8615c5efd83a2d23",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0385",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0385/6e4c429ad7ad786150031b7d8615c5efd83a2d23",
+      "size_bytes": 45063,
+      "checksum_sha256": "cb58b9b57ec4bea59ae4fb3f5af16e4f0c1bf558a7536d17f07726eec5daa42c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0385_000.txt",
+        "KR4d0385_001.txt",
+        "KR4d0385_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

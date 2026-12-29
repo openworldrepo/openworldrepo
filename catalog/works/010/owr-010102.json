@@ -1,0 +1,60 @@
+{
+  "id": "owr-010102",
+  "slug": "jiang-chenying-zhan-yuan-zha-ji",
+  "title": {
+    "canonical": "Zhan yuan zha ji",
+    "lzh": "湛園札記",
+    "zh": "湛园札记"
+  },
+  "author": {
+    "canonical": "Jiang Chenying",
+    "lzh": "姜宸英"
+  },
+  "aliases": [
+    "Zhanyuan zhaji",
+    "Zhanyuanzhaji"
+  ],
+  "author_dates": "1628-1699",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0073",
+      "upstream_version": "785293a",
+      "upstream_url": "https://github.com/kanripo/KR3j0073/tree/785293ac91f5e577edbeb4fef26d40c342d5e9fc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0073/785293ac91f5e577edbeb4fef26d40c342d5e9fc",
+      "size_bytes": 150282,
+      "checksum_sha256": "8f555e159b3e08f3567df3ce85fe28f1be9c2b2765c5b3806e2a6b5e466e77be",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0073_000.txt",
+        "KR3j0073_001.txt",
+        "KR3j0073_002.txt",
+        "KR3j0073_003.txt",
+        "KR3j0073_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

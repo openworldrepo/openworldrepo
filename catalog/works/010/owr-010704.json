@@ -1,0 +1,63 @@
+{
+  "id": "owr-010704",
+  "slug": "li-chuquan-song-an-ji",
+  "title": {
+    "canonical": "Song an ji",
+    "lzh": "崧菴集",
+    "zh": "崧庵集"
+  },
+  "author": {
+    "canonical": "Li Chuquan",
+    "lzh": "李處權",
+    "zh": "李处权"
+  },
+  "aliases": [
+    "Song'anji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0181",
+      "upstream_version": "d7e8140",
+      "upstream_url": "https://github.com/kanripo/KR4d0181/tree/d7e81405e8db1b28f1cf6a910f8aa6afb07542fd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0181",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0181/d7e81405e8db1b28f1cf6a910f8aa6afb07542fd",
+      "size_bytes": 115756,
+      "checksum_sha256": "6acb882a2fcef6d581922bf11f0e4ffa7761d4b3acef484bdfb0cb43334b8061",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0181_000.txt",
+        "KR4d0181_001.txt",
+        "KR4d0181_002.txt",
+        "KR4d0181_003.txt",
+        "KR4d0181_004.txt",
+        "KR4d0181_005.txt",
+        "KR4d0181_006.txt",
+        "KR4d0181_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

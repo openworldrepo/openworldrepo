@@ -1,0 +1,64 @@
+{
+  "id": "owr-011498",
+  "slug": "fu-xi-yuan-feng-ya",
+  "title": {
+    "canonical": "Yuan feng ya",
+    "lzh": "元風雅",
+    "zh": "元风雅"
+  },
+  "author": {
+    "canonical": "Fu Xi",
+    "lzh": "傳習",
+    "zh": "传习"
+  },
+  "aliases": [
+    "Yuan fengya",
+    "Yuanfengya",
+    "皇元風雅前集"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0082",
+      "upstream_version": "e2b0754",
+      "upstream_url": "https://github.com/kanripo/KR4h0082/tree/e2b0754c55ee181bdf6c892f97c14beee09cf99f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0082",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0082/e2b0754c55ee181bdf6c892f97c14beee09cf99f",
+      "size_bytes": 264695,
+      "checksum_sha256": "fcb30a8091b1a9aa67af1676d5ad04c29eddfc717fceb2aeccdd2ec6ba23281c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0082_000.txt",
+        "KR4h0082_001.txt",
+        "KR4h0082_002.txt",
+        "KR4h0082_003.txt",
+        "KR4h0082_004.txt",
+        "KR4h0082_005.txt",
+        "KR4h0082_006.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

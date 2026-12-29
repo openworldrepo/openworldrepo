@@ -1,0 +1,61 @@
+{
+  "id": "owr-010916",
+  "slug": "dong-sigao-lu-shan-ji",
+  "title": {
+    "canonical": "Lu shan ji",
+    "lzh": "廬山集",
+    "zh": "庐山集"
+  },
+  "author": {
+    "canonical": "Dong Sigao",
+    "lzh": "董嗣杲"
+  },
+  "aliases": [
+    "Lushan ji",
+    "Lushanji"
+  ],
+  "author_dates": "active 1274",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0399",
+      "upstream_version": "ce5cc13",
+      "upstream_url": "https://github.com/kanripo/KR4d0399/tree/ce5cc130b8ab1453e4cbcb4d325251e5d8d72ca6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0399",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0399/ce5cc130b8ab1453e4cbcb4d325251e5d8d72ca6",
+      "size_bytes": 118314,
+      "checksum_sha256": "0710cf809ca2da7288c4c44ec10d0e94b8dc20260bdf9f50e005a0fb401222f8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0399_000.txt",
+        "KR4d0399_001.txt",
+        "KR4d0399_002.txt",
+        "KR4d0399_003.txt",
+        "KR4d0399_004.txt",
+        "KR4d0399_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

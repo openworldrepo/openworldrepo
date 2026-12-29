@@ -1,0 +1,58 @@
+{
+  "id": "owr-008958",
+  "slug": "cai-yuanding-lu-lu-xin-shu",
+  "title": {
+    "canonical": "Lü lü xin shu",
+    "lzh": "律呂新書",
+    "zh": "律吕新书"
+  },
+  "author": {
+    "canonical": "Cai Yuanding",
+    "lzh": "蔡元定"
+  },
+  "aliases": [
+    "Lülü xinshu",
+    "Lülüxinshu"
+  ],
+  "author_dates": "1135-1198",
+  "author_century": 12,
+  "category": "music",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1i0003",
+      "upstream_version": "c8c1a59",
+      "upstream_url": "https://github.com/kanripo/KR1i0003/tree/c8c1a5998e7bdb46fde085adac699dc0d16bc953",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1i/KR1i0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1i0003/c8c1a5998e7bdb46fde085adac699dc0d16bc953",
+      "size_bytes": 103640,
+      "checksum_sha256": "8f5bd0f6658c99317c12f34eda557c8c24d22d860689c1ab987d9443e063590f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1i0003_000.txt",
+        "KR1i0003_001.txt",
+        "KR1i0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

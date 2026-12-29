@@ -1,0 +1,61 @@
+{
+  "id": "owr-011080",
+  "slug": "lu-zhen-tong-shan-lao-nong-ji",
+  "title": {
+    "canonical": "Tong shan lao nong ji",
+    "lzh": "桐山老農集",
+    "zh": "桐山老农集"
+  },
+  "author": {
+    "canonical": "Lu Zhen",
+    "lzh": "魯貞",
+    "zh": "鲁贞"
+  },
+  "aliases": [
+    "Tongshan laonong ji",
+    "Tongshanlaonongji"
+  ],
+  "author_dates": "active 1334",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0567",
+      "upstream_version": "64e936d",
+      "upstream_url": "https://github.com/kanripo/KR4d0567/tree/64e936d361cea35e927b23d9e4da60e91bdf1b19",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0567",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0567/64e936d361cea35e927b23d9e4da60e91bdf1b19",
+      "size_bytes": 62279,
+      "checksum_sha256": "0d6ad841a3f3b79d830d3b775f6845e7a6d20291143c2b882f8c8883db140497",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0567_000.txt",
+        "KR4d0567_001.txt",
+        "KR4d0567_002.txt",
+        "KR4d0567_003.txt",
+        "KR4d0567_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

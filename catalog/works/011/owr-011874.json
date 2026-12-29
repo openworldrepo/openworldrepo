@@ -1,0 +1,60 @@
+{
+  "id": "owr-011874",
+  "slug": "zhang-boduan-wu-zhen-pian-zhu-shi",
+  "title": {
+    "canonical": "Wu zhen pian zhu shi",
+    "lzh": "悟真篇註釋",
+    "zh": "悟真篇注释"
+  },
+  "author": {
+    "canonical": "Zhang Boduan",
+    "lzh": "張伯端",
+    "zh": "张伯端"
+  },
+  "aliases": [
+    "Wu zhenpian zhushi",
+    "Wuzhenpianzhushi"
+  ],
+  "author_dates": "984-1028",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0146",
+      "upstream_version": "d19ff57",
+      "upstream_url": "https://github.com/kanripo/KR5a0146/tree/d19ff5751d5e23c7c31fb9a8b29b9180a1d4c17e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0146",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0146/d19ff5751d5e23c7c31fb9a8b29b9180a1d4c17e",
+      "size_bytes": 100310,
+      "checksum_sha256": "e26073a94fbe4e5e19c097b6218baf109e663b83b3a5ebad290755e059efb1c6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0146_000.txt",
+        "KR5a0146_001.txt",
+        "KR5a0146_002.txt",
+        "KR5a0146_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

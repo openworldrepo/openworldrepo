@@ -1,0 +1,65 @@
+{
+  "id": "owr-010827",
+  "slug": "jiang-kui-bai-shi-dao-ren-shi-ji",
+  "title": {
+    "canonical": "Bai shi dao ren shi ji",
+    "lzh": "白石道人詩集",
+    "zh": "白石道人诗集"
+  },
+  "author": {
+    "canonical": "Jiang Kui",
+    "lzh": "姜夔"
+  },
+  "aliases": [
+    "Baishidaoren shiji",
+    "Baishidaorenshiji"
+  ],
+  "author_dates": "ca. 1155-1235",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0309",
+      "upstream_version": "b630b74",
+      "upstream_url": "https://github.com/kanripo/KR4d0309/tree/b630b7425d00fb5258dbbe30ef05f4dab00bd361",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0309",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0309/b630b7425d00fb5258dbbe30ef05f4dab00bd361",
+      "size_bytes": 101067,
+      "checksum_sha256": "278ad27cca74c393294f9c8b8762c38f53143379a6a4592b12226577f0ec38e3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0309_000.txt",
+        "KR4d0309_001.txt",
+        "KR4d0309_002.txt",
+        "KR4d0309_003.txt",
+        "KR4d0309_004.txt",
+        "KR4d0309_005.txt",
+        "KR4d0309_006.txt",
+        "KR4d0309_007.txt",
+        "KR4d0309_008.txt",
+        "KR4d0309_009.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

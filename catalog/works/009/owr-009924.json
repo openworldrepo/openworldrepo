@@ -1,0 +1,58 @@
+{
+  "id": "owr-009924",
+  "slug": "liu-daochun-wu-dai-ming-hua-bu-yi",
+  "title": {
+    "canonical": "Wu dai ming hua bu yi",
+    "lzh": "五代名畫補遺",
+    "zh": "五代名画补遗"
+  },
+  "author": {
+    "canonical": "Liu Daochun",
+    "lzh": "劉道醇",
+    "zh": "刘道醇"
+  },
+  "aliases": [
+    "Wudai minghua buyi",
+    "Wudaiminghuabuyi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3h0014",
+      "upstream_version": "f389921",
+      "upstream_url": "https://github.com/kanripo/KR3h0014/tree/f3899214f96a1ffadf0e963c363643e1149ced1a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3h/KR3h0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3h0014/f3899214f96a1ffadf0e963c363643e1149ced1a",
+      "size_bytes": 20980,
+      "checksum_sha256": "59e7e6116e64d599b86e582b49065682a553ac5004b9433a6881d19270c1d4b8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3h0014_000.txt",
+        "KR3h0014_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-010521",
+  "slug": "anonymous-tang-huang-xian-sheng-wen-ji",
+  "title": {
+    "canonical": "Tang huang xian sheng wen ji",
+    "lzh": "唐黃先生文集",
+    "zh": "唐黄先生文集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Tang huangxiansheng wenji",
+    "Tanghuangxianshengwenji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0103",
+      "upstream_version": "d0be8df",
+      "upstream_url": "https://github.com/kanripo/KR4c0103/tree/d0be8dfdda245fa538dc2ab9c5a05dd93be452e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0103",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0103/d0be8dfdda245fa538dc2ab9c5a05dd93be452e4",
+      "size_bytes": 199987,
+      "checksum_sha256": "90287ef0fb36913df3fedfd63abade3aea1b7f1125fd7bdcd259d1bbcb793dea",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0103_000.txt",
+        "KR4c0103_001.txt",
+        "KR4c0103_002.txt",
+        "KR4c0103_003.txt",
+        "KR4c0103_004.txt",
+        "KR4c0103_005.txt",
+        "KR4c0103_006.txt",
+        "KR4c0103_007.txt",
+        "KR4c0103_008.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

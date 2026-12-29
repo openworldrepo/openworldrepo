@@ -1,0 +1,59 @@
+{
+  "id": "owr-011624",
+  "slug": "zhou-mi-hao-ran-zhai-ya-tan",
+  "title": {
+    "canonical": "Hao ran zhai ya tan",
+    "lzh": "浩然齋雅談",
+    "zh": "浩然斋雅谈"
+  },
+  "author": {
+    "canonical": "Zhou Mi",
+    "lzh": "周密"
+  },
+  "aliases": [
+    "Haoran zhaiyatan",
+    "Haoranzhaiyatan"
+  ],
+  "author_dates": "1232-1308",
+  "author_century": 13,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0043",
+      "upstream_version": "81cbe14",
+      "upstream_url": "https://github.com/kanripo/KR4i0043/tree/81cbe147d885e79f0c4971f181c7f6a5e75874e0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0043/81cbe147d885e79f0c4971f181c7f6a5e75874e0",
+      "size_bytes": 79688,
+      "checksum_sha256": "6989dada28e65a73bf30224c038a6ec9d53b8a60043970e5876bd5fdd3deffe5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0043_000.txt",
+        "KR4i0043_001.txt",
+        "KR4i0043_002.txt",
+        "KR4i0043_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "owr-011239",
+  "slug": "xie-qian-gui-tian-gao",
+  "title": {
+    "canonical": "Gui tian gao",
+    "lzh": "歸田稿",
+    "zh": "归田稿"
+  },
+  "author": {
+    "canonical": "Xie Qian",
+    "lzh": "謝遷",
+    "zh": "谢迁"
+  },
+  "aliases": [
+    "Guitian gao",
+    "Guitiangao"
+  ],
+  "author_dates": "1450-1531",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0132",
+      "upstream_version": "ddec042",
+      "upstream_url": "https://github.com/kanripo/KR4e0132/tree/ddec04236bc06de9a9c06d7387489ba0da1e781f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0132",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0132/ddec04236bc06de9a9c06d7387489ba0da1e781f",
+      "size_bytes": 220886,
+      "checksum_sha256": "52bc06995911c2168346ae1afdadba06eb0acc41410bc7424fae0807cfbbc571",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0132_000.txt",
+        "KR4e0132_001.txt",
+        "KR4e0132_002.txt",
+        "KR4e0132_003.txt",
+        "KR4e0132_004.txt",
+        "KR4e0132_005.txt",
+        "KR4e0132_006.txt",
+        "KR4e0132_007.txt",
+        "KR4e0132_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

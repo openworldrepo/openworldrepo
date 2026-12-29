@@ -1,0 +1,59 @@
+{
+  "id": "owr-011898",
+  "slug": "anonymous-zi-tong-di-jun-hua-shu",
+  "title": {
+    "canonical": "Zi tong di jun hua shu",
+    "lzh": "梓潼帝君化書",
+    "zh": "梓潼帝君化书"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zitong dijun huashu",
+    "Zitongdijunhuashu"
+  ],
+  "author_dates": null,
+  "author_century": 14,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0171",
+      "upstream_version": "6f6a113",
+      "upstream_url": "https://github.com/kanripo/KR5a0171/tree/6f6a1132b0990e91934f2c0d0038b7a08ca848ee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0171",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0171/6f6a1132b0990e91934f2c0d0038b7a08ca848ee",
+      "size_bytes": 116807,
+      "checksum_sha256": "b348151dc9a24d3a12b032d361f94669908c1f40a067d91f2f170570a8112af9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0171_000.txt",
+        "KR5a0171_001.txt",
+        "KR5a0171_002.txt",
+        "KR5a0171_003.txt",
+        "KR5a0171_004.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

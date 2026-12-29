@@ -1,0 +1,60 @@
+{
+  "id": "owr-011171",
+  "slug": "yuan-kai-hai-sou-ji",
+  "title": {
+    "canonical": "Hai sou ji",
+    "lzh": "海叟集"
+  },
+  "author": {
+    "canonical": "Yuan Kai",
+    "lzh": "袁凱",
+    "zh": "袁凯"
+  },
+  "aliases": [
+    "Haisouji"
+  ],
+  "author_dates": "active 1349-1370",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0063",
+      "upstream_version": "a9371ca",
+      "upstream_url": "https://github.com/kanripo/KR4e0063/tree/a9371cab80b8c17365628cbaf110237638251f55",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0063/a9371cab80b8c17365628cbaf110237638251f55",
+      "size_bytes": 91292,
+      "checksum_sha256": "a3a4ef95c451a2904fc321fd3d7825a8422f7c834872191baf50be6dfa23e80b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0063_000.txt",
+        "KR4e0063_001.txt",
+        "KR4e0063_002.txt",
+        "KR4e0063_003.txt",
+        "KR4e0063_004.txt",
+        "KR4e0063_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

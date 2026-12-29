@@ -1,0 +1,60 @@
+{
+  "id": "owr-008419",
+  "slug": "yu-yan-du-yi-ju-yao",
+  "title": {
+    "canonical": "Du yi ju yao",
+    "lzh": "讀易擧要",
+    "zh": "读易擧要"
+  },
+  "author": {
+    "canonical": "Yu Yan",
+    "lzh": "俞琰"
+  },
+  "aliases": [
+    "Duyi juyao",
+    "Duyijuyao"
+  ],
+  "author_dates": "1258-1314",
+  "author_century": 13,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0065",
+      "upstream_version": "44f2997",
+      "upstream_url": "https://github.com/kanripo/KR1a0065/tree/44f2997c07fbe0a1affe1fbf18f16e4d5bef325f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0065",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0065/44f2997c07fbe0a1affe1fbf18f16e4d5bef325f",
+      "size_bytes": 139707,
+      "checksum_sha256": "3c848a0eac34e2af8d4608f225e01fcaf0a86fb09250291b48dcdc0ccddfacca",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0065_000.txt",
+        "KR1a0065_001.txt",
+        "KR1a0065_002.txt",
+        "KR1a0065_003.txt",
+        "KR1a0065_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

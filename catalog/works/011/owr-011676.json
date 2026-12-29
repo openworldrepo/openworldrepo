@@ -1,0 +1,60 @@
+{
+  "id": "owr-011676",
+  "slug": "zhang-xiaoyang-yu-hu-ci",
+  "title": {
+    "canonical": "Yu hu ci",
+    "lzh": "于湖詞",
+    "zh": "于湖词"
+  },
+  "author": {
+    "canonical": "Zhang Xiaoyang",
+    "lzh": "張孝洋",
+    "zh": "张孝洋"
+  },
+  "aliases": [
+    "Yu huci",
+    "Yuhuci"
+  ],
+  "author_dates": "1133-1170",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0033",
+      "upstream_version": "ec2be23",
+      "upstream_url": "https://github.com/kanripo/KR4j0033/tree/ec2be233655a67d969bcbd200e081785b598f27b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0033/ec2be233655a67d969bcbd200e081785b598f27b",
+      "size_bytes": 50455,
+      "checksum_sha256": "0aabd34f78cfa5da4865588beb604af344c3359fb8f80db99f8ff6353ed03aba",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0033_000.txt",
+        "KR4j0033_001.txt",
+        "KR4j0033_002.txt",
+        "KR4j0033_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

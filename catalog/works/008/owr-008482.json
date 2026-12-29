@@ -1,0 +1,60 @@
+{
+  "id": "owr-008482",
+  "slug": "mao-qiling-chun-qiu-zhan-shi-shu",
+  "title": {
+    "canonical": "Chun qiu zhan shi shu",
+    "lzh": "春秋占筮書",
+    "zh": "春秋占筮书"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Chunqiu zhanshi shu",
+    "Chunqiuzhanshishu"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0128",
+      "upstream_version": "5049891",
+      "upstream_url": "https://github.com/kanripo/KR1a0128/tree/5049891ba6cf150b020d2723d2e7802e622134f5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0128",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0128/5049891ba6cf150b020d2723d2e7802e622134f5",
+      "size_bytes": 57900,
+      "checksum_sha256": "1b8d0bed03f92a44471fc26ffbaacb37c5636ac48bdae122029589d9f02a921e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0128_000.txt",
+        "KR1a0128_001.txt",
+        "KR1a0128_002.txt",
+        "KR1a0128_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

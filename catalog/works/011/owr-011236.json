@@ -1,0 +1,65 @@
+{
+  "id": "owr-011236",
+  "slug": "he-qin-yi-lu-ji",
+  "title": {
+    "canonical": "Yi lü ji",
+    "lzh": "醫閭集",
+    "zh": "医闾集"
+  },
+  "author": {
+    "canonical": "He Qin",
+    "lzh": "賀欽",
+    "zh": "贺钦"
+  },
+  "aliases": [
+    "Yilüji"
+  ],
+  "author_dates": "1437-1510",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0129",
+      "upstream_version": "c9cce1f",
+      "upstream_url": "https://github.com/kanripo/KR4e0129/tree/c9cce1f0d149e737d02df912c40d0ffd2b7ca5e1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0129",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0129/c9cce1f0d149e737d02df912c40d0ffd2b7ca5e1",
+      "size_bytes": 184914,
+      "checksum_sha256": "443e64031e60ec46b68d02b3578b092e6b3bdfd40e3b01fe1c31b040540c1aca",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0129_000.txt",
+        "KR4e0129_001.txt",
+        "KR4e0129_002.txt",
+        "KR4e0129_003.txt",
+        "KR4e0129_004.txt",
+        "KR4e0129_005.txt",
+        "KR4e0129_006.txt",
+        "KR4e0129_007.txt",
+        "KR4e0129_008.txt",
+        "KR4e0129_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

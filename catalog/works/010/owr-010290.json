@@ -1,0 +1,58 @@
+{
+  "id": "owr-010290",
+  "slug": "zhang-gu-you-xian-gu-chui",
+  "title": {
+    "canonical": "You xian gu chui",
+    "lzh": "幽閒鼓吹",
+    "zh": "幽闲鼓吹"
+  },
+  "author": {
+    "canonical": "Zhang Gu",
+    "lzh": "張固",
+    "zh": "张固"
+  },
+  "aliases": [
+    "Youxian guchui",
+    "Youxianguchui"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0012",
+      "upstream_version": "e88667b",
+      "upstream_url": "https://github.com/kanripo/KR3l0012/tree/e88667bc4e504ff7826beb2df1b24c1c46c4a44b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0012/e88667bc4e504ff7826beb2df1b24c1c46c4a44b",
+      "size_bytes": 11095,
+      "checksum_sha256": "1a3aff7804b7efb469bd5678d697b24fff69115018edbab3b04a3339f50e24f5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0012_000.txt",
+        "KR3l0012_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-009462",
+  "slug": "hu-taichu-zhou-lian-xu-lun",
+  "title": {
+    "canonical": "Zhou lian xu lun",
+    "lzh": "晝簾緒論",
+    "zh": "昼帘绪论"
+  },
+  "author": {
+    "canonical": "Hu Taichu",
+    "lzh": "胡太初"
+  },
+  "aliases": [
+    "Zhoulian xulun",
+    "Zhoulianxulun"
+  ],
+  "author_dates": "active 1235-1253",
+  "author_century": 13,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2l0020",
+      "upstream_version": "ce1052e",
+      "upstream_url": "https://github.com/kanripo/KR2l0020/tree/ce1052ef2d5f57b1d699e6fbcbba2addcbf155e3",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2l/KR2l0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2l0020/ce1052ef2d5f57b1d699e6fbcbba2addcbf155e3",
+      "size_bytes": 45755,
+      "checksum_sha256": "98f8716c0585d49b8ad988b2fdf8949e14dac82e23f48f61a8b063ce522aa1fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2l0020_000.txt",
+        "KR2l0020_001.txt",
+        "KR2l0020_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

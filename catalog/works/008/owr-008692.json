@@ -1,0 +1,65 @@
+{
+  "id": "owr-008692",
+  "slug": "che-gai-nei-wai-fu-zhi-tong-shi",
+  "title": {
+    "canonical": "Nei wai fu zhi tong shi",
+    "lzh": "內外服制通釋",
+    "zh": "内外服制通释"
+  },
+  "author": {
+    "canonical": "Che Gai",
+    "lzh": "車垓",
+    "zh": "车垓"
+  },
+  "aliases": [
+    "Neiwai fuzhi tongshi",
+    "Neiwaifuzhitongshi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0050",
+      "upstream_version": "55aa359",
+      "upstream_url": "https://github.com/kanripo/KR1d0050/tree/55aa359eba53643ef03d15a3e678be2b92c2b217",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0050/55aa359eba53643ef03d15a3e678be2b92c2b217",
+      "size_bytes": 91845,
+      "checksum_sha256": "92573a47c69f741ba2208ebe0d7fc7cf8add653cc16d8cafbf191fcd12f0f996",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0050_000.txt",
+        "KR1d0050_001.txt",
+        "KR1d0050_002.txt",
+        "KR1d0050_003.txt",
+        "KR1d0050_004.txt",
+        "KR1d0050_005.txt",
+        "KR1d0050_006.txt",
+        "KR1d0050_007.txt",
+        "KR1d0050_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

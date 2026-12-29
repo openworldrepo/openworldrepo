@@ -1,0 +1,59 @@
+{
+  "id": "owr-009894",
+  "slug": "anonymous-xing-ming-su-yuan",
+  "title": {
+    "canonical": "Xing ming su yuan",
+    "lzh": "星命溯源"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Xingming suyuan",
+    "Xingmingsuyuan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0035",
+      "upstream_version": "34e2dc6",
+      "upstream_url": "https://github.com/kanripo/KR3g0035/tree/34e2dc6e2a25843f32ab550d4bf446673cc7bd17",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0035",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0035/34e2dc6e2a25843f32ab550d4bf446673cc7bd17",
+      "size_bytes": 111478,
+      "checksum_sha256": "fe2cdd1e5685fef6375196ea773ffa31ffd3195c3a0adfff3ed4dd169e01dde3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0035_000.txt",
+        "KR3g0035_001.txt",
+        "KR3g0035_002.txt",
+        "KR3g0035_003.txt",
+        "KR3g0035_004.txt",
+        "KR3g0035_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

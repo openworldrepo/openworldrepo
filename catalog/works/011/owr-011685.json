@@ -1,0 +1,59 @@
+{
+  "id": "owr-011685",
+  "slug": "lu-you-fang-weng-ci",
+  "title": {
+    "canonical": "Fang weng ci",
+    "lzh": "放翁詞",
+    "zh": "放翁词"
+  },
+  "author": {
+    "canonical": "Lu You",
+    "lzh": "陸游",
+    "zh": "陆游"
+  },
+  "aliases": [
+    "Fangweng ci",
+    "Fangwengci"
+  ],
+  "author_dates": "1125-1210",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0043",
+      "upstream_version": "f977c1f",
+      "upstream_url": "https://github.com/kanripo/KR4j0043/tree/f977c1f7ba0bdf4c72583b95e3794c268a12edee",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0043/f977c1f7ba0bdf4c72583b95e3794c268a12edee",
+      "size_bytes": 33725,
+      "checksum_sha256": "e86ef73899e6b0593f7134b77b324a1bb32e9a4cd2cc4323f62ec9d8cb966a9c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0043_000.txt",
+        "KR4j0043_001.txt",
+        "KR4j0043_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

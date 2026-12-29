@@ -1,0 +1,64 @@
+{
+  "id": "owr-011690",
+  "slug": "wu-wenying-meng-chuang-gao",
+  "title": {
+    "canonical": "Meng chuang gao",
+    "lzh": "夢窗稿",
+    "zh": "梦窗稿"
+  },
+  "author": {
+    "canonical": "Wu Wenying",
+    "lzh": "吳文英",
+    "zh": "吴文英"
+  },
+  "aliases": [
+    "Meng chuanggao",
+    "Mengchuanggao"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0048",
+      "upstream_version": "7fc5ce7",
+      "upstream_url": "https://github.com/kanripo/KR4j0048/tree/7fc5ce706f799018be44c555c4b38ddc3e1aab9e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0048",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0048/7fc5ce706f799018be44c555c4b38ddc3e1aab9e",
+      "size_bytes": 128545,
+      "checksum_sha256": "c51e741477acefb050bff6efec83974cba536b77e204843dbc4a22b3eea1a4e5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0048_000.txt",
+        "KR4j0048_001.txt",
+        "KR4j0048_002.txt",
+        "KR4j0048_003.txt",
+        "KR4j0048_004.txt",
+        "KR4j0048_005.txt",
+        "KR4j0048_006.txt",
+        "KR4j0048_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

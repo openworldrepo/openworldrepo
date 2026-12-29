@@ -1,0 +1,58 @@
+{
+  "id": "owr-009398",
+  "slug": "duan-gonglu-bei-hu-lu",
+  "title": {
+    "canonical": "Bei hu lu",
+    "lzh": "北戶錄",
+    "zh": "北户录"
+  },
+  "author": {
+    "canonical": "Duan Gonglu",
+    "lzh": "段公路"
+  },
+  "aliases": [
+    "Beihulu"
+  ],
+  "author_dates": "9th century",
+  "author_century": 9,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0106",
+      "upstream_version": "38b357b",
+      "upstream_url": "https://github.com/kanripo/KR2k0106/tree/38b357b15a3248e0cf51cbaa873b9f33b7c04342",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0106",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0106/38b357b15a3248e0cf51cbaa873b9f33b7c04342",
+      "size_bytes": 81523,
+      "checksum_sha256": "3a9a0213a53f40ca297a4189c4e167dd6143287a0b098d4564749ccfdb355abc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0106_000.txt",
+        "KR2k0106_001.txt",
+        "KR2k0106_002.txt",
+        "KR2k0106_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

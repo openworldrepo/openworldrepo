@@ -1,0 +1,62 @@
+{
+  "id": "owr-009868",
+  "slug": "shao-yong-huang-ji-jing-shi-shu",
+  "title": {
+    "canonical": "Huang ji jing shi shu",
+    "lzh": "皇極經世書",
+    "zh": "皇极经世书"
+  },
+  "author": {
+    "canonical": "Shao Yong",
+    "lzh": "邵雍"
+  },
+  "aliases": [
+    "Huangji jingshi shu",
+    "Huangjijingshishu"
+  ],
+  "author_dates": "1011-1077",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0005",
+      "upstream_version": "19991cb",
+      "upstream_url": "https://github.com/kanripo/KR3g0005/tree/19991cb6c0c058ffd3fa135c08886afaba130c80",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0005/19991cb6c0c058ffd3fa135c08886afaba130c80",
+      "size_bytes": 588508,
+      "checksum_sha256": "600b87efe8d3c2967df33bb4c6238e473c018cef3eca90df7de51df3b63c5c26",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0005_000.txt",
+        "KR3g0005_001.txt",
+        "KR3g0005_002.txt",
+        "KR3g0005_003.txt",
+        "KR3g0005_004.txt",
+        "KR3g0005_005.txt",
+        "KR3g0005_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

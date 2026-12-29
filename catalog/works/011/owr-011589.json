@@ -1,0 +1,58 @@
+{
+  "id": "owr-011589",
+  "slug": "liu-ban-zhong-shan-shi-hua",
+  "title": {
+    "canonical": "Zhong shan shi hua",
+    "lzh": "中山詩話",
+    "zh": "中山诗话"
+  },
+  "author": {
+    "canonical": "Liu Ban",
+    "lzh": "劉攽",
+    "zh": "刘攽"
+  },
+  "aliases": [
+    "Zhongshan shihua",
+    "Zhongshanshihua"
+  ],
+  "author_dates": "1022-1088",
+  "author_century": 11,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0008",
+      "upstream_version": "d2b34d8",
+      "upstream_url": "https://github.com/kanripo/KR4i0008/tree/d2b34d8aa3f52786dc3983be6fccf852f8bbb02c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0008/d2b34d8aa3f52786dc3983be6fccf852f8bbb02c",
+      "size_bytes": 26133,
+      "checksum_sha256": "b62b8320b92bfde96525fa2d918ada340d73cba79db7e5d76e5aa3632e0bec2f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0008_000.txt",
+        "KR4i0008_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

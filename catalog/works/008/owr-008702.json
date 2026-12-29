@@ -1,0 +1,66 @@
+{
+  "id": "owr-008702",
+  "slug": "kong-yingda-li-ji-zheng-yi-can",
+  "title": {
+    "canonical": "Li ji zheng yi can",
+    "lzh": "禮記正義殘",
+    "zh": "礼记正义残"
+  },
+  "author": {
+    "canonical": "Kong Yingda",
+    "lzh": "孔穎達",
+    "zh": "孔颖达"
+  },
+  "aliases": [
+    "Liji zhengyi can",
+    "Lijizhengyican",
+    "禮記正義"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0061",
+      "upstream_version": "93d1e61",
+      "upstream_url": "https://github.com/kanripo/KR1d0061/tree/93d1e61e82581c38e006c0e3ecae8fe5b9168f84",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0061/93d1e61e82581c38e006c0e3ecae8fe5b9168f84",
+      "size_bytes": 273782,
+      "checksum_sha256": "7cbb13203687ecab2a66b21acbe2a48cf258e50a228b9bc156553ad55b7c8cb7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0061_001.txt",
+        "KR1d0061_002.txt",
+        "KR1d0061_003.txt",
+        "KR1d0061_004.txt",
+        "KR1d0061_005.txt",
+        "KR1d0061_006.txt",
+        "KR1d0061_007.txt",
+        "KR1d0061_008.txt",
+        "KR1d0061_009.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

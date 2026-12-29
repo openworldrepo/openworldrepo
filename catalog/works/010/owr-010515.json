@@ -1,0 +1,57 @@
+{
+  "id": "owr-010515",
+  "slug": "anonymous-zhu-qing-yu-shi-ji",
+  "title": {
+    "canonical": "Zhu qing yu shi ji",
+    "lzh": "朱慶餘詩集",
+    "zh": "朱庆余诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Zhuqingyu shiji",
+    "Zhuqingyushiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0097",
+      "upstream_version": "db0a513",
+      "upstream_url": "https://github.com/kanripo/KR4c0097/tree/db0a51389e89767ed8a6745199961f2bd456df1b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0097",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0097/db0a51389e89767ed8a6745199961f2bd456df1b",
+      "size_bytes": 37383,
+      "checksum_sha256": "103deed64a9748486741f1a074d70328f661511165c8ecfbf191a4aca96471e2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0097_000.txt",
+        "KR4c0097_001.txt",
+        "KR4c0097_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

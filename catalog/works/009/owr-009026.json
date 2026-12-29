@@ -1,0 +1,59 @@
+{
+  "id": "owr-009026",
+  "slug": "yang-boyan-jiu-jing-bu-yun",
+  "title": {
+    "canonical": "Jiu jing bu yun",
+    "lzh": "九經補韻",
+    "zh": "九经补韵"
+  },
+  "author": {
+    "canonical": "Yang Boyan",
+    "lzh": "楊伯嵒",
+    "zh": "杨伯嵒"
+  },
+  "aliases": [
+    "Jiujing buyun",
+    "Jiujingbuyun"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1j0063",
+      "upstream_version": "5e597cf",
+      "upstream_url": "https://github.com/kanripo/KR1j0063/tree/5e597cfdb181f0031d4f88db3559abd8c3174120",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1j/KR1j0063",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1j0063/5e597cfdb181f0031d4f88db3559abd8c3174120",
+      "size_bytes": 17244,
+      "checksum_sha256": "5c2b824ae480f5bf239c2070a25fa61a524055dbaf5cca02718581853f319d0e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1j0063_000.txt",
+        "KR1j0063_001.txt",
+        "KR1j0063_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

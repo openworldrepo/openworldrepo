@@ -1,0 +1,57 @@
+{
+  "id": "owr-010412",
+  "slug": "kong-rong-kong-bei-hai-ji",
+  "title": {
+    "canonical": "Kong bei hai ji",
+    "lzh": "孔北海集"
+  },
+  "author": {
+    "canonical": "Kong Rong",
+    "lzh": "孔融"
+  },
+  "aliases": [
+    "Kongbeihai ji",
+    "Kongbeihaiji"
+  ],
+  "author_dates": "153-208",
+  "author_century": 2,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0003",
+      "upstream_version": "40dbef1",
+      "upstream_url": "https://github.com/kanripo/KR4b0003/tree/40dbef16dcb9875500cc72827f9797a1cdaff455",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0003/40dbef16dcb9875500cc72827f9797a1cdaff455",
+      "size_bytes": 69009,
+      "checksum_sha256": "143eafe85dfa9a0e6a9f2585b4f60509cd395b0ae847726acb4778569f94d660",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0003_000.txt",
+        "KR4b0003_001.txt",
+        "KR4b0003_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

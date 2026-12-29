@@ -1,0 +1,61 @@
+{
+  "id": "owr-009209",
+  "slug": "hu-zai-kong-zi-bian-nian",
+  "title": {
+    "canonical": "Kong zi bian nian",
+    "lzh": "孔子編年",
+    "zh": "孔子编年"
+  },
+  "author": {
+    "canonical": "Hu Zai",
+    "lzh": "胡仔"
+  },
+  "aliases": [
+    "Kongzi biannian",
+    "Kongzibiannian"
+  ],
+  "author_dates": "1147-1167",
+  "author_century": 12,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0001",
+      "upstream_version": "1a57172",
+      "upstream_url": "https://github.com/kanripo/KR2g0001/tree/1a571727484afdf433493a147db19ad56d35dca4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0001/1a571727484afdf433493a147db19ad56d35dca4",
+      "size_bytes": 108552,
+      "checksum_sha256": "a55720f2fef69c006202f1a2b1b92896ddf3b390f3f9be030091def0faf9752d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0001_000.txt",
+        "KR2g0001_001.txt",
+        "KR2g0001_002.txt",
+        "KR2g0001_003.txt",
+        "KR2g0001_004.txt",
+        "KR2g0001_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

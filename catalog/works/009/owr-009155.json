@@ -1,0 +1,61 @@
+{
+  "id": "owr-009155",
+  "slug": "tao-yue-wu-dai-shi-bu",
+  "title": {
+    "canonical": "Wu dai shi bu",
+    "lzh": "五代史補",
+    "zh": "五代史补"
+  },
+  "author": {
+    "canonical": "Tao Yue",
+    "lzh": "陶岳"
+  },
+  "aliases": [
+    "Wudaishi bu",
+    "Wudaishibu"
+  ],
+  "author_dates": "Jin dynasty (266-420)",
+  "author_century": 4,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0010",
+      "upstream_version": "137d461",
+      "upstream_url": "https://github.com/kanripo/KR2e0010/tree/137d461428ff57f9ba91a2bd1341a9fa7c454189",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0010",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0010/137d461428ff57f9ba91a2bd1341a9fa7c454189",
+      "size_bytes": 83069,
+      "checksum_sha256": "a66469205d1094bf32014c417d9a49046069b932437849cde5ade615c8c17ea1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0010_000.txt",
+        "KR2e0010_001.txt",
+        "KR2e0010_002.txt",
+        "KR2e0010_003.txt",
+        "KR2e0010_004.txt",
+        "KR2e0010_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

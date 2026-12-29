@@ -1,0 +1,59 @@
+{
+  "id": "owr-010339",
+  "slug": "wang-zhi-mo-ji",
+  "title": {
+    "canonical": "Mo ji",
+    "lzh": "默記",
+    "zh": "默记"
+  },
+  "author": {
+    "canonical": "Wang Zhi (王銍)",
+    "lzh": "王銍",
+    "zh": "王铚"
+  },
+  "aliases": [
+    "Moji"
+  ],
+  "author_dates": "active 1122-1144",
+  "author_century": 12,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0061",
+      "upstream_version": "d79223c",
+      "upstream_url": "https://github.com/kanripo/KR3l0061/tree/d79223cb897138550057b89ff3b834daa9fac218",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0061",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0061/d79223cb897138550057b89ff3b834daa9fac218",
+      "size_bytes": 74813,
+      "checksum_sha256": "21300106367dba34c8bd29ea6fe75ae321b4678d904d95a307dc7fc1332b0f26",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0061_000.txt",
+        "KR3l0061_001.txt",
+        "KR3l0061_002.txt",
+        "KR3l0061_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

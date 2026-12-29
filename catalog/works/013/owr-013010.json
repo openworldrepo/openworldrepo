@@ -1,0 +1,59 @@
+{
+  "id": "owr-013010",
+  "slug": "xuanquanzi-zhu-zhen-nei-dan-ji-yao",
+  "title": {
+    "canonical": "Zhu zhen nei dan ji yao",
+    "lzh": "諸真內丹集要",
+    "zh": "诸真内丹集要"
+  },
+  "author": {
+    "canonical": "Xuanquanzi",
+    "lzh": "玄全子"
+  },
+  "aliases": [
+    "Zhuzhen neidan jiyao",
+    "Zhuzhenneidanjiyao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0067",
+      "upstream_version": "2dc64f0",
+      "upstream_url": "https://github.com/kanripo/KR5g0067/tree/2dc64f0cfff71ed7d5727cb0e0f4fa3abc766526",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0067",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0067/2dc64f0cfff71ed7d5727cb0e0f4fa3abc766526",
+      "size_bytes": 42469,
+      "checksum_sha256": "05f70511ee48f7b3a1988892fe05360c4535364e25736f86946e22e07643944e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0067_000.txt",
+        "KR5g0067_001.txt",
+        "KR5g0067_002.txt",
+        "KR5g0067_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-011158",
+  "slug": "guo-kui-wang-yun-ji",
+  "title": {
+    "canonical": "Wang yun ji",
+    "lzh": "望雲集",
+    "zh": "望云集"
+  },
+  "author": {
+    "canonical": "Guo Kui",
+    "lzh": "郭奎"
+  },
+  "aliases": [
+    "Wang yunji",
+    "Wangyunji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0050",
+      "upstream_version": "f73157c",
+      "upstream_url": "https://github.com/kanripo/KR4e0050/tree/f73157c1509e139a712e4c87bd9511a913353d01",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0050/f73157c1509e139a712e4c87bd9511a913353d01",
+      "size_bytes": 59073,
+      "checksum_sha256": "eea5e45c69851f82f62f56dfeed40a36eb5c6978e1a015ad28ec4c81effdfd54",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0050_000.txt",
+        "KR4e0050_001.txt",
+        "KR4e0050_002.txt",
+        "KR4e0050_003.txt",
+        "KR4e0050_004.txt",
+        "KR4e0050_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

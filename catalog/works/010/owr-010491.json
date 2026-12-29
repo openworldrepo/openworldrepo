@@ -1,0 +1,67 @@
+{
+  "id": "owr-010491",
+  "slug": "yao-he-yao-shao-jian-shi-ji",
+  "title": {
+    "canonical": "Yao shao jian shi ji",
+    "lzh": "姚少監詩集",
+    "zh": "姚少监诗集"
+  },
+  "author": {
+    "canonical": "Yao He",
+    "lzh": "姚合"
+  },
+  "aliases": [
+    "Yaoshaojian shiji",
+    "Yaoshaojianshiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0073",
+      "upstream_version": "b2b0305",
+      "upstream_url": "https://github.com/kanripo/KR4c0073/tree/b2b0305741f2aad70416ba44c3065855d78ec6dd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0073",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0073/b2b0305741f2aad70416ba44c3065855d78ec6dd",
+      "size_bytes": 116512,
+      "checksum_sha256": "e055723ed227c7e224bf1af98565d6808147fc061dfe168bd7b2393215e43de5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0073_000.txt",
+        "KR4c0073_001.txt",
+        "KR4c0073_002.txt",
+        "KR4c0073_003.txt",
+        "KR4c0073_004.txt",
+        "KR4c0073_005.txt",
+        "KR4c0073_006.txt",
+        "KR4c0073_007.txt",
+        "KR4c0073_008.txt",
+        "KR4c0073_009.txt",
+        "KR4c0073_010.txt",
+        "KR4c0073_011.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

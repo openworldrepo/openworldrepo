@@ -1,0 +1,64 @@
+{
+  "id": "owr-010966",
+  "slug": "yuanzhi-mu-qian-ji",
+  "title": {
+    "canonical": "Mu qian ji",
+    "lzh": "牧潛集",
+    "zh": "牧潜集"
+  },
+  "author": {
+    "canonical": "Yuanzhi",
+    "lzh": "釋圓至",
+    "zh": "释圆至"
+  },
+  "aliases": [
+    "Muqianji"
+  ],
+  "author_dates": "1256-1289",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0450",
+      "upstream_version": "91ec7c7",
+      "upstream_url": "https://github.com/kanripo/KR4d0450/tree/91ec7c75e215345bd165b14555a73b50662adb15",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0450",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0450/91ec7c75e215345bd165b14555a73b50662adb15",
+      "size_bytes": 97350,
+      "checksum_sha256": "b70fbc51bf3bd3dc149e8380f7264982ccbcbbbe7732438a574f328dfe35eca7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0450_000.txt",
+        "KR4d0450_001.txt",
+        "KR4d0450_002.txt",
+        "KR4d0450_003.txt",
+        "KR4d0450_004.txt",
+        "KR4d0450_005.txt",
+        "KR4d0450_006.txt",
+        "KR4d0450_007.txt",
+        "KR4d0450_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

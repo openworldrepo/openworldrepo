@@ -1,0 +1,66 @@
+{
+  "id": "owr-008458",
+  "slug": "qian-yiben-xiang-xiang-guan-jian",
+  "title": {
+    "canonical": "Xiang xiang guan jian",
+    "lzh": "像象管見",
+    "zh": "像象管见"
+  },
+  "author": {
+    "canonical": "Qian Yiben",
+    "lzh": "錢一本",
+    "zh": "钱一本"
+  },
+  "aliases": [
+    "Xiangxiang guanjian",
+    "Xiangxiangguanjian"
+  ],
+  "author_dates": "1539-1610",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0104",
+      "upstream_version": "100dc4c",
+      "upstream_url": "https://github.com/kanripo/KR1a0104/tree/100dc4c73ba3b660c90f87c7e60cf38658738c99",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0104",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0104/100dc4c73ba3b660c90f87c7e60cf38658738c99",
+      "size_bytes": 526283,
+      "checksum_sha256": "6f8ca8d0a0dae475c6413dacac3f3ab8efa2deda0f11d200f9fa2811be400efb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0104_000.txt",
+        "KR1a0104_001.txt",
+        "KR1a0104_002.txt",
+        "KR1a0104_003.txt",
+        "KR1a0104_004.txt",
+        "KR1a0104_005.txt",
+        "KR1a0104_006.txt",
+        "KR1a0104_007.txt",
+        "KR1a0104_008.txt",
+        "KR1a0104_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

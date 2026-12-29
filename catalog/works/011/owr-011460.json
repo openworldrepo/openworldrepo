@@ -1,0 +1,64 @@
+{
+  "id": "owr-011460",
+  "slug": "sang-shichang-hui-wen-lei-ju",
+  "title": {
+    "canonical": "Hui wen lei ju",
+    "lzh": "囘文類聚",
+    "zh": "囘文类聚"
+  },
+  "author": {
+    "canonical": "Sang Shichang",
+    "lzh": "桑世昌"
+  },
+  "aliases": [
+    "Hui wen leiju",
+    "Huiwenleiju"
+  ],
+  "author_dates": "active 1208",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4h0042",
+      "upstream_version": "1e89bcf",
+      "upstream_url": "https://github.com/kanripo/KR4h0042/tree/1e89bcf0162d9194198ffec383e5dea843c4e5b7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4h/KR4h0042",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4h0042/1e89bcf0162d9194198ffec383e5dea843c4e5b7",
+      "size_bytes": 46895,
+      "checksum_sha256": "1cdf546df23575354a3784f6183207f2db47faf17fd04529f908b298e7c107e5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4h0042_000.txt",
+        "KR4h0042_001.txt",
+        "KR4h0042_002.txt",
+        "KR4h0042_003.txt",
+        "KR4h0042_004.txt",
+        "KR4h0042_005.txt",
+        "KR4h0042_006.txt",
+        "KR4h0042_007.txt",
+        "KR4h0042_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

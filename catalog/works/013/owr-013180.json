@@ -1,0 +1,61 @@
+{
+  "id": "owr-013180",
+  "slug": "bai-yunzhai-dao-zang-mu-lu-xiang-zhu",
+  "title": {
+    "canonical": "Dao zang mu lu xiang zhu",
+    "lzh": "道藏目錄詳註",
+    "zh": "道藏目录详注"
+  },
+  "author": {
+    "canonical": "Bai Yunzhai",
+    "lzh": "白雲齋",
+    "zh": "白云斋"
+  },
+  "aliases": [
+    "Dao zang mulu xiangzhu",
+    "Daozangmuluxiangzhu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5g0239",
+      "upstream_version": "8b32455",
+      "upstream_url": "https://github.com/kanripo/KR5g0239/tree/8b3245559eaedcc0b1288fbc6e4bcaf2c39568fc",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5g/KR5g0239",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5g0239/8b3245559eaedcc0b1288fbc6e4bcaf2c39568fc",
+      "size_bytes": 229519,
+      "checksum_sha256": "068751a477b9314851bc62b0129cf76635267452b4035acc7acea2b4824684d4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5g0239_000.txt",
+        "KR5g0239_001.txt",
+        "KR5g0239_002.txt",
+        "KR5g0239_003.txt",
+        "KR5g0239_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

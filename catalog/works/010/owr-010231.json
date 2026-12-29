@@ -1,0 +1,66 @@
+{
+  "id": "owr-010231",
+  "slug": "gao-cheng-shi-wu-ji-yuan",
+  "title": {
+    "canonical": "Shi wu ji yuan",
+    "lzh": "事物紀原",
+    "zh": "事物纪原"
+  },
+  "author": {
+    "canonical": "Gao Cheng",
+    "lzh": "高承"
+  },
+  "aliases": [
+    "Shiwu jiyuan",
+    "Shiwujiyuan"
+  ],
+  "author_dates": "11th century",
+  "author_century": 11,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0014",
+      "upstream_version": "0fb5d95",
+      "upstream_url": "https://github.com/kanripo/KR3k0014/tree/0fb5d95d5a1516f6a1b031f3be51f8ccbc571ba4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0014/0fb5d95d5a1516f6a1b031f3be51f8ccbc571ba4",
+      "size_bytes": 470159,
+      "checksum_sha256": "ea03659767651a339ba059f21f5a323f8dd543726fcf4d9fe0b2a920d3c5110f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0014_000.txt",
+        "KR3k0014_001.txt",
+        "KR3k0014_002.txt",
+        "KR3k0014_003.txt",
+        "KR3k0014_004.txt",
+        "KR3k0014_005.txt",
+        "KR3k0014_006.txt",
+        "KR3k0014_007.txt",
+        "KR3k0014_008.txt",
+        "KR3k0014_009.txt",
+        "KR3k0014_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

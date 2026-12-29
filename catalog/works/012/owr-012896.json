@@ -1,0 +1,59 @@
+{
+  "id": "owr-012896",
+  "slug": "luo-yin-tai-ping-liang-tong-shu",
+  "title": {
+    "canonical": "Tai ping liang tong shu",
+    "lzh": "太平兩同書",
+    "zh": "太平两同书"
+  },
+  "author": {
+    "canonical": "Luo Yin",
+    "lzh": "羅隱",
+    "zh": "罗隐"
+  },
+  "aliases": [
+    "Taiping liangtongshu",
+    "Taipingliangtongshu"
+  ],
+  "author_dates": "833-909",
+  "author_century": 9,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5e0037",
+      "upstream_version": "7fa4634",
+      "upstream_url": "https://github.com/kanripo/KR5e0037/tree/7fa46348c25a5f3da18384265e499779e2fb79a0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5e/KR5e0037",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5e0037/7fa46348c25a5f3da18384265e499779e2fb79a0",
+      "size_bytes": 24304,
+      "checksum_sha256": "894a387b283850945e95d65a787f0c24d1077ceb5dac7b05107a712185e0465d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5e0037_000.txt",
+        "KR5e0037_001.txt",
+        "KR5e0037_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-010940",
+  "slug": "zhang-hongfan-huai-yang-ji",
+  "title": {
+    "canonical": "Huai yang ji",
+    "lzh": "淮陽集",
+    "zh": "淮阳集"
+  },
+  "author": {
+    "canonical": "Zhang Hongfan",
+    "lzh": "張弘範",
+    "zh": "张弘范"
+  },
+  "aliases": [
+    "Huaiyang ji",
+    "Huaiyangji"
+  ],
+  "author_dates": "died 1280",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0423",
+      "upstream_version": "239b390",
+      "upstream_url": "https://github.com/kanripo/KR4d0423/tree/239b390ed3b67780721282a4c2553c047c4a6d5f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0423",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0423/239b390ed3b67780721282a4c2553c047c4a6d5f",
+      "size_bytes": 28757,
+      "checksum_sha256": "c34001507582afcd936275e5e170ac64975bcdc2e8b0464ccecffebca65b369f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0423_000.txt",
+        "KR4d0423_001.txt",
+        "KR4d0423_002.txt",
+        "KR4d0423_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

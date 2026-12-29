@@ -1,0 +1,63 @@
+{
+  "id": "owr-011096",
+  "slug": "hu-xingjian-chu-yin-ji",
+  "title": {
+    "canonical": "Chu yin ji",
+    "lzh": "樗隱集",
+    "zh": "樗隐集"
+  },
+  "author": {
+    "canonical": "Hu Xingjian",
+    "lzh": "胡行簡",
+    "zh": "胡行简"
+  },
+  "aliases": [
+    "Chu yinji",
+    "Chuyinji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0583",
+      "upstream_version": "3588f36",
+      "upstream_url": "https://github.com/kanripo/KR4d0583/tree/3588f36d7c98223ab15ff11d57fbe18e22906736",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0583",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0583/3588f36d7c98223ab15ff11d57fbe18e22906736",
+      "size_bytes": 92766,
+      "checksum_sha256": "f1baa37b6fac9b586bbc2539a798cac5c68c7efa2b62c4a9665724d71a1078a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0583_000.txt",
+        "KR4d0583_001.txt",
+        "KR4d0583_002.txt",
+        "KR4d0583_003.txt",
+        "KR4d0583_004.txt",
+        "KR4d0583_005.txt",
+        "KR4d0583_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

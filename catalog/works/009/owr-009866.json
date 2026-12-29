@@ -1,0 +1,61 @@
+{
+  "id": "owr-009866",
+  "slug": "wei-yuansong-yuan-bao-jing-zhuan",
+  "title": {
+    "canonical": "Yuan bao jing zhuan",
+    "lzh": "元包經傳",
+    "zh": "元包经传"
+  },
+  "author": {
+    "canonical": "Wei Yuansong",
+    "lzh": "衞元嵩"
+  },
+  "aliases": [
+    "Yuanbao jingzhuan",
+    "Yuanbaojingzhuan"
+  ],
+  "author_dates": "active 566",
+  "author_century": 6,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0003",
+      "upstream_version": "cbb1222",
+      "upstream_url": "https://github.com/kanripo/KR3g0003/tree/cbb12227fed82fc74a744485b995bd87ddb82f4f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0003",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0003/cbb12227fed82fc74a744485b995bd87ddb82f4f",
+      "size_bytes": 70164,
+      "checksum_sha256": "614cd8781956b9af5666bcd83fd2b03dc4fb2c987f9aac737cbe74fba681615e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0003_000.txt",
+        "KR3g0003_001.txt",
+        "KR3g0003_002.txt",
+        "KR3g0003_003.txt",
+        "KR3g0003_004.txt",
+        "KR3g0003_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

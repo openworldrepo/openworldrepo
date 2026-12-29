@@ -1,0 +1,63 @@
+{
+  "id": "owr-008363",
+  "slug": "shi-zheng-zhou-yi-kou-jue-yi",
+  "title": {
+    "canonical": "Zhou yi kou jue yi",
+    "lzh": "周易口訣義",
+    "zh": "周易口诀义"
+  },
+  "author": {
+    "canonical": "Shi Zheng",
+    "lzh": "史徵",
+    "zh": "史征"
+  },
+  "aliases": [
+    "Zhouyi koujue yi",
+    "Zhouyikoujueyi"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0009",
+      "upstream_version": "164002c",
+      "upstream_url": "https://github.com/kanripo/KR1a0009/tree/164002c53806f1efd2b4bb1ec6148b7a2eaf409f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0009",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0009/164002c53806f1efd2b4bb1ec6148b7a2eaf409f",
+      "size_bytes": 188024,
+      "checksum_sha256": "b8a1fcd77f5f72d3bb0cb633f8a4bbf45f1b30edd8d4153be84ddb642da97459",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0009_000.txt",
+        "KR1a0009_001.txt",
+        "KR1a0009_002.txt",
+        "KR1a0009_003.txt",
+        "KR1a0009_004.txt",
+        "KR1a0009_005.txt",
+        "KR1a0009_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

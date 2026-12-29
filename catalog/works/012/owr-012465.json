@@ -1,0 +1,59 @@
+{
+  "id": "owr-012465",
+  "slug": "peng-si-dao-de-zhen-jing-ji-zhu-za-shuo",
+  "title": {
+    "canonical": "Dao de zhen jing ji zhu za shuo",
+    "lzh": "道德真經集註雜說",
+    "zh": "道德真经集注杂说"
+  },
+  "author": {
+    "canonical": "Peng Si",
+    "lzh": "彭耜"
+  },
+  "aliases": [
+    "Daode zhenjing jizhu zashuo",
+    "Daodezhenjingjizhuzashuo",
+    "太上道德眞經集註雜説"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0097",
+      "upstream_version": "aefb0ed",
+      "upstream_url": "https://github.com/kanripo/KR5c0097/tree/aefb0edf5722a4cf42cf30a23932f60b30dda65b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0097",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0097/aefb0edf5722a4cf42cf30a23932f60b30dda65b",
+      "size_bytes": 64882,
+      "checksum_sha256": "a6b7dde60d79a6119ef408316c39b59536943e29a78ae9b19905b91003d8addd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0097_000.txt",
+        "KR5c0097_001.txt",
+        "KR5c0097_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

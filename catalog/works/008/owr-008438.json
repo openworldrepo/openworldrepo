@@ -1,0 +1,67 @@
+{
+  "id": "owr-008438",
+  "slug": "xie-meng-yi-jing-yun-da-yi",
+  "title": {
+    "canonical": "Yi jing yun da yi",
+    "lzh": "易精蘊大義",
+    "zh": "易精蕴大义"
+  },
+  "author": {
+    "canonical": "Xie Meng",
+    "lzh": "解蒙"
+  },
+  "aliases": [
+    "Yi jingyun dayi",
+    "Yijingyundayi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0084",
+      "upstream_version": "da8e9e9",
+      "upstream_url": "https://github.com/kanripo/KR1a0084/tree/da8e9e941707dc834cb028655aa1c25d6e402b92",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0084",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0084/da8e9e941707dc834cb028655aa1c25d6e402b92",
+      "size_bytes": 413890,
+      "checksum_sha256": "d20b4fec78d51945a6b49c3533ef98a579af433c529205e2e84cb60581f37e62",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0084_000.txt",
+        "KR1a0084_001.txt",
+        "KR1a0084_002.txt",
+        "KR1a0084_003.txt",
+        "KR1a0084_004.txt",
+        "KR1a0084_005.txt",
+        "KR1a0084_006.txt",
+        "KR1a0084_007.txt",
+        "KR1a0084_008.txt",
+        "KR1a0084_009.txt",
+        "KR1a0084_010.txt",
+        "KR1a0084_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

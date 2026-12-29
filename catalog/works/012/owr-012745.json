@@ -1,0 +1,58 @@
+{
+  "id": "owr-012745",
+  "slug": "shi-zu-yu-ding-dao-de-jing-zhu",
+  "title": {
+    "canonical": "Yu ding dao de jing zhu",
+    "lzh": "御定道德經註",
+    "zh": "御定道德经注"
+  },
+  "author": {
+    "canonical": "Shi Zu",
+    "lzh": "世祖"
+  },
+  "aliases": [
+    "Yuding daodejing zhu",
+    "Yudingdaodejingzhu"
+  ],
+  "author_dates": "1638-1661",
+  "author_century": 17,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0384",
+      "upstream_version": "22f8e24",
+      "upstream_url": "https://github.com/kanripo/KR5c0384/tree/22f8e244ced05323132c5bd23d7d7879e663841e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0384",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0384/22f8e244ced05323132c5bd23d7d7879e663841e",
+      "size_bytes": 104599,
+      "checksum_sha256": "be001c38a58f51df2b4be4fc98e95dbd4d27f5c07a9d471a9a1e7d7ccab464e9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0384_000.txt",
+        "KR5c0384_001.txt",
+        "KR5c0384_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

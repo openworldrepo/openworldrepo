@@ -8,7 +8,8 @@
     "tr": "Mengzi"
   },
   "author": {
-    "canonical": "Mencius"
+    "canonical": "Mencius",
+    "lzh": "孟子"
   },
   "aliases": [],
   "author_dates": null,
@@ -61,6 +62,46 @@
         "KR1h0002_014.txt"
       ],
       "edition_note": "Sibu congkan"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR1h0001",
+      "upstream_version": "8decdf4",
+      "upstream_url": "https://github.com/kanripo/KR1h0001/tree/8decdf43d5a82b779f7950a7782b9a5e09659564",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0001",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0001/8decdf43d5a82b779f7950a7782b9a5e09659564",
+      "size_bytes": 236715,
+      "checksum_sha256": "ee858349e7e5ffd438a8f4418dfc7d7f7016573da27422f23a0005197da049e9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0001_001.txt",
+        "KR1h0001_002.txt",
+        "KR1h0001_003.txt",
+        "KR1h0001_004.txt",
+        "KR1h0001_005.txt",
+        "KR1h0001_006.txt",
+        "KR1h0001_007.txt",
+        "KR1h0001_008.txt",
+        "KR1h0001_009.txt",
+        "KR1h0001_010.txt",
+        "KR1h0001_011.txt",
+        "KR1h0001_012.txt",
+        "KR1h0001_013.txt",
+        "KR1h0001_014.txt"
+      ],
+      "edition_note": "Thesaurus Linguae Sericae"
     }
   ]
 }

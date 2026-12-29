@@ -1,0 +1,61 @@
+{
+  "id": "owr-010731",
+  "slug": "chen-changfang-wei-shi-ji",
+  "title": {
+    "canonical": "Wei shi ji",
+    "lzh": "唯室集"
+  },
+  "author": {
+    "canonical": "Chen Changfang",
+    "lzh": "陳長方",
+    "zh": "陈长方"
+  },
+  "aliases": [
+    "Weishi ji",
+    "Weishiji"
+  ],
+  "author_dates": "1108-1148",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0209",
+      "upstream_version": "490a090",
+      "upstream_url": "https://github.com/kanripo/KR4d0209/tree/490a09077c12c2a5d963641f028d4fd733bc1de0",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0209",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0209/490a09077c12c2a5d963641f028d4fd733bc1de0",
+      "size_bytes": 89756,
+      "checksum_sha256": "af1d62c51e6138498b7c783b988c011ab47186d168d3adf38cfd4f1b97a3a2e7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0209_000.txt",
+        "KR4d0209_001.txt",
+        "KR4d0209_002.txt",
+        "KR4d0209_003.txt",
+        "KR4d0209_004.txt",
+        "KR4d0209_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

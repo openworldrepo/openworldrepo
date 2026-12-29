@@ -1,0 +1,60 @@
+{
+  "id": "owr-010898",
+  "slug": "daocan-liu-tang-wai-ji",
+  "title": {
+    "canonical": "Liu tang wai ji",
+    "lzh": "柳塘外集"
+  },
+  "author": {
+    "canonical": "Daocan",
+    "lzh": "釋道璨",
+    "zh": "释道璨"
+  },
+  "aliases": [
+    "Liutang waiji",
+    "Liutangwaiji"
+  ],
+  "author_dates": "active 1248",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0380",
+      "upstream_version": "39b8b1b",
+      "upstream_url": "https://github.com/kanripo/KR4d0380/tree/39b8b1b326a9de70f80766fea2104f69f1be9552",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0380",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0380/39b8b1b326a9de70f80766fea2104f69f1be9552",
+      "size_bytes": 122883,
+      "checksum_sha256": "530bf7e7d040c6db1d219e52db19a2b60b0d06b958f269222ab17d20ed89b32e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0380_000.txt",
+        "KR4d0380_001.txt",
+        "KR4d0380_002.txt",
+        "KR4d0380_003.txt",
+        "KR4d0380_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

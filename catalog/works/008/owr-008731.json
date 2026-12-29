@@ -1,0 +1,64 @@
+{
+  "id": "owr-008731",
+  "slug": "huang-zuo-tai-quan-xiang-li",
+  "title": {
+    "canonical": "Tai quan xiang li",
+    "lzh": "泰泉鄉禮",
+    "zh": "泰泉乡礼"
+  },
+  "author": {
+    "canonical": "Huang Zuo",
+    "lzh": "黃佐",
+    "zh": "黄佐"
+  },
+  "aliases": [
+    "Taiquan xiangli",
+    "Taiquanxiangli"
+  ],
+  "author_dates": "1490-1566",
+  "author_century": 16,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1d0090",
+      "upstream_version": "690aaa2",
+      "upstream_url": "https://github.com/kanripo/KR1d0090/tree/690aaa278504d3be6cf0bf44c14ec24868ab9762",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1d/KR1d0090",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1d0090/690aaa278504d3be6cf0bf44c14ec24868ab9762",
+      "size_bytes": 147689,
+      "checksum_sha256": "1cfe0fd49dcba07fb7579f38af533dbcf288d340677a1c44136844bfb85c46f0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1d0090_000.txt",
+        "KR1d0090_001.txt",
+        "KR1d0090_002.txt",
+        "KR1d0090_003.txt",
+        "KR1d0090_004.txt",
+        "KR1d0090_005.txt",
+        "KR1d0090_006.txt",
+        "KR1d0090_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

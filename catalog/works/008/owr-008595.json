@@ -1,0 +1,64 @@
+{
+  "id": "owr-008595",
+  "slug": "zhu-xi-shi-jing-ji-zhuan",
+  "title": {
+    "canonical": "Shi jing ji zhuan",
+    "lzh": "詩經集傳",
+    "zh": "诗经集传"
+  },
+  "author": {
+    "canonical": "Zhu Xi",
+    "lzh": "朱熹"
+  },
+  "aliases": [
+    "Shijing jizhuan",
+    "Shijingjizhuan"
+  ],
+  "author_dates": "1130-1200",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1c0015",
+      "upstream_version": "d6a5f29",
+      "upstream_url": "https://github.com/kanripo/KR1c0015/tree/d6a5f29d25d8e56f9062fd7652b46956070c5f5a",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1c/KR1c0015",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1c0015/d6a5f29d25d8e56f9062fd7652b46956070c5f5a",
+      "size_bytes": 529469,
+      "checksum_sha256": "b33985e02b7ac01ccf0d0459b5412d5bb3ed3774d39393a84499d891441c4e04",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1c0015_000.txt",
+        "KR1c0015_001.txt",
+        "KR1c0015_002.txt",
+        "KR1c0015_003.txt",
+        "KR1c0015_004.txt",
+        "KR1c0015_005.txt",
+        "KR1c0015_006.txt",
+        "KR1c0015_007.txt",
+        "KR1c0015_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

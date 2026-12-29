@@ -1,0 +1,66 @@
+{
+  "id": "owr-010424",
+  "slug": "yu-xin-yu-kai-fu-ji-jian-zhu",
+  "title": {
+    "canonical": "Yu kai fu ji jian zhu",
+    "lzh": "庾開府集箋註",
+    "zh": "庾开府集笺注"
+  },
+  "author": {
+    "canonical": "Yu Xin",
+    "lzh": "庾信"
+  },
+  "aliases": [
+    "Yukaifu ji jianzhu",
+    "Yukaifujijianzhu"
+  ],
+  "author_dates": "513-581",
+  "author_century": 6,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4b0017",
+      "upstream_version": "be87458",
+      "upstream_url": "https://github.com/kanripo/KR4b0017/tree/be87458b00e5cedde37c5af080dec43d6ea9b157",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4b/KR4b0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4b0017/be87458b00e5cedde37c5af080dec43d6ea9b157",
+      "size_bytes": 954169,
+      "checksum_sha256": "ddc4e452dfedbc18278f79b2b6a9d1d4517210ccaab3d40cd5cb13805a3ab16a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4b0017_000.txt",
+        "KR4b0017_001.txt",
+        "KR4b0017_002.txt",
+        "KR4b0017_003.txt",
+        "KR4b0017_004.txt",
+        "KR4b0017_005.txt",
+        "KR4b0017_006.txt",
+        "KR4b0017_007.txt",
+        "KR4b0017_008.txt",
+        "KR4b0017_009.txt",
+        "KR4b0017_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

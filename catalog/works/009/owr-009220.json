@@ -1,0 +1,58 @@
+{
+  "id": "owr-009220",
+  "slug": "zhai-sizhong-wei-zheng-gong-jian-xu-lu",
+  "title": {
+    "canonical": "Wei zheng gong jian xu lu",
+    "lzh": "魏鄭公諫續錄",
+    "zh": "魏郑公谏续录"
+  },
+  "author": {
+    "canonical": "Zhai Sizhong",
+    "lzh": "翟思忠"
+  },
+  "aliases": [
+    "Wei zhenggongjian xulu",
+    "Weizhenggongjianxulu"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "biography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2g0012",
+      "upstream_version": "0f8212b",
+      "upstream_url": "https://github.com/kanripo/KR2g0012/tree/0f8212bd763202e0dc6b8ff30fb136d2170219d4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2g/KR2g0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2g0012/0f8212bd763202e0dc6b8ff30fb136d2170219d4",
+      "size_bytes": 73118,
+      "checksum_sha256": "67b647c4d2e9be9f20566d9053ecf244bbfd81ebc0c4796798652afbeb6c32d8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2g0012_000.txt",
+        "KR2g0012_001.txt",
+        "KR2g0012_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

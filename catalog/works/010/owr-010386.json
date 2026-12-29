@@ -1,0 +1,58 @@
+{
+  "id": "owr-010386",
+  "slug": "gao-yanxiu-tang-que-shi",
+  "title": {
+    "canonical": "Tang que shi",
+    "lzh": "唐闕史",
+    "zh": "唐阙史"
+  },
+  "author": {
+    "canonical": "Gao Yanxiu",
+    "lzh": "高彥休",
+    "zh": "高彦休"
+  },
+  "aliases": [
+    "Tangqueshi"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0111",
+      "upstream_version": "3763784",
+      "upstream_url": "https://github.com/kanripo/KR3l0111/tree/3763784003e3212cd25d325861eef500d4bd4677",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0111",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0111/3763784003e3212cd25d325861eef500d4bd4677",
+      "size_bytes": 71559,
+      "checksum_sha256": "43c565834180bd33fc0089702b386f71359c9e47e990f33a5b18c21ebf716e07",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0111_000.txt",
+        "KR3l0111_001.txt",
+        "KR3l0111_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

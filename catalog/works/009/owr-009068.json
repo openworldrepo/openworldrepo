@@ -1,0 +1,65 @@
+{
+  "id": "owr-009068",
+  "slug": "wang-tong-yuan-jing",
+  "title": {
+    "canonical": "Yuan jing",
+    "lzh": "元經",
+    "zh": "元经"
+  },
+  "author": {
+    "canonical": "Wang Tong",
+    "lzh": "王通"
+  },
+  "aliases": [
+    "Yuanjing"
+  ],
+  "author_dates": "584-618",
+  "author_century": 7,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2b0005",
+      "upstream_version": "5f952b9",
+      "upstream_url": "https://github.com/kanripo/KR2b0005/tree/5f952b95f2767ed0e181771888636a20a07463c2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2b/KR2b0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2b0005/5f952b95f2767ed0e181771888636a20a07463c2",
+      "size_bytes": 266387,
+      "checksum_sha256": "49b0be49debcf83b5dfd4ce386abbb2a0d333f797d3e16344765f5641dd3f551",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2b0005_000.txt",
+        "KR2b0005_001.txt",
+        "KR2b0005_002.txt",
+        "KR2b0005_003.txt",
+        "KR2b0005_004.txt",
+        "KR2b0005_005.txt",
+        "KR2b0005_006.txt",
+        "KR2b0005_007.txt",
+        "KR2b0005_008.txt",
+        "KR2b0005_009.txt",
+        "KR2b0005_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

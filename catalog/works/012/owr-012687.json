@@ -1,0 +1,60 @@
+{
+  "id": "owr-012687",
+  "slug": "dugu-tao-dan-fang-jian-yuan",
+  "title": {
+    "canonical": "Dan fang jian yuan",
+    "lzh": "丹方鑑源",
+    "zh": "丹方鉴源"
+  },
+  "author": {
+    "canonical": "Dugu Tao",
+    "lzh": "獨孤滔",
+    "zh": "独孤滔"
+  },
+  "aliases": [
+    "Danfang jianyuan",
+    "Danfangjianyuan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0325",
+      "upstream_version": "9ba7068",
+      "upstream_url": "https://github.com/kanripo/KR5c0325/tree/9ba70683c89a3e4aa2fc138c6834634dc209d3fe",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0325",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0325/9ba70683c89a3e4aa2fc138c6834634dc209d3fe",
+      "size_bytes": 13802,
+      "checksum_sha256": "10c74f46a4b1173e8fa1ec3f0fc6f023a6b7752192dc941e2ed3b6c920db44b9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0325_000.txt",
+        "KR5c0325_001.txt",
+        "KR5c0325_002.txt",
+        "KR5c0325_003.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

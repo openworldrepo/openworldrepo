@@ -1,0 +1,62 @@
+{
+  "id": "owr-011041",
+  "slug": "li-shizhan-jing-ji-wen-ji",
+  "title": {
+    "canonical": "Jing ji wen ji",
+    "lzh": "經濟文集",
+    "zh": "经济文集"
+  },
+  "author": {
+    "canonical": "Li Shizhan",
+    "lzh": "李士瞻"
+  },
+  "aliases": [
+    "Jingji wenji",
+    "Jingjiwenji"
+  ],
+  "author_dates": "1313-1367",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0526",
+      "upstream_version": "c12ae82",
+      "upstream_url": "https://github.com/kanripo/KR4d0526/tree/c12ae82bb3d49dfdc50f588d6534374bafc28d0f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0526",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0526/c12ae82bb3d49dfdc50f588d6534374bafc28d0f",
+      "size_bytes": 141838,
+      "checksum_sha256": "c531dc16b73850860ff814baa66eeab8b3af238f20f8517fab854e8be43ce112",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0526_000.txt",
+        "KR4d0526_001.txt",
+        "KR4d0526_002.txt",
+        "KR4d0526_003.txt",
+        "KR4d0526_004.txt",
+        "KR4d0526_005.txt",
+        "KR4d0526_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

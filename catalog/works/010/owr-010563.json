@@ -1,0 +1,57 @@
+{
+  "id": "owr-010563",
+  "slug": "chongxian-zu-ying-ji",
+  "title": {
+    "canonical": "Zu ying ji",
+    "lzh": "祖英集"
+  },
+  "author": {
+    "canonical": "Chongxian",
+    "lzh": "釋重顯",
+    "zh": "释重显"
+  },
+  "aliases": [
+    "Zuyingji"
+  ],
+  "author_dates": "980-1052",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0032",
+      "upstream_version": "dff904f",
+      "upstream_url": "https://github.com/kanripo/KR4d0032/tree/dff904f2fd3797e865af9f8a0bd70566ead7788d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0032/dff904f2fd3797e865af9f8a0bd70566ead7788d",
+      "size_bytes": 53166,
+      "checksum_sha256": "72c3bcc827e48a75c6763274d543d65e75224a1ee492956fde5242e727567f7f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0032_000.txt",
+        "KR4d0032_001.txt",
+        "KR4d0032_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "owr-010011",
+  "slug": "lu-tingcan-xu-cha-jing",
+  "title": {
+    "canonical": "Xu cha jing",
+    "lzh": "續茶經",
+    "zh": "续茶经"
+  },
+  "author": {
+    "canonical": "Lu Tingcan",
+    "lzh": "陸廷燦",
+    "zh": "陆廷灿"
+  },
+  "aliases": [
+    "Xu chajing",
+    "Xuchajing"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0024",
+      "upstream_version": "88cac0f",
+      "upstream_url": "https://github.com/kanripo/KR3i0024/tree/88cac0f80f5fccb4eefad7cef66d84249dc5a8e2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0024/88cac0f80f5fccb4eefad7cef66d84249dc5a8e2",
+      "size_bytes": 252801,
+      "checksum_sha256": "18ac7d813ffc63532433cae5d2aeb8e3181d19cbfa268d0a00d0b93aa6c3ba92",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0024_000.txt",
+        "KR3i0024_001.txt",
+        "KR3i0024_002.txt",
+        "KR3i0024_003.txt",
+        "KR3i0024_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

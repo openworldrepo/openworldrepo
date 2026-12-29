@@ -1,0 +1,63 @@
+{
+  "id": "owr-008390",
+  "slug": "zhao-yansu-fu-zhai-yi-shuo",
+  "title": {
+    "canonical": "Fu zhai yi shuo",
+    "lzh": "復齋易說",
+    "zh": "复斋易说"
+  },
+  "author": {
+    "canonical": "Zhao Yansu",
+    "lzh": "趙彥肅",
+    "zh": "赵彦肃"
+  },
+  "aliases": [
+    "Fuzhaiyi shuo",
+    "Fuzhaiyishuo"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0036",
+      "upstream_version": "7c18e84",
+      "upstream_url": "https://github.com/kanripo/KR1a0036/tree/7c18e841de1cb573cea172f7c80f9c02691ffe84",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0036",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0036/7c18e841de1cb573cea172f7c80f9c02691ffe84",
+      "size_bytes": 86860,
+      "checksum_sha256": "2c80daff92fa8f4b534ed55232707668777e5916ed44e7a9325632d8fadc0c06",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0036_000.txt",
+        "KR1a0036_001.txt",
+        "KR1a0036_002.txt",
+        "KR1a0036_003.txt",
+        "KR1a0036_004.txt",
+        "KR1a0036_005.txt",
+        "KR1a0036_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

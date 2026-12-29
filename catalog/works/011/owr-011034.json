@@ -1,0 +1,56 @@
+{
+  "id": "owr-011034",
+  "slug": "anonymous-sa-tian-xi-shi-ji",
+  "title": {
+    "canonical": "Sa tian xi shi ji",
+    "lzh": "薩天錫詩集",
+    "zh": "萨天锡诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Satian xi shiji",
+    "Satianxishiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0519",
+      "upstream_version": "753142c",
+      "upstream_url": "https://github.com/kanripo/KR4d0519/tree/753142ce87640cf914e9d2b6bc5f384b3ab8af19",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0519",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0519/753142ce87640cf914e9d2b6bc5f384b3ab8af19",
+      "size_bytes": 131384,
+      "checksum_sha256": "279d98da596a7aa5ca1f66b53234807019429c658bd6ef8ba2e0f0a775808997",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0519_001.txt",
+        "KR4d0519_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

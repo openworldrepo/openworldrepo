@@ -1,0 +1,64 @@
+{
+  "id": "owr-012448",
+  "slug": "yan-zun-dao-de-zhen-jing-zhi-gui",
+  "title": {
+    "canonical": "Dao de zhen jing zhi gui",
+    "lzh": "道德真經指歸",
+    "zh": "道德真经指归"
+  },
+  "author": {
+    "canonical": "Yan Zun",
+    "lzh": "嚴遵",
+    "zh": "严遵"
+  },
+  "aliases": [
+    "Daode zhenjing zhigui",
+    "Daodezhenjingzhigui"
+  ],
+  "author_dates": "59-24 BCE",
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0078",
+      "upstream_version": "e5472c8",
+      "upstream_url": "https://github.com/kanripo/KR5c0078/tree/e5472c8ca8c347e9c0c76d75889a62e39847c24e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0078",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0078/e5472c8ca8c347e9c0c76d75889a62e39847c24e",
+      "size_bytes": 199680,
+      "checksum_sha256": "67998365e18e59cca1645d5d45ad6703a1f988b3ed87e04959a1bb8bd68696ac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0078_000.txt",
+        "KR5c0078_001.txt",
+        "KR5c0078_002.txt",
+        "KR5c0078_003.txt",
+        "KR5c0078_004.txt",
+        "KR5c0078_005.txt",
+        "KR5c0078_006.txt",
+        "KR5c0078_007.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

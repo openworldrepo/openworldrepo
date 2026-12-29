@@ -1,0 +1,57 @@
+{
+  "id": "owr-010018",
+  "slug": "liu-meng-liu-shi-ju-pu",
+  "title": {
+    "canonical": "Liu shi ju pu",
+    "lzh": "劉氏菊譜",
+    "zh": "刘氏菊谱"
+  },
+  "author": {
+    "canonical": "Liu Meng",
+    "lzh": "劉蒙",
+    "zh": "刘蒙"
+  },
+  "aliases": [
+    "Liushijupu"
+  ],
+  "author_dates": "active 1104",
+  "author_century": 12,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0031",
+      "upstream_version": "6868056",
+      "upstream_url": "https://github.com/kanripo/KR3i0031/tree/6868056b3384c84b95f3b189873964374efcff9f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0031",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0031/6868056b3384c84b95f3b189873964374efcff9f",
+      "size_bytes": 22920,
+      "checksum_sha256": "106ee1973485fe2658b9236fefa2cea10f2a79b49ad4559c71b650d6324739b2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0031_000.txt",
+        "KR3i0031_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

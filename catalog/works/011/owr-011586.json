@@ -1,0 +1,57 @@
+{
+  "id": "owr-011586",
+  "slug": "meng-qi-ben-shi-shi",
+  "title": {
+    "canonical": "Ben shi shi",
+    "lzh": "本事詩",
+    "zh": "本事诗"
+  },
+  "author": {
+    "canonical": "Meng Qi",
+    "lzh": "孟棨"
+  },
+  "aliases": [
+    "Benshi shi",
+    "Benshishi"
+  ],
+  "author_dates": "active 886",
+  "author_century": 9,
+  "category": "language",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4i0005",
+      "upstream_version": "967ff3c",
+      "upstream_url": "https://github.com/kanripo/KR4i0005/tree/967ff3cb5fa935a2f3c460d23e719514fec14139",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4i/KR4i0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4i0005/967ff3cb5fa935a2f3c460d23e719514fec14139",
+      "size_bytes": 28692,
+      "checksum_sha256": "b08bdb3b39b99e32673efbdc759a82ca8db81712a36519154797730a65e977c8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4i0005_000.txt",
+        "KR4i0005_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

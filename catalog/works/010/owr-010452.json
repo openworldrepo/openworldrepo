@@ -1,0 +1,63 @@
+{
+  "id": "owr-010452",
+  "slug": "wu-yun-zong-xuan-ji",
+  "title": {
+    "canonical": "Zong xuan ji",
+    "lzh": "宗玄集"
+  },
+  "author": {
+    "canonical": "Wu Yun",
+    "lzh": "吳筠",
+    "zh": "吴筠"
+  },
+  "aliases": [
+    "Zongxuanji"
+  ],
+  "author_dates": "died 778",
+  "author_century": 8,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0030",
+      "upstream_version": "4d0dd64",
+      "upstream_url": "https://github.com/kanripo/KR4c0030/tree/4d0dd645921e33ee2dcd3f062a5ef8e259a5c985",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0030",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0030/4d0dd645921e33ee2dcd3f062a5ef8e259a5c985",
+      "size_bytes": 96799,
+      "checksum_sha256": "fee9d104fb85e6e7b57946d6e73e650bbe8b2a862f6ce228f35a2c9e2dcca582",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0030_000.txt",
+        "KR4c0030_001.txt",
+        "KR4c0030_002.txt",
+        "KR4c0030_003.txt",
+        "KR4c0030_004.txt",
+        "KR4c0030_005.txt",
+        "KR4c0030_006.txt",
+        "KR4c0030_007.txt",
+        "KR4c0030_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

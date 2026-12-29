@@ -1,0 +1,62 @@
+{
+  "id": "owr-011049",
+  "slug": "na-yan-jin-tai-ji",
+  "title": {
+    "canonical": "Jin tai ji",
+    "lzh": "金臺集",
+    "zh": "金台集"
+  },
+  "author": {
+    "canonical": "Na Yan",
+    "lzh": "納延",
+    "zh": "纳延"
+  },
+  "aliases": [
+    "Jintai ji",
+    "Jintaiji"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0534",
+      "upstream_version": "a7156b9",
+      "upstream_url": "https://github.com/kanripo/KR4d0534/tree/a7156b96ad1f0f53fbc32a85ca2e03d05149c514",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0534",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0534/a7156b96ad1f0f53fbc32a85ca2e03d05149c514",
+      "size_bytes": 87886,
+      "checksum_sha256": "634a128fd0e22165ea2ef39f246f9fcce42c160d3fb8deed310d023e1bea32fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0534_000.txt",
+        "KR4d0534_001.txt",
+        "KR4d0534_002.txt",
+        "KR4d0534_003.txt",
+        "KR4d0534_004.txt",
+        "KR4d0534_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

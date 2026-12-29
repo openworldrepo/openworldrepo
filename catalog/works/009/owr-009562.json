@@ -1,0 +1,60 @@
+{
+  "id": "owr-009562",
+  "slug": "wan-jing-fen-li-ou-cun",
+  "title": {
+    "canonical": "Fen li ou cun",
+    "lzh": "分隸偶存",
+    "zh": "分隶偶存"
+  },
+  "author": {
+    "canonical": "Wan Jing",
+    "lzh": "萬經",
+    "zh": "万经"
+  },
+  "aliases": [
+    "Fenli oucun",
+    "Fenli'oucun"
+  ],
+  "author_dates": "1659-1741",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2n0043",
+      "upstream_version": "7dd657f",
+      "upstream_url": "https://github.com/kanripo/KR2n0043/tree/7dd657f91f6cfb7bcbec02256b89b1a2c7f73208",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2n/KR2n0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2n0043/7dd657f91f6cfb7bcbec02256b89b1a2c7f73208",
+      "size_bytes": 115346,
+      "checksum_sha256": "bf683073b0a9dc511488f21e29ad224042fb39d20663217159694189a8d1623b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2n0043_000.txt",
+        "KR2n0043_001.txt",
+        "KR2n0043_002.txt",
+        "KR2n0043_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

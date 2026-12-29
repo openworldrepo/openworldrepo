@@ -1,0 +1,59 @@
+{
+  "id": "owr-011053",
+  "slug": "cen-anqing-kao-lao-shan-ren-shi-ji",
+  "title": {
+    "canonical": "Kao lao shan ren shi ji",
+    "lzh": "栲栳山人詩集",
+    "zh": "栲栳山人诗集"
+  },
+  "author": {
+    "canonical": "Cen Anqing",
+    "lzh": "岑安卿"
+  },
+  "aliases": [
+    "Kaolao shan ren shiji",
+    "Kaolaoshanrenshiji"
+  ],
+  "author_dates": "1286-1355",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0538",
+      "upstream_version": "443d238",
+      "upstream_url": "https://github.com/kanripo/KR4d0538/tree/443d238a432579bf725048e2600ca2786d350ff5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0538",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0538/443d238a432579bf725048e2600ca2786d350ff5",
+      "size_bytes": 57656,
+      "checksum_sha256": "c08a4b2eace5d52f5d85a681dc7b7727330413aaa07b995ce27c8e25ee14d20d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0538_000.txt",
+        "KR4d0538_001.txt",
+        "KR4d0538_002.txt",
+        "KR4d0538_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

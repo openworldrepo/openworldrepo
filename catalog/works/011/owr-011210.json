@@ -1,0 +1,58 @@
+{
+  "id": "owr-011210",
+  "slug": "xie-jin-lan-ting-ji",
+  "title": {
+    "canonical": "Lan ting ji",
+    "lzh": "蘭庭集",
+    "zh": "兰庭集"
+  },
+  "author": {
+    "canonical": "Xie Jin (謝晉)",
+    "lzh": "謝晉",
+    "zh": "谢晋"
+  },
+  "aliases": [
+    "Lantingji"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0103",
+      "upstream_version": "13edb35",
+      "upstream_url": "https://github.com/kanripo/KR4e0103/tree/13edb35945261b183537be56b9cae5a42573a4db",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0103",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0103/13edb35945261b183537be56b9cae5a42573a4db",
+      "size_bytes": 103444,
+      "checksum_sha256": "68f0f9a0934c857a56e85cafdf5664039dd5763dcf24c59d9d8365cf65dd9fb2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0103_000.txt",
+        "KR4e0103_001.txt",
+        "KR4e0103_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "owr-011736",
+  "slug": "gong-detong-da-dong-yu-jing",
+  "title": {
+    "canonical": "Da dong yu jing",
+    "lzh": "大洞玉經",
+    "zh": "大洞玉经"
+  },
+  "author": {
+    "canonical": "Gong Detong",
+    "lzh": "龔德同",
+    "zh": "龚德同"
+  },
+  "aliases": [
+    "Dadong yujing",
+    "Dadongyujing"
+  ],
+  "author_dates": "early Ming dynasty",
+  "author_century": 14,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0007",
+      "upstream_version": "e024b8a",
+      "upstream_url": "https://github.com/kanripo/KR5a0007/tree/e024b8a2f2e313100ed3069386d262df9c743155",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0007/e024b8a2f2e313100ed3069386d262df9c743155",
+      "size_bytes": 52211,
+      "checksum_sha256": "533f0eec721437c900642e8ab3828e8b7b4255b950e5912067840c0f8f4d77aa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0007_000.txt",
+        "KR5a0007_001.txt",
+        "KR5a0007_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

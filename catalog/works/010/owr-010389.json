@@ -1,0 +1,62 @@
+{
+  "id": "owr-010389",
+  "slug": "xu-xuan-ji-shen-lu",
+  "title": {
+    "canonical": "Ji shen lu",
+    "lzh": "稽神錄",
+    "zh": "稽神录"
+  },
+  "author": {
+    "canonical": "Xu Xuan",
+    "lzh": "徐鉉",
+    "zh": "徐铉"
+  },
+  "aliases": [
+    "Jishenlu"
+  ],
+  "author_dates": "916-991",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0114",
+      "upstream_version": "9e4ef3d",
+      "upstream_url": "https://github.com/kanripo/KR3l0114/tree/9e4ef3d57769358ea857305b5402ac68e3b29262",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0114",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0114/9e4ef3d57769358ea857305b5402ac68e3b29262",
+      "size_bytes": 92301,
+      "checksum_sha256": "2d14b2f6b40c45230c9078384dc9ed12809d0011bd2daf22812d3e4cdb3eef99",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0114_000.txt",
+        "KR3l0114_001.txt",
+        "KR3l0114_002.txt",
+        "KR3l0114_003.txt",
+        "KR3l0114_004.txt",
+        "KR3l0114_005.txt",
+        "KR3l0114_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

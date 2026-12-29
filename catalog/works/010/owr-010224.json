@@ -1,0 +1,65 @@
+{
+  "id": "owr-010224",
+  "slug": "lin-bao-yuan-he-xing-zuan",
+  "title": {
+    "canonical": "Yuan he xing zuan",
+    "lzh": "元和姓纂"
+  },
+  "author": {
+    "canonical": "Lin Bao",
+    "lzh": "林寶",
+    "zh": "林宝"
+  },
+  "aliases": [
+    "Yuanhexingzuan"
+  ],
+  "author_dates": "active 812",
+  "author_century": 9,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3k0007",
+      "upstream_version": "21e27f1",
+      "upstream_url": "https://github.com/kanripo/KR3k0007/tree/21e27f1d401443973075a38ca2a080409de5bfb5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3k/KR3k0007",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3k0007/21e27f1d401443973075a38ca2a080409de5bfb5",
+      "size_bytes": 410442,
+      "checksum_sha256": "202dd82195fdf9f7bf62d89cc84a79a2e73b61a488553a6534e921f2a13ffe49",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3k0007_000.txt",
+        "KR3k0007_001.txt",
+        "KR3k0007_002.txt",
+        "KR3k0007_003.txt",
+        "KR3k0007_004.txt",
+        "KR3k0007_005.txt",
+        "KR3k0007_006.txt",
+        "KR3k0007_007.txt",
+        "KR3k0007_008.txt",
+        "KR3k0007_009.txt",
+        "KR3k0007_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

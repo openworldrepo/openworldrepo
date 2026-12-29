@@ -1,0 +1,59 @@
+{
+  "id": "owr-011125",
+  "slug": "miaosheng-dong-gao-lu",
+  "title": {
+    "canonical": "Dong gao lu",
+    "lzh": "東臯錄",
+    "zh": "东臯录"
+  },
+  "author": {
+    "canonical": "Miaosheng",
+    "lzh": "釋妙聲",
+    "zh": "释妙声"
+  },
+  "aliases": [
+    "Donggaolu"
+  ],
+  "author_dates": "Ming dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0017",
+      "upstream_version": "20b339b",
+      "upstream_url": "https://github.com/kanripo/KR4e0017/tree/20b339b5257a47358f2b3f68d963f241d66d7513",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0017/20b339b5257a47358f2b3f68d963f241d66d7513",
+      "size_bytes": 164069,
+      "checksum_sha256": "4ea7f3e3bd71ec36d00d0b6c38b42482eb02984842953bde4dc94f00d9c80024",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0017_000.txt",
+        "KR4e0017_001.txt",
+        "KR4e0017_002.txt",
+        "KR4e0017_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

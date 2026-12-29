@@ -1,0 +1,60 @@
+{
+  "id": "owr-008743",
+  "slug": "lu-chun-chun-qiu-ji-zhuan-wei-zhi",
+  "title": {
+    "canonical": "Chun qiu ji zhuan wei zhi",
+    "lzh": "春秋集傳微旨",
+    "zh": "春秋集传微旨"
+  },
+  "author": {
+    "canonical": "Lu Chun",
+    "lzh": "陸淳",
+    "zh": "陆淳"
+  },
+  "aliases": [
+    "Chunqiu jizhuan weizhi",
+    "Chunqiujizhuanweizhi"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0014",
+      "upstream_version": "f29e5b1",
+      "upstream_url": "https://github.com/kanripo/KR1e0014/tree/f29e5b1a7146f2795715a37377886e1eb77e6751",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0014",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0014/f29e5b1a7146f2795715a37377886e1eb77e6751",
+      "size_bytes": 104262,
+      "checksum_sha256": "4872c40b822b99544ebc138f86eda18cc76834adb4d9ae48951b98f023ffa327",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0014_000.txt",
+        "KR1e0014_001.txt",
+        "KR1e0014_002.txt",
+        "KR1e0014_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

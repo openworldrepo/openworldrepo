@@ -1,0 +1,61 @@
+{
+  "id": "owr-008581",
+  "slug": "fu-sheng-shang-shu-da-zhuan",
+  "title": {
+    "canonical": "Shang shu da zhuan",
+    "lzh": "尚書大傳",
+    "zh": "尚书大传"
+  },
+  "author": {
+    "canonical": "Fu Sheng",
+    "lzh": "伏勝",
+    "zh": "伏胜"
+  },
+  "aliases": [
+    "Shangshu dazhuan",
+    "Shangshudazhuan"
+  ],
+  "author_dates": "Han dynasty",
+  "author_century": null,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0059",
+      "upstream_version": "692f0a2",
+      "upstream_url": "https://github.com/kanripo/KR1b0059/tree/692f0a260c06a2376015746b39d6aecfd89fceb1",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0059",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0059/692f0a260c06a2376015746b39d6aecfd89fceb1",
+      "size_bytes": 192772,
+      "checksum_sha256": "12a33e184c22771daa73355854e3df6e5b5b0b2054290ddceed54f3cdbb39337",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0059_000.txt",
+        "KR1b0059_001.txt",
+        "KR1b0059_002.txt",
+        "KR1b0059_003.txt",
+        "KR1b0059_004.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

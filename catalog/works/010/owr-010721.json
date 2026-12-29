@@ -1,0 +1,59 @@
+{
+  "id": "owr-010721",
+  "slug": "deng-shen-da-yin-ju-shi-shi-ji",
+  "title": {
+    "canonical": "Da yin ju shi shi ji",
+    "lzh": "大隱居士詩集",
+    "zh": "大隐居士诗集"
+  },
+  "author": {
+    "canonical": "Deng Shen",
+    "lzh": "鄧深",
+    "zh": "邓深"
+  },
+  "aliases": [
+    "Da yinju shi shiji",
+    "Dayinjushishiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0199",
+      "upstream_version": "0c5787a",
+      "upstream_url": "https://github.com/kanripo/KR4d0199/tree/0c5787a5c09922a053415d8d3aefc6d68cae7c70",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0199",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0199/0c5787a5c09922a053415d8d3aefc6d68cae7c70",
+      "size_bytes": 49548,
+      "checksum_sha256": "ba39654049bc0cf346170a70f44c01a7fec74b907800d5e5df3f0fcec7db5349",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0199_000.txt",
+        "KR4d0199_001.txt",
+        "KR4d0199_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

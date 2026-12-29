@@ -1,0 +1,69 @@
+{
+  "id": "owr-009577",
+  "slug": "qian-shi-liang-han-bi-ji",
+  "title": {
+    "canonical": "Liang han bi ji",
+    "lzh": "兩漢筆記",
+    "zh": "两汉笔记"
+  },
+  "author": {
+    "canonical": "Qian Shi",
+    "lzh": "錢時",
+    "zh": "钱时"
+  },
+  "aliases": [
+    "Lianghan biji",
+    "Lianghanbiji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0012",
+      "upstream_version": "04e893d",
+      "upstream_url": "https://github.com/kanripo/KR2o0012/tree/04e893d867f9adee8bbc884830d93042037080c5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0012",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0012/04e893d867f9adee8bbc884830d93042037080c5",
+      "size_bytes": 323516,
+      "checksum_sha256": "4f902c4829270f57bfc339bb7fef96f050d2c30a2d846958407b82956f60c6f2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0012_000.txt",
+        "KR2o0012_001.txt",
+        "KR2o0012_002.txt",
+        "KR2o0012_003.txt",
+        "KR2o0012_004.txt",
+        "KR2o0012_005.txt",
+        "KR2o0012_006.txt",
+        "KR2o0012_007.txt",
+        "KR2o0012_008.txt",
+        "KR2o0012_009.txt",
+        "KR2o0012_010.txt",
+        "KR2o0012_011.txt",
+        "KR2o0012_012.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

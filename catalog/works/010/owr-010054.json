@@ -1,0 +1,57 @@
+{
+  "id": "owr-010054",
+  "slug": "cai-yong-du-duan",
+  "title": {
+    "canonical": "Du duan",
+    "lzh": "獨斷",
+    "zh": "独断"
+  },
+  "author": {
+    "canonical": "Cai Yong",
+    "lzh": "蔡邕"
+  },
+  "aliases": [
+    "Duduan"
+  ],
+  "author_dates": "133-192",
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0024",
+      "upstream_version": "df97291",
+      "upstream_url": "https://github.com/kanripo/KR3j0024/tree/df972911518038428763f14171019c5e37347944",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0024/df972911518038428763f14171019c5e37347944",
+      "size_bytes": 37276,
+      "checksum_sha256": "132a6e4132b5d21ec3f580c6cafad91cc94f106f80032552500fb3754289a4b9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0024_000.txt",
+        "KR3j0024_001.txt",
+        "KR3j0024_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

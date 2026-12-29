@@ -8,7 +8,9 @@
     "tr": "Han Feizi"
   },
   "author": {
-    "canonical": "Han Fei"
+    "canonical": "Han Fei",
+    "lzh": "韓非",
+    "zh": "韩非"
   },
   "aliases": [],
   "author_dates": null,
@@ -67,6 +69,53 @@
         "KR3c0005_020.txt"
       ],
       "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5f0011",
+      "upstream_version": "422ad60",
+      "upstream_url": "https://github.com/kanripo/KR5f0011/tree/422ad6039784a80579e54b9c9a23e1cb1d0daadf",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5f/KR5f0011",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5f0011/422ad6039784a80579e54b9c9a23e1cb1d0daadf",
+      "size_bytes": 396659,
+      "checksum_sha256": "01246d6efde62df3abb4b63bfb2192ae49d43b8e79e48b0c3fcd303875f35718",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5f0011_000.txt",
+        "KR5f0011_001.txt",
+        "KR5f0011_002.txt",
+        "KR5f0011_003.txt",
+        "KR5f0011_004.txt",
+        "KR5f0011_005.txt",
+        "KR5f0011_006.txt",
+        "KR5f0011_007.txt",
+        "KR5f0011_008.txt",
+        "KR5f0011_009.txt",
+        "KR5f0011_010.txt",
+        "KR5f0011_011.txt",
+        "KR5f0011_012.txt",
+        "KR5f0011_013.txt",
+        "KR5f0011_014.txt",
+        "KR5f0011_015.txt",
+        "KR5f0011_016.txt",
+        "KR5f0011_017.txt",
+        "KR5f0011_018.txt",
+        "KR5f0011_019.txt",
+        "KR5f0011_020.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
     }
   ]
 }

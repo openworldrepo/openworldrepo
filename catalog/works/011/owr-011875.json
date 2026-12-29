@@ -1,0 +1,64 @@
+{
+  "id": "owr-011875",
+  "slug": "zhang-boduan-zi-yang-zhen-ren-wu-zhen-pian-jiang-yi",
+  "title": {
+    "canonical": "Zi yang zhen ren wu zhen pian jiang yi",
+    "lzh": "紫陽真人悟真篇講義",
+    "zh": "紫阳真人悟真篇讲义"
+  },
+  "author": {
+    "canonical": "Zhang Boduan",
+    "lzh": "張伯端",
+    "zh": "张伯端"
+  },
+  "aliases": [
+    "Ziyang zhenren wu zhenpian jiangyi",
+    "Ziyangzhenrenwuzhenpianjiangyi"
+  ],
+  "author_dates": "984-1028",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5a0147",
+      "upstream_version": "4dd5706",
+      "upstream_url": "https://github.com/kanripo/KR5a0147/tree/4dd57061711ef4d3cb0ed69803c201be36dad605",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5a/KR5a0147",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5a0147/4dd57061711ef4d3cb0ed69803c201be36dad605",
+      "size_bytes": 96205,
+      "checksum_sha256": "3e139fdcda2abc0a56f0735658a1f2f8f936ed428fa1aa0feeb405b7a5ede374",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5a0147_000.txt",
+        "KR5a0147_001.txt",
+        "KR5a0147_002.txt",
+        "KR5a0147_003.txt",
+        "KR5a0147_004.txt",
+        "KR5a0147_005.txt",
+        "KR5a0147_006.txt",
+        "KR5a0147_007.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

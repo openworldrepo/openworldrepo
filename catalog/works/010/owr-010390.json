@@ -1,0 +1,83 @@
+{
+  "id": "owr-010390",
+  "slug": "wu-shu-jiang-huai-yi-ren-lu",
+  "title": {
+    "canonical": "Jiang huai yi ren lu",
+    "lzh": "江淮異人錄",
+    "zh": "江淮异人录"
+  },
+  "author": {
+    "canonical": "Wu Shu",
+    "lzh": "吳淑",
+    "zh": "吴淑"
+  },
+  "aliases": [
+    "Jianghuai yirenlu",
+    "Jianghuaiyirenlu"
+  ],
+  "author_dates": "943-1002",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0115",
+      "upstream_version": "7f04808",
+      "upstream_url": "https://github.com/kanripo/KR3l0115/tree/7f048081ec45d75c749bb3f1fc09cbc701fc75e4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0115",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0115/7f048081ec45d75c749bb3f1fc09cbc701fc75e4",
+      "size_bytes": 23829,
+      "checksum_sha256": "75c99b94fac049432af6c0497bc22cdf9aea177003a00088fd89d658c04ab760",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0115_000.txt",
+        "KR3l0115_001.txt",
+        "KR3l0115_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    },
+    {
+      "source_id": "kanripo",
+      "role": "secondary",
+      "upstream_id": "KR5b0300",
+      "upstream_version": "3a3e01e",
+      "upstream_url": "https://github.com/kanripo/KR5b0300/blob/3a3e01eb274ef57cb579c90b2438d8e22d75afb3/KR5b0300_000.txt",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5b/KR5b0300/KR5b0300_000.txt",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5b0300/3a3e01eb274ef57cb579c90b2438d8e22d75afb3/KR5b0300_000.txt",
+      "size_bytes": 27171,
+      "checksum_sha256": "75c166a3b908057c08dcd54983ccbfc908d98d90140ae57c7114348bd9124945",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

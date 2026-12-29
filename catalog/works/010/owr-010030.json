@@ -1,0 +1,57 @@
+{
+  "id": "owr-010030",
+  "slug": "anonymous-yin-shan-zheng-yao",
+  "title": {
+    "canonical": "Yin shan zheng yao",
+    "lzh": "飲膳正要",
+    "zh": "饮膳正要"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yinshan zhengyao",
+    "Yinshanzhengyao"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3i0043",
+      "upstream_version": "71e6c9b",
+      "upstream_url": "https://github.com/kanripo/KR3i0043/tree/71e6c9b91a2c3a19f2bf7864f2f098424d4eedd4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3i/KR3i0043",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3i0043/71e6c9b91a2c3a19f2bf7864f2f098424d4eedd4",
+      "size_bytes": 92187,
+      "checksum_sha256": "2f0ac94f53b1799848c95338471cdac26e9b43cc6ecd514f6a96fa2e8deccb90",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3i0043_000.txt",
+        "KR3i0043_001.txt",
+        "KR3i0043_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

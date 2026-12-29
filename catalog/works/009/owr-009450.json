@@ -1,0 +1,68 @@
+{
+  "id": "owr-009450",
+  "slug": "wang-shidian-mi-shu-jian-zhi",
+  "title": {
+    "canonical": "Mi shu jian zhi",
+    "lzh": "祕書監志",
+    "zh": "秘书监志"
+  },
+  "author": {
+    "canonical": "Wang Shidian",
+    "lzh": "王士點",
+    "zh": "王士点"
+  },
+  "aliases": [
+    "Mishu jianzhi",
+    "Mishujianzhi"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "politics",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2l0008",
+      "upstream_version": "52751a2",
+      "upstream_url": "https://github.com/kanripo/KR2l0008/tree/52751a2ea528384cf1a469cf42048bdd1538a60d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2l/KR2l0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2l0008/52751a2ea528384cf1a469cf42048bdd1538a60d",
+      "size_bytes": 192635,
+      "checksum_sha256": "0cfdc076adc8202979cad3a401fec978981c7854fd421038fca3d914bdb373c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2l0008_000.txt",
+        "KR2l0008_001.txt",
+        "KR2l0008_002.txt",
+        "KR2l0008_003.txt",
+        "KR2l0008_004.txt",
+        "KR2l0008_005.txt",
+        "KR2l0008_006.txt",
+        "KR2l0008_007.txt",
+        "KR2l0008_008.txt",
+        "KR2l0008_009.txt",
+        "KR2l0008_010.txt",
+        "KR2l0008_011.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "owr-008555",
+  "slug": "wang-chongyun-du-shu-guan-jian",
+  "title": {
+    "canonical": "Du shu guan jian",
+    "lzh": "讀書管見",
+    "zh": "读书管见"
+  },
+  "author": {
+    "canonical": "Wang Chongyun",
+    "lzh": "王充耘"
+  },
+  "aliases": [
+    "Dushu guanjian",
+    "Dushuguanjian"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0032",
+      "upstream_version": "29540a7",
+      "upstream_url": "https://github.com/kanripo/KR1b0032/tree/29540a7b4915558e877f35ca1af29c0a02e40d61",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0032",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0032/29540a7b4915558e877f35ca1af29c0a02e40d61",
+      "size_bytes": 123185,
+      "checksum_sha256": "67a23a442ec7a2d4f7d1fdd42c373ca676f5e9ff3723e7ae987bc87efce9c448",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0032_000.txt",
+        "KR1b0032_001.txt",
+        "KR1b0032_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "owr-009589",
+  "slug": "qianlong-emperor-qin-ding-gu-jin-chu-er-jin-jian",
+  "title": {
+    "canonical": "Qin ding gu jin chu er jin jian",
+    "lzh": "欽定古今儲貳金鑑",
+    "zh": "钦定古今储贰金鉴"
+  },
+  "author": {
+    "canonical": "Qianlong Emperor",
+    "lzh": "高宗弘曆",
+    "zh": "高宗弘历"
+  },
+  "aliases": [
+    "Qinding gujin chu'er jinjian",
+    "Qindinggujinchu'erjinjian"
+  ],
+  "author_dates": "1711-1799",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2o0024",
+      "upstream_version": "45c8247",
+      "upstream_url": "https://github.com/kanripo/KR2o0024/tree/45c82477ff8aa8dc8265ca130568938513ef350d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2o/KR2o0024",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2o0024/45c82477ff8aa8dc8265ca130568938513ef350d",
+      "size_bytes": 141679,
+      "checksum_sha256": "0e025b863e6f0fc17c7fac929c487f5841bbf995f4d6c0a3170329d5adbbb086",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2o0024_000.txt",
+        "KR2o0024_001.txt",
+        "KR2o0024_002.txt",
+        "KR2o0024_003.txt",
+        "KR2o0024_004.txt",
+        "KR2o0024_005.txt",
+        "KR2o0024_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

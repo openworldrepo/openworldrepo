@@ -1,0 +1,58 @@
+{
+  "id": "owr-008524",
+  "slug": "zheng-xuan-yi-wei-kun-ling-tu",
+  "title": {
+    "canonical": "Yi wei kun ling tu",
+    "lzh": "易緯坤靈圖",
+    "zh": "易纬坤灵图"
+  },
+  "author": {
+    "canonical": "Zheng Xuan",
+    "lzh": "鄭玄",
+    "zh": "郑玄"
+  },
+  "aliases": [
+    "Yiweikun lingtu",
+    "Yiweikunlingtu"
+  ],
+  "author_dates": "127-200",
+  "author_century": 2,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0170",
+      "upstream_version": "5067a9a",
+      "upstream_url": "https://github.com/kanripo/KR1a0170/tree/5067a9aa9992dd8328917c9f60598e6b6cd12db6",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0170",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0170/5067a9aa9992dd8328917c9f60598e6b6cd12db6",
+      "size_bytes": 2574,
+      "checksum_sha256": "215a2d9d8294594991e11e00d221c9d68a6e788f8fb8571e8cc0d8212649a114",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0170_000.txt",
+        "KR1a0170_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

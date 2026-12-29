@@ -1,0 +1,67 @@
+{
+  "id": "owr-010304",
+  "slug": "qian-yi-nan-bu-xin-shu",
+  "title": {
+    "canonical": "Nan bu xin shu",
+    "lzh": "南部新書",
+    "zh": "南部新书"
+  },
+  "author": {
+    "canonical": "Qian Yi",
+    "lzh": "錢易",
+    "zh": "钱易"
+  },
+  "aliases": [
+    "Nanbu xinshu",
+    "Nanbuxinshu"
+  ],
+  "author_dates": "968-1026",
+  "author_century": 10,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0026",
+      "upstream_version": "48e5602",
+      "upstream_url": "https://github.com/kanripo/KR3l0026/tree/48e56028ae8511cad471237c54ff21d77d1fbbc4",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0026",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0026/48e56028ae8511cad471237c54ff21d77d1fbbc4",
+      "size_bytes": 166417,
+      "checksum_sha256": "72475f0fe7ddb3a52a24d1e4419bc7c44ab362216b3ce80dcb6d6a8935e19c68",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0026_000.txt",
+        "KR3l0026_001.txt",
+        "KR3l0026_002.txt",
+        "KR3l0026_003.txt",
+        "KR3l0026_004.txt",
+        "KR3l0026_005.txt",
+        "KR3l0026_006.txt",
+        "KR3l0026_007.txt",
+        "KR3l0026_008.txt",
+        "KR3l0026_009.txt",
+        "KR3l0026_010.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

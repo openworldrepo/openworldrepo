@@ -1,0 +1,57 @@
+{
+  "id": "owr-008359",
+  "slug": "lu-ji-lu-shi-yi-jie",
+  "title": {
+    "canonical": "Lu shi yi jie",
+    "lzh": "陸氏易解",
+    "zh": "陆氏易解"
+  },
+  "author": {
+    "canonical": "Lu Ji (陸績)",
+    "lzh": "陸績",
+    "zh": "陆绩"
+  },
+  "aliases": [
+    "Lushiyijie"
+  ],
+  "author_dates": "Three Kingdoms",
+  "author_century": 3,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0005",
+      "upstream_version": "bdff911",
+      "upstream_url": "https://github.com/kanripo/KR1a0005/tree/bdff9115d8c20288ba553e870bff42ab129a3b3b",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0005",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0005/bdff9115d8c20288ba553e870bff42ab129a3b3b",
+      "size_bytes": 17699,
+      "checksum_sha256": "51edc1192fc04d55132e6e70252ed6f2605a3b83b412b99d065d28b0a66a9a2c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0005_000.txt",
+        "KR1a0005_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

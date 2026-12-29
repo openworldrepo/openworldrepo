@@ -1,0 +1,56 @@
+{
+  "id": "owr-013292",
+  "slug": "anonymous-yu-lu-da-guan",
+  "title": {
+    "canonical": "Yu lu da guan",
+    "lzh": "語錄大觀",
+    "zh": "语录大观"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yulu daguan",
+    "Yuludaguan"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5i0053",
+      "upstream_version": "bbcece9",
+      "upstream_url": "https://github.com/kanripo/KR5i0053/tree/bbcece930998dbde7edaa78ad3ea224b8603e031",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5i/KR5i0053",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5i0053/bbcece930998dbde7edaa78ad3ea224b8603e031",
+      "size_bytes": 269591,
+      "checksum_sha256": "37702e6bb2998edaa3d3804f5eee70053b5f580b0e9b59ab28bb302ed25853d8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5i0053_001.txt",
+        "KR5i0053_002.txt"
+      ],
+      "edition_note": "Chongkan Daozang jiyao"
+    }
+  ]
+}

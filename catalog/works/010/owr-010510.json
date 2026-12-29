@@ -1,0 +1,57 @@
+{
+  "id": "owr-010510",
+  "slug": "anonymous-yu-chuan-zi-shi-ji",
+  "title": {
+    "canonical": "Yu chuan zi shi ji",
+    "lzh": "玉川子詩集",
+    "zh": "玉川子诗集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Yuchuan zi shiji",
+    "Yuchuanzishiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0092",
+      "upstream_version": "9146a64",
+      "upstream_url": "https://github.com/kanripo/KR4c0092/tree/9146a6468082d9b297fc6b599096eb597ddebb10",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0092",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0092/9146a6468082d9b297fc6b599096eb597ddebb10",
+      "size_bytes": 40047,
+      "checksum_sha256": "e8504d1ca343c0c0c33d0f30622e9d6a717c9ea2ff504f602d8fb8c3bdd67248",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0092_000.txt",
+        "KR4c0092_001.txt",
+        "KR4c0092_002.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

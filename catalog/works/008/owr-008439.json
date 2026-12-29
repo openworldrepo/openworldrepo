@@ -1,0 +1,63 @@
+{
+  "id": "owr-008439",
+  "slug": "zeng-guan-yi-xue-bian-tong",
+  "title": {
+    "canonical": "Yi xue bian tong",
+    "lzh": "易學變通",
+    "zh": "易学变通"
+  },
+  "author": {
+    "canonical": "Zeng Guan",
+    "lzh": "曾貫",
+    "zh": "曾贯"
+  },
+  "aliases": [
+    "Yixue biantong",
+    "Yixuebiantong"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0085",
+      "upstream_version": "4d9b9ee",
+      "upstream_url": "https://github.com/kanripo/KR1a0085/tree/4d9b9ee3b85200200f21628d8bd9a1eab9d59503",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0085",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0085/4d9b9ee3b85200200f21628d8bd9a1eab9d59503",
+      "size_bytes": 134280,
+      "checksum_sha256": "d7d40d94b43d38d2e0d973f7769b90941c4b284606257c87ab1a3f89f6cf9957",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0085_000.txt",
+        "KR1a0085_001.txt",
+        "KR1a0085_002.txt",
+        "KR1a0085_003.txt",
+        "KR1a0085_004.txt",
+        "KR1a0085_005.txt",
+        "KR1a0085_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

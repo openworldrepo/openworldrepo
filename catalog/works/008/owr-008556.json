@@ -1,0 +1,64 @@
+{
+  "id": "owr-008556",
+  "slug": "chen-yuedao-shu-yi-duan-fa",
+  "title": {
+    "canonical": "Shu yi duan fa",
+    "lzh": "書義斷法",
+    "zh": "书义断法"
+  },
+  "author": {
+    "canonical": "Chen Yuedao",
+    "lzh": "陳悅道",
+    "zh": "陈悦道"
+  },
+  "aliases": [
+    "Shuyi duanfa",
+    "Shuyiduanfa"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0033",
+      "upstream_version": "a54b8af",
+      "upstream_url": "https://github.com/kanripo/KR1b0033/tree/a54b8af1aa992f81b89276314ac18208d8e63f09",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0033",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0033/a54b8af1aa992f81b89276314ac18208d8e63f09",
+      "size_bytes": 144787,
+      "checksum_sha256": "843188d5737982d45882d20248253d969deca00bb7b0c07b15869a7fe9266da9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0033_000.txt",
+        "KR1b0033_001.txt",
+        "KR1b0033_002.txt",
+        "KR1b0033_003.txt",
+        "KR1b0033_004.txt",
+        "KR1b0033_005.txt",
+        "KR1b0033_006.txt",
+        "KR1b0033_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

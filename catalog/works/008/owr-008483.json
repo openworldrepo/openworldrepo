@@ -1,0 +1,60 @@
+{
+  "id": "owr-008483",
+  "slug": "mao-qiling-yi-xiao-tie",
+  "title": {
+    "canonical": "Yi xiao tie",
+    "lzh": "易小帖"
+  },
+  "author": {
+    "canonical": "Mao Qiling",
+    "lzh": "毛奇齡",
+    "zh": "毛奇龄"
+  },
+  "aliases": [
+    "Yixiaotie"
+  ],
+  "author_dates": "1623-1716",
+  "author_century": 17,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0129",
+      "upstream_version": "6d3008f",
+      "upstream_url": "https://github.com/kanripo/KR1a0129/tree/6d3008fad33d25e95e06f32e828284f3593f8c4c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0129",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0129/6d3008fad33d25e95e06f32e828284f3593f8c4c",
+      "size_bytes": 122988,
+      "checksum_sha256": "1fab189174b416dad2589cc88ee8ce15288eda9a2124989f6170257e9921099a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0129_000.txt",
+        "KR1a0129_001.txt",
+        "KR1a0129_002.txt",
+        "KR1a0129_003.txt",
+        "KR1a0129_004.txt",
+        "KR1a0129_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "owr-010103",
+  "slug": "wang-maohong-bai-tian-za-zhu",
+  "title": {
+    "canonical": "Bai tian za zhu",
+    "lzh": "白田雜著",
+    "zh": "白田杂著"
+  },
+  "author": {
+    "canonical": "Wang Maohong",
+    "lzh": "王懋竑"
+  },
+  "aliases": [
+    "Baitian zazhu",
+    "Baitianzazhu"
+  ],
+  "author_dates": "1668-1741",
+  "author_century": 18,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3j0074",
+      "upstream_version": "fc807b8",
+      "upstream_url": "https://github.com/kanripo/KR3j0074/tree/fc807b8572b26ba143da9282ddc044bdb8205578",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3j/KR3j0074",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3j0074/fc807b8572b26ba143da9282ddc044bdb8205578",
+      "size_bytes": 286258,
+      "checksum_sha256": "4cfdb514ba8137ed36203f30b1ed0c98fd41d354a306b438d7d6156fd480233b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3j0074_000.txt",
+        "KR3j0074_001.txt",
+        "KR3j0074_002.txt",
+        "KR3j0074_003.txt",
+        "KR3j0074_004.txt",
+        "KR3j0074_005.txt",
+        "KR3j0074_006.txt",
+        "KR3j0074_007.txt",
+        "KR3j0074_008.txt",
+        "KR3j0074_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

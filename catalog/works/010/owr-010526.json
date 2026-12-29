@@ -1,0 +1,64 @@
+{
+  "id": "owr-010526",
+  "slug": "anonymous-jia-yi-ji",
+  "title": {
+    "canonical": "Jia yi ji",
+    "lzh": "甲乙集"
+  },
+  "author": {
+    "canonical": "Anonymous"
+  },
+  "aliases": [
+    "Jiayi ji",
+    "Jiayiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4c0108",
+      "upstream_version": "d2d1433",
+      "upstream_url": "https://github.com/kanripo/KR4c0108/tree/d2d14332ecdf7c56a15a8fc937d153e2d3643ad2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4c/KR4c0108",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4c0108/d2d14332ecdf7c56a15a8fc937d153e2d3643ad2",
+      "size_bytes": 91293,
+      "checksum_sha256": "fb62928a1b96cf811a18b2753be750ec7d602ab15c7399444eb50cae3057d50d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4c0108_000.txt",
+        "KR4c0108_001.txt",
+        "KR4c0108_002.txt",
+        "KR4c0108_003.txt",
+        "KR4c0108_004.txt",
+        "KR4c0108_005.txt",
+        "KR4c0108_006.txt",
+        "KR4c0108_007.txt",
+        "KR4c0108_008.txt",
+        "KR4c0108_009.txt",
+        "KR4c0108_010.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

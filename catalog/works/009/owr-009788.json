@@ -1,0 +1,60 @@
+{
+  "id": "owr-009788",
+  "slug": "wang-ji-zhen-jiu-wen-dui",
+  "title": {
+    "canonical": "Zhen jiu wen dui",
+    "lzh": "針灸問對",
+    "zh": "针灸问对"
+  },
+  "author": {
+    "canonical": "Wang Ji (汪機)",
+    "lzh": "汪機",
+    "zh": "汪机"
+  },
+  "aliases": [
+    "Zhenjiu wendui",
+    "Zhenjiuwendui"
+  ],
+  "author_dates": "active 1495-1534",
+  "author_century": 16,
+  "category": "medicine",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3e0072",
+      "upstream_version": "a2c8367",
+      "upstream_url": "https://github.com/kanripo/KR3e0072/tree/a2c8367624888f3b2a02ccfe2f84af13bc8848b8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3e/KR3e0072",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3e0072/a2c8367624888f3b2a02ccfe2f84af13bc8848b8",
+      "size_bytes": 148129,
+      "checksum_sha256": "e412983b78e384fea9cb0f0381f9ea3d50be2ce35acd210786da45c0fb6c70bc",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3e0072_000.txt",
+        "KR3e0072_001.txt",
+        "KR3e0072_002.txt",
+        "KR3e0072_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

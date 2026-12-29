@@ -1,0 +1,61 @@
+{
+  "id": "owr-011003",
+  "slug": "yuan-yi-jing-chun-tang-shi-ji",
+  "title": {
+    "canonical": "Jing chun tang shi ji",
+    "lzh": "靜春堂詩集",
+    "zh": "静春堂诗集"
+  },
+  "author": {
+    "canonical": "Yuan Yi",
+    "lzh": "袁易"
+  },
+  "aliases": [
+    "Jingchuntang shiji",
+    "Jingchuntangshiji"
+  ],
+  "author_dates": "1262-1306",
+  "author_century": 13,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0488",
+      "upstream_version": "5c37f6f",
+      "upstream_url": "https://github.com/kanripo/KR4d0488/tree/5c37f6f7a8fb02b62cbb206172aab99e5849633c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0488",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0488/5c37f6f7a8fb02b62cbb206172aab99e5849633c",
+      "size_bytes": 51020,
+      "checksum_sha256": "b9df2ea5e89c1f2bbc705b387d2e55cf903bd3b22bc1aa5c2f22d7a5bedce63c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0488_000.txt",
+        "KR4d0488_001.txt",
+        "KR4d0488_002.txt",
+        "KR4d0488_003.txt",
+        "KR4d0488_004.txt",
+        "KR4d0488_005.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

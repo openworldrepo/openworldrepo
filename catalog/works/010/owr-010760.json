@@ -1,0 +1,56 @@
+{
+  "id": "owr-010760",
+  "slug": "ni-pu-ni-shi-ling-shu",
+  "title": {
+    "canonical": "Ni shi ling shu",
+    "lzh": "倪石陵書",
+    "zh": "倪石陵书"
+  },
+  "author": {
+    "canonical": "Ni Pu",
+    "lzh": "倪朴"
+  },
+  "aliases": [
+    "Nishilingshu"
+  ],
+  "author_dates": "active 1162-1174",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0239",
+      "upstream_version": "9b1c884",
+      "upstream_url": "https://github.com/kanripo/KR4d0239/tree/9b1c884f20062788e5919b85f0eb91ada55f5a7c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0239",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0239/9b1c884f20062788e5919b85f0eb91ada55f5a7c",
+      "size_bytes": 51144,
+      "checksum_sha256": "ef598c1f6183d7e5a677540b6f9c1340d41009b5d0c0c5ab60bf5acc098562a1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0239_000.txt",
+        "KR4d0239_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

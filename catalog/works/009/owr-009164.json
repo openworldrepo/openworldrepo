@@ -1,0 +1,59 @@
+{
+  "id": "owr-009164",
+  "slug": "liu-minzhong-ping-song-lu",
+  "title": {
+    "canonical": "Ping song lu",
+    "lzh": "平宋錄",
+    "zh": "平宋录"
+  },
+  "author": {
+    "canonical": "Liu Minzhong",
+    "lzh": "劉敏中",
+    "zh": "刘敏中"
+  },
+  "aliases": [
+    "Pingsonglu"
+  ],
+  "author_dates": "1243-1318",
+  "author_century": 13,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2e0019",
+      "upstream_version": "5931948",
+      "upstream_url": "https://github.com/kanripo/KR2e0019/tree/5931948c323d8853222d3d49865fdcfe5ac2d27f",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2e/KR2e0019",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2e0019/5931948c323d8853222d3d49865fdcfe5ac2d27f",
+      "size_bytes": 51769,
+      "checksum_sha256": "738c5b6333e4ada8396835f4570286700ab02d2c08fcc754547adcbcccbb76d7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2e0019_000.txt",
+        "KR2e0019_001.txt",
+        "KR2e0019_002.txt",
+        "KR2e0019_003.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "owr-009909",
+  "slug": "li-guangdi-yu-ding-xing-li-kao-yuan",
+  "title": {
+    "canonical": "Yu ding xing li kao yuan",
+    "lzh": "御定星歷考原",
+    "zh": "御定星历考原"
+  },
+  "author": {
+    "canonical": "Li Guangdi",
+    "lzh": "李光地"
+  },
+  "aliases": [
+    "Yuding xingli kaoyuan",
+    "Yudingxinglikaoyuan"
+  ],
+  "author_dates": "1642-1718",
+  "author_century": 17,
+  "category": "other",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3g0050",
+      "upstream_version": "4513fd5",
+      "upstream_url": "https://github.com/kanripo/KR3g0050/tree/4513fd5dcbca512fa59c30d723ee2fd5d3dcde08",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3g/KR3g0050",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3g0050/4513fd5dcbca512fa59c30d723ee2fd5d3dcde08",
+      "size_bytes": 197856,
+      "checksum_sha256": "cbf567e879cfd01af79ea5970340e4e8470f9d4e081dc0c686825150fa37d602",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3g0050_000.txt",
+        "KR3g0050_001.txt",
+        "KR3g0050_002.txt",
+        "KR3g0050_003.txt",
+        "KR3g0050_004.txt",
+        "KR3g0050_005.txt",
+        "KR3g0050_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

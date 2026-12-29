@@ -1,0 +1,58 @@
+{
+  "id": "owr-010920",
+  "slug": "zhen-guifang-zhen-shan-min-ji",
+  "title": {
+    "canonical": "Zhen shan min ji",
+    "lzh": "眞山民集",
+    "zh": "真山民集"
+  },
+  "author": {
+    "canonical": "Zhen Guifang",
+    "lzh": "眞桂芳",
+    "zh": "真桂芳"
+  },
+  "aliases": [
+    "Zhen shanmin ji",
+    "Zhenshanminji"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0403",
+      "upstream_version": "fdbb12d",
+      "upstream_url": "https://github.com/kanripo/KR4d0403/tree/fdbb12dcd1076c8d3662eff6fb3a745cc83a89e9",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0403",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0403/fdbb12dcd1076c8d3662eff6fb3a745cc83a89e9",
+      "size_bytes": 24141,
+      "checksum_sha256": "38ac4092853fbc49288beb54e59bc3d32d25c04ecbec5c60da7692fa8ab0f7d3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0403_000.txt",
+        "KR4d0403_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

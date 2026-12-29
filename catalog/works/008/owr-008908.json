@@ -1,0 +1,61 @@
+{
+  "id": "owr-008908",
+  "slug": "zheng-ruxie-lun-yu-yi-yuan",
+  "title": {
+    "canonical": "Lun yu yi yuan",
+    "lzh": "論語意原",
+    "zh": "论语意原"
+  },
+  "author": {
+    "canonical": "Zheng Ruxie",
+    "lzh": "鄭汝諧",
+    "zh": "郑汝谐"
+  },
+  "aliases": [
+    "Lunyu yiyuan",
+    "Lunyuyiyuan"
+  ],
+  "author_dates": "active 1194",
+  "author_century": 12,
+  "category": "philosophy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1h0020",
+      "upstream_version": "a3358ef",
+      "upstream_url": "https://github.com/kanripo/KR1h0020/tree/a3358eff6f36c27f39b2c3fde687dc21e2bedf7c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1h/KR1h0020",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1h0020/a3358eff6f36c27f39b2c3fde687dc21e2bedf7c",
+      "size_bytes": 145013,
+      "checksum_sha256": "98fb8b8f25885aee330a983267912283c4cec69b9e2b531becae377e1e46fbf4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1h0020_000.txt",
+        "KR1h0020_001.txt",
+        "KR1h0020_002.txt",
+        "KR1h0020_003.txt",
+        "KR1h0020_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

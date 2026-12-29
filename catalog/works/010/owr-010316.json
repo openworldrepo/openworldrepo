@@ -1,0 +1,61 @@
+{
+  "id": "owr-010316",
+  "slug": "chen-shidao-hou-shan-tan-cong",
+  "title": {
+    "canonical": "Hou shan tan cong",
+    "lzh": "後山談叢",
+    "zh": "后山谈丛"
+  },
+  "author": {
+    "canonical": "Chen Shidao",
+    "lzh": "陳師道",
+    "zh": "陈师道"
+  },
+  "aliases": [
+    "Houshan tancong",
+    "Houshantancong"
+  ],
+  "author_dates": "1053-1102",
+  "author_century": 11,
+  "category": "narrative",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3l0038",
+      "upstream_version": "70fb249",
+      "upstream_url": "https://github.com/kanripo/KR3l0038/tree/70fb249ff5cfa7604f6d7e960c4cf6bb90da1c81",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3l/KR3l0038",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3l0038/70fb249ff5cfa7604f6d7e960c4cf6bb90da1c81",
+      "size_bytes": 61647,
+      "checksum_sha256": "ed68faf92b12572ed2b2b6437eb558b3461aaa1dd12e3de89115ae3e7359dd75",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3l0038_000.txt",
+        "KR3l0038_001.txt",
+        "KR3l0038_002.txt",
+        "KR3l0038_003.txt",
+        "KR3l0038_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

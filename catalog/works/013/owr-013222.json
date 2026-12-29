@@ -1,0 +1,62 @@
+{
+  "id": "owr-013222",
+  "slug": "huang-heng-xu-xian-zhen-lu",
+  "title": {
+    "canonical": "Xu xian zhen lu",
+    "lzh": "徐仙真錄",
+    "zh": "徐仙真录"
+  },
+  "author": {
+    "canonical": "Huang Heng",
+    "lzh": "黃恒",
+    "zh": "黄恒"
+  },
+  "aliases": [
+    "Xuxian zhenlu",
+    "Xuxianzhenlu"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5h0039",
+      "upstream_version": "79655d2",
+      "upstream_url": "https://github.com/kanripo/KR5h0039/tree/79655d2d4da9d2a266031b600e863689723d3a40",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5h/KR5h0039",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5h0039/79655d2d4da9d2a266031b600e863689723d3a40",
+      "size_bytes": 195152,
+      "checksum_sha256": "3423bd311db6239c4d0b415f80f9fe210362e5fde45b13f3f0c07ede8dabd1f1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5h0039_000.txt",
+        "KR5h0039_001.txt",
+        "KR5h0039_002.txt",
+        "KR5h0039_003.txt",
+        "KR5h0039_004.txt",
+        "KR5h0039_005.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

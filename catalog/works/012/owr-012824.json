@@ -1,0 +1,58 @@
+{
+  "id": "owr-012824",
+  "slug": "miao-shanshi-xuan-jiao-da-gong-an",
+  "title": {
+    "canonical": "Xuan jiao da gong an",
+    "lzh": "玄教大公案"
+  },
+  "author": {
+    "canonical": "Miao Shanshi",
+    "lzh": "苗善時",
+    "zh": "苗善时"
+  },
+  "aliases": [
+    "Xuanjiao da gong'an",
+    "Xuanjiaodagong'an"
+  ],
+  "author_dates": "active 1324",
+  "author_century": 14,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5d0088",
+      "upstream_version": "8b7449d",
+      "upstream_url": "https://github.com/kanripo/KR5d0088/tree/8b7449d3ab57d2b685d165ebe574d1aa0ceb75f5",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5d/KR5d0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5d0088/8b7449d3ab57d2b685d165ebe574d1aa0ceb75f5",
+      "size_bytes": 70682,
+      "checksum_sha256": "f38db9b5b9cb4358e015c4dd2be4d27393c232730269f9f301cf8c9906df9e36",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5d0088_000.txt",
+        "KR5d0088_001.txt",
+        "KR5d0088_002.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

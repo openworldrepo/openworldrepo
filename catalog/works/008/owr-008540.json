@@ -1,0 +1,62 @@
+{
+  "id": "owr-008540",
+  "slug": "cai-shen-shu-jing-ji-zhuan",
+  "title": {
+    "canonical": "Shu jing ji zhuan",
+    "lzh": "書經集傳",
+    "zh": "书经集传"
+  },
+  "author": {
+    "canonical": "Cai Shen (蔡沈)",
+    "lzh": "蔡沈"
+  },
+  "aliases": [
+    "Shujing jizhuan",
+    "Shujingjizhuan"
+  ],
+  "author_dates": "1167-1230",
+  "author_century": 12,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1b0017",
+      "upstream_version": "cfdf9b4",
+      "upstream_url": "https://github.com/kanripo/KR1b0017/tree/cfdf9b4c157b44ab495fb11f5512f707b5417c6c",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1b/KR1b0017",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1b0017/cfdf9b4c157b44ab495fb11f5512f707b5417c6c",
+      "size_bytes": 484846,
+      "checksum_sha256": "af135fb74a9708f0cb7cb263b2b9182e89f76458e61e3dc1f67a2a49b59f9e2f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1b0017_000.txt",
+        "KR1b0017_001.txt",
+        "KR1b0017_002.txt",
+        "KR1b0017_003.txt",
+        "KR1b0017_004.txt",
+        "KR1b0017_005.txt",
+        "KR1b0017_006.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

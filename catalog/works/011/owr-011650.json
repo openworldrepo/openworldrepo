@@ -1,0 +1,58 @@
+{
+  "id": "owr-011650",
+  "slug": "huang-tingjian-shan-gu-ci",
+  "title": {
+    "canonical": "Shan gu ci",
+    "lzh": "山谷詞",
+    "zh": "山谷词"
+  },
+  "author": {
+    "canonical": "Huang Tingjian",
+    "lzh": "黃庭堅",
+    "zh": "黄庭坚"
+  },
+  "aliases": [
+    "Shangu ci",
+    "Shanguci"
+  ],
+  "author_dates": "1045-1103",
+  "author_century": 11,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4j0006",
+      "upstream_version": "c6b194c",
+      "upstream_url": "https://github.com/kanripo/KR4j0006/tree/c6b194c3b761fd090aea6b9465de4d28d1c43328",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4j/KR4j0006",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4j0006/c6b194c3b761fd090aea6b9465de4d28d1c43328",
+      "size_bytes": 48436,
+      "checksum_sha256": "d03a5b7f7eddb58697bff739c09a45d64dc8b5cd5e21ef481d7add9b0c7c6a0c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4j0006_000.txt",
+        "KR4j0006_001.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

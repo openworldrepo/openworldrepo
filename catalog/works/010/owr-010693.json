@@ -1,0 +1,60 @@
+{
+  "id": "owr-010693",
+  "slug": "hong-hao-po-yang-ji",
+  "title": {
+    "canonical": "Po yang ji",
+    "lzh": "鄱陽集",
+    "zh": "鄱阳集"
+  },
+  "author": {
+    "canonical": "Hong Hao",
+    "lzh": "洪皓"
+  },
+  "aliases": [
+    "Poyang ji",
+    "Poyangji"
+  ],
+  "author_dates": "1088-1155",
+  "author_century": 12,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4d0170",
+      "upstream_version": "205e279",
+      "upstream_url": "https://github.com/kanripo/KR4d0170/tree/205e279f2d321ef2988763d6366eaa139fdbdccd",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4d/KR4d0170",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4d0170/205e279f2d321ef2988763d6366eaa139fdbdccd",
+      "size_bytes": 59719,
+      "checksum_sha256": "ef9960ab3508edf3a63e3042b0d723f60a31bbb2ef651ffb912e09f58959ebf1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4d0170_000.txt",
+        "KR4d0170_001.txt",
+        "KR4d0170_002.txt",
+        "KR4d0170_003.txt",
+        "KR4d0170_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

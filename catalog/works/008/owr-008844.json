@@ -1,0 +1,65 @@
+{
+  "id": "owr-008844",
+  "slug": "cheng-tingzuo-chun-qiu-zhi-xiao-lu",
+  "title": {
+    "canonical": "Chun qiu zhi xiao lu",
+    "lzh": "春秋識小錄",
+    "zh": "春秋识小录"
+  },
+  "author": {
+    "canonical": "Cheng Tingzuo",
+    "lzh": "程廷祚"
+  },
+  "aliases": [
+    "Chunqiu zhixiaolu",
+    "Chunqiuzhixiaolu"
+  ],
+  "author_dates": "1691-1767",
+  "author_century": 18,
+  "category": "history",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1e0115",
+      "upstream_version": "83a6df8",
+      "upstream_url": "https://github.com/kanripo/KR1e0115/tree/83a6df8510c3db7d1df1b70ed6f56508babb8909",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1e/KR1e0115",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1e0115/83a6df8510c3db7d1df1b70ed6f56508babb8909",
+      "size_bytes": 166542,
+      "checksum_sha256": "4d216f24dc801a18add67518e0e2bbe6df9214d90b0b1da7c09ea4a0c067df5c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1e0115_000.txt",
+        "KR1e0115_001.txt",
+        "KR1e0115_002.txt",
+        "KR1e0115_003.txt",
+        "KR1e0115_004.txt",
+        "KR1e0115_005.txt",
+        "KR1e0115_006.txt",
+        "KR1e0115_007.txt",
+        "KR1e0115_008.txt",
+        "KR1e0115_009.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

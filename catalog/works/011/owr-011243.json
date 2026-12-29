@@ -1,0 +1,63 @@
+{
+  "id": "owr-011243",
+  "slug": "zhang-ji-gu-cheng-ji",
+  "title": {
+    "canonical": "Gu cheng ji",
+    "lzh": "古城集"
+  },
+  "author": {
+    "canonical": "Zhang Ji (張吉)",
+    "lzh": "張吉",
+    "zh": "张吉"
+  },
+  "aliases": [
+    "Gucheng ji",
+    "Guchengji"
+  ],
+  "author_dates": "1451-1518",
+  "author_century": 15,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0136",
+      "upstream_version": "b624336",
+      "upstream_url": "https://github.com/kanripo/KR4e0136/tree/b624336009b122639a05c6919d3fa2771c8d4d18",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0136",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0136/b624336009b122639a05c6919d3fa2771c8d4d18",
+      "size_bytes": 315161,
+      "checksum_sha256": "7e05353ac63f3955bdc25e9f00a6608befa87c3d2fc1cdbea45446f3db1aaf5c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0136_000.txt",
+        "KR4e0136_001.txt",
+        "KR4e0136_002.txt",
+        "KR4e0136_003.txt",
+        "KR4e0136_004.txt",
+        "KR4e0136_005.txt",
+        "KR4e0136_006.txt",
+        "KR4e0136_007.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

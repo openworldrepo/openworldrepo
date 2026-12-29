@@ -1,0 +1,60 @@
+{
+  "id": "owr-009714",
+  "slug": "gui-wanrong-tang-yin-bi-shi",
+  "title": {
+    "canonical": "Tang yin bi shi",
+    "lzh": "棠陰比事",
+    "zh": "棠阴比事"
+  },
+  "author": {
+    "canonical": "Gui Wanrong",
+    "lzh": "桂萬榮",
+    "zh": "桂万荣"
+  },
+  "aliases": [
+    "Tang yinbishi",
+    "Tangyinbishi"
+  ],
+  "author_dates": "Song dynasty",
+  "author_century": null,
+  "category": "law",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3c0008",
+      "upstream_version": "57f87c1",
+      "upstream_url": "https://github.com/kanripo/KR3c0008/tree/57f87c18cd9ba54aa51e19f474b235dbf14c08a8",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3c/KR3c0008",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3c0008/57f87c18cd9ba54aa51e19f474b235dbf14c08a8",
+      "size_bytes": 65420,
+      "checksum_sha256": "ef841e0e4a996cfb85fe5a36c59f4c40465021c20d2ab411ec29532303863ce9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3c0008_000.txt",
+        "KR3c0008_001.txt",
+        "KR3c0008_002.txt",
+        "KR3c0008_003.txt"
+      ],
+      "edition_note": "Sibu congkan"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "owr-011190",
+  "slug": "tang-zhichun-tang-yu-shi-shi",
+  "title": {
+    "canonical": "Tang yu shi shi",
+    "lzh": "唐愚士詩",
+    "zh": "唐愚士诗"
+  },
+  "author": {
+    "canonical": "Tang Zhichun",
+    "lzh": "唐之淳"
+  },
+  "aliases": [
+    "Tang yushi shi",
+    "Tangyushishi"
+  ],
+  "author_dates": "1350-1401",
+  "author_century": 14,
+  "category": "poetry",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR4e0082",
+      "upstream_version": "eb82f15",
+      "upstream_url": "https://github.com/kanripo/KR4e0082/tree/eb82f150badd7dc57c00f9fb5f95432a20a4b26d",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR4e/KR4e0082",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR4e0082/eb82f150badd7dc57c00f9fb5f95432a20a4b26d",
+      "size_bytes": 126370,
+      "checksum_sha256": "55ea314d84509d06c021ee495bb88f62ab49bc98e08a93d78e9823559a0e8033",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR4e0082_000.txt",
+        "KR4e0082_001.txt",
+        "KR4e0082_002.txt",
+        "KR4e0082_003.txt",
+        "KR4e0082_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

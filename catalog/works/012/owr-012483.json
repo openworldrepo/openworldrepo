@@ -1,0 +1,63 @@
+{
+  "id": "owr-012483",
+  "slug": "chen-jingyuan-xi-sheng-jing-ji-zhu",
+  "title": {
+    "canonical": "Xi sheng jing ji zhu",
+    "lzh": "西昇經集註",
+    "zh": "西升经集注"
+  },
+  "author": {
+    "canonical": "Chen Jingyuan",
+    "lzh": "陳景元",
+    "zh": "陈景元"
+  },
+  "aliases": [
+    "Xishengjing jizhu",
+    "Xishengjingjizhu"
+  ],
+  "author_dates": "1025-1094",
+  "author_century": 11,
+  "category": "religion",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR5c0115",
+      "upstream_version": "2fd6375",
+      "upstream_url": "https://github.com/kanripo/KR5c0115/tree/2fd63759da2ebc6a6b0fcd1880bec3153cf85e04",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR5c/KR5c0115",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR5c0115/2fd63759da2ebc6a6b0fcd1880bec3153cf85e04",
+      "size_bytes": 106108,
+      "checksum_sha256": "985abbf11ddcb9138d37daf7e47dd7c2cd79db1d575689047c93650337584a28",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR5c0115_000.txt",
+        "KR5c0115_001.txt",
+        "KR5c0115_002.txt",
+        "KR5c0115_003.txt",
+        "KR5c0115_004.txt",
+        "KR5c0115_005.txt",
+        "KR5c0115_006.txt"
+      ],
+      "edition_note": "Zhengtong Daozang, Hanfenlou reprint"
+    }
+  ]
+}

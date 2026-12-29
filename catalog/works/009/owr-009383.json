@@ -1,0 +1,58 @@
+{
+  "id": "owr-009383",
+  "slug": "lu-guangwei-wu-di-ji",
+  "title": {
+    "canonical": "Wu di ji",
+    "lzh": "吳地記",
+    "zh": "吴地记"
+  },
+  "author": {
+    "canonical": "Lu Guangwei",
+    "lzh": "陸廣微",
+    "zh": "陆广微"
+  },
+  "aliases": [
+    "Wudiji"
+  ],
+  "author_dates": "Tang dynasty",
+  "author_century": null,
+  "category": "geography",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR2k0091",
+      "upstream_version": "d88a930",
+      "upstream_url": "https://github.com/kanripo/KR2k0091/tree/d88a9309aa6fed33c0d32f82fb0cd81269c4aab7",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR2k/KR2k0091",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR2k0091/d88a9309aa6fed33c0d32f82fb0cd81269c4aab7",
+      "size_bytes": 36115,
+      "checksum_sha256": "5239e0b2515fdd7366eda0dce0d6beae260e772915ee7a88b4dfabfa36e52d4b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR2k0091_000.txt",
+        "KR2k0091_001.txt",
+        "KR2k0091_002.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

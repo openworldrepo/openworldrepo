@@ -1,0 +1,62 @@
+{
+  "id": "owr-009837",
+  "slug": "you-yi-tian-jing-huo-wen",
+  "title": {
+    "canonical": "Tian jing huo wen",
+    "lzh": "天經或問",
+    "zh": "天经或问"
+  },
+  "author": {
+    "canonical": "You Yi",
+    "lzh": "游藝",
+    "zh": "游艺"
+  },
+  "aliases": [
+    "Tianjing huo wen",
+    "Tianjinghuowen",
+    "天經或問前集"
+  ],
+  "author_dates": "Qing dynasty",
+  "author_century": null,
+  "category": "astronomy",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR3f0023",
+      "upstream_version": "5de89f1",
+      "upstream_url": "https://github.com/kanripo/KR3f0023/tree/5de89f156e5d04cfd30c34e4fd6da418a0e819b2",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR3f/KR3f0023",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR3f0023/5de89f156e5d04cfd30c34e4fd6da418a0e819b2",
+      "size_bytes": 138717,
+      "checksum_sha256": "15b71b9328bb29755dd95ed6e1f7d868c7300d9b04efe7b9845eb4aeca96b524",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR3f0023_000.txt",
+        "KR3f0023_001.txt",
+        "KR3f0023_002.txt",
+        "KR3f0023_003.txt",
+        "KR3f0023_004.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

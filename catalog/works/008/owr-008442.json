@@ -1,0 +1,65 @@
+{
+  "id": "owr-008442",
+  "slug": "chen-yingrun-zhou-yi-yao-bian-yi-yun",
+  "title": {
+    "canonical": "Zhou yi yao bian yi yun",
+    "lzh": "周易爻變易縕",
+    "zh": "周易爻变易缊"
+  },
+  "author": {
+    "canonical": "Chen Yingrun",
+    "lzh": "陳應潤",
+    "zh": "陈应润"
+  },
+  "aliases": [
+    "Zhouyi yao bianyi yun",
+    "Zhouyiyaobianyiyun"
+  ],
+  "author_dates": "Yuan dynasty",
+  "author_century": 14,
+  "category": "scripture",
+  "region": "east-asia",
+  "original_language": "lzh",
+  "languages": [
+    "lzh"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "kanripo",
+      "role": "primary",
+      "upstream_id": "KR1a0088",
+      "upstream_version": "0586f3c",
+      "upstream_url": "https://github.com/kanripo/KR1a0088/tree/0586f3c6ff9cb2ea7a75032c4aa4ba1be4c8002e",
+      "type": "text",
+      "format": "Mandoku",
+      "language": "lzh",
+      "editor": null,
+      "publisher": null,
+      "publication_year": null,
+      "volumes": null,
+      "repository": "openworldrepo/text-east-asia",
+      "path": "text/kanripo/KR1a/KR1a0088",
+      "external_url": "https://raw.githubusercontent.com/kanripo/KR1a0088/0586f3c6ff9cb2ea7a75032c4aa4ba1be4c8002e",
+      "size_bytes": 377921,
+      "checksum_sha256": "b1515adeb294f4e03c964a04e4f54cfaad5d8594a8e8dc5232594f050cbb83f4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "KR1a0088_000.txt",
+        "KR1a0088_001.txt",
+        "KR1a0088_002.txt",
+        "KR1a0088_003.txt",
+        "KR1a0088_004.txt",
+        "KR1a0088_005.txt",
+        "KR1a0088_006.txt",
+        "KR1a0088_007.txt",
+        "KR1a0088_008.txt"
+      ],
+      "edition_note": "Siku quanshu, Wenyuange copy"
+    }
+  ]
+}

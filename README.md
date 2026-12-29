@@ -2,7 +2,7 @@
 
 An open archive of the world's written heritage, from east to west and north to south, with a catalog that connects the archives that hold it. One work, one permanent ID, every known edition.
 
-8,122 works in 9,269 editions so far: Greek, Latin and Sanskrit literature, many works with an English translation; the Chinese classics; volumes of the Tibetan canon; Syriac, Coptic and Ethiopic works; and novels and plays of Europe in some twenty languages. 9,066 editions are stored here in full; the other 203 are listed with a link. Every edition has a size and a SHA-256 checksum.
+8,355 works in 9,792 editions so far: Greek, Latin and Sanskrit literature, many works with an English translation; the Chinese classics; volumes of the Tibetan canon; Syriac, Coptic and Ethiopic works; 2,265 literary papyri, from Homer and the Psalms to medical notes and charms; and novels and plays of Europe in some twenty languages. 9,248 editions are stored here in full; the other 544 are listed with a link. Every edition has a size and a SHA-256 checksum.
 
 Other regions follow, one archive at a time. Works of the Islamic world have their own archive, [Open Islamic Repo](https://openislamicrepo.com), and are not copied here.
 
@@ -73,7 +73,7 @@ Each entry in `sources` keeps the upstream ID, version and URL unchanged, and st
 | `edition_note` | The archive's own description of the edition |
 | `path` | Where the file is in this repository, `null` when it is only linked |
 | `external_url` | Its address at the archive, fixed to one version |
-| `parts` | File names of an edition in several files, in order. `path` and `external_url` are then their folder. |
+| `parts` | File names of an edition in several files, in order. `path` and `external_url` are then their folder, and a name may have a folder of its own, such as `60/60257.xml`. |
 | `format` | `TEI` (XML), `Mandoku` (Chinese texts of Kanripo) or `Esukhia` (Tibetan volumes). The last two are plain text with marks for pages and variants. |
 | `size_bytes`, `checksum_sha256` | For checking a download. Several files are joined in the order of `parts` with the bytes `0A 1E 0A` between them; both are those of the whole. |
 | `license` | Licence stated by the archive for that edition |
@@ -95,7 +95,10 @@ Categories, centuries and regions are estimates made for this catalog. An archiv
 | `coptic` | [Coptic Scriptorium](https://copticscriptorium.org) | Active | CC BY 4.0 |
 | `eltec` | [ELTeC](https://www.distant-reading.net/eltec/), European novels of 1840 to 1920 | Active | CC BY 4.0 |
 | `dracor` | [DraCor](https://dracor.org), European plays | Active | Per file: CC0, CC BY, CC BY-SA or public domain. The French plays are CC BY-NC-SA 4.0, Shakespeare is CC BY-NC 3.0. |
+| `papyri` | [Papyri.info](https://papyri.info), literary papyri (DCLP) | Active | CC BY 3.0 |
 | `openworldrepo` | Editions prepared by this project | Planned | Per item |
+
+The papyri of one work form one edition with many parts, in the order of the text where it is known: those that may be stored here in one, those that are linked in another. Papyri whose work nobody has identified are gathered by subject, such as `Medical papyri`.
 
 A file is stored here only when its archive allows redistribution; archives without a licence statement are left out. Texts taken from a printed edition of 1964 or later are only linked, because rights in the printed edition may still exist.
 

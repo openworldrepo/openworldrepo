@@ -1,0 +1,46 @@
+{
+  "id": "owr-008123",
+  "slug": "aelius-marcianus-institutiones",
+  "title": {
+    "canonical": "Institutiones"
+  },
+  "author": {
+    "canonical": "Aelius Marcianus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 64631",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64631.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2018",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64631.xml",
+      "size_bytes": 21568,
+      "checksum_sha256": "81dfa9acd9e4cb3d614391fad963b7ac094994bf85ca74fb7750091e6e3697c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "CLA 10 1527; Ch.L.A. 44 1311 descr.; C.Lat.Text.Pap. 4 no. IV.47 descr.. 3rd century CE to 4th century CE. Wien, Österreichische Nationalbibliothek, Papyrussammlung L 59 (A-B)"
+    }
+  ]
+}

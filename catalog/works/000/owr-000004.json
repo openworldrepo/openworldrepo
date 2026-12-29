@@ -69,6 +69,44 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Hesiod, The Homeric Hymns and Homerica. Evelyn-White, Hugh G., editor. London: William Heinmann; New York: The Macmillan Co., 1914."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 220494 and 12 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1966-2013",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 189983,
+      "checksum_sha256": "b9c4cc2633ab2395810c2a277fe50a11627ea07d473133d16509e5f672ac5ea4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "220/220494.xml",
+        "60/60139.xml",
+        "68/68959.xml",
+        "68/68960.xml",
+        "68/68961.xml",
+        "60/60055.xml",
+        "68/68962.xml",
+        "60/60107.xml",
+        "68/68963.xml",
+        "60/60100.xml",
+        "60/60121.xml",
+        "60/60123.xml",
+        "60/60140.xml"
+      ],
+      "edition_note": "13 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
     }
   ]
 }

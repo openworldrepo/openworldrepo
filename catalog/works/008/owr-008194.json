@@ -1,0 +1,46 @@
+{
+  "id": "owr-008194",
+  "slug": "diogenes-of-oenoanda-fragmenta",
+  "title": {
+    "canonical": "Fragmenta"
+  },
+  "author": {
+    "canonical": "Diogenes of Oenoanda"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 865216",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/865/865216.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1993",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/865/865216.xml",
+      "size_bytes": 575942,
+      "checksum_sha256": "a8091ac803d0e6416a91a2002f15649d2871bbb279b92823c330ac6d0e4017cd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Bulletin de correspondance hellénique (BCH) 16 (1892), p. 1 -70; Bulletin de correspondance hellénique (BCH) 21 (1897), p. 346-443; William, Diogenis Oenoandensis fragmenta. 2nd century CE"
+    }
+  ]
+}

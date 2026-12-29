@@ -67,6 +67,29 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Rainbow Missions, Inc. World English Bible. Rainbow Missions, Inc.; revision of the American Standard Version of 1901. http://ebible.org/bible/web."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61646",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61646.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2012",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61646.xml",
+      "size_bytes": 21618,
+      "checksum_sha256": "9885924b2e3732622829ea222fbc90efeb52525158993135875d6e91f400c1cf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "O.Petr. 414; Publ.Sorb.Pap. 553 descr.; ZPE 145 (2003), p. 197-200 no. 23-25. 5th century CE. London, University College, Petrie Museum UC 31897"
     }
   ]
 }

@@ -66,6 +66,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Hermas. The Apostolic Fathers with an English translation by Kirsopp Lake. In Two Volumes. Vol. II. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1913"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59988",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59988.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/papyri/59/59988.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59988.xml",
+      "size_bytes": 16525,
+      "checksum_sha256": "04d656203edd951dc8e063427cef162deafa55b08119048d816c98bacf148d77",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sitzb. Berl. Akad. (1891), p. 427-431; BKT 6 p. 13-17 no. II 1; Publ.Sorb.Pap. 662 descr.. 2nd century CE to 4th century CE. Berlin, Ägyptisches Museum P. 5513"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 60000 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1995",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 24190,
+      "checksum_sha256": "1331bed4024735a29c0832bd002dccb04532982e11c73f81b6c4dc9d25ca69cb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "60/60000.xml",
+        "60/60001.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 5th century CE to 6th century CE"
     }
   ]
 }

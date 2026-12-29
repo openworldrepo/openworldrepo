@@ -1,0 +1,47 @@
+{
+  "id": "owr-008125",
+  "slug": "aeschylus-prometheus-pyrcaeus",
+  "title": {
+    "canonical": "Prometheus Pyrcaeus"
+  },
+  "author": {
+    "canonical": "Aeschylus",
+    "tr": "Aiskhylos"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59018",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59018.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1952",
+      "volumes": null,
+      "path": "text/papyri/59/59018.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59018.xml",
+      "size_bytes": 35404,
+      "checksum_sha256": "5dc979a581248a767c7ed11844f89bf3bfbab148a87a6ded3ee90c78948e891c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 20 2245; Tragicorum Graecorum fragmenta (TrGF) 3 204; O'Sullivan-Collard, Euripides Cyclops and major fragments of Greek satyric drama p. 284-289. 2nd century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2245"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-008299",
+  "slug": "philodemus-hypomnematikon",
+  "title": {
+    "canonical": "Hypomnematikon"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62389",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62389.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/papyri/62/62389.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62389.xml",
+      "size_bytes": 23503,
+      "checksum_sha256": "2524ae66407f2c3f8663bd9f8e487bc8680984b11cd6af1e000db5d58fdc9ac9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Herc. 168 descr.; Del Mastro, Titoli e annotazioni bibliologiche nei papiri greci di Ercolano p. 76-79 no. 13. 1st century BCE. P.Herc. 168 Ga"
+    }
+  ]
+}

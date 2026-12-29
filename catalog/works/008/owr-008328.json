@@ -1,0 +1,49 @@
+{
+  "id": "owr-008328",
+  "slug": "theon-of-alexandria-grammarian-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Theon of Alexandria (grammarian)"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62825",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62825.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1966",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62825.xml",
+      "size_bytes": 17309,
+      "checksum_sha256": "3e687bf11397a81bf845675eb5ba93f49e57e5202986e1f712606ad13dfcf8ef",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 31 2536; Catalogue of Paraliterary Papyri 16. 1st century CE to 2nd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2536"
+    }
+  ]
+}

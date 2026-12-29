@@ -67,6 +67,33 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Plato in Twelve Volumes, Vol. 12. Lamb. W.R.M., translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1927 (printing)."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 140284 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1984-2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 24803,
+      "checksum_sha256": "def46dd1dd13031e2fadc1d4080952eed0f0e7f46d4582e83bb09a13db321a6c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "140/140284.xml",
+        "62/62636.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 3rd century CE"
     }
   ]
 }

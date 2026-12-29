@@ -1,0 +1,46 @@
+{
+  "id": "owr-008246",
+  "slug": "menander-aspis",
+  "title": {
+    "canonical": "Aspis"
+  },
+  "author": {
+    "canonical": "Menander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61486",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61486.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1995",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61486.xml",
+      "size_bytes": 12188,
+      "checksum_sha256": "733258d1dc5d95950bcdb3e61080bbaf084f997356df59c0e6e0546d5cf13781",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Praestant interna. Fs. U. Hausmann p. 374-376; ZPE 51 (1983), p. 37-43; Sandbach, Menandri reliquiae selectae (OCT) (2nd ed.) p. 356 App.. 1st century CE to 2nd century CE. Berlin, Ägyptisches Museum P. 21145"
+    }
+  ]
+}

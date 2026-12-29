@@ -1,0 +1,46 @@
+{
+  "id": "owr-008166",
+  "slug": "ausonius-decimus-magnus-hermes",
+  "title": {
+    "canonical": "Hermes"
+  },
+  "author": {
+    "canonical": "Ausonius, Decimus Magnus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 113266",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/113/113266.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2008",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/113/113266.xml",
+      "size_bytes": 9675,
+      "checksum_sha256": "722d8271e266b82b506b24a762218ad731fcf5c6540f9eed560157405588db74",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 72 4851. 3rd century CE. Oxford, Sackler Library, Papyrology Rooms 65 6B 36/H(1-2)b"
+    }
+  ]
+}

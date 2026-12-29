@@ -1,0 +1,46 @@
+{
+  "id": "owr-008197",
+  "slug": "dionysius-bassarica",
+  "title": {
+    "canonical": "Bassarica"
+  },
+  "author": {
+    "canonical": "Dionysius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 139884",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/139/139884.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/139/139884.xml",
+      "size_bytes": 12707,
+      "checksum_sha256": "15aa6333e105681d964146baf3a5422bd8eb19b9bd570a6261ef316acc086295",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 77 5103. 1st century CE to 2nd century CE. Oxford, Sackler Library, Papyrology Rooms 25 3B 55/G(h)"
+    }
+  ]
+}

@@ -66,6 +66,65 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Isocrates, Vol. 1. Norlin, George, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1928 (printing)."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61390 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1925-1945",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 29814,
+      "checksum_sha256": "dcff925b3471d8b24a9cb93cd38bdb90d56428386e591da0e848b403c9282b95",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "61/61390.xml",
+        "61/61333.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century CE to 5th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61352 and 6 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1976-2017",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 125801,
+      "checksum_sha256": "51720065c6344eceaba79db5f18665845e887107e8887fe97876acf6eebc667d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "61/61352.xml",
+        "61/61402.xml",
+        "61/61347.xml",
+        "61/61353.xml",
+        "61/61404.xml",
+        "59/59114.xml",
+        "154/154378.xml"
+      ],
+      "edition_note": "7 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 6th century CE"
     }
   ]
 }

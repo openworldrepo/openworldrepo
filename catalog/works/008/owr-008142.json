@@ -1,0 +1,47 @@
+{
+  "id": "owr-008142",
+  "slug": "anonymous-physiologus",
+  "title": {
+    "canonical": "Physiologus"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 131511",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/131/131511.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2013",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/131/131511.xml",
+      "size_bytes": 12880,
+      "checksum_sha256": "269523c82e8df03c86905903e583f891068f524458f268704aacc2aa03ad7779",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Bastianini / Casanova (ed.), I papiri letterari cristiani (Studi e testi di papirologia N.S. 13) p. 173-189; PSI 16 1577. 5th century CE to 6th century CE. Florence, Istituto Papirologico 'G. Vitelli' PSI inv. 295"
+    }
+  ]
+}

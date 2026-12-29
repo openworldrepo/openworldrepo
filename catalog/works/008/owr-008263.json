@@ -1,0 +1,47 @@
+{
+  "id": "owr-008263",
+  "slug": "old-testament-ezekiel-hexapla",
+  "title": {
+    "canonical": "Ezekiel (Hexapla)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "scripture",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61986",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61986.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2015",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61986.xml",
+      "size_bytes": 15587,
+      "checksum_sha256": "14830db2efbae5836dc308fa28d759ebedced5762fbb8009ffb3a1002a6a8dce",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Grenf. 1 5; Aland, Repertorium I. Altes Testament 145; Publ.Sorb.Pap. 314 descr.. 3rd century CE to 4th century CE. Oxford, Bodleian Library MS. Gr. bibl. d. 4 (P)"
+    }
+  ]
+}

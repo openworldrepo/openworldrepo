@@ -1,0 +1,46 @@
+{
+  "id": "owr-008302",
+  "slug": "philodemus-philosophorum-historia",
+  "title": {
+    "canonical": "Philosophorum Historia"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62405",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62405.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2002",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62405.xml",
+      "size_bytes": 27223,
+      "checksum_sha256": "628a86379e3c4e3f323820312362639c584a192eae39b48fc6a6252a82544e0d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Herculanensium voluminum Collectio altera (VH2) 8 p. 197-199; Crönert, Kolotes p. 127-133; P.Herc. 327 descr.. 2nd century BCE to 1st century BCE. P.Herc. 327 fr. 1"
+    }
+  ]
+}

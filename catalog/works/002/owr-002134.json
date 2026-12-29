@@ -43,6 +43,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Septuaginta. The Old Testament in Greek According to the Septuagint. Volume 3: Hosea-4 Maccabees, Psalms of Solomon, Enoch, The Odes. Swete, Henry Barclay, editor. Cambridge: Cambridge University Press, 1905"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62270 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1936-1938",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 34348,
+      "checksum_sha256": "ee8543c9655de8168d52911fccb6dc55f933e493cb871c47725d019979c6713c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "62/62270.xml",
+        "65/65449.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 6th century CE to 8th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62159",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62159.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1997",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62159.xml",
+      "size_bytes": 12450,
+      "checksum_sha256": "7d8eb6a3581a1a0ed6a25779adedf2ce9a99832b0361462742ceee48aed83b69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "ZPE 116 (1997), p. 63-65; Rahlfs / Fraenkel, Verzeichnis der griechischen Handschriften des Alten Testaments 2202 (p. 147) descr.. 5th century CE to 6th century CE. Heidelberg, Institut für Papyrologie P. G 2258"
     }
   ]
 }

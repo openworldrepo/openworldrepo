@@ -17,7 +17,8 @@
   "region": "africa",
   "original_language": "cop",
   "languages": [
-    "cop"
+    "cop",
+    "grc"
   ],
   "relations": [],
   "generated": true,
@@ -43,6 +44,56 @@
       "license": "CC-BY-4.0",
       "commercial_use": true,
       "redistribution": true
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62839 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 42125,
+      "checksum_sha256": "e63467be91a15619bc61978c18a99e64c7263f53ff367e23278486ebac27509a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "62/62839.xml",
+        "62/62840.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 3rd century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62838",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62838.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2013",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62838.xml",
+      "size_bytes": 15532,
+      "checksum_sha256": "2b037b10318db95f24088b16cc7081c82bb14c47d93528bbd3f34c73be122a36",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Grenfell / Hunt, Logia Jêsou: sayings of our Lord from an early Greek papyrus; P.Oxy. 1 1; Aland, Repertorium I. Apokryphen 9. 2nd century CE to 3rd century CE. Oxford, Bodleian Library MS. Gr. th. e. 7 (P)"
     }
   ]
 }

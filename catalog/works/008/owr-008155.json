@@ -1,0 +1,46 @@
+{
+  "id": "owr-008155",
+  "slug": "aratus-solensis-scholia-on-the-phaenomena",
+  "title": {
+    "canonical": "Scholia on the Phaenomena"
+  },
+  "author": {
+    "canonical": "Aratus Solensis"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59217",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59217.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59217.xml",
+      "size_bytes": 13537,
+      "checksum_sha256": "1dbce1870d5111f3dac64a8166ac32ce7093f86805d1ba1831ef99476f49bd9c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Maass, Commentariorum in Aratum reliquiae p. 556-558; Maass, Commentariorum in Aratum reliquiae p. lxix-lxx; BKT 5.1 p. 54 no. III 2. 3rd century CE to 4th century CE. Berlin, Ägyptisches Museum P. 5865"
+    }
+  ]
+}

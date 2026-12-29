@@ -42,6 +42,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Nicander of Colophon. Nicandrea. Theriaca et Alexipharmaca. Schneider, Otto, editor. Leipzig: Teubner, 1856."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61916 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1948-1961",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 50329,
+      "checksum_sha256": "bec967b8945ce1b5fe7f26ae5b8c102838386bcc427e4a34ab2778bfa70c215c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "61/61916.xml",
+        "61/61915.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61917",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61917.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1989",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61917.xml",
+      "size_bytes": 13215,
+      "checksum_sha256": "50de9cb8279735aeeea1e8eb6e70f468a44e3f5ec1ee72a9da5abcfa9811eb4f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 56 3851. 1st century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 3851"
     }
   ]
 }

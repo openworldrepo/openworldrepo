@@ -1,0 +1,47 @@
+{
+  "id": "owr-008305",
+  "slug": "pindar-paeans",
+  "title": {
+    "canonical": "Paeans"
+  },
+  "author": {
+    "canonical": "Pindar",
+    "tr": "Pindaros"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62564",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62564.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/papyri/62/62564.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62564.xml",
+      "size_bytes": 177035,
+      "checksum_sha256": "2fcc65bb3cef618e39f0c1f35661652559942f5201911d464e446501cf013c2f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 26 2442; Lustrum 21 (1978), p. 7; Rutherford, Pindar's Paeans p. 374-375. 2nd century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2442"
+    }
+  ]
+}

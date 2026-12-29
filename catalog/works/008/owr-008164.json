@@ -1,0 +1,50 @@
+{
+  "id": "owr-008164",
+  "slug": "astrampsychus-sortes",
+  "title": {
+    "canonical": "Sortes"
+  },
+  "author": {
+    "canonical": "Astrampsychus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59318 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1991-2001",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 91041,
+      "checksum_sha256": "dda6a19269ecb4713d1ab4bfda20f2817c7d1b927e5a02cad901c3a8df52f593",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "59/59318.xml",
+        "59/59322.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century CE to 6th century CE"
+    }
+  ]
+}

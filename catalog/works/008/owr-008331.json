@@ -1,0 +1,49 @@
+{
+  "id": "owr-008331",
+  "slug": "tryphon-i-grammaticus-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Tryphon I Grammaticus"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62669",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62669.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1939",
+      "volumes": null,
+      "path": "text/papyri/62/62669.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62669.xml",
+      "size_bytes": 14885,
+      "checksum_sha256": "64617907e0d1cd305da0fc014b9b7e1cb35a6c743f117d29482a09f06e59f22a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "MPER N.S. 3 35. 4th century CE to 5th century CE. Vienna, Nationalbibliothek G 29332"
+    }
+  ]
+}

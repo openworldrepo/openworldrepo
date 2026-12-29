@@ -1,0 +1,81 @@
+{
+  "id": "owr-008207",
+  "slug": "epicurus-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Epicurus"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59757 and 2 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1897-1901",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 53810,
+      "checksum_sha256": "8274ef77fe2b0d33328039a262b08660d427c02d219c0d6f4883eb86306cd777",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "59/59757.xml",
+        "59/59739.xml",
+        "59/59745.xml"
+      ],
+      "edition_note": "3 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century BCE to 1st century BCE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 63453 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2008-2019",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 19716,
+      "checksum_sha256": "405876114aa1e486ba896b3f41b7f80c3833d38563458598a6e3a2aeb0069a97",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "63/63453.xml",
+        "63/63809.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
+    }
+  ]
+}

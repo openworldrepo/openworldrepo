@@ -1,0 +1,98 @@
+{
+  "id": "owr-008332",
+  "slug": "ulpian-ad-edictum",
+  "title": {
+    "canonical": "Ad edictum"
+  },
+  "author": {
+    "canonical": "Ulpian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62941 and 2 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1879-1957",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 47028,
+      "checksum_sha256": "9b0724dc60ba7e7df9e71fad915d0ce32dc52d2043248c226e3ea9ebdff66b08",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "62/62941.xml",
+        "62/62940.xml",
+        "62/62939.xml"
+      ],
+      "edition_note": "3 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century CE to 5th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 63036",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63036.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2019",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63036.xml",
+      "size_bytes": 17597,
+      "checksum_sha256": "7ad0fe2d71b798753d7c565d90f53c1268d0a3b57a4e5339ae73dca567a77b24",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Publ.Sorb.Pap. 1214 descr.; Mediaeval Studies 47 (1985), p. 344-345 CLA Add. no. 1857; PapCongr. XXVIII (Barcelona 2016) p. 630-637. 4th century CE to 5th century CE. Paris, Musée du Louvre, DEA inv. E 10295bis"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61414",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61414.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1938",
+      "volumes": null,
+      "path": "text/papyri/61/61414.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61414.xml",
+      "size_bytes": 15118,
+      "checksum_sha256": "a622b930c81933fffec2d62a1ebfd733ce939331c53c0d3963f22a3bca982df8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Ryl. 3 474; C.Pap.Lat. 88; CLA Suppl. 1722. 5th century CE to 6th century CE. Manchester, John Rylands University Library Gr. 474"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "owr-008277",
+  "slug": "philodemus-de-stoicis",
+  "title": {
+    "canonical": "De Stoicis"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 243962",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/243/243962.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1906",
+      "volumes": null,
+      "path": "text/papyri/243/243962.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/243/243962.xml",
+      "size_bytes": 13997,
+      "checksum_sha256": "46b09e1f9852adf049a8f401e8b0b68b57eb60d56cd645506adb6b32769e5beb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Rheinisches Museum für Philologie 56 (1901), p. 625 [108621/1173]; Crönert, Kolotes p. 184 [top of page]; P.Herc. 1188 descr.. 2nd century BCE to 1st century CE. P.Herc. 1188 fr. 1"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62387 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1982",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 211254,
+      "checksum_sha256": "a8cb649d5cda280e9edfedc3b3b715cbb6ec50b748c0ede231d5451b74fef9c3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "62/62387.xml",
+        "62/62406.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century BCE"
+    }
+  ]
+}

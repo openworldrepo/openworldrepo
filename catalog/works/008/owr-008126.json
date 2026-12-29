@@ -1,0 +1,47 @@
+{
+  "id": "owr-008126",
+  "slug": "aeschylus-theori",
+  "title": {
+    "canonical": "Theori"
+  },
+  "author": {
+    "canonical": "Aeschylus",
+    "tr": "Aiskhylos"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59022",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59022.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1941",
+      "volumes": null,
+      "path": "text/papyri/59/59022.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59022.xml",
+      "size_bytes": 32445,
+      "checksum_sha256": "4dd558a6d788dbc371de1c79f7178930f54bde26d24a4a9883b0d867a77641c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 18 2162; P.Oxy. 20 p. 167; Hermes 84 (1956), p. 1-11. 1st century CE to 2nd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2162"
+    }
+  ]
+}

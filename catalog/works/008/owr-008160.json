@@ -1,0 +1,47 @@
+{
+  "id": "owr-008160",
+  "slug": "aristotle-protrepticus",
+  "title": {
+    "canonical": "Protrepticus"
+  },
+  "author": {
+    "canonical": "Aristotle",
+    "tr": "Aristoteles"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59299",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59299.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1904",
+      "volumes": null,
+      "path": "text/papyri/59/59299.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59299.xml",
+      "size_bytes": 25762,
+      "checksum_sha256": "badee0f1aaf234e2b552ef8b67f6e87c661e5c661301ffb53246e081b8ca1e90",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 4 666; Walzer, Aristotelis dialogorum fragmenta p. 24-26; CPF 1.1.1 p. 269-279 no. 24 Aristoteles 6. 1st century CE to 2nd century CE. Oxford, Bodleian Library MS. Gr. class. d. 76 (P)"
+    }
+  ]
+}

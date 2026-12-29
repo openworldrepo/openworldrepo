@@ -1,0 +1,46 @@
+{
+  "id": "owr-008248",
+  "slug": "menander-coneazomenae",
+  "title": {
+    "canonical": "Coneazomenae"
+  },
+  "author": {
+    "canonical": "Menander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61506",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61506.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1925",
+      "volumes": null,
+      "path": "text/papyri/61/61506.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61506.xml",
+      "size_bytes": 12623,
+      "checksum_sha256": "ebeb79d4c425428ed22d5a683c56a8b11c175d5d278cb2a937779dfc1cb7a5e4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Journal des Ministeriums für Volksaufklärung (JMIR). Nova series 19 (1909), 5, p. 89-96; P.Ross.Georg. 1 10; Blanchard, Ménandre. Tome III (Budé edition) p. 201-203. 1st century CE to 2nd century CE. Tbilisi, Kekelidze Institut without number"
+    }
+  ]
+}

@@ -69,6 +69,62 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Plato in Twelve Volumes, Vol. 5-6. Shorey, Paul, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd. 1935-37 (printing)."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62633 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1898-1903",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 21425,
+      "checksum_sha256": "f9c39f969b1814f61dc785e7110a1506b286f05614eb39bbf29068f9b6d938a0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "62/62633.xml",
+        "62/62641.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 4th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 66099 and 3 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1976-2000",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 59340,
+      "checksum_sha256": "26200d3f5a52ae3c20370f11e368dab3a1c93eca2159d7de50d14c0808ccd9b3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "66/66099.xml",
+        "62/62605.xml",
+        "62/62639.xml",
+        "62/62638.xml"
+      ],
+      "edition_note": "4 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 4th century CE"
     }
   ]
 }

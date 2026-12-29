@@ -1,0 +1,47 @@
+{
+  "id": "owr-008213",
+  "slug": "euripides-phaethon",
+  "title": {
+    "canonical": "Phaethon"
+  },
+  "author": {
+    "canonical": "Euripides",
+    "tr": "Euripides"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59920",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59920.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2013",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59920.xml",
+      "size_bytes": 13746,
+      "checksum_sha256": "517597b0a024b16c6c4512e616e99314ae8a4c1ae1aeb273beabdbdc0801cc64",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "BKT 5.2 p. 79-84 no. XVII 2; Tragicorum Graecorum fragmenta (TrGF) 5.2 773 (p. 804-809); Carrara, Il testo di Euripide nell'antichità 17 (p. 110-113). 3rd century BCE. Berlin, Ägyptisches Museum P. 9771"
+    }
+  ]
+}

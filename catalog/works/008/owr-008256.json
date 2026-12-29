@@ -1,0 +1,46 @@
+{
+  "id": "owr-008256",
+  "slug": "menander-phanium",
+  "title": {
+    "canonical": "Phanium"
+  },
+  "author": {
+    "canonical": "Menander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61590",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61590.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1995",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61590.xml",
+      "size_bytes": 9285,
+      "checksum_sha256": "cb409c3b345b4785596f33c29813961eb541b1fb5d930c8d64c0c4ce52cc7305",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Menander; Phanium?. 3rd century BCE to 2nd century BCE. Copenhagen, Carlsberg Papyrus Collection P. 50 Ro"
+    }
+  ]
+}

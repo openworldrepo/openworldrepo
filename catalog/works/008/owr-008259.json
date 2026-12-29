@@ -1,0 +1,46 @@
+{
+  "id": "owr-008259",
+  "slug": "menander-thais",
+  "title": {
+    "canonical": "Thais"
+  },
+  "author": {
+    "canonical": "Menander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61545",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61545.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1992",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61545.xml",
+      "size_bytes": 18273,
+      "checksum_sha256": "b11bf30dc6cb2d457eed1cf61c91de577427398c7658f4a38ece638bdc1c06b5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 59 3968; Kassel / Austin, Poetae comici Graeci (PCG) 8 1141; Blanchard, Ménandre. Tome III (Budé edition) p. 167. 2nd century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 3968"
+    }
+  ]
+}

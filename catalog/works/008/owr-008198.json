@@ -1,0 +1,46 @@
+{
+  "id": "owr-008198",
+  "slug": "dionysius-scytobrachion-argonautica",
+  "title": {
+    "canonical": "Argonautica"
+  },
+  "author": {
+    "canonical": "Dionysius Scytobrachion"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 63171",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63171.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1971",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63171.xml",
+      "size_bytes": 30652,
+      "checksum_sha256": "20ef24e76d6a599a64da50f51a7c651f0588eaaf9d415af716ee7e56b81555ce",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 37 2812; Page, Supplementum lyricis Graecis p. 2 no. S4; Tragicorum Graecorum fragmenta (TrGF) 2 721. 1st century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2812"
+    }
+  ]
+}

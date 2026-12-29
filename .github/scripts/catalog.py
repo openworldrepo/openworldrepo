@@ -298,7 +298,7 @@ def build():
                          s["license"]) for s in w["sources"]])
     db.commit()
     for query in ("iliad", "İLİAD", "galen", "mahabharata", "Mahābhārata", "carakasamhita", "論語", "analects", "revizor", "çehov", "madame bovary",
-                  "kebra nagast", "pistis sophia", "kangyur"):
+                  "kebra nagast", "pistis sophia", "kangyur", "hellenica oxyrhynchia", "magical papyri"):
         if not db.execute("SELECT 1 FROM search WHERE search MATCH ?", (fold(query) + "*",)).fetchone():
             sys.exit(f"search self-check failed: {query}")
     db.close()

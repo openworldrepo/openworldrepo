@@ -1,0 +1,46 @@
+{
+  "id": "owr-008334",
+  "slug": "ulpian-institutiones",
+  "title": {
+    "canonical": "Institutiones"
+  },
+  "author": {
+    "canonical": "Ulpian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62944",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62944.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1967",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62944.xml",
+      "size_bytes": 14682,
+      "checksum_sha256": "f216f86dae740db9b1f478310ef225858b275c381dc2c3f233f269b7cd4206dd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Girard, Textes de droit romain p. 492-493; CLA 10 1471; REDHIS (online) [Vindob. Lat. 1b] (forthcoming). 4th century CE to 5th century CE. Wien, ÖNB, Ms. Vindob. lat. 1b"
+    }
+  ]
+}

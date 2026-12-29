@@ -69,6 +69,34 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Xenophon in Seven Volumes, Vol. 4. Marchant, Edgar Cardew, editor, translator. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd., 1923."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 63361 and 2 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1996-2012",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 80112,
+      "checksum_sha256": "ba38b4768e9fb1c6a633109003871e4ad8926fa2a945d3df11328e383f3f3563",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "63/63361.xml",
+        "62/62982.xml",
+        "128/128975.xml"
+      ],
+      "edition_note": "3 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
     }
   ]
 }

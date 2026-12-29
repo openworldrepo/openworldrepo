@@ -1,0 +1,86 @@
+{
+  "id": "owr-008133",
+  "slug": "anonymous-acta-alexandrinorum",
+  "title": {
+    "canonical": "Acta Alexandrinorum"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "İskenderiyelilerin Davaları"
+  ],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 58936 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1941-1961",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 41088,
+      "checksum_sha256": "15d7e63c0cdc144bfe2c57e537dec30a04098e19e63d939e8fe3f6329c3f68ba",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "58/58936.xml",
+        "58/58947.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 3rd century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 67315 and 7 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1974-2017",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 160076,
+      "checksum_sha256": "6ed0801897fbd685a61b1740b15b2bd4a12700161862bb43703918f85d178d3a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "67/67315.xml",
+        "58/58930.xml",
+        "58/58920.xml",
+        "58/58941.xml",
+        "58/58934.xml",
+        "58/58943.xml",
+        "58/58938.xml",
+        "58/58946.xml"
+      ],
+      "edition_note": "8 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
+    }
+  ]
+}

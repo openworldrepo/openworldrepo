@@ -1,0 +1,121 @@
+{
+  "id": "owr-008341",
+  "slug": "anonymous-school-exercises-on-papyrus",
+  "title": {
+    "canonical": "School exercises on papyrus",
+    "en": "School exercises on papyrus"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "papyrus",
+    "papirüs",
+    "Papirüslerde okul alıştırmaları"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "cop",
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 63088 and 3 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1898-1962",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 40225,
+      "checksum_sha256": "bb6b0139c2d742aa16c19ea6d34fcf23c3c2fe897da6a61225addae93f7a3f0c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "63/63088.xml",
+        "59/59821.xml",
+        "63/63910.xml",
+        "63/63934.xml"
+      ],
+      "edition_note": "4 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 65906 and 8 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1980-2016",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 79809,
+      "checksum_sha256": "892c7666cd84ab4e0fc0c40ebbbe494d06da734939b12448ca66a7c7bcbb197c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "65/65906.xml",
+        "64/64180.xml",
+        "64/64327.xml",
+        "372/372364.xml",
+        "372/372365.xml",
+        "64/64617.xml",
+        "64/64781.xml",
+        "65/65146.xml",
+        "65/65371.xml"
+      ],
+      "edition_note": "9 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 7th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 37517 and 2 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2010-2016",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 19886,
+      "checksum_sha256": "cb151ddb83231230d7052188746dc55f11295f62649e62a8f3d247a3da18f2fa",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "37/37517.xml",
+        "220/220283.xml",
+        "219/219978.xml"
+      ],
+      "edition_note": "3 manuscripts on papyrus, parchment, ostraca or tablets, 6th century CE to 8th century CE"
+    }
+  ]
+}

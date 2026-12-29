@@ -1,0 +1,47 @@
+{
+  "id": "owr-008322",
+  "slug": "sophocles-epigonoi",
+  "title": {
+    "canonical": "Epigonoi"
+  },
+  "author": {
+    "canonical": "Sophocles",
+    "tr": "Sophokles"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 112362",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/112/112362.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2007",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/112/112362.xml",
+      "size_bytes": 13571,
+      "checksum_sha256": "dd85bc47a998bff5daf024df4e2aba8a6dfe3d2b4b4fc46fef9b97e04c3dd72f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 71 4807. 2nd century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms 87/110(a)"
+    }
+  ]
+}

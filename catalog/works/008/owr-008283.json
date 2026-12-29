@@ -1,0 +1,77 @@
+{
+  "id": "owr-008283",
+  "slug": "philodemus-de-dis",
+  "title": {
+    "canonical": "De dis"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62382 and 5 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1873-1930",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 674848,
+      "checksum_sha256": "5f832377a7a8315f5ef967c567235b2ac40c1b8085f9df0da666a1c395e7b266",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "62/62382.xml",
+        "62/62386.xml",
+        "62/62443.xml",
+        "62/62457.xml",
+        "62/62483.xml",
+        "62/62493.xml"
+      ],
+      "edition_note": "6 manuscripts on papyrus, parchment, ostraca or tablets, 1st century BCE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62384",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62384.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2022",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62384.xml",
+      "size_bytes": 541864,
+      "checksum_sha256": "3cebdaaf46c9115d698f4e6731a230634c1314c2f6ac1d06a3b23ba5e03e4267",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Herculanensium voluminum Collectio altera (VH2) 8 p. 121-126; P.Herc. 89 descr.; Del Mastro, Titoli e annotazioni bibliologiche nei papiri greci di Ercolano p. 58-61 no. 7. 1st century BCE. P.Herc. 1383 [leer]"
+    }
+  ]
+}

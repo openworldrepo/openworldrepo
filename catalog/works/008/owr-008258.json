@@ -1,0 +1,46 @@
+{
+  "id": "owr-008258",
+  "slug": "menander-synaristosae",
+  "title": {
+    "canonical": "Synaristosae"
+  },
+  "author": {
+    "canonical": "Menander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61473",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61473.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1995",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61473.xml",
+      "size_bytes": 17879,
+      "checksum_sha256": "14ad2f53d3aeb54d9fe3cd0f0402ff1b4eadd3a991b880f784cf2953ebbde705",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Actes du VIIe Congrès FIEC II p. 547-555; Bulletin of the Institute of Classical Studies (BICS) 26 (1979), p. 81-87; Kassel / Austin, Poetae comici Graeci (PCG) 8 1127. 1st century CE. Oxford, Sackler Library, Papyrology Rooms 50 4B 30/H(5)"
+    }
+  ]
+}

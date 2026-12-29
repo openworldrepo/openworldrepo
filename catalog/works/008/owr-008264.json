@@ -1,0 +1,47 @@
+{
+  "id": "owr-008264",
+  "slug": "old-testament-genesis-coptic",
+  "title": {
+    "canonical": "Genesis (Coptic)"
+  },
+  "author": {
+    "canonical": "Old Testament",
+    "tr": "Eski Ahit"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "scripture",
+  "region": "mediterranean",
+  "original_language": "cop",
+  "languages": [
+    "cop"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 107792",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/107/107792.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "cop",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/papyri/107/107792.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/107/107792.xml",
+      "size_bytes": 33357,
+      "checksum_sha256": "ef14550d8cd85736c8db872c17635d270b44d9ddc31f47b6933c39949aa935fb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Bal. 1 1; Schüssler, Biblia Coptica 2.2 p. 49-50 [Sa 203]. 6th century CE. Oxford, Bodleian Library MS. Copt. c. 20"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-008206",
+  "slug": "epicurus-epistula-ad-familiares",
+  "title": {
+    "canonical": "Epistula ad familiares"
+  },
+  "author": {
+    "canonical": "Epicurus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 140281",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/140/140281.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2013",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/140/140281.xml",
+      "size_bytes": 25052,
+      "checksum_sha256": "8853c0594456ed24e22b871cd9797eb0ef860d0118eddf457cf8776fb42c7a6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 76 5077; Studi di egittologia e di papirologia 10 (2013), p. 9-31. 1st century CE to 2nd century CE. Oxford, Sackler Library, Papyrology Rooms 100/117(a)"
+    }
+  ]
+}

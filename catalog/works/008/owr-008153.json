@@ -1,0 +1,46 @@
+{
+  "id": "owr-008153",
+  "slug": "apollonius-mys-peri-euporiston-pharmakon",
+  "title": {
+    "canonical": "Peri euporiston pharmakon"
+  },
+  "author": {
+    "canonical": "Apollonius Mys"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59150",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59150.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1899",
+      "volumes": null,
+      "path": "text/papyri/59/59150.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59150.xml",
+      "size_bytes": 42174,
+      "checksum_sha256": "d1ea814d8652ddc4bb12d04dc61f4b9cf5fc776354f453394fc659365268e0f6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 2 234; Marganne, Inventaire analytique des papyrus grecs de médecine 131 descr.; P.Oxy. 52 3654. 2nd century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms 16 2B 48/F(b)"
+    }
+  ]
+}

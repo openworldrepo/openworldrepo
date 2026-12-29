@@ -69,6 +69,35 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Vergil. The Aeneid of Virgil. Williams, Theodore, C, translator. Boston: Houghton Mifflin, 1910."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62948 and 3 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1979-2012",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 119330,
+      "checksum_sha256": "e261e2840c9e5eb287a1d6067068145b48dc74f1a4117e847773ae9ab6b47be0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "62/62948.xml",
+        "62/62952.xml",
+        "62/62958.xml",
+        "62/62957.xml"
+      ],
+      "edition_note": "4 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 5th century CE"
     }
   ]
 }

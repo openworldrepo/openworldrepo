@@ -1,0 +1,73 @@
+{
+  "id": "owr-008152",
+  "slug": "apollodorus-of-athens-peri-theon",
+  "title": {
+    "canonical": "Peri theon"
+  },
+  "author": {
+    "canonical": "Apollodorus of Athens"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59148 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1941-1952",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 50455,
+      "checksum_sha256": "212d061ae41ad0b39b0ce3d02c3ed88ce4b880cdbf18d7864f93b60d8007242b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "59/59148.xml",
+        "59/59145.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59146",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59146.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1980",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59146.xml",
+      "size_bytes": 20960,
+      "checksum_sha256": "ecf4669b354def1f7cc16ee85774ca2e3a4976709e9629b5a68a0a76647ad666",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Coll.Youtie 1 1; P.Köln 3 126; Supplementum hellenisticum 903 A. 1st century BCE. Cologne, Papyrussammlung P. 5604"
+    }
+  ]
+}

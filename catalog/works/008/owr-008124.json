@@ -1,0 +1,47 @@
+{
+  "id": "owr-008124",
+  "slug": "aeschylus-iphigenia",
+  "title": {
+    "canonical": "Iphigenia"
+  },
+  "author": {
+    "canonical": "Aeschylus",
+    "tr": "Aiskhylos"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59017",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59017.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1952",
+      "volumes": null,
+      "path": "text/papyri/59/59017.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59017.xml",
+      "size_bytes": 13586,
+      "checksum_sha256": "2dbbadf5af4e420da57aee4442db2356889d8880408d365ce5f4338e71732caf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 20 2253; Tragicorum Graecorum fragmenta (TrGF) 3 451 k. 1st century CE to 2nd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2253"
+    }
+  ]
+}

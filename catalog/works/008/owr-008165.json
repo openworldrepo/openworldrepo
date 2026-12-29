@@ -1,0 +1,46 @@
+{
+  "id": "owr-008165",
+  "slug": "astydamas-hector",
+  "title": {
+    "canonical": "Hector"
+  },
+  "author": {
+    "canonical": "Astydamas"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59327",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59327.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/papyri/59/59327.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59327.xml",
+      "size_bytes": 9089,
+      "checksum_sha256": "6add7cffe69ea7e4049b3e4e9f0d4238bf4a3fdf862eb54c963ca95e61d2afba",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Amh. 2 10; Sel. Pap. 3 29 a. 2nd century BCE. New York, Pierpont Morgan Library Amherst Gr. 10"
+    }
+  ]
+}

@@ -67,6 +67,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Euripides. The Plays of Euripides, Vol. I. Coleridge, Edward P., translator. London: George Bell and Sons, 1906."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59822",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59822.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1962",
+      "volumes": null,
+      "path": "text/papyri/59/59822.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59822.xml",
+      "size_bytes": 13531,
+      "checksum_sha256": "02cbeac8976b69b9fca4c455682a048c5d375f07f671cb3282ca7ccd91c786b1",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 27 2457 Vo; Coles, A new Oxyrhynchus papyrus (BICS Suppl. 32) p. 12; P.Oxy. 52 3650. 1st century CE to 2nd century CE. London, British Library Pap 3040 Vo"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 68623 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2001",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 20538,
+      "checksum_sha256": "21f0516770e127e09f4073cc633bdbdb46429237d452d518b3ce72d4e51c567d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "68/68623.xml",
+        "68/68624.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century BCE to 3rd century CE"
     }
   ]
 }

@@ -68,6 +68,36 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Euripides. The Plays of Euripides, Vol. II. Coleridge, Edward P., translator. London: George Bell and Sons, 1891. (Modernized by Perseus.)"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59828 and 4 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1966-2001",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 61084,
+      "checksum_sha256": "109e01ea87d5a5ecd13af878774680393962ec49e7d6993bcc6f62a362321d7d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "59/59828.xml",
+        "59/59912.xml",
+        "59/59891.xml",
+        "68/68634.xml",
+        "59/59847.xml"
+      ],
+      "edition_note": "5 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 6th century CE"
     }
   ]
 }

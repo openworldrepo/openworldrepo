@@ -1,0 +1,46 @@
+{
+  "id": "owr-008187",
+  "slug": "demetrius-lacon-de-quibusdam-collegis",
+  "title": {
+    "canonical": "De quibusdam collegis"
+  },
+  "author": {
+    "canonical": "Demetrius Lacon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59492",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59492.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1923",
+      "volumes": null,
+      "path": "text/papyri/59/59492.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59492.xml",
+      "size_bytes": 26199,
+      "checksum_sha256": "d30cb1d1bf137202fe223f5fab60e0c28fe61f99f7316fd64254819b416f34fb",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Herculanensium voluminum Collectio altera (VH2) 6 p. 121-126; P.Herc. 1006 descr.; Cronache Ercolanesi 38 (2008), p. 109-160. 1st century BCE to 1st century CE. P.Herc. 1006 [leer]"
+    }
+  ]
+}

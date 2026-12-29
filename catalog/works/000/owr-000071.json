@@ -45,6 +45,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Aristophanes. Aristophanis Comoediae, Vol. 2. Hall, F. W. and Geldart, William M., editors. Oxford: Clarendon Press, 1907."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59286",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59286.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/papyri/59/59286.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59286.xml",
+      "size_bytes": 21803,
+      "checksum_sha256": "1b0da9f79a49525dbae34769901161504e7c4e37706615dc1ef42ade292077f9",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 11 1372. 4th century CE to 6th century CE. Princeton, University Library AM 9055"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 65915 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1999",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 28753,
+      "checksum_sha256": "744d1ba3f38e5fa789b14d19b0270336bbb5d9e443a3a42a8f0b8f7c9eada2f6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "65/65915.xml",
+        "65/65916.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century CE to 5th century CE"
     }
   ]
 }

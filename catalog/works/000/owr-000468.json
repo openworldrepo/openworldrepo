@@ -45,6 +45,66 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "The Argonautica of Apollonius Rhodius, Apollonius, Rhodius, creator; Mooney, George W, editor, translator. London: Longmans, Green, and Co., 1912."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59180 and 4 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1904-1914",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 48227,
+      "checksum_sha256": "39fed3b286055e7afff1b6a3061c4159a79631043c11aabbce347ec7b65fb091",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "59/59180.xml",
+        "59/59167.xml",
+        "59/59157.xml",
+        "59/59168.xml",
+        "59/59170.xml"
+      ],
+      "edition_note": "5 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59182 and 4 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1990-2010",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 53988,
+      "checksum_sha256": "ed4d1cfe728ee229a4c7bdf6e759168867b28d1dc435f3e294459e8d21ad6850",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "59/59182.xml",
+        "128/128957.xml",
+        "128/128958.xml",
+        "128/128956.xml",
+        "59/59192.xml"
+      ],
+      "edition_note": "5 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 5th century CE"
     }
   ]
 }

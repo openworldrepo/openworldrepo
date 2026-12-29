@@ -1,0 +1,47 @@
+{
+  "id": "owr-008134",
+  "slug": "anonymous-epicurean-treatise",
+  "title": {
+    "canonical": "Epicurean treatise"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59112",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59112.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1993",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59112.xml",
+      "size_bytes": 150188,
+      "checksum_sha256": "aa171a847b0016d6dae25ff6495af2983258f4d6101cf9621c1b2c541755d1c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Vogliano, Epicuri et Epicureorum scripta p. 23-75; P.Herc. 176 descr.; Cronache Ercolanesi 18 (1988), p. 27-51. 2nd century BCE. P.Herc. 176 fr. 5 col. 10"
+    }
+  ]
+}

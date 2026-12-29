@@ -1,0 +1,46 @@
+{
+  "id": "owr-008209",
+  "slug": "euphorion-arai",
+  "title": {
+    "canonical": "Arai"
+  },
+  "author": {
+    "canonical": "Euphorion"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59778",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59778.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/papyri/59/59778.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59778.xml",
+      "size_bytes": 12193,
+      "checksum_sha256": "039f2646527370a0d261b10661a8129a5f6c9e4522194aca1f73b6bbeecd0939",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "BKT 5.1 p. 57-66 no. V; Sel. Pap. 3 121 a; Lightfoot, Hellenistic collection (Loeb 508) p. 301-302 no. 71. 4th century CE to 5th century CE. Berlin, Ägyptisches Museum P. 273 (= 13273)"
+    }
+  ]
+}

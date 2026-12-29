@@ -1,0 +1,46 @@
+{
+  "id": "owr-008170",
+  "slug": "chrysippus-de-partibus-enuntiatorum",
+  "title": {
+    "canonical": "De partibus enuntiatorum"
+  },
+  "author": {
+    "canonical": "Chrysippus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 109375",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/109/109375.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2005",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/109/109375.xml",
+      "size_bytes": 16711,
+      "checksum_sha256": "626a678f4977ecb18998901b22150833d27f0e97d9d2c95dab5d612a51407776",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Herc. 1380 descr.; PapCongr. XXIV (Helsinki 2004) p. 249-257; Del Mastro, Titoli e annotazioni bibliologiche nei papiri greci di Ercolano p. 250-251 no. 75. 1st century BCE to 1st century CE. P.Herc. 1380 fr. 1"
+    }
+  ]
+}

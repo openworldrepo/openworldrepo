@@ -1,0 +1,46 @@
+{
+  "id": "owr-008219",
+  "slug": "heliodorus-chirourgoumena",
+  "title": {
+    "canonical": "Chirourgoumena"
+  },
+  "author": {
+    "canonical": "Heliodorus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59971",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59971.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1986",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59971.xml",
+      "size_bytes": 24199,
+      "checksum_sha256": "e43aa3eccdd1978f72b86ba7b6a3efe4dd4fc29b95c1d73cd609e7a6ad98cf6e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Marganne, Inventaire analytique des papyrus grecs de médecine 77 descr.; P. Münch. 2 23; Marganne, La chirurgie 6. 2nd century CE to 3rd century CE. Munich, Bayerische Staatsbibliothek P. gr. 339"
+    }
+  ]
+}

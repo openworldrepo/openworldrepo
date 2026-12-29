@@ -1,0 +1,49 @@
+{
+  "id": "owr-008317",
+  "slug": "seneca-the-elder-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Seneca the Elder"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 66487",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/66/66487.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2017",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/66/66487.xml",
+      "size_bytes": 136317,
+      "checksum_sha256": "1f3f542fec686151716fc1ed23b8e85fca36b666d29573cca7a07a315d7e75f7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "CLA 3 386; P.Herc. 1067 descr.; Travaglione, Catalogo descrittivo dei papiri ercolanesi p. 172. 1st century BCE to 1st century CE. Naples, Biblioteca Nazionale 108500/1055"
+    }
+  ]
+}

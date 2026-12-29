@@ -1,0 +1,46 @@
+{
+  "id": "owr-008196",
+  "slug": "diogenianus-of-heraclea-lexicon",
+  "title": {
+    "canonical": "Lexicon"
+  },
+  "author": {
+    "canonical": "Diogenianus of Heraclea"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59688",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59688.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/papyri/59/59688.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59688.xml",
+      "size_bytes": 20121,
+      "checksum_sha256": "6b0e9edbb353d4ef2537aa8623e319c2402025c74e0b87d6ce90ea777f3a97f2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "PSI 8 892; Catalogue of Paraliterary Papyri 275. 3rd century CE to 4th century CE. Cairo, Egyptian Museum JdE 49498"
+    }
+  ]
+}

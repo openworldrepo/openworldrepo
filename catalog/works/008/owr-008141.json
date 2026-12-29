@@ -1,0 +1,47 @@
+{
+  "id": "owr-008141",
+  "slug": "anonymous-peri-megaloprepeias",
+  "title": {
+    "canonical": "Peri megaloprepeias"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 60577",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60577.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1903",
+      "volumes": null,
+      "path": "text/papyri/60/60577.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60577.xml",
+      "size_bytes": 23330,
+      "checksum_sha256": "e4810cb4c65e71a39cd8746a30fd1af4d3aec3af61e901fac73bc7ea624064da",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 3 410; Allen / Sutton / West, Ilias w20; Catalogue of Paraliterary Papyri 350. 1st century CE to 2nd century CE. Oxford, Bodleian Library MS. Gr. class. d. 75 (P) Ro"
+    }
+  ]
+}

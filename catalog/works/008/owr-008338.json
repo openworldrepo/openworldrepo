@@ -1,0 +1,116 @@
+{
+  "id": "owr-008338",
+  "slug": "anonymous-unidentified-history-on-papyrus",
+  "title": {
+    "canonical": "Unidentified history on papyrus",
+    "en": "Unidentified history on papyrus"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "papyrus",
+    "papirüs",
+    "Papirüslerde yazarı bilinmeyen tarih metinleri"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "history",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 65535 and 4 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1911-1948",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 81933,
+      "checksum_sha256": "c2f951cd2169b4266f33c26faa744e7fd0b97a5ff3a9dc23ed56fee801f715c6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "65/65535.xml",
+        "63/63166.xml",
+        "63/63396.xml",
+        "63/63428.xml",
+        "64/64123.xml"
+      ],
+      "edition_note": "5 manuscripts on papyrus, parchment, ostraca or tablets, 1st century BCE to 4th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 65656 and 7 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1983-2020",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 142472,
+      "checksum_sha256": "10e1e597b5f1068d8eb611d768fcc0222263662fd8d434a74e7b90d833a94740",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "65/65656.xml",
+        "121/121931.xml",
+        "112/112363.xml",
+        "63/63893.xml",
+        "63/63980.xml",
+        "64/64177.xml",
+        "154/154368.xml",
+        "827/827769.xml"
+      ],
+      "edition_note": "8 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 4th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 63267",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63267.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1898",
+      "volumes": null,
+      "path": "text/papyri/63/63267.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63267.xml",
+      "size_bytes": 13503,
+      "checksum_sha256": "d7b9606d81be73d16ecb14c0be6d5ef20fbc4b5fe4e4a8651a2e23776b999210",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 1 30; P.Lond. Lit. 121 descr.; CLA 2 207. 1st century CE to 2nd century CE. London, British Library Pap 745"
+    }
+  ]
+}

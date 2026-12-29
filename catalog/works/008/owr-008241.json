@@ -1,0 +1,46 @@
+{
+  "id": "owr-008241",
+  "slug": "lucius-varius-rufus-de-bello-aegyptiaco",
+  "title": {
+    "canonical": "De bello Aegyptiaco"
+  },
+  "author": {
+    "canonical": "Lucius Varius Rufus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62682",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62682.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1958",
+      "volumes": null,
+      "path": "text/papyri/62/62682.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62682.xml",
+      "size_bytes": 107120,
+      "checksum_sha256": "dd41c954071bd48c5939542189a52d2b85284f63fdf129880a331a2e05adbd50",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Herculanensium voluminum Collectio prior (VH) 2 p. V-XXVI (817); CLA 3 385; CLA 5 385 p. 50. 1st century BCE to 1st century CE. O 399 [bottom right]"
+    }
+  ]
+}

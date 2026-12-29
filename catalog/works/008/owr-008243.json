@@ -1,0 +1,46 @@
+{
+  "id": "owr-008243",
+  "slug": "lysias-contra-hippothersem",
+  "title": {
+    "canonical": "Contra Hippothersem"
+  },
+  "author": {
+    "canonical": "Lysias"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61450",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61450.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1919",
+      "volumes": null,
+      "path": "text/papyri/61/61450.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61450.xml",
+      "size_bytes": 188104,
+      "checksum_sha256": "2e50ddeb0456a3d60d0448059f82d306e3b5ca463344ecc1cc6262397cd2ffcf",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 13 1606. 1st century CE to 3rd century CE. Oxford, Bodleian Library MS. Gr. class. b. 19 (P) / 1-3"
+    }
+  ]
+}

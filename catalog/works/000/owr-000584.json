@@ -67,6 +67,33 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Cicero. The Orations of Marcus Tullius Cicero, Volume 1. Yonge, Charles Duke, translator. London: Henry G. Bohn, 1856. London: George Bell and Sons, 1903."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59461 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1912-1931",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 22820,
+      "checksum_sha256": "1ffaa503cadd1cb47d520f4c80adb85701e65a7a9a9c44ca1f60622069c98fb8",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "59/59461.xml",
+        "59/59462.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 6th century CE"
     }
   ]
 }

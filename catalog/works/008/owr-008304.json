@@ -1,0 +1,46 @@
+{
+  "id": "owr-008304",
+  "slug": "philodemus-e-zenonis-scholis",
+  "title": {
+    "canonical": "[...] e Zenonis scholis"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62467",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62467.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/papyri/62/62467.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62467.xml",
+      "size_bytes": 35830,
+      "checksum_sha256": "0fb1c83c080a67099ad4602539e21d15a3b9b9a0453ba89ea6531e25b855813c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Hermes 36 (1901), p. 568-571 (= Crönert, Studi Ercolanesi, 1975, p. 88-92); P.Herc. 1389 descr.; Del Mastro, Titoli e annotazioni bibliologiche nei papiri greci di Ercolano p. 256-259 no. 77. 1st century BCE. P.Herc. 1389 subscriptio"
+    }
+  ]
+}

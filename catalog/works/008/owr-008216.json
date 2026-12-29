@@ -1,0 +1,70 @@
+{
+  "id": "owr-008216",
+  "slug": "gaius-institutiones",
+  "title": {
+    "canonical": "Institutiones"
+  },
+  "author": {
+    "canonical": "Gaius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59956",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59956.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1935",
+      "volumes": null,
+      "path": "text/papyri/59/59956.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59956.xml",
+      "size_bytes": 47575,
+      "checksum_sha256": "67961784d6b5531e10d358f7d649e0285ead63d5f581a410ab7c8e5a16d15fbd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "PSI 11 1182; CLA 3 292; C.Pap.Lat. 78. 5th century CE to 6th century CE. Firenze, Biblioteca Medicea Laurenziana, inv. 18112"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59955",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59955.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1927",
+      "volumes": null,
+      "path": "text/papyri/59/59955.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59955.xml",
+      "size_bytes": 23426,
+      "checksum_sha256": "6f66ae4c932577497a881a9de8a0681b7d680303e729f93ef5f81b3ba47cbeca",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 17 2103; C.Pap.Lat. 77; CLA Suppl. 1716. 2nd century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2103"
+    }
+  ]
+}

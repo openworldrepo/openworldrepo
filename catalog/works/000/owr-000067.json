@@ -43,6 +43,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Aristophanes. Aristophanis Comoediae, Vol. 1. Hall, F. W. and Geldart, William M., editors. Oxford: Clarendon Press, 1906."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59276",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59276.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1915",
+      "volumes": null,
+      "path": "text/papyri/59/59276.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59276.xml",
+      "size_bytes": 17170,
+      "checksum_sha256": "46ef0bb458f540920329b045fa18d124f4166ef80b0b5858984eaf1cd0daca87",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 11 1373; Austin, Comicorum Graecorum fragmenta in papyris reperta (CGFP) 37. 5th century CE. Princeton, University Library AM 9056"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59289 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1973-1996",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 26652,
+      "checksum_sha256": "e27b59edcee1d57e3a0480f9218e68f30f53df302341568ff1d2ef807384e828",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "59/59289.xml",
+        "59/59277.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 4th century CE to 6th century CE"
     }
   ]
 }

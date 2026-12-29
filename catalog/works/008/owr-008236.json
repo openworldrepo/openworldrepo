@@ -1,0 +1,49 @@
+{
+  "id": "owr-008236",
+  "slug": "john-of-damascus-saint-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "John of Damascus, Saint"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": 8,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 143314",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/143/143314.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1910",
+      "volumes": null,
+      "path": "text/papyri/143/143314.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/143/143314.xml",
+      "size_bytes": 12087,
+      "checksum_sha256": "1a160cdf3ccbf6d8e538dbb8341cc1f5014fd9fd7368ce8cdf85b479ac267a3d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "BKT 6 p. 119-120 no. VI 3. 10th century CE. Berlin, Staatliche Museen P. 9051"
+    }
+  ]
+}

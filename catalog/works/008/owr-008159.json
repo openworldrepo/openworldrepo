@@ -1,0 +1,46 @@
+{
+  "id": "owr-008159",
+  "slug": "aristophanes-of-byzantium-de-animalibus",
+  "title": {
+    "canonical": "De animalibus"
+  },
+  "author": {
+    "canonical": "Aristophanes of Byzantium"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59293",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59293.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1979",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59293.xml",
+      "size_bytes": 18761,
+      "checksum_sha256": "6cd3db4c9e9ec8c5c8bcbd62da909371e6bfd3faaf6e46984db43904214ddfc6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Classical Review 36 (1922), p. 66-67; P.Lond. Lit. 164; ZPE 33 (1979), p. 13-16. 1st century CE to 3rd century CE. London, British Library Pap 2242"
+    }
+  ]
+}

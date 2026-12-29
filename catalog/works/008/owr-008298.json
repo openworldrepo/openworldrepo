@@ -1,0 +1,90 @@
+{
+  "id": "owr-008298",
+  "slug": "philodemus-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 243963 and 4 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1901-1921",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 103806,
+      "checksum_sha256": "07ecffda247547bb64bf6b2b16a6ac3fa66583d5797370a4351210d365892e8b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "243/243963.xml",
+        "62/62427.xml",
+        "62/62435.xml",
+        "62/62440.xml",
+        "243/243959.xml"
+      ],
+      "edition_note": "5 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 1st century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 140551 and 8 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1965-2014",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 334935,
+      "checksum_sha256": "4fb9f0404a90dcd1a52f5b38213088718d511afef3c0e09b7387ac749f38cc9a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "140/140551.xml",
+        "243/243964.xml",
+        "244/244106.xml",
+        "653/653665.xml",
+        "119/119281.xml",
+        "62/62407.xml",
+        "62/62442.xml",
+        "244/244104.xml",
+        "244/244105.xml"
+      ],
+      "edition_note": "9 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 1st century CE"
+    }
+  ]
+}

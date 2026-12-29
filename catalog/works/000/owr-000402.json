@@ -67,6 +67,35 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Plato in Twelve Volumes, Vol. 8. Fowler, Harold North, translator. Cambridge, MA, Harvard University Press; London, William Heinemann Ltd., 1925 (printing)."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62590 and 3 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1993-2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 62759,
+      "checksum_sha256": "84810eb34db54aa52decdabd4b748e0607ea775ec8c5a3850311fb9e26a0410e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "62/62590.xml",
+        "62/62593.xml",
+        "140/140292.xml",
+        "62/62627.xml"
+      ],
+      "edition_note": "4 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
     }
   ]
 }

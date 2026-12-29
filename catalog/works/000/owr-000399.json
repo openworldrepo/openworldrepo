@@ -67,6 +67,33 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Plato in Twelve Volumes, Vol. 4. Fowler, Harold North, translator. Lamb, W.R.M, editor. Cambridge, MA: Harvard University Press; London: William Heinemann Ltd. 1926 (printing)."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62596 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1968-2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 19578,
+      "checksum_sha256": "0e9ff419f9e32f629c5a9de86f06602a7b0c9e7d8cdc1e8d57c06341ff2b2856",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "62/62596.xml",
+        "140/140287.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 4th century CE"
     }
   ]
 }

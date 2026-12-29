@@ -1,0 +1,80 @@
+{
+  "id": "owr-008345",
+  "slug": "anonymous-unidentified-novels-and-tales-on-papyrus",
+  "title": {
+    "canonical": "Unidentified novels and tales on papyrus",
+    "en": "Unidentified novels and tales on papyrus"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "papyrus",
+    "papirüs",
+    "Papirüslerde yazarı bilinmeyen roman ve hikâyeler"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 63753",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63753.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/papyri/63/63753.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63753.xml",
+      "size_bytes": 12208,
+      "checksum_sha256": "ac2ebbc2a412da4058aa28cf682332c18c1dd48a4b87623f40073b5869c2bdf6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "PapCongr. IV (Firenze 1935) p. 383-393; ZPE 35 (1979), p. 15-20; ZPE 54 (1984), p. 41-47. 1st century CE to 2nd century CE. Berlin, Ägyptisches Museum P. 10535"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 63768 and 2 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1974-2007",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 39118,
+      "checksum_sha256": "89a750dfaf93d0d33b3115213937ea7a1682756d8bfaabaae98f9f10391a3a6a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "63/63768.xml",
+        "112/112366.xml",
+        "63/63646.xml"
+      ],
+      "edition_note": "3 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
+    }
+  ]
+}

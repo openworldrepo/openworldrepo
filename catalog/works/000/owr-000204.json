@@ -67,6 +67,35 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Demosthenes. Vol. I. Olynthiacs, Philippics, Minor Public Speeches, Speech Against Leptines, I-XVII, XX. Vince, J. H., translator. Cambridge, MA: Harvard University Press, 1930 (printing)."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 220505 and 3 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1994-2013",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 33267,
+      "checksum_sha256": "f51ae264283d980fda769323dfd7fd5bf496fa9985cfa94e3fbafcf41738f4e6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "220/220505.xml",
+        "220/220506.xml",
+        "128/128959.xml",
+        "59/59652.xml"
+      ],
+      "edition_note": "4 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 5th century CE"
     }
   ]
 }

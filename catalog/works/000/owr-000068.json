@@ -67,6 +67,33 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Aristophanes. The Complete Greek Drama, Vol. 2. Anonymous, translator. O'Neill, Eugene; Oates, Whitney Jennings, editors. New York: Random House, 1938 (printing)."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 65913 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1999",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 21915,
+      "checksum_sha256": "cc0a06270c12ab5ba63ee2d31d3184a3f0c84c8e854eb5bdd0aba10de613d6e4",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "65/65913.xml",
+        "65/65914.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 6th century CE"
     }
   ]
 }

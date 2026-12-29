@@ -1,0 +1,110 @@
+{
+  "id": "owr-008350",
+  "slug": "anonymous-unidentified-epic-poetry-on-papyrus",
+  "title": {
+    "canonical": "Unidentified epic poetry on papyrus",
+    "en": "Unidentified epic poetry on papyrus"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "papyrus",
+    "papirüs",
+    "Papirüslerde yazarı bilinmeyen destanlar"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 60576 and 5 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1902-1913",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 93801,
+      "checksum_sha256": "033de4ad1ab28fd6ff0428355507ff973e0308dcd2565d99a614d3c1c191f6ec",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "60/60576.xml",
+        "60/60801.xml",
+        "63/63402.xml",
+        "64/64374.xml",
+        "64/64375.xml",
+        "64/64426.xml"
+      ],
+      "edition_note": "6 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 4th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61219 and 24 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1978-2023",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 481425,
+      "checksum_sha256": "26821c1a80870a094d9171f07e5009ccb16f3e4a5329dd792bdab50943b8090f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "61/61219.xml",
+        "113/113261.xml",
+        "60/60300.xml",
+        "786/786085.xml",
+        "66/66978.xml",
+        "113/113262.xml",
+        "143/143318.xml",
+        "63/63422.xml",
+        "113/113263.xml",
+        "113/113264.xml",
+        "140/140273.xml",
+        "64/64272.xml",
+        "64/64274.xml",
+        "66/66732.xml",
+        "69/69498.xml",
+        "113/113265.xml",
+        "139/139883.xml",
+        "653/653675.xml",
+        "64/64248.xml",
+        "113/113267.xml",
+        "64/64549.xml",
+        "61/61036.xml",
+        "63/63051.xml",
+        "64/64698.xml",
+        "154/154286.xml"
+      ],
+      "edition_note": "25 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 7th century CE"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-008253",
+  "slug": "menander-hymnis",
+  "title": {
+    "canonical": "Hymnis"
+  },
+  "author": {
+    "canonical": "Menander"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 67624",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/67/67624.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2003",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/67/67624.xml",
+      "size_bytes": 18624,
+      "checksum_sha256": "48a0098719333776ef387195dca5bd7fbd10c8836be13e09c12ea7fdd58a8066",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Kassel / Austin, Poetae comici Graeci (PCG) 1 Add. ad 6.2, p. 395 F 361 a; P.Oxy. 68 4643. 1st century CE to 2nd century CE. Oxford, Sackler Library, Papyrology Rooms A 6153/4(C4)"
+    }
+  ]
+}

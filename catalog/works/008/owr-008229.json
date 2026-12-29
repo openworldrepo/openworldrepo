@@ -1,0 +1,50 @@
+{
+  "id": "owr-008229",
+  "slug": "hippocrates-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Hippocrates",
+    "tr": "Hippokrates"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 60196",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60196.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1938",
+      "volumes": null,
+      "path": "text/papyri/60/60196.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60196.xml",
+      "size_bytes": 20383,
+      "checksum_sha256": "f9d9f4f1762de702d4f95705c49506885144515012781bc127662658d5e3fd2f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Ryl. 3 531; Marganne, Inventaire analytique des papyrus grecs de médecine 155 descr.. 3rd century BCE to 2nd century BCE. Manchester, John Rylands Library Gr. 531"
+    }
+  ]
+}

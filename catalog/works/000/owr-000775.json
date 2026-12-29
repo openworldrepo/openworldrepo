@@ -69,6 +69,66 @@
       "commercial_use": "unknown",
       "redistribution": "unknown",
       "edition_note": "World English Bible. Revision of the American Standard Version of 1901. Rainbow Missions, Inc., 2000-2024."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61788 and 2 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1904-1936",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 93745,
+      "checksum_sha256": "4acc5ec7375189a1e5a3aa91e4125adf155a435bf9de15b766e109da2c7f5b7e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "61/61788.xml",
+        "61/61837.xml",
+        "61/61804.xml"
+      ],
+      "edition_note": "3 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century CE to 6th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 61786 and 6 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1997-2012",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 95803,
+      "checksum_sha256": "b7f0b85a2492834accc06a5e23ae263fdb373acee0a6aaa4cab1d6f11bc1f5b3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "61/61786.xml",
+        "61/61790.xml",
+        "145/145322.xml",
+        "61/61785.xml",
+        "61/61782.xml",
+        "61/61784.xml",
+        "61/61803.xml"
+      ],
+      "edition_note": "7 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 6th century CE"
     }
   ]
 }

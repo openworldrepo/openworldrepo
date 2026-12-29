@@ -1,0 +1,46 @@
+{
+  "id": "owr-008147",
+  "slug": "antisthenes-sententiae",
+  "title": {
+    "canonical": "Sententiae"
+  },
+  "author": {
+    "canonical": "Antisthenes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59137",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59137.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1978",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59137.xml",
+      "size_bytes": 10344,
+      "checksum_sha256": "143b981da8fa2691c88c9ce63f129cf290b043dadfe09dcb0bee626bedabd3dd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "ZPE 1 (1967), p. 45-53; P.Köln 2 66; CPF 1.1.1 p. 237 no. 18 Antisthenes 1T. 1st century CE to 2nd century CE. Cologne, Papyrussammlung O. 4"
+    }
+  ]
+}

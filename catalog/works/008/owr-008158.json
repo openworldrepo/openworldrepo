@@ -1,0 +1,47 @@
+{
+  "id": "owr-008158",
+  "slug": "aristophanes-thesmophoriazousai-secundae",
+  "title": {
+    "canonical": "Thesmophoriazousai secundae"
+  },
+  "author": {
+    "canonical": "Aristophanes",
+    "tr": "Aristophanes"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59246",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59246.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2023",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59246.xml",
+      "size_bytes": 12207,
+      "checksum_sha256": "368a85521eb00963665b8905611a3e5170756472bb16681afb9ec17c91075a87",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 2 212; P.Lond. Lit. 85; Johnson, Roman Egypt 212. 1st century BCE to 1st century CE. London, British Library Pap 1180"
+    }
+  ]
+}

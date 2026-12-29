@@ -1,0 +1,46 @@
+{
+  "id": "owr-008130",
+  "slug": "alcidamas-vita-homeri",
+  "title": {
+    "canonical": "Vita Homeri"
+  },
+  "author": {
+    "canonical": "Alcidamas"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59082",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59082.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1925",
+      "volumes": null,
+      "path": "text/papyri/59/59082.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59082.xml",
+      "size_bytes": 20177,
+      "checksum_sha256": "46e14afd65a07c39df3519488bccbf95a8b8139aef7db0ce49911ecb40129a92",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Transactions of the American Philological Association (TAPhA) 56 (1925), p. 120-129; Bassino, The Certamen Homeri et Hesiodi p. 67-75. 1st century CE to 3rd century CE. Ann Arbor, Michigan University, Library P. 2754"
+    }
+  ]
+}

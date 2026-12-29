@@ -1,0 +1,131 @@
+{
+  "id": "owr-008346",
+  "slug": "anonymous-unidentified-speeches-on-papyrus",
+  "title": {
+    "canonical": "Unidentified speeches on papyrus",
+    "en": "Unidentified speeches on papyrus"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "papyrus",
+    "papirüs",
+    "Papirüslerde yazarı bilinmeyen söylevler"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "oratory",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59660 and 5 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1919-1957",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 239866,
+      "checksum_sha256": "6d6d63866da58bb87da9b0188c77c9227b7afe3cd9da4513f8b2e395476feb6f",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "59/59660.xml",
+        "63/63062.xml",
+        "64/64082.xml",
+        "64/64211.xml",
+        "64/64269.xml",
+        "64/64772.xml"
+      ],
+      "edition_note": "6 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century BCE to 5th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 154388 and 17 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1986-2022",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 433759,
+      "checksum_sha256": "13e01ee0bfb12dc6eeab9819cdd68e74b8182bac6a21ccf4dc1300e61b9959ac",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "154/154388.xml",
+        "65/65510.xml",
+        "63/63111.xml",
+        "63/63216.xml",
+        "63/63376.xml",
+        "67/67937.xml",
+        "121/121929.xml",
+        "128/128954.xml",
+        "128/128955.xml",
+        "63/63981.xml",
+        "64/64072.xml",
+        "65/65865.xml",
+        "112/112365.xml",
+        "64/64076.xml",
+        "113/113270.xml",
+        "64/64408.xml",
+        "64/64760.xml",
+        "64/64876.xml"
+      ],
+      "edition_note": "18 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 6th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 243960 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1926-1954",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 34498,
+      "checksum_sha256": "3d569933a52a1b81214999fda3bf698f364002663a984b76c6165b7bf6eff6d7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "243/243960.xml",
+        "63/63824.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 1st century CE"
+    }
+  ]
+}

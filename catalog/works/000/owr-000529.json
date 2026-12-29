@@ -42,6 +42,33 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Theocritus. The Idylls of Theocritus. Cholmeley, Roger James, editor. London: George Bell and Sons, Ltd.,1901-1919."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 62798 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 22807,
+      "checksum_sha256": "ac56cb93c8ee9a40ebcac9246d7694d826f3dab0dfde37f7d4af063f2d458174",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "62/62798.xml",
+        "62/62817.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 7th century CE"
     }
   ]
 }

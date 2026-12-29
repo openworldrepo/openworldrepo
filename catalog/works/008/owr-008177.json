@@ -1,0 +1,46 @@
+{
+  "id": "owr-008177",
+  "slug": "conon-diegeseis",
+  "title": {
+    "canonical": "Diegeseis"
+  },
+  "author": {
+    "canonical": "Conon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59469",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59469.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1984",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59469.xml",
+      "size_bytes": 19801,
+      "checksum_sha256": "4c93705965d97351a08e756b6061dace1b1dc7e7dcbefeaed8ee38e002bc6523",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 52 3648; Catalogue of Paraliterary Papyri 19. 1st century CE to 2nd century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 3648"
+    }
+  ]
+}

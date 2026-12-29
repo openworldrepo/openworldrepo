@@ -1,0 +1,47 @@
+{
+  "id": "owr-008138",
+  "slug": "anonymous-ilias-parva",
+  "title": {
+    "canonical": "Ilias Parva"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -7,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 244047",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/244/244047.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2012",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/244/244047.xml",
+      "size_bytes": 10095,
+      "checksum_sha256": "0ad8cf4e1cc6195cc7d876a2d406822b353119762a8d9c284ecf1c58a772eb69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "BASP 49 (2012), p. 7-14. 2nd century CE to 3rd century CE. Princeton, University Library AM 14601 A"
+    }
+  ]
+}

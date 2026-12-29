@@ -70,6 +70,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Euripides. The Plays of Euripides, Vol. I. Coleridge, Edward P., translator. London: George Bell and Sons, 1906. (Modernized by Perseus.)"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59880 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1907-1957",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 20610,
+      "checksum_sha256": "f35ed9edc237659e4e92c7ed0c6072b66aca7ec4b89ccde4bac307e91fd3ba60",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "59/59880.xml",
+        "59/59789.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 6th century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 68631",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/68/68631.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2001",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/68/68631.xml",
+      "size_bytes": 8098,
+      "checksum_sha256": "12e4b2b4707ae0f292575571232eb1a621ae03e2fdfd31ddff8a05344974c3b3",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Oxy. 67 4564; Carrara, Il testo di Euripide nell'antichità 107 (p. 423-424). 3rd century CE to 4th century CE. Oxford, Sackler Library, Papyrology Rooms 104/62(a)"
     }
   ]
 }

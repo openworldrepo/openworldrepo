@@ -43,6 +43,33 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Aristophanes. Aristophanis Comoediae, Vol. 1. Hall, F. W. and Geldart, William M., editors. Oxford: Clarendon Press, 1906."
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 65908 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1996-1999",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 59164,
+      "checksum_sha256": "84b5a47479f3bf0a303819abab623db5fa1b66a15f593a4143f1a9d996cdc158",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "65/65908.xml",
+        "59/59288.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 7th century CE"
     }
   ]
 }

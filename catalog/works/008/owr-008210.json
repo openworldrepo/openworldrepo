@@ -1,0 +1,47 @@
+{
+  "id": "owr-008210",
+  "slug": "euripides-aigeus",
+  "title": {
+    "canonical": "Aigeus"
+  },
+  "author": {
+    "canonical": "Euripides",
+    "tr": "Euripides"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59946",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59946.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2013",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59946.xml",
+      "size_bytes": 12942,
+      "checksum_sha256": "d18dcdad839bdbc7377f078cae1321fdf4a2e40365390cc2f987dc8f99a558d6",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Raccolta Giacomo Lumbroso p. 255-257 no. 2; Austin, Comicorum Graecorum fragmenta in papyris reperta (CGFP) 318; Gallo, Frammenti biografici da papiri 2 p. 219-225 no. II 2. 2nd century BCE. Berlin, Ägyptisches Museum P. 12311"
+    }
+  ]
+}

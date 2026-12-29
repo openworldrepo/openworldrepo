@@ -1,0 +1,46 @@
+{
+  "id": "owr-008237",
+  "slug": "julius-paulus-ad-sabinum",
+  "title": {
+    "canonical": "Ad Sabinum"
+  },
+  "author": {
+    "canonical": "Julius Paulus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 64840",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64840.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1933",
+      "volumes": null,
+      "path": "text/papyri/64/64840.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64840.xml",
+      "size_bytes": 29156,
+      "checksum_sha256": "85ccdc55b9bdb68389c6c4203308b703530a88cbddfc71fc258fbf8a4d364210",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Aegyptus 13 (1933), p. 621-643; REDHIS (online) [P.Berol. inv. P 11866] (forthcoming). 5th century CE to 6th century CE. Berlin, Ägyptisches Museum und Papyrussammlung, P 11866"
+    }
+  ]
+}

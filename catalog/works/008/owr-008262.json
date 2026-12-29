@@ -1,0 +1,46 @@
+{
+  "id": "owr-008262",
+  "slug": "nicanor-de-tropis",
+  "title": {
+    "canonical": "De tropis"
+  },
+  "author": {
+    "canonical": "Nicanor"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 63729",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63729.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1933",
+      "volumes": null,
+      "path": "text/papyri/63/63729.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63729.xml",
+      "size_bytes": 18869,
+      "checksum_sha256": "757a59fdc4cd21eaf470a15773d0959b4316dd424e701c6f5d0c3d79731bb267",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Würzb. 1 2 Vo; Allen / Sutton / West, Ilias w22; Allen / Sutton / West, Odyssea w24. 1st century CE to 2nd century CE. Würzburg, Universität 19 Vo"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "owr-008154",
+  "slug": "apollonius-the-sophist-lexicon-homericum",
+  "title": {
+    "canonical": "Lexicon Homericum"
+  },
+  "author": {
+    "canonical": "Apollonius the Sophist"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "language",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59200 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1976-1979",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 33517,
+      "checksum_sha256": "9dd3b3dac7faf87d9becb6b863aaa673093e52a4ed9b996f2932f2e5a3c61869",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "59/59200.xml",
+        "59/59204.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 5th century CE"
+    }
+  ]
+}

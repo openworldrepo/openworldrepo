@@ -1,0 +1,55 @@
+{
+  "id": "owr-008293",
+  "slug": "philodemus-de-poematis",
+  "title": {
+    "canonical": "De poematis"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62419 and 6 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1971-2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 2022388,
+      "checksum_sha256": "d9d2a075461ee338172f454837589458d9c4d33c149261be1a9f9c466cdf4965",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "62/62419.xml",
+        "62/62433.xml",
+        "62/62450.xml",
+        "62/62391.xml",
+        "62/62411.xml",
+        "62/62481.xml",
+        "63/63156.xml"
+      ],
+      "edition_note": "7 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 1st century CE"
+    }
+  ]
+}

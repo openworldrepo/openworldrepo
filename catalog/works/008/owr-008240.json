@@ -1,0 +1,48 @@
+{
+  "id": "owr-008240",
+  "slug": "justinian-i-digesta",
+  "title": {
+    "canonical": "Digesta"
+  },
+  "author": {
+    "canonical": "Justinian I"
+  },
+  "aliases": [
+    "Digesta"
+  ],
+  "author_dates": null,
+  "author_century": 6,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 828809",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/828/828809.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2017",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/828/828809.xml",
+      "size_bytes": 9152,
+      "checksum_sha256": "80131caee7aab2bbf75d562b492b136049662bd988bf62cd92eebcd2ef5d59de",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Athenaeum (Pavia) 105 (2017), p. 689-716; C.Lat.Text.Pap. 6 no. VI.34 descr.; REDHIS (online) [P.Berol. inv. P 14081] (forthcoming). 6th century CE. Berlin, Ägyptisches Museum und Papyrussammlung, P 14081"
+    }
+  ]
+}

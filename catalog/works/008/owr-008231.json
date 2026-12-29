@@ -1,0 +1,47 @@
+{
+  "id": "owr-008231",
+  "slug": "homer-margites",
+  "title": {
+    "canonical": "Margites"
+  },
+  "author": {
+    "canonical": "Homer",
+    "tr": "Homeros"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -8,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61186",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61186.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1954",
+      "volumes": null,
+      "path": "text/papyri/61/61186.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61186.xml",
+      "size_bytes": 12953,
+      "checksum_sha256": "e95a9bcb40dfe06e407c93d891c45b502726672f84fe486311306ba959eee1fd",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 22 2309. 1st century BCE to 1st century CE. Oxford, Sackler Library, Papyrology Rooms P. Oxy. 2309"
+    }
+  ]
+}

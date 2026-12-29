@@ -1,0 +1,46 @@
+{
+  "id": "owr-008235",
+  "slug": "john-chrysostom-commentarius-in-paulum",
+  "title": {
+    "canonical": "Commentarius in Paulum"
+  },
+  "author": {
+    "canonical": "John Chrysostom"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 4,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 61423",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61423.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1996",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/61/61423.xml",
+      "size_bytes": 25607,
+      "checksum_sha256": "12c1cbf9b4ee99fae5ec2059be676923813698aab699f8a37cba56b7c7bdff31",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Clavis patrum Graecorum (CPG) 2 4428 descr.; BKT 9 15. 5th century CE to 7th century CE. Berlin, Ägyptisches Museum P. 21115"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "owr-008323",
+  "slug": "sophocles-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Sophocles",
+    "tr": "Sophokles"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": -5,
+  "category": "drama",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62737",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62737.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/papyri/62/62737.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62737.xml",
+      "size_bytes": 14351,
+      "checksum_sha256": "05b4ca772bb5049928c858db0489d91c88fdca7c6522167cb81e3493f4d2da4d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Greek poetry and life. Essays presented to Gilbert Murray p. 295-298; Sel. Pap. 3 30; Tragicorum Graecorum fragmenta (TrGF) 2 644. 1st century CE. Oxford, Bodleian Library MS. Gr. class. f. 113 (P)"
+    }
+  ]
+}

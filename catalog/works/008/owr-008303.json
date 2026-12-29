@@ -1,0 +1,54 @@
+{
+  "id": "owr-008303",
+  "slug": "philodemus-syntaxis-philosophorum",
+  "title": {
+    "canonical": "Syntaxis philosophorum"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62380 and 5 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1980-2023",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 397629,
+      "checksum_sha256": "8175c1c316b7880861cec828c540c4ea1f5ef88a2611f66885a88dd0615106c7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "62/62380.xml",
+        "62/62480.xml",
+        "62/62425.xml",
+        "62/62509.xml",
+        "63/62509.xml",
+        "62/62511.xml"
+      ],
+      "edition_note": "6 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 1st century CE"
+    }
+  ]
+}

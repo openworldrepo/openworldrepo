@@ -1,0 +1,49 @@
+{
+  "id": "owr-008320",
+  "slug": "simias-of-rhodes-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Simias of Rhodes"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62724",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62724.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1936",
+      "volumes": null,
+      "path": "text/papyri/62/62724.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62724.xml",
+      "size_bytes": 17153,
+      "checksum_sha256": "2de1a73dead24d9a28a1e0b6ca5bbe5a26d56cab048b32cbbf8da1e70ba1336a",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Transactions of the American Philological Association (TAPhA) 53 (1922), p. 133-136; P.Mich. 3 139; Supplementum hellenisticum 906. 1st century CE to 2nd century CE. Ann Arbor, Michigan University, Library P. 11"
+    }
+  ]
+}

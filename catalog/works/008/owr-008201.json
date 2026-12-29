@@ -1,0 +1,46 @@
+{
+  "id": "owr-008201",
+  "slug": "ennius-annales",
+  "title": {
+    "canonical": "Annales"
+  },
+  "author": {
+    "canonical": "Ennius"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -2,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59721",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59721.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1990",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59721.xml",
+      "size_bytes": 36639,
+      "checksum_sha256": "bccd6278a11a004f27be80d7e8a78cdc1fdac67eef45b91726e2dc00ac49808d",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Herc. 21 (7) descr.; Cronache Ercolanesi 20 (1990), p. 5-16; Travaglione, Catalogo descrittivo dei papiri ercolanesi p. 23. 1st century BCE. Naples, Biblioteca Nazionale 107462 /21"
+    }
+  ]
+}

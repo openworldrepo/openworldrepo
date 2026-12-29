@@ -43,6 +43,56 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Hippocrates. Oeuvres complètes d'Hippocrate, Vol. 9. Littré, Émile, editor. Paris: Baillière, 1861"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 60175",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60175.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1912",
+      "volumes": null,
+      "path": "text/papyri/60/60175.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60175.xml",
+      "size_bytes": 22019,
+      "checksum_sha256": "b5cdd74ba22a0189d7216c7b8e9290c3cb7ce036b8737ce9d38315d40eaf0fda",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Oxy. 9 1184; Marganne, Inventaire analytique des papyrus grecs de médecine 135 descr.; CPF 1.2.1 p. 150-157 no. 18 Hippocrates 17. 1st century CE. Brussels, Musées Royaux E 6010 Vo"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 60180 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2008",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 32340,
+      "checksum_sha256": "7abca11413e7ab631bf82987c50c889f5f53850f2da430dcc6596767a3e048a7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "60/60180.xml",
+        "60/60179.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
     }
   ]
 }

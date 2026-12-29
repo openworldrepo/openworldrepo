@@ -1,0 +1,46 @@
+{
+  "id": "owr-008268",
+  "slug": "pherecydes-of-syros-pentemychos",
+  "title": {
+    "canonical": "Pentemychos"
+  },
+  "author": {
+    "canonical": "Pherecydes of Syros"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -6,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62363",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62363.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1897",
+      "volumes": null,
+      "path": "text/papyri/62/62363.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62363.xml",
+      "size_bytes": 10333,
+      "checksum_sha256": "5c84a49994d350a9085739c38793e9ab626dfb33f7021846e561fe0c0e65fa69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Grenf. 2 11; Vassallo (ed.), Presocratics and papyrological tradition (Studia Praesocratica 10) p. 92-97; Catalogue of Paraliterary Papyri 1. 2nd century CE to 3rd century CE. Oxford, Bodleian Library MS. Gr. class. f. 48 (P)"
+    }
+  ]
+}

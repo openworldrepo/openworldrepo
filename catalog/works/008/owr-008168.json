@@ -1,0 +1,46 @@
+{
+  "id": "owr-008168",
+  "slug": "callistratus-de-cognitionibus",
+  "title": {
+    "canonical": "De cognitionibus"
+  },
+  "author": {
+    "canonical": "Callistratus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 64818",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64818.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1963",
+      "volumes": null,
+      "path": "text/papyri/64/64818.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64818.xml",
+      "size_bytes": 10332,
+      "checksum_sha256": "899959963616f465de58fa728d09a581f4a6571e6449700fa0f806c0653596c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "CLA 10 1524; C.Lat.Text.Pap. 5 no. V.48; REDHIS (online) [P.Vindob. L 26] (forthcoming). 4th century CE to 5th century CE. Wien, Österreichische Nationalbibliothek, P.Vindob. L 26"
+    }
+  ]
+}

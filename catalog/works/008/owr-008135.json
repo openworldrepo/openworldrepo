@@ -1,0 +1,47 @@
+{
+  "id": "owr-008135",
+  "slug": "anonymous-epigrams",
+  "title": {
+    "canonical": "Epigrams"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": null,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 64281",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64281.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "2017",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64281.xml",
+      "size_bytes": 10243,
+      "checksum_sha256": "85c6b4de5c1808504a0512f917959ac093a2c6b86c04297e57c1aebb5e731d69",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Mélanges Nicole p. 181-182 no. 6; P.Brookl. 27; Am.Stud.Pap. 36 142 descr.. 2nd century CE to 4th century CE. New York, Brooklyn Museum Accession no. 37.1724 E"
+    }
+  ]
+}

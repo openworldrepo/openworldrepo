@@ -1,0 +1,46 @@
+{
+  "id": "owr-008329",
+  "slug": "theonas-epistula-ad-manicheaos",
+  "title": {
+    "canonical": "Epistula ad Manicheaos"
+  },
+  "author": {
+    "canonical": "Theonas"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62826",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62826.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1938",
+      "volumes": null,
+      "path": "text/papyri/62/62826.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62826.xml",
+      "size_bytes": 21874,
+      "checksum_sha256": "75126c679faf814af6d5f800ce9cd3f7e104ab4226977d4e22f5fa15b344ddd5",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Ryl. 3 469; Publ.Sorb.Pap. 700 descr.; Aland, Repertorium II. Kirchenväter 89. 3rd century CE to 4th century CE. Manchester, John Rylands Library Gr. 469"
+    }
+  ]
+}

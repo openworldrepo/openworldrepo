@@ -43,6 +43,33 @@
       "commercial_use": true,
       "redistribution": true,
       "edition_note": "Hippocrates. Oeuvres complètes d'Hippocrate, Vol. 8. Littré, Émile, editor. Paris: Baillière, 1853"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 60182 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1967-1991",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 75656,
+      "checksum_sha256": "c84b28532b8b7d3f8ca56039087d53695126329a54a4f48a74f174bd4a6daa4c",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "60/60182.xml",
+        "60/60192.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century CE to 6th century CE"
     }
   ]
 }

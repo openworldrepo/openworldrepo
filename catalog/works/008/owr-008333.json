@@ -1,0 +1,46 @@
+{
+  "id": "owr-008333",
+  "slug": "ulpian-disputationes",
+  "title": {
+    "canonical": "Disputationes"
+  },
+  "author": {
+    "canonical": "Ulpian"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 3,
+  "category": "law",
+  "region": "mediterranean",
+  "original_language": "la",
+  "languages": [
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62945",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62945.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1961",
+      "volumes": null,
+      "path": "text/papyri/62/62945.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62945.xml",
+      "size_bytes": 30542,
+      "checksum_sha256": "77f64268f7bed9c21faab902937da2098f374e0fbb36fbd2a3eb322d6cebb345",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Sitzb. Berl. Akad. (1903), p. 922-936; CLA 6 834; C.Pap.Lat. 76. 4th century CE to 6th century CE. Strasbourg, Bibliothèque Nationale lat. 3"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-008192",
+  "slug": "dictys-of-crete-bellum-troianum",
+  "title": {
+    "canonical": "Bellum Troianum"
+  },
+  "author": {
+    "canonical": "Dictys of Crete"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "narrative",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59665",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59665.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1907",
+      "volumes": null,
+      "path": "text/papyri/59/59665.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59665.xml",
+      "size_bytes": 41777,
+      "checksum_sha256": "0d6540e67b3d644599c207349f50f28bc8d1a0754e448ab41f96ee4045e98c24",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Tebt. 2 268; FGrHist 49 [Diktys] F 7 a; Eisenhut, Dictys Cretensis (BSGRT) p. 134-140. 2nd century CE to 3rd century CE. Berkeley, Bancroft Library UC 3001 Vo"
+    }
+  ]
+}

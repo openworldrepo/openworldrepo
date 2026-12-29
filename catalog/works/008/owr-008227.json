@@ -1,0 +1,55 @@
+{
+  "id": "owr-008227",
+  "slug": "hesiod-catalogue-of-women",
+  "title": {
+    "canonical": "Catalogue of Women"
+  },
+  "author": {
+    "canonical": "Hesiod",
+    "tr": "Hesiodos"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -8,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 60062 and 5 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1907-1962",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 109244,
+      "checksum_sha256": "d7ccdcfcb7e408dfa7d9e20952e7d5c0dd53ca3675c7a0b6f529b6157debe489",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "60/60062.xml",
+        "60/60069.xml",
+        "60/60083.xml",
+        "60/60086.xml",
+        "60/60125.xml",
+        "60/60126.xml"
+      ],
+      "edition_note": "6 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 3rd century CE"
+    }
+  ]
+}

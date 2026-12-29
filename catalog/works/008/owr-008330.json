@@ -1,0 +1,46 @@
+{
+  "id": "owr-008330",
+  "slug": "timotheus-persae",
+  "title": {
+    "canonical": "Persae"
+  },
+  "author": {
+    "canonical": "Timotheus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "poetry",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62931",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62931.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1992",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62931.xml",
+      "size_bytes": 59049,
+      "checksum_sha256": "e2fbd8d6a9244db4e795f35311a7e9879f8d5ed3a29626daf524392e2d37d939",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "von Wilamowitz-Moellendorff, Timotheos. Die Perser; Page, Poetae melici Graeci (PMG) 791; C.Illum.Pap. Catalogue ViP 26 (p. 230) descr.. 4th century BCE. Berlin, Ägyptisches Museum P. 9875"
+    }
+  ]
+}

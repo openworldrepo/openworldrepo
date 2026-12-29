@@ -1,0 +1,47 @@
+{
+  "id": "owr-008306",
+  "slug": "plato-de-iusto",
+  "title": {
+    "canonical": "De iusto"
+  },
+  "author": {
+    "canonical": "Plato",
+    "tr": "Platon"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62635",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62635.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1960",
+      "volumes": null,
+      "path": "text/papyri/62/62635.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62635.xml",
+      "size_bytes": 10714,
+      "checksum_sha256": "6697bed4a559967822e2441a27982dd6d8a15431f846bad9108da549de4ca46e",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Ant. 2 79; CPF 1.1.3.1 p. 52-54 no. 80 Plato 7. 2nd century CE to 3rd century CE. Oxford, Sackler Library, Papyrology Rooms P. Ant. 79"
+    }
+  ]
+}

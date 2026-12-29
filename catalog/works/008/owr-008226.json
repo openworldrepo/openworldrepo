@@ -1,0 +1,46 @@
+{
+  "id": "owr-008226",
+  "slug": "herodotus-the-physician-de-remediis",
+  "title": {
+    "canonical": "De remediis"
+  },
+  "author": {
+    "canonical": "Herodotus the Physician"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 1,
+  "category": "medicine",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 60048",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60048.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1981",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/60/60048.xml",
+      "size_bytes": 13890,
+      "checksum_sha256": "7d2f53b8314044227f67bb6b37a81ee5c81279e0d845eb822759e6c197780b3b",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "P.Tebt. 2 272 Vo; Marganne, Inventaire analytique des papyrus grecs de médecine 171 descr.; P.Congr.XVI (New York 1980) p. 73-78. 2nd century CE. Berkeley, Bancroft Library UC 2223 Vo"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-008173",
+  "slug": "chrysippus-quaestiones-logicae",
+  "title": {
+    "canonical": "Quaestiones logicae"
+  },
+  "author": {
+    "canonical": "Chrysippus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -3,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59450",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59450.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1997",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/59/59450.xml",
+      "size_bytes": 41866,
+      "checksum_sha256": "123bb7a7088d3926171cf947e07076f2e185b381e13b3d75a82c1b28a4cdac31",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "edition_note": "Herculanensium voluminum Collectio altera (VH2) 8 p. 176-193; von Arnim, Stoicorum veterum fragmenta (SVF) 2 289 a p. 96-110; P.Herc. 307 descr.. 1st century BCE. P.Herc. 307 col. 1"
+    }
+  ]
+}

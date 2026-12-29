@@ -1,0 +1,49 @@
+{
+  "id": "owr-008270",
+  "slug": "philinna-fragments-on-papyrus",
+  "title": {
+    "canonical": "Fragments on papyrus",
+    "en": "Fragments on papyrus"
+  },
+  "author": {
+    "canonical": "Philinna"
+  },
+  "aliases": [
+    "Papirüs parçaları"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "religion",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 65576",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/65/65576.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1901",
+      "volumes": null,
+      "path": "text/papyri/65/65576.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/65/65576.xml",
+      "size_bytes": 26612,
+      "checksum_sha256": "0bdb4e1b43e4fd2058ed617a2eea5b48a0560070a1abdaaf1edcd12dbe8d06c0",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Amh. 2 11; BKT 5.2 p. 144 no. XXII 3; Pap. Graec. Mag. 2 20 (XX). 1st century BCE to 1st century CE. New York, Pierpont Morgan Library Amherst Gr. 11"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "owr-008289",
+  "slug": "philodemus-de-libertate-dicendi",
+  "title": {
+    "canonical": "De libertate dicendi"
+  },
+  "author": {
+    "canonical": "Philodemus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -1,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 62476",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62476.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1914",
+      "volumes": null,
+      "path": "text/papyri/62/62476.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/62/62476.xml",
+      "size_bytes": 403678,
+      "checksum_sha256": "b967295e2a64361d2853ae956a6e0f3d03d206c271ca1679727936f696e72778",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "Herculanensium voluminum Collectio prior (VH) 5.2 p. 1-168 (1471); Olivieri, Philodemi Peri parresias libellus; P.Herc. 1471 descr.. 1st century BCE. P.Herc. 1471 fr. 1"
+    }
+  ]
+}

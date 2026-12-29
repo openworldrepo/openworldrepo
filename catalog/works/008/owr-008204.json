@@ -1,0 +1,92 @@
+{
+  "id": "owr-008204",
+  "slug": "epicurus-de-natura",
+  "title": {
+    "canonical": "De natura"
+  },
+  "author": {
+    "canonical": "Epicurus"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": -4,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 59740 and 3 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1901-1910",
+      "volumes": null,
+      "path": "text/papyri",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 38252,
+      "checksum_sha256": "11f7729b5d890c0ff9d59401c53cdad9391e1faca196d95d40134e7d34bc1f06",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "parts": [
+        "59/59740.xml",
+        "59/59741.xml",
+        "59/59743.xml",
+        "59/59747.xml"
+      ],
+      "edition_note": "4 manuscripts on papyrus, parchment, ostraca or tablets, 2nd century BCE to 1st century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 59751 and 14 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1973-2011",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 1902012,
+      "checksum_sha256": "6393ae549aaea0b99335f8152152ceb71501cdd1bec38c27b3ec99801783fb97",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "59/59751.xml",
+        "59/59758.xml",
+        "59/59748.xml",
+        "59/59756.xml",
+        "59/59752.xml",
+        "59/59753.xml",
+        "59/59749.xml",
+        "59/59754.xml",
+        "59/59760.xml",
+        "59/59761.xml",
+        "59/59744.xml",
+        "59/59759.xml",
+        "59/59737.xml",
+        "117/117906.xml",
+        "59/59746.xml"
+      ],
+      "edition_note": "15 manuscripts on papyrus, parchment, ostraca or tablets, 3rd century BCE to 1st century CE"
+    }
+  ]
+}

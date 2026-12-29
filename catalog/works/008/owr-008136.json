@@ -1,0 +1,49 @@
+{
+  "id": "owr-008136",
+  "slug": "anonymous-gospel-of-mary",
+  "title": {
+    "canonical": "Gospel of Mary",
+    "en": "Gospel of Mary",
+    "tr": "Meryem İncili"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [],
+  "author_dates": null,
+  "author_century": 2,
+  "category": "scripture",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 64111",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64111.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1938",
+      "volumes": null,
+      "path": "text/papyri/64/64111.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64111.xml",
+      "size_bytes": 19605,
+      "checksum_sha256": "5e712bbbdb5af7f08f4211ac3f37c0c07039aea6eed1ce3dbf2b149a3889ea29",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Ryl. 3 463; Parola del Passato 1 (1946), p. 266-267; Aland, Repertorium I. Apokryphen 19. 2nd century CE to 3rd century CE. Manchester, John Rylands Library Gr. 463"
+    }
+  ]
+}

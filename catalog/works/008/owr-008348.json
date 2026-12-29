@@ -1,0 +1,103 @@
+{
+  "id": "owr-008348",
+  "slug": "anonymous-sayings-and-anthologies-on-papyrus",
+  "title": {
+    "canonical": "Sayings and anthologies on papyrus",
+    "en": "Sayings and anthologies on papyrus"
+  },
+  "author": {
+    "canonical": "Anonymous",
+    "tr": "Anonim"
+  },
+  "aliases": [
+    "papyrus",
+    "papirüs",
+    "Papirüslerde özlü sözler ve seçkiler"
+  ],
+  "author_dates": null,
+  "author_century": null,
+  "category": "philosophy",
+  "region": "mediterranean",
+  "original_language": "grc",
+  "languages": [
+    "grc",
+    "la"
+  ],
+  "relations": [],
+  "generated": true,
+  "sources": [
+    {
+      "source_id": "papyri",
+      "role": "primary",
+      "upstream_id": "DCLP 64409",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64409.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1913",
+      "volumes": null,
+      "path": "text/papyri/64/64409.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/64/64409.xml",
+      "size_bytes": 18441,
+      "checksum_sha256": "f9215aa7f8d7d08b534016014aae3bd6b4a77e3d90d176f9d4e1cbae837d2da2",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "PSI 2 120; Mandilaras, Isocrates (BSGRT) 1 17 descr.; Funghi (ed.), Aspetti di letteratura gnomica nel mondo antico p. 384-401. 2nd century BCE to 1st century BCE. Florence, Biblioteca Medicea Laurenziana 10001 Ro"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 63220 and 1 more",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/tree/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "type": "text",
+      "format": "TEI",
+      "language": "grc",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1966-1996",
+      "volumes": null,
+      "path": null,
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP",
+      "size_bytes": 22645,
+      "checksum_sha256": "72e3bed2d22e4d907e1f7cc78a0c25b0a83326f646a73bbeb1cbeeeaea0797c7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": "unknown",
+      "redistribution": "unknown",
+      "parts": [
+        "63/63220.xml",
+        "63/63288.xml"
+      ],
+      "edition_note": "2 manuscripts on papyrus, parchment, ostraca or tablets, 1st century CE to 2nd century CE"
+    },
+    {
+      "source_id": "papyri",
+      "role": "secondary",
+      "upstream_id": "DCLP 63274",
+      "upstream_version": "39a766f",
+      "upstream_url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63274.xml",
+      "type": "text",
+      "format": "TEI",
+      "language": "la",
+      "editor": null,
+      "publisher": null,
+      "publication_year": "1947",
+      "volumes": null,
+      "path": "text/papyri/63/63274.xml",
+      "external_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DCLP/63/63274.xml",
+      "size_bytes": 18722,
+      "checksum_sha256": "36b641400038845205cd22776a4205017d63d6f132ad8b5d203c6b32a1d279f7",
+      "fetched_at": "2026-12-29",
+      "license": "CC-BY-3.0",
+      "commercial_use": true,
+      "redistribution": true,
+      "edition_note": "P.Mich. 7 430 [Latin]; C.Pap.Lat. 45; CLA 11 1644. Ann Arbor, Michigan University, Library P. 4385 Ro [2]"
+    }
+  ]
+}

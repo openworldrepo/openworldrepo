@@ -30,6 +30,8 @@ jobs:
       - name: Check that the tag matches VERSION
         run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
       - run: pip install jsonschema==4.26.0
+      - name: Check that published IDs still stand for the same thing
+        run: python .github/scripts/catalog.py permanent
       - name: Build and validate the release files
         run: python .github/scripts/catalog.py build
       - name: Copy new texts from their archives into the repository

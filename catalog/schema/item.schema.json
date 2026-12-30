@@ -44,6 +44,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
+        "id",
         "source_id",
         "type",
         "format",
@@ -53,6 +54,10 @@
         "redistribution"
       ],
       "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^owr-\\d{6}\\.[a-z]{2,3}\\.[1-9]\\d*$"
+        },
         "source_id": {
           "type": "string",
           "minLength": 1

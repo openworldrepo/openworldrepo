@@ -10,6 +10,7 @@ import sys
 import tempfile
 import time
 import unicodedata
+import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -17,6 +18,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "catalog"
+RELEASES = os.environ.get("RELEASES", "https://github.com/openworldrepo/openworldrepo/releases/latest/download")
 HOME = "openworldrepo/openworldrepo"  # holds the texts of editions that name no other repository
 STORE = os.environ.get("STORE_REPOSITORY", HOME)  # the repository that `store` fills
 TEXTS = Path(os.environ.get("STORE_ROOT", ROOT)).resolve()  # its checkout
@@ -57,6 +59,13 @@ def tree(commit, folder=None, cwd=TEXTS):
     where = ["--", folder] if folder else []
     lines = git("-c", "core.quotePath=false", "ls-tree", "-r", commit, *where, cwd=cwd).splitlines()
     return {path: meta.split()[2] for meta, path in (line.split("\t", 1) for line in lines)}
+
+
+def edition_id(work, language):
+    """The next free ID for an edition of a work: owr-000001.en.3 after owr-000001.en.2."""
+    start = f"{work['id']}.{language}."
+    taken = [int(s["id"].removeprefix(start)) for s in work["sources"] if s["id"].startswith(start)]
+    return f"{start}{max(taken, default=0) + 1}"
 
 
 def origin(src):
@@ -271,6 +280,8 @@ def validate():
         if path.stem != work["id"]:
             errors.append(f"{path.name}: file name does not match id {work['id']}")
         for src in work["sources"]:
+            if not src["id"].startswith(f"{work['id']}.{src['language']}."):
+                errors.append(f"{path.name}: edition ID {src['id']} does not fit the work or the language")
             if src["source_id"] not in source_ids:
                 errors.append(f"{path.name}: unknown source_id {src['source_id']}")
             if src["language"] not in work["languages"]:
@@ -288,7 +299,8 @@ def validate():
         for lang in set(work["languages"]) - available:
             errors.append(f"{path.name}: language {lang} has no source")
     ids = {w["id"] for w in works}
-    for key, values in (("id", [w["id"] for w in works]), ("slug", [w["slug"] for w in works]), ("path", paths)):
+    editions = [s["id"] for w in works for s in w["sources"]]
+    for key, values in (("id", [w["id"] for w in works]), ("edition id", editions), ("slug", [w["slug"] for w in works]), ("path", paths)):
         errors += [f"duplicate {key}: {value}" for value, times in Counter(values).items() if times > 1]
     for work in works:
         for rel in work["relations"]:
@@ -298,6 +310,24 @@ def validate():
         sys.exit("\n".join(errors))
     print(f"valid: {len(works)} works, {sum(len(w['sources']) for w in works)} editions, {len(sources)} sources")
     return works, sources
+
+
+def permanent():
+    """An ID that was published once stays with its work or edition for good."""
+    try:
+        with urllib.request.urlopen(f"{RELEASES}/index.json", timeout=120) as answer:
+            published = json.loads(answer.read())
+    except OSError as error:
+        sys.exit(f"the last release could not be read: {error}")
+    now = {s["id"]: (s["source_id"], s.get("upstream_id")) for path in (CATALOG / "works").rglob("*.json")
+           for s in load(path)["sources"]}
+    works = {path.stem for path in (CATALOG / "works").rglob("*.json")}
+    broken = [w["id"] for w in published if w["id"] not in works]
+    broken += [s["id"] for w in published for s in w["sources"]
+               if "id" in s and now.get(s["id"]) != (s["source_id"], s.get("upstream_id"))]
+    if broken:
+        sys.exit(f"{len(broken)} published IDs are gone or stand for something else, first: {broken[0]}")
+    print(f"permanent: every ID of the last release still stands for the same thing, {len(published)} works")
 
 
 def build():
@@ -317,7 +347,7 @@ def build():
         CREATE TABLE works(id TEXT PRIMARY KEY, slug TEXT UNIQUE, title TEXT, author TEXT, category TEXT,
                            region TEXT,
                            original_language TEXT, author_dates TEXT, author_century INTEGER, record TEXT);
-        CREATE TABLE editions(work_id TEXT REFERENCES works(id), source_id TEXT, upstream_id TEXT, type TEXT,
+        CREATE TABLE editions(id TEXT PRIMARY KEY, work_id TEXT REFERENCES works(id), source_id TEXT, upstream_id TEXT, type TEXT,
                               format TEXT, language TEXT, url TEXT, path TEXT, size_bytes INTEGER, sha256 TEXT,
                               license TEXT);
         CREATE TABLE relations(work_id TEXT, type TEXT, target TEXT);
@@ -334,8 +364,8 @@ def build():
                     fold(" ".join(w.get("aliases", [])))))
         db.executemany("INSERT INTO relations VALUES(?,?,?)",
                        [(w["id"], r["type"], r["target"]) for r in w["relations"]])
-        db.executemany("INSERT INTO editions VALUES(?,?,?,?,?,?,?,?,?,?,?)",
-                       [(w["id"], s["source_id"], s.get("upstream_id"), s["type"], s["format"], s["language"],
+        db.executemany("INSERT INTO editions VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
+                       [(s["id"], w["id"], s["source_id"], s.get("upstream_id"), s["type"], s["format"], s["language"],
                          s.get("external_url"), s.get("path"), s.get("size_bytes"), s.get("checksum_sha256"),
                          s["license"]) for s in w["sources"]])
     db.commit()
@@ -350,4 +380,4 @@ def build():
 
 
 if __name__ == "__main__":
-    {"validate": validate, "build": build, "store": store}[sys.argv[1]]()
+    {"validate": validate, "permanent": permanent, "build": build, "store": store}[sys.argv[1]]()

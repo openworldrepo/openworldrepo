@@ -1,6 +1,6 @@
 # Open World Repo
 
-An open archive of the world's written heritage, from east to west and north to south, with a catalog that connects the archives that hold it. One work, one permanent ID, every known edition.
+An open archive of the world's written heritage, from east to west and north to south, with a catalog that connects the archives that hold it. One work, one permanent ID, every known edition with an ID of its own.
 
 13,348 works in 14,813 editions so far: Greek, Latin and Sanskrit literature, many works with an English translation; Chinese literature in more than 5,000 works, from the classics and the histories to the Daoist canon; volumes of the Tibetan canon; Syriac, Coptic and Ethiopic works; 2,265 literary papyri, from Homer and the Psalms to medical notes and charms; and novels and plays of Europe in some twenty languages. 14,269 editions are stored in full, here or in [text-east-asia](https://github.com/openworldrepo/text-east-asia); the other 544 are listed with a link. Every edition has a size and a SHA-256 checksum.
 
@@ -68,6 +68,7 @@ Each entry in `sources` keeps the upstream ID, version and URL unchanged, and st
 
 | Field | Meaning |
 | :--- | :--- |
+| `id` | Permanent identifier of the edition, such as `owr-000001.grc.1`: the work, the language, and the number of the edition in that language. A corrected version of the same edition keeps it. The number says nothing about quality and is never given to another edition. |
 | `role` | `primary` for the main edition in the original language, otherwise `secondary` |
 | `editor`, `publisher`, `publication_year` | Details of the printed edition as given in the file, `null` when not recorded. For a translation, `editor` may be the translator. |
 | `edition_note` | The archive's own description of the edition |
@@ -108,7 +109,7 @@ A file is stored here only when its archive allows redistribution; archives with
 ## Contributing
 
 1. Add the archive to `catalog/sources.json` if it is new.
-2. Create `catalog/works/NNN/owr-NNNNNN.json` with the next free number, or add an entry to `sources` in an existing record. Check first that the work is not already listed; a commentary is a separate work linked through `relations`.
+2. Create `catalog/works/NNN/owr-NNNNNN.json` with the next free number, or add an entry to `sources` in an existing record. A new edition gets the next free number of its language in `id`. Check first that the work is not already listed; a commentary is a separate work linked through `relations`.
 3. Set `path`, `size_bytes` and `checksum_sha256` for a text that may be stored here. The release workflow copies it from its archive. For a text of another repository, set `repository` too; the workflow of that repository copies it. A text may be up to 95 MB.
 4. Use UTF-8.
 

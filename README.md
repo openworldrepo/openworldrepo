@@ -25,6 +25,8 @@ The latest catalog is always at:
 https://github.com/openworldrepo/openworldrepo/releases/latest/download/index.json
 ```
 
+The whole archive is also on Hugging Face, texts and latest release included: [openworldrepo](https://huggingface.co/datasets/openworldrepo/openworldrepo) and [text-east-asia](https://huggingface.co/datasets/openworldrepo/text-east-asia). They are copies, brought up to date after every release, with a list of all files and their checksums in `FILES.tsv`.
+
 `catalog.sqlite` stores search text in a folded form: lower case, no accents or other marks. Fold a query the same way before matching; `fold()` in `.github/scripts/catalog.py` is the reference.
 
 ## Structure
@@ -39,7 +41,7 @@ text/
   sarit/    kanripo/  ...
 media/
   pdf/  images/  audio/  video/  ready, no files yet
-.github/                         release workflow and its script
+.github/                         release workflow and its scripts
 ```
 
 Texts keep the file names of their archive and are stored byte for byte, so they can be cited and compared. They take about 3 GB, and the larger archives have a repository of their own, such as [text-east-asia](https://github.com/openworldrepo/text-east-asia). To work on the catalog without downloading them:

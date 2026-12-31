@@ -41,3 +41,36 @@ jobs:
           gh release create "$GITHUB_REF_NAME" dist/*
           --title "$GITHUB_REF_NAME: Open World Repo catalog"
           --generate-notes --verify-tag
+
+  # Hugging Face holds a second copy. It knows this workflow as a trusted publisher, so no key is stored anywhere.
+  # A copy that fails leaves the release as it is; the next run, or "Re-run failed jobs", continues where it stopped.
+  mirror:
+    name: Copy ${{ matrix.repository }} to Hugging Face
+    needs: release
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    continue-on-error: true
+    permissions:
+      contents: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        repository: [openworldrepo/openworldrepo, openworldrepo/text-east-asia]
+    env:
+      REPOSITORY: ${{ matrix.repository }}
+      HF_OIDC_RESOURCE: datasets/${{ matrix.repository }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          filter: blob:none
+          sparse-checkout: .github
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install huggingface_hub==2.9.0
+      - name: Send what changed
+        run: python -u .github/scripts/mirror.py "$REPOSITORY"
+      - name: Say that the copy is not complete
+        if: failure()
+        run: echo "::warning title=Hugging Face::The copy of $REPOSITORY is not complete, see the log of this job"
